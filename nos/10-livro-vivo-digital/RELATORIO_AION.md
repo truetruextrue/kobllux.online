@@ -22,3 +22,6 @@ Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos,
 
 ## Camada 2026-12-13 · Vida KodeManager retroalimenta o Livro Vivo
 - index-vida-kodemanager.html render no lugar, cores/botões ordem Markdown, tokenizador KBLX.
+
+## Camada 2026-12-13 · validação tokenizador + Nebula Library
+- Portão KBLX no distribuidor, painel Nebula retroalimentado, APIs originais conectadas.

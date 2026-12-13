@@ -29,3 +29,6 @@ Três gestos: semente no Nó 09 e no RUN, motor DNA ao lado do anterior, watch p
 
 ## Camada 2026-12-13 · tokenizador KBLX e Vida KodeManager
 - Motores acoplados ao automático, HTML retroalimentado, memória automática, distribuição na árvore antes da entrega.
+
+## Camada 2026-12-13 · portão do tokenizador
+- motor_distribuidor_arvore.py tokeniza antes de distribuir, cobertura total ou nada distribui.

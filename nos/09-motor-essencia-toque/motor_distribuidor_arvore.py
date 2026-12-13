@@ -20,8 +20,29 @@ def classificar(path):
     tocados=[n for n in CADEIA if n.lower() in nome] or ["Atlas","Rhea","Genus","Aion"]
     if "Aion" not in tocados: tocados.append("Aion")
     return tipo,ramo,tocados
+# --- Camada 2026-12-13 · portão do tokenizador (append only) ---
+# Ordem de Nephesh: nenhum input sai distribuído para a árvore sem passar
+# pelo tokenizador KBLX. Texto tokeniza o conteúdo; binário tokeniza
+# nome+metadados e fica marcado binario=True (sem fingir leitura do corpo).
+import importlib.util as _ilu
+_spec=_ilu.spec_from_file_location("motor_tokenizador_kblx",
+    os.path.join(os.path.dirname(os.path.abspath(__file__)),"motor_tokenizador_kblx.py"))
+_tok=_ilu.module_from_spec(_spec); _spec.loader.exec_module(_tok)
+def _tokenizar_antes(path,data):
+    try:
+        texto=data.decode('utf-8'); binario=False
+    except UnicodeDecodeError:
+        texto=f"{os.path.basename(path)} bytes={len(data)} sha256={hashlib.sha256(data).hexdigest()}"
+        binario=True
+    m=_tok.mapear(texto)
+    if m["cobertura_caracteres"]!=m["caracteres"]:
+        raise RuntimeError(f"tokenizador sem cobertura total em {path}: {m['cobertura_caracteres']}/{m['caracteres']}")
+    return {"binario":binario,"caracteres":m["caracteres"],"tokens_total":m["tokens_total"],
+            "cobertura_caracteres":m["cobertura_caracteres"],"contagens":m["contagens"],
+            "palavras_total":m["palavras_total"]}
 def distribuir(path):
     data=open(path,'rb').read(); h=hashlib.sha256(data).hexdigest()
+    tokenizacao=_tokenizar_antes(path,data)  # portão: falha aqui, nada distribui
     tipo,ramo,tocados=classificar(path)
     ts=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat()
     os.makedirs(f"{BASE}/memoria_global",exist_ok=True)
@@ -32,7 +53,7 @@ def distribuir(path):
         if linhas: anterior=json.loads(linhas[-1])["hash_registro"]
     reg={"timestamp":ts,"arquivo":os.path.basename(path),"origem":path,"tipo_linguagem":tipo,
          "ramo_dna":ramo,"arquetipos":[{"nome":n,"opcode_firmware":ARQ[n][0],"hz_firmware":ARQ[n][1]} for n in tocados],
-         "bytes":len(data),"sha256":h,"hash_anterior":anterior}
+         "bytes":len(data),"sha256":h,"hash_anterior":anterior,"tokenizacao_kblx":tokenizacao}
     reg["hash_registro"]=hashlib.sha256(json.dumps(reg,sort_keys=True).encode()).hexdigest()
     with open(idx,'a') as f: f.write(json.dumps(reg,ensure_ascii=False)+"\n")
     for n in tocados:
