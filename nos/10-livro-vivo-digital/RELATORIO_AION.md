@@ -1,3 +1,6 @@
 # Relatório do Aion · Livro Vivo Digital · 2026-12-13
 
 Interface gerada, capítulos com ano/data/hash/tags, orbes, ORBE v17 sem bg/fg. Distribuir na árvore antes de entregar.
+
+## Camada interativa 2026-12-13
+index-interativo.html: capítulos clicáveis, abas renderizado/markdown/código/hash, tags, arquétipos, link canônico. Versão anterior preservada.
