@@ -9,7 +9,7 @@ on:
         type: string
   push:
     branches: [main]
-    paths: ["nos/09-motor-essencia-toque/**"]
+    # qualquer documento subido na main é input
   schedule:
     - cron: "0 */6 * * *"
 permissions:
