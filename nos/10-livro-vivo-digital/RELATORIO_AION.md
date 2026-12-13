@@ -13,3 +13,6 @@ Aplicativo de abas e páginas igual ao desenho do documento, anos 2019–2026, l
 
 ## Camada histórias 2025 mês a mês · 2026-12-13
 Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos, página render no lugar.
+
+## Camada cards vivos 2026-12-13
+- Arquivos dentro dos cards dos meses, render no lugar, correlação viva e opinião dos arquétipos. index-cards-vivos.html.
