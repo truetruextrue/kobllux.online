@@ -1,0 +1,5 @@
+{"formato": "KOBLLUX-BYTECODE", "versao": "1.0", "lei": "VERDADE × INTEGRAR ÷ ∆ = ∞", "regua": "firmware + HANNAH", "origem": "nucleo_megazord, espelho 2026-12-13", "simbolos": 4}
+{"i": 0, "palavra": "∞", "byte": "0x0F", "arquétipo": "Kobllux", "hz": 1134, "sha256": "78d9ce976067"}
+{"i": 1, "palavra": "Δ", "byte": "0x07", "arquétipo": "Aion", "hz": 777, "sha256": "3d2a2aa9303a"}
+{"i": 2, "palavra": "σ", "byte": "0x0B", "arquétipo": "Solus", "hz": 963, "sha256": "ff59ed1e562b"}
+{"i": 3, "palavra": "/", "byte": "0x12", "arquétipo": "HANNAH", "hz": 963, "sha256": "8a5edab28263"}

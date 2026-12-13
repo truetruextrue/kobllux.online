@@ -1,0 +1,21 @@
+/* FUSION CORE em tokens KB — padrao ORBE v17 · 2026-12-11
+   KB, nao BK: kb = KOBLLUX Bytecode, a nossa nomenclatura */
+:root{
+  --bk-deep:#030406;
+  --bk:linear-gradient(180deg,#000,#111);
+  --kblx-texto:#d7d7d7;
+  --kb-c2:#00f2ff; --kb-c4:#bd00ff; --kb-ouro:#ffd700;
+  --kb-perigo:#ff2a6d; --kb-sucesso:#00ff9d;
+  --kb-mo:'JetBrains Mono',monospace;
+  --kb-vidro:rgba(18,18,22,.12); --kb-ln:rgba(255,255,255,.06);
+  --kb-c3:#78e3ff; --kb-c4b:#b978ff; --kb-c1:#ffffff;
+  --kb-t-orbe:7.8s; --kb-snap:80px;
+  /* aliases: nome antigo aponta para token KB */
+  --bk:var(--bk); --text:var(--kblx-texto);
+  --neon-cyan:var(--kb-c2); --neon-purple:var(--kb-c4);
+  --orb-primary:var(--kb-c3); --orb-secondary:var(--kb-c4b);
+  --font-code:var(--kb-mo); --glass-border:var(--kb-ln);
+}
+
+/* adendo 2026-12-11: --bg vira --bk, e KBLX tambem e familia do padrao */
+:root{ --bk:var(--bk); --bk:var(--bk); --kblx-texto:var(--kblx-texto); }

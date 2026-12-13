@@ -1,0 +1,169 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = ':root{--bg:#faf9f4;--card:#ffffff;--text:#0f172a;--muted:#64748b;--accent:#297a2e;--accent-soft:rgba(41,122,46,.14);--accent2:#d97706;--accent2-soft:rgba(217,119,6,.14);--border:rgba(15,23,42,.08)}.playground{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--card)}.pg-tabs{display:flex;border-bottom:1px solid var(--border);background:var(--bg)}.pg-tab{padding:8px 16px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;border:none;background:transparent;border-bottom:2px solid transparent;transition:all .15s}.pg-tab.active{color:var(--accent);border-bottom-color:var(--accent);background:var(--card)}.pg-editors{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--border)}.pg-editor{display:flex;flex-direction:column}.pg-editor:first-child{border-right:1px solid var(--border)}.pg-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border);font-family:ui-monospace,monospace}.pg-code{width:100%;min-height:140px;padding:12px;border:none;outline:none;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.6;resize:vertical;background:#0f172a;color:#e2e8f0;tab-size:2}.pg-preview-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border)}.pg-preview{padding:20px;min-height:120px;background:#fafafa;position:relative}.pg-preview iframe{width:100%;min-height:140px;border:none;background:white;border-radius:8px}.concept-card{transition:all .25s ease}.concept-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}.reset-btn{padding:4px 10px;font-size:11px;border-radius:6px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font-weight:600}.reset-btn:hover{color:var(--accent);border-color:var(--accent)}';
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+  <div style="color:var(--text);font-family:'Fredoka',sans-serif;background:var(--bg)">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+
+      <div class="mb-8">
+        <p style="font-family:monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)">CAPÍTULO 1</p>
+        <h1 class="text-3xl font-bold" style="color:var(--text);letter-spacing:-0.01em;line-height:1.15">Conceitos Básicos — Playground Interativo</h1>
+        <p style="color:var(--muted);margin-top:8px;font-size:15px">Edite o CSS e o HTML em cada exemplo e veja o resultado AO VIVO 👇</p>
+      </div>
+
+      <!-- PLAYGROUND 1: SINTAXE BÁSICA -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">1. Sintaxe Básica do CSS</h2>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6">
+            <strong>Seletor</strong> { <strong>propriedade</strong>: <strong>valor</strong>; } — Edite o CSS abaixo para mudar a cor e o tamanho da caixa.
+          </p>
+        </div>
+        <div class="playground" id="pg1" data-default-css=".minha-caixa {&#10;  background: #297a2e;&#10;  color: white;&#10;  padding: 20px;&#10;  border-radius: 12px;&#10;  font-size: 18px;&#10;  font-weight: bold;&#10;}" data-default-html='<div class="minha-caixa">Olá! Eu sou uma caixa estilizada. Edite o CSS ao lado!</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor">
+              <div class="pg-label">CSS</div>
+              <textarea class="pg-code pg-css"></textarea>
+            </div>
+            <div class="pg-editor">
+              <div class="pg-label">HTML</div>
+              <textarea class="pg-code pg-html"></textarea>
+            </div>
+          </div>
+          <div class="pg-preview-label">
+            <span>PREVIEW</span>
+            <button class="reset-btn" style="float:right" onclick="resetPg('pg1')">↺ Resetar</button>
+          </div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+      <!-- PLAYGROUND 2: ID vs CLASSE -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">2. ID (#) vs Classe (.)</h2>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6">
+            <strong>ID</strong> = <code>#</code> = único na página · <strong>Classe</strong> = <code>.</code> = reutilizável. Note que <code>.botao</code> estiliza AMBOS os botões, mas <code>#especial</code> só o primeiro!
+          </p>
+        </div>
+        <div class="playground" id="pg2" data-default-css=".botao {&#10;  padding: 10px 20px;&#10;  border-radius: 8px;&#10;  border: none;&#10;  cursor: pointer;&#10;  font-weight: bold;&#10;  margin-right: 8px;&#10;}&#10;&#10;#especial {&#10;  background: linear-gradient(135deg, #297a2e, #4ade80);&#10;  color: white;&#10;  box-shadow: 0 4px 12px rgba(41,122,46,.3);&#10;}&#10;&#10;#especial:hover {&#10;  transform: scale(1.05);&#10;}&#10;&#10;.normal {&#10;  background: #e5e7eb;&#10;  color: #374151;&#10;}" data-default-html='<button id="especial" class="botao">Botão ESPECIAL (ID)</button>&#10;<button class="botao normal">Botão normal (só classe)</button>&#10;<button class="botao normal">Outro normal (mesma classe)</button>'>
+          <div class="pg-editors">
+            <div class="pg-editor">
+              <div class="pg-label">CSS</div>
+              <textarea class="pg-code pg-css"></textarea>
+            </div>
+            <div class="pg-editor">
+              <div class="pg-label">HTML</div>
+              <textarea class="pg-code pg-html"></textarea>
+            </div>
+          </div>
+          <div class="pg-preview-label">
+            <span>PREVIEW</span>
+            <button class="reset-btn" style="float:right" onclick="resetPg('pg2')">↺ Resetar</button>
+          </div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+      <!-- PLAYGROUND 3: SELETORES COMBINADOS -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">3. Seletores Combinados</h2>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6">
+            <code>.container p</code> = todo P dentro de container · <code>.container > p</code> = só filho DIRETO · <code>.item:hover</code> = mouse em cima.
+          </p>
+        </div>
+        <div class="playground" id="pg3" data-default-css=".container {&#10;  padding: 16px;&#10;  background: #f3f4f6;&#10;  border-radius: 12px;&#10;}&#10;&#10;.container p {&#10;  color: #297a2e;&#10;  margin: 8px 0;&#10;}&#10;&#10;.container > .destaque {&#10;  background: #d97706;&#10;  color: white;&#10;  padding: 8px 12px;&#10;  border-radius: 6px;&#10;  font-weight: bold;&#10;}&#10;&#10;.item {&#10;  padding: 8px 12px;&#10;  background: white;&#10;  border-radius: 6px;&#10;  margin: 4px 0;&#10;  cursor: pointer;&#10;  transition: all .2s;&#10;}&#10;&#10;.item:hover {&#10;  background: #297a2e;&#10;  color: white;&#10;  transform: translateX(6px);&#10;}" data-default-html='<div class="container">&#10;  <p>Parágrafo dentro do container</p>&#10;  <div class="destaque">Este é filho DIRETO (>)</div>&#10;  <div>&#10;    <p>Parágrafo aninhado também pega!</p>&#10;  </div>&#10;  <div class="item">Passe o mouse aqui (hover)</div>&#10;  <div class="item">E aqui também!</div>&#10;</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor">
+              <div class="pg-label">CSS</div>
+              <textarea class="pg-code pg-css"></textarea>
+            </div>
+            <div class="pg-editor">
+              <div class="pg-label">HTML</div>
+              <textarea class="pg-code pg-html"></textarea>
+            </div>
+          </div>
+          <div class="pg-preview-label">
+            <span>PREVIEW</span>
+            <button class="reset-btn" style="float:right" onclick="resetPg('pg3')">↺ Resetar</button>
+          </div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+      <!-- PLAYGROUND 4: FORMATOS DE COR -->
+      <div class="concept-card" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">4. Formatos de Cor</h2>
+          <p style="color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6">
+            <strong>Hex</strong> (#RRGGBB) · <strong>RGBA</strong> (red, green, blue, alpha) · <strong>Hex com alpha</strong> (#RRGGBBAA). Mude os valores para ver!
+          </p>
+        </div>
+        <div class="playground" id="pg4" data-default-css=".caixa-hex {&#10;  background: #297a2e;&#10;  color: white;&#10;  padding: 16px;&#10;  border-radius: 8px;&#10;  margin-bottom: 8px;&#10;}&#10;&#10;.caixa-rgba {&#10;  background: rgba(41, 122, 46, 0.5);&#10;  color: #0f172a;&#10;  padding: 16px;&#10;  border-radius: 8px;&#10;  margin-bottom: 8px;&#10;  border: 2px dashed #297a2e;&#10;}&#10;&#10;.caixa-hexalpha {&#10;  background: #297a2e33;&#10;  color: #0f172a;&#10;  padding: 16px;&#10;  border-radius: 8px;&#10;  border: 2px dashed #297a2e;&#10;}" data-default-html='<div class="caixa-hex">HEX: #297a2e (100% opaco)</div>&#10;<div class="caixa-rgba">RGBA: rgba(41,122,46, 0.5) = 50% transparente</div>&#10;<div class="caixa-hexalpha">Hex+Alpha: #297a2e33 (33 = ~20% opaco)</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor">
+              <div class="pg-label">CSS</div>
+              <textarea class="pg-code pg-css"></textarea>
+            </div>
+            <div class="pg-editor">
+              <div class="pg-label">HTML</div>
+              <textarea class="pg-code pg-html"></textarea>
+            </div>
+          </div>
+          <div class="pg-preview-label">
+            <span>PREVIEW</span>
+            <button class="reset-btn" style="float:right" onclick="resetPg('pg4')">↺ Resetar</button>
+          </div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function updateFrame(pg) {
+    var css = pg.querySelector('.pg-css').value;
+    var html = pg.querySelector('.pg-html').value;
+    var frame = pg.querySelector('.pg-frame');
+    var doc = frame.contentDocument || frame.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>' + css + '</style></head><body style="margin:0;padding:16px;font-family:system-ui,sans-serif">' + html + '</body></html>');
+    doc.close();
+    frame.style.height = Math.min(400, Math.max(140, doc.body.scrollHeight + 40)) + 'px';
+  }
+
+  function setupPlayground(id) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    var cssEl = pg.querySelector('.pg-css');
+    var htmlEl = pg.querySelector('.pg-html');
+    cssEl.value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    htmlEl.value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    cssEl.addEventListener('input', function(){ updateFrame(pg); });
+    htmlEl.addEventListener('input', function(){ updateFrame(pg); });
+    setTimeout(function(){ updateFrame(pg); }, 50);
+  }
+
+  window.resetPg = function(id) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    pg.querySelector('.pg-html').value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    updateFrame(pg);
+  };
+
+  ['pg1','pg2','pg3','pg4'].forEach(setupPlayground);
+})();
+</script>
+</html>

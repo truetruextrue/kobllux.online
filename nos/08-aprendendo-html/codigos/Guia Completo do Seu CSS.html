@@ -1,0 +1,718 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = ':root{--bg:#faf9f4;--card:#ffffff;--text:#0f172a;--muted:#64748b;--accent:#297a2e;--accent-soft:rgba(41,122,46,.14);--accent2:#d97706;--accent2-soft:rgba(217,119,6,.14);--border:rgba(15,23,42,.08);--code-bg:#0f172a;--code-text:#e2e8f0;--code-kw:#c084fc;--code-str:#86efac;--code-prop:#60a5fa;--code-val:#fbbf24;--code-cmt:#64748b;--code-sel:#f472b6}.reveal{opacity:0;transform:translateY(20px);animation:fadeUp .6s ease forwards}.reveal:nth-child(2){animation-delay:.1s}.reveal:nth-child(3){animation-delay:.2s}.reveal:nth-child(4){animation-delay:.3s}.reveal:nth-child(5){animation-delay:.4s}@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}.code-block{background:var(--code-bg);color:var(--code-text);border-radius:12px;padding:16px 18px;font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:1.65;overflow-x:auto}.kw{color:var(--code-kw)}.str{color:var(--code-str)}.prop{color:var(--code-prop)}.val{color:var(--code-val)}.cmt{color:var(--code-cmt);font-style:italic}.sel{color:var(--code-sel);font-weight:600}.num{color:var(--code-val)}.section-card{transition:all .25s ease}.section-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}.legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.tab-btn{transition:all .2s ease}.tab-btn.active{background:var(--accent-soft);border-bottom:2px solid var(--accent);color:var(--text)}.prop-table td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top}.prop-table tr:last-child td{border-bottom:none}.prop-table td:first-child{font-family:ui-monospace,monospace;font-size:12.5px;color:var(--code-prop);font-weight:600;white-space:nowrap;width:180px}.mini-note{background:var(--accent-soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:var(--text);line-height:1.6}';
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+  <div style="color:var(--text);font-family:'Fredoka',sans-serif;background:var(--bg)">
+    <div class="max-w-5xl mx-auto px-6 py-12">
+
+      <!-- HERO -->
+      <div class="reveal mb-10">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+          <div style="width:48px;height:48px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          </div>
+          <div>
+            <p style="font-family:monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)">TUTORIAL CSS · LS-PANEL</p>
+            <h1 class="text-4xl font-bold" style="color:var(--text);letter-spacing:-0.01em;line-height:1.15">
+              Guia Completo do Seu CSS
+            </h1>
+          </div>
+        </div>
+        <p style="color:var(--muted);max-width:680px;font-size:16px;line-height:1.7" class="mt-3">
+          Explicação didática de <strong>cada conceito</strong> e <strong>cada propriedade</strong> do seu código. Vamos começar do básico (o que é ID, classe, seletor) e depois analisar bloco por bloco.
+        </p>
+      </div>
+
+      <!-- TABS -->
+      <div class="reveal mb-8">
+        <div style="display:flex;gap:4px;border-bottom:1px solid var(--border);margin-bottom:20px;flex-wrap:wrap">
+          <button class="tab-btn active" data-tab="conceitos" onclick="switchTab('conceitos')" style="padding:10px 20px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px">
+            1. Conceitos Básicos
+          </button>
+          <button class="tab-btn" data-tab="estrutura" onclick="switchTab('estrutura')" style="padding:10px 20px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px">
+            2. Anatomia do Código
+          </button>
+          <button class="tab-btn" data-tab="painel" onclick="switchTab('painel')" style="padding:10px 20px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px">
+            3. Bloco #ls-panel
+          </button>
+          <button class="tab-btn" data-tab="componentes" onclick="switchTab('componentes')" style="padding:10px 20px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px">
+            4. Componentes
+          </button>
+          <button class="tab-btn" data-tab="responsivo" onclick="switchTab('responsivo')" style="padding:10px 20px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px">
+            5. Responsivo
+          </button>
+        </div>
+
+        <!-- TAB 1: CONCEITOS -->
+        <div id="tab-conceitos">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px">
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#f472b6"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">O que é CSS?</h3>
+              </div>
+              <p style="color:var(--muted);font-size:14px;line-height:1.7">
+                <strong>Cascading Style Sheets</strong> — Folhas de Estilo em Cascata. É a linguagem que <strong>estiliza</strong> o HTML: cores, tamanhos, posições, fontes, espaçamentos, animações.
+              </p>
+              <div class="mini-note" style="margin-top:12px">
+                <strong>HTML</strong> = estrutura/conteúdo · <strong>CSS</strong> = aparência/estilo
+              </div>
+            </div>
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#f472b6"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">Sintaxe Básica</h3>
+              </div>
+              <div class="code-block" style="font-size:12.5px">
+<span class="sel">seletor</span> {
+  <span class="prop">propriedade</span>: <span class="val">valor</span>;
+  <span class="prop">propriedade</span>: <span class="val">valor</span>;
+}
+              </div>
+              <p style="color:var(--muted);font-size:13px;margin-top:10px;line-height:1.6">
+                Cada regra CSS tem: um <strong>seletor</strong> (quem será estilizado) + um bloco de <strong>propriedade: valor</strong> (o que fazer).
+              </p>
+            </div>
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#c084fc"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">ID — Símbolo: <code style="font-size:16px">#</code></h3>
+              </div>
+              <p style="color:var(--muted);font-size:14px;line-height:1.7">
+                Identificador <strong>ÚNICO</strong> na página. Só pode existir <strong>um elemento</strong> com aquele ID.
+              </p>
+              <div class="code-block" style="font-size:12px;margin-top:10px">
+<span class="cmt">/* CSS: usa # */</span>
+<span class="sel">#ls-panel</span> { ... }
+
+<span class="cmt">/* HTML: usa id="..." */</span>
+<span class="kw">&lt;div</span> <span class="prop">id</span>=<span class="str">"ls-panel"</span><span class="kw">&gt;</span>
+              </div>
+              <div class="mini-note" style="margin-top:12px;background:rgba(192,132,252,.12);border-left-color:#c084fc">
+                No seu código: <code>#ls-panel</code>, <code>#ls-title</code>, <code>#ls-search</code>, <code>#ls-mini</code> — cada um é único!
+              </div>
+            </div>
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#60a5fa"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">Classe — Símbolo: <code style="font-size:16px">.</code></h3>
+              </div>
+              <p style="color:var(--muted);font-size:14px;line-height:1.7">
+                Identificador <strong>REUTILIZÁVEL</strong>. Vários elementos podem ter a <strong>mesma classe</strong>. Perfeito para estilos repetidos.
+              </p>
+              <div class="code-block" style="font-size:12px;margin-top:10px">
+<span class="cmt">/* CSS: usa . */</span>
+<span class="sel">.stat</span> { ... }
+
+<span class="cmt">/* HTML: usa class="..." */</span>
+<span class="kw">&lt;div</span> <span class="prop">class</span>=<span class="str">"stat"</span><span class="kw">&gt;</span>
+              </div>
+              <div class="mini-note" style="margin-top:12px;background:rgba(96,165,250,.12);border-left-color:#60a5fa">
+                No seu código: <code>.stat</code>, <code>.badge</code>, <code>.icon-btn</code>, <code>.ls-row</code> — usados várias vezes!
+              </div>
+            </div>
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#fbbf24"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">Seletores Combinados</h3>
+              </div>
+              <p style="color:var(--muted);font-size:14px;line-height:1.7">
+                Você pode combinar seletores para ser mais específico:
+              </p>
+              <div class="code-block" style="font-size:12px;margin-top:10px">
+<span class="cmt">/* elemento DENTRO de outro (espaço) */</span>
+<span class="sel">#ls-panel header</span> { ... }
+
+<span class="cmt">/* filho DIRETO (>) */</span>
+<span class="sel">details.ls-group&gt;summary</span> { ... }
+
+<span class="cmt">/* elemento com DUAS classes */</span>
+<span class="sel">.icon-btn.warn</span> { ... }
+
+<span class="cmt">/* estado HOVER (mouse em cima) */</span>
+<span class="sel">button:hover</span> { ... }
+              </div>
+            </div>
+
+            <div class="section-card" style="padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+                <span class="legend-dot" style="background:#86efac"></span>
+                <h3 style="font-weight:700;font-size:18px;color:var(--text)">Comentários</h3>
+              </div>
+              <p style="color:var(--muted);font-size:14px;line-height:1.7">
+                Texto que o navegador <strong>IGNORA</strong>. Serve para você documentar o código.
+              </p>
+              <div class="code-block" style="font-size:12px;margin-top:10px">
+<span class="cmt">/* Isto é um comentário */</span>
+<span class="cmt">/* Pode ter várias linhas
+   também assim */</span>
+              </div>
+              <div class="mini-note" style="margin-top:12px;background:rgba(134,239,172,.12);border-left-color:#22c55e">
+                No seu código: <code>/* Panel core */</code>, <code>/* Mini dock */</code>, <code>/* Mobile tuning */</code>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- TABELA DE PROPRIEDADES MAIS COMUNS -->
+          <div class="section-card" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">📖 Propriedades Mais Usadas no Seu Código</h3>
+            <table class="prop-table w-full" style="font-size:14px">
+              <thead>
+                <tr style="text-align:left;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em">
+                  <th style="padding:8px 12px;border-bottom:2px solid var(--border)">Propriedade</th>
+                  <th style="padding:8px 12px;border-bottom:2px solid var(--border)">O que faz</th>
+                  <th style="padding:8px 12px;border-bottom:2px solid var(--border)">Exemplo</th>
+                </tr>
+              </thead>
+              <tbody style="color:var(--text)">
+                <tr><td>position</td><td>Como o elemento se posiciona na página</td><td><code>fixed</code> = fixo na tela, não rola</td></tr>
+                <tr><td>top / right / bottom / left</td><td>Distância das bordas (só funciona com position)</td><td><code>right: 16px</code> = 16px da borda direita</td></tr>
+                <tr><td>display</td><td>Como o elemento é exibido</td><td><code>flex</code>, <code>grid</code>, <code>none</code> (esconde), <code>block</code></td></tr>
+                <tr><td>flex / grid</td><td>Sistemas modernos de <strong>layout</strong> para organizar elementos</td><td><code>display: flex</code> + <code>gap: 10px</code></td></tr>
+                <tr><td>width / height</td><td>Largura e altura</td><td><code>max-width: 96vw</code> = 96% da largura da tela</td></tr>
+                <tr><td>padding</td><td>Espaçamento <strong>INTERNO</strong> (dentro da borda)</td><td><code>padding: 12px 14px</code> = 12px cima/baixo, 14px esq/dir</td></tr>
+                <tr><td>margin</td><td>Espaçamento <strong>EXTERNO</strong> (fora da borda)</td><td><code>margin-right: auto</code> = empurra tudo pra direita</td></tr>
+                <tr><td>gap</td><td>Espaço entre itens (só funciona com flex/grid)</td><td><code>gap: 8px</code></td></tr>
+                <tr><td>border</td><td>Borda: espessura · estilo · cor</td><td><code>1px solid #294461</code></td></tr>
+                <tr><td>border-radius</td><td>Arredonda os cantos</td><td><code>16px</code> = cantos arredondados</td></tr>
+                <tr><td>background</td><td>Cor de fundo (pode ser sólido, gradiente, imagem)</td><td><code>rgba(10,14,20,.97)</code> = escuro com transparência</td></tr>
+                <tr><td>color</td><td>Cor do <strong>TEXTO</strong></td><td><code>#cfe6ff</code> = azul claro</td></tr>
+                <tr><td>font</td><td>Família, tamanho e peso da fonte (atalho)</td><td><code>12px ui-monospace,monospace</code></td></tr>
+                <tr><td>z-index</td><td>Camada de profundidade (maior = fica na frente)</td><td><code>2147483647</code> = valor máximo, sempre na frente</td></tr>
+                <tr><td>overflow</td><td>O que fazer com conteúdo que transborda</td><td><code>auto</code> = barra de rolagem se precisar</td></tr>
+                <tr><td>backdrop-filter</td><td>Aplica efeito no fundo ATRÁS do elemento</td><td><code>blur(12px)</code> = desfoca o fundo (vidro fosco)</td></tr>
+                <tr><td>box-shadow</td><td>Sombra projetada</td><td><code>0 18px 48px rgba(0,0,0,.6)</code></td></tr>
+                <tr><td>cursor</td><td>Aparência do cursor do mouse</td><td><code>pointer</code> = mãozinha (clicável)</td></tr>
+                <tr><td>@media</td><td><strong>Media Query</strong> — estilos só aplicam em certos tamanhos de tela</td><td><code>@media (max-width: 720px)</code> = em telas menores que 720px</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 2: ANATOMIA -->
+        <div id="tab-estrutura" style="display:none">
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">🔍 Anatomia de Uma Regra CSS</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:20px">
+              Vamos pegar uma regra do seu código e dissecá-la parte por parte:
+            </p>
+            <div class="code-block">
+<span class="sel">#ls-panel</span> {
+  <span class="prop">position</span>: <span class="val">fixed</span>;
+  <span class="prop">right</span>: <span class="val">16px</span>;
+  <span class="prop">bottom</span>: <span class="val">16px</span>;
+  <span class="prop">background</span>: <span class="val">rgba(10,14,20,.97)</span>;
+  <span class="prop">border-radius</span>: <span class="val">16px</span>;
+}
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:20px">
+              <div style="padding:14px;border-radius:10px;background:rgba(244,114,182,.10);border-left:3px solid #f472b6">
+                <strong style="color:#f472b6">#ls-panel</strong>
+                <p style="color:var(--muted);font-size:13px;margin-top:4px"><strong>Seletor</strong>: "Aplique estes estilos no elemento com id='ls-panel'"</p>
+              </div>
+              <div style="padding:14px;border-radius:10px;background:rgba(96,165,250,.10);border-left:3px solid #60a5fa">
+                <strong style="color:#60a5fa">position</strong>
+                <p style="color:var(--muted);font-size:13px;margin-top:4px"><strong>Propriedade</strong>: "O que eu quero mudar?"</p>
+              </div>
+              <div style="padding:14px;border-radius:10px;background:rgba(251,191,36,.10);border-left:3px solid #fbbf24">
+                <strong style="color:#d97706">fixed</strong>
+                <p style="color:var(--muted);font-size:13px;margin-top:4px"><strong>Valor</strong>: "Para qual valor eu quero mudar?"</p>
+              </div>
+              <div style="padding:14px;border-radius:10px;background:rgba(134,239,172,.10);border-left:3px solid #22c55e">
+                <strong style="color:#22c55e">;</strong>
+                <p style="color:var(--muted);font-size:13px;margin-top:4px"><strong>Ponto-e-vírgula</strong>: separa cada propriedade. OBRIGATÓRIO entre elas!</p>
+              </div>
+              <div style="padding:14px;border-radius:10px;background:rgba(192,132,252,.10);border-left:3px solid #c084fc">
+                <strong style="color:#c084fc">{ ... }</strong>
+                <p style="color:var(--muted);font-size:13px;margin-top:4px"><strong>Chaves</strong>: delimitam o bloco de estilos daquele seletor</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">🧩 Tipos de Seletores no Seu Código</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">#ls-panel header</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Descendente</strong>: estiliza todo <code>&lt;header&gt;</code> que está DENTRO de <code>#ls-panel</code></p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">#ls-actions button</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Descendente + tag</strong>: todo <code>&lt;button&gt;</code> dentro de <code>#ls-actions</code></p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">details.ls-group&gt;summary</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Filho direto</strong>: <code>summary</code> que é filho IMEDIATO de <code>details.ls-group</code></p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">.icon-btn.warn</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Duas classes</strong>: elemento que tem <strong>ambas</strong> as classes <code>.icon-btn</code> E <code>.warn</code></p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">@media (max-width: 720px)</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Media Query</strong>: estilos que só ativam em telas PEQUENAS (até 720px)</p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:12px;padding:10px 12px;margin-bottom:10px"><span class="sel">#ls-panel *</span></div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Curinga (*)</strong>: TODOS os elementos dentro de <code>#ls-panel</code></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-card" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">🎨 Formatos de Cor que Você Usou</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+                  <div style="width:32px;height:32px;border-radius:8px;background:#0d1b2a;border:1px solid var(--border)"></div>
+                  <strong style="font-family:monospace;font-size:14px">#0d1b2a</strong>
+                </div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Hexadecimal</strong>: 6 dígitos, 2 para cada cor (vermelho/verde/azul). Formato mais comum.</p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+                  <div style="width:32px;height:32px;border-radius:8px;background:rgba(10,14,20,.97);border:1px solid var(--border)"></div>
+                  <strong style="font-family:monospace;font-size:14px">rgba(10,14,20,.97)</strong>
+                </div>
+                <p style="font-size:13px;color:var(--muted)"><strong>RGBA</strong>: Red, Green, Blue + Alpha (transparência). 0 = totalmente transparente, 1 = opaco.</p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+                  <div style="width:32px;height:32px;border-radius:8px;background:#ffffff26;border:1px solid var(--border)"></div>
+                  <strong style="font-family:monospace;font-size:14px">#ffffff26</strong>
+                </div>
+                <p style="font-size:13px;color:var(--muted)"><strong>Hex com Alpha</strong>: 8 dígitos — os últimos 2 são a transparência (00 a FF). <code>26</code> ≈ 15% opaco.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: LS-PANEL -->
+        <div id="tab-painel" style="display:none">
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:6px">📦 Bloco Principal: <code style="font-size:18px">#ls-panel</code></h3>
+            <p style="color:var(--muted);font-size:14px;margin-bottom:20px">Este é o container principal do painel LS. Vamos analisar cada propriedade:</p>
+            <div class="code-block mb-4">
+<span class="cmt">/* Panel core */</span>
+<span class="sel">#ls-panel</span> {
+  <span class="prop">position</span>: <span class="val">fixed</span>;
+  <span class="prop">right</span>: <span class="val">16px</span>;
+  <span class="prop">bottom</span>: <span class="val">16px</span>;
+  <span class="prop">max-width</span>: <span class="val">min(1040px,96vw)</span>;
+  <span class="prop">max-height</span>: <span class="val">82vh</span>;
+  <span class="prop">overflow</span>: <span class="val">hidden</span>;
+  <span class="prop">z-index</span>: <span class="val">2147483646</span>;
+  <span class="prop">background</span>: <span class="val">rgba(10,14,20,.97)</span>;
+  <span class="prop">border</span>: <span class="val">1px solid #ffffff26</span>;
+  <span class="prop">border-radius</span>: <span class="val">16px</span>;
+  <span class="prop">backdrop-filter</span>: <span class="val">blur(12px)</span>;
+  <span class="prop">display</span>: <span class="val">none</span>;
+  <span class="prop">box-shadow</span>: <span class="val">0 18px 48px rgba(0,0,0,.6)</span>
+}
+            </div>
+            <table class="prop-table w-full" style="font-size:13.5px">
+              <tbody>
+                <tr><td>position: fixed</td><td>Fixa o painel na tela. <strong>Não rola</strong> junto com a página. Fica sempre visível.</td></tr>
+                <tr><td>right: 16px</td><td>Distância de <strong>16 pixels</strong> da borda DIREITA da janela</td></tr>
+                <tr><td>bottom: 16px</td><td>Distância de <strong>16 pixels</strong> da borda INFERIOR</td></tr>
+                <tr><td>max-width: min(1040px,96vw)</td><td>Largura máxima = o <strong>MENOR</strong> valor entre 1040px OU 96% da largura da tela. Responsivo!</td></tr>
+                <tr><td>max-height: 82vh</td><td>Altura máxima = <strong>82% da altura da janela</strong> (viewport height)</td></tr>
+                <tr><td>overflow: hidden</td><td>Conteúdo que passar do tamanho é <strong>cortado/ocultado</strong></td></tr>
+                <tr><td>z-index: 2147483646</td><td>Camada ALTÍSSIMA. Fica praticamente na frente de TUDO na página. Valor máximo é 2147483647.</td></tr>
+                <tr><td>background: rgba(10,14,20,.97)</td><td>Fundo <strong>muito escuro</strong> (quase preto) com 97% de opacidade (3% transparente)</td></tr>
+                <tr><td>border: 1px solid #ffffff26</td><td>Borda fina de <strong>1px</strong>, contínua, branca com ~15% de opacidade</td></tr>
+                <tr><td>border-radius: 16px</td><td>Cantos <strong>arredondados</strong> em 16px. Visual moderno!</td></tr>
+                <tr><td>backdrop-filter: blur(12px)</td><td><strong>Efeito vidro fosco</strong>: desfoca o que está ATRÁS do painel em 12 pixels</td></tr>
+                <tr><td>display: none</td><td><strong>Esconde</strong> o painel completamente. O JavaScript vai mudar isso para <code>flex</code> ou <code>block</code> quando abrir.</td></tr>
+                <tr><td>box-shadow: 0 18px 48px rgba(0,0,0,.6)</td><td>Sombra: deslocamento 0 horizontal, 18px vertical, 48px de desfoque, cor preta com 60% de opacidade</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:6px">📌 Header do Painel</h3>
+            <div class="code-block mb-4" style="font-size:12px">
+<span class="sel">#ls-panel header</span> {
+  <span class="prop">display</span>: <span class="val">flex</span>;
+  <span class="prop">flex-wrap</span>: <span class="val">wrap</span>;
+  <span class="prop">gap</span>: <span class="val">10px</span>;
+  <span class="prop">align-items</span>: <span class="val">center</span>;
+  <span class="prop">padding</span>: <span class="val">12px 14px</span>;
+  <span class="prop">border-bottom</span>: <span class="val">1px solid #ffffff18</span>;
+  <span class="prop">color</span>: <span class="val">#cfe6ff</span>
+}
+            </div>
+            <table class="prop-table w-full" style="font-size:13.5px">
+              <tbody>
+                <tr><td>display: flex</td><td>Ativa o <strong>Flexbox</strong> — sistema moderno para organizar itens em linha/coluna</td></tr>
+                <tr><td>flex-wrap: wrap</td><td>Se os itens não couberem na largura, eles <strong>"quebram" para a linha de baixo</strong> em vez de transbordar</td></tr>
+                <tr><td>gap: 10px</td><td>Espaço de <strong>10px</strong> entre cada item dentro do flex</td></tr>
+                <tr><td>align-items: center</td><td>Itens <strong>centralizados verticalmente</strong> dentro do header</td></tr>
+                <tr><td>padding: 12px 14px</td><td>Espaçamento interno: <strong>12px</strong> cima/baixo, <strong>14px</strong> esquerda/direita</td></tr>
+                <tr><td>border-bottom</td><td>Uma linha divisória <strong>só na parte de baixo</strong></td></tr>
+                <tr><td>color: #cfe6ff</td><td>Cor do texto = <strong>azul claro</strong>. Esta cor é herdada pelos elementos filhos!</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-card" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:6px">🔍 Outros Elementos do Header</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:11.5px;padding:10px;margin-bottom:10px">
+<span class="sel">#ls-title</span> {
+  <span class="prop">font-weight</span>: <span class="val">800</span>;
+  <span class="prop">margin-right</span>: <span class="val">auto</span>
+}
+                </div>
+                <p style="font-size:13px;color:var(--muted);line-height:1.6">
+                  <strong>font-weight: 800</strong> = texto bem grosso (negrito extra).<br>
+                  <strong>margin-right: auto</strong> = truque flexbox: empurra tudo que está à direita para o <strong>canto direito</strong>!
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:11.5px;padding:10px;margin-bottom:10px">
+<span class="sel">#ls-search</span> {
+  <span class="prop">min-width</span>: <span class="val">200px</span>;
+  <span class="prop">background</span>: <span class="val">#0e1724</span>;
+  <span class="prop">font</span>: <span class="val">12px ui-monospace</span>
+}
+                </div>
+                <p style="font-size:13px;color:var(--muted);line-height:1.6">
+                  Campo de busca. <strong>min-width: 200px</strong> = nunca fica menor que 200px.<br>
+                  <strong>font: 12px ui-monospace</strong> = atalho para tamanho + família da fonte (monoespaçada, tipo terminal).
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div class="code-block" style="font-size:11.5px;padding:10px;margin-bottom:10px">
+<span class="sel">#ls-actions button</span> {
+  <span class="prop">display</span>: <span class="val">inline-flex</span>;
+  <span class="prop">cursor</span>: <span class="val">pointer</span>
+}
+                </div>
+                <p style="font-size:13px;color:var(--muted);line-height:1.6">
+                  <strong>inline-flex</strong> = flex que se comporta como elemento inline (não quebra linha).<br>
+                  <strong>cursor: pointer</strong> = mostra a <strong>mãozinha</strong> do mouse, indicando que é clicável.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: COMPONENTES -->
+        <div id="tab-componentes" style="display:none">
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">📊 Corpo do Painel & Grid</h3>
+            <div class="code-block mb-4" style="font-size:12px">
+<span class="sel">#ls-body</span> {
+  <span class="prop">display</span>: <span class="val">grid</span>;
+  <span class="prop">grid-template-rows</span>: <span class="val">auto auto 1fr</span>;
+}
+<span class="sel">#ls-stats</span> {
+  <span class="prop">display</span>: <span class="val">flex</span>;
+  <span class="prop">flex-wrap</span>: <span class="val">wrap</span>;
+  <span class="prop">gap</span>: <span class="val">10px</span>;
+}
+<span class="sel">.stat</span> {
+  <span class="prop">background</span>: <span class="val">#0e1724</span>;
+  <span class="prop">border</span>: <span class="val">1px solid #294461</span>;
+  <span class="prop">border-radius</span>: <span class="val">10px</span>;
+  <span class="prop">font</span>: <span class="val">12px ui-monospace</span>;
+}
+            </div>
+            <div class="mini-note" style="margin-bottom:16px">
+              <strong>grid-template-rows: auto auto 1fr</strong> = 3 linhas: as duas primeiras têm tamanho automático (pelo conteúdo), a terceira (<code>1fr</code>) <strong>ocupa todo o espaço restante</strong> disponível!
+            </div>
+            <div class="mini-note" style="background:rgba(217,119,6,.12);border-left-color:#d97706">
+              <strong>.stat</strong> é uma <strong>CLASSE</strong> — pode ser repetida várias vezes no HTML para criar múltiplos cards de estatística com o mesmo visual.
+            </div>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">➕ Área "Nova Entrada" & Grid</h3>
+            <div class="code-block mb-4" style="font-size:12px">
+<span class="sel">#ls-new</span> {
+  <span class="prop">display</span>: <span class="val">grid</span>;
+  <span class="prop">grid-template-columns</span>: <span class="val">260px 1fr auto</span>;
+  <span class="prop">gap</span>: <span class="val">8px</span>;
+}
+<span class="sel">#ls-new textarea</span> {
+  <span class="prop">resize</span>: <span class="val">vertical</span>;
+  <span class="prop">min-height</span>: <span class="val">40px</span>;
+  <span class="prop">max-height</span>: <span class="val">120px</span>
+}
+<span class="sel">#ls-new button</span> {
+  <span class="prop">background</span>: <span class="val">#114d2f</span>;
+  <span class="prop">color</span>: <span class="val">#bfffe0</span>;
+  <span class="prop">font-weight</span>: <span class="val">700</span>;
+}
+            </div>
+            <table class="prop-table w-full" style="font-size:13.5px">
+              <tbody>
+                <tr><td>grid-template-columns: 260px 1fr auto</td><td>3 colunas: primeira com <strong>260px fixos</strong>, segunda <strong>flexível</strong> (ocupa resto), terceira com tamanho <strong>automático</strong> pelo conteúdo</td></tr>
+                <tr><td>resize: vertical</td><td>Usuário pode <strong>redimensionar</strong> a textarea, mas <strong>só na vertical</strong> (altura)</td></tr>
+                <tr><td>background: #114d2f</td><td>Botão verde escuro — cor diferente dos outros botões para indicar ação <strong>positiva/principal</strong> (salvar/adicionar)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">📋 Tabela de Dados (ls-head / ls-row)</h3>
+            <div class="code-block mb-4" style="font-size:12px">
+<span class="sel">.ls-head, .ls-row</span> {
+  <span class="prop">display</span>: <span class="val">grid</span>;
+  <span class="prop">grid-template-columns</span>: <span class="val">280px 1fr 170px</span>;
+  <span class="prop">gap</span>: <span class="val">8px</span>;
+}
+<span class="sel">.ls-head</span> {
+  <span class="prop">position</span>: <span class="val">sticky</span>;
+  <span class="prop">top</span>: <span class="val">0</span>;
+  <span class="prop">background</span>: <span class="val">linear-gradient(...)</span>;
+  <span class="prop">backdrop-filter</span>: <span class="val">blur(6px)</span>;
+  <span class="prop">z-index</span>: <span class="val">1</span>;
+}
+<span class="sel">.ls-preview</span> {
+  <span class="prop">white-space</span>: <span class="val">pre-wrap</span>;
+  <span class="prop">word-break</span>: <span class="val">break-word</span>;
+  <span class="prop">max-height</span>: <span class="val">60px</span>;
+  <span class="prop">overflow</span>: <span class="val">auto</span>;
+}
+            </div>
+            <table class="prop-table w-full" style="font-size:13.5px">
+              <tbody>
+                <tr><td>position: sticky</td><td><strong>Fixa o cabeçalho no topo</strong> quando a rolagem passa por ele. O cabeçalho fica sempre visível!</td></tr>
+                <tr><td>white-space: pre-wrap</td><td>Preserva <strong>quebras de linha</strong> e espaços do texto original, mas também quebra automaticamente no limite da largura</td></tr>
+                <tr><td>word-break: break-word</td><td>Se uma palavra for <strong>muito longa</strong> (ex: uma URL), ela é quebrada para não transbordar</td></tr>
+                <tr><td>linear-gradient(...)</td><td>Gradiente linear: vai de uma cor (translúcida branca) para transparente</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">🔘 Botões de Ícone (.icon-btn)</h3>
+            <div class="code-block mb-4" style="font-size:12px">
+<span class="sel">.icon-btn</span> {
+  <span class="prop">display</span>: <span class="val">inline-flex</span>;
+  <span class="prop">align-items</span>: <span class="val">center</span>;
+  <span class="prop">justify-content</span>: <span class="val">center</span>;
+  <span class="prop">width</span>: <span class="val">34px</span>;
+  <span class="prop">height</span>: <span class="val">34px</span>;
+  <span class="prop">border-radius</span>: <span class="val">10px</span>;
+}
+<span class="sel">.icon-btn.warn</span> {
+  <span class="prop">background</span>: <span class="val">#2a1212</span>;
+  <span class="prop">border-color</span>: <span class="val">#703333</span>;
+  <span class="prop">color</span>: <span class="val">#ffd0d0</span>;
+}
+<span class="sel">.icon-btn.ok</span> {
+  <span class="prop">background</span>: <span class="val">#0f2a1e</span>;
+  <span class="prop">border-color</span>: <span class="val">#2f7a56</span>;
+  <span class="prop">color</span>: <span class="val">#c9ffe7</span>;
+}
+            </div>
+            <div class="mini-note" style="margin-bottom:16px">
+              <strong>.icon-btn.warn</strong> e <strong>.icon-btn.ok</strong> são <strong>modificadores</strong>: o elemento tem a classe base <code>.icon-btn</code> MAIS uma classe extra (<code>.warn</code> ou <code>.ok</code>) para mudar apenas a cor!
+            </div>
+            <div style="display:flex;gap:16px;flex-wrap:wrap">
+              <div style="display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="width:34px;height:34px;border-radius:10px;background:#0d1b2a;border:1px solid #254b70;display:flex;align-items:center;justify-content:center;color:#cfe6ff">✎</div>
+                <span style="font-size:14px;color:var(--text)"><strong>.icon-btn</strong> (padrão)</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="width:34px;height:34px;border-radius:10px;background:#2a1212;border:1px solid #703333;display:flex;align-items:center;justify-content:center;color:#ffd0d0">✕</div>
+                <span style="font-size:14px;color:var(--text)"><strong>.icon-btn.warn</strong> (vermelho)</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <div style="width:34px;height:34px;border-radius:10px;background:#0f2a1e;border:1px solid #2f7a56;display:flex;align-items:center;justify-content:center;color:#c9ffe7">✓</div>
+                <span style="font-size:14px;color:var(--text)"><strong>.icon-btn.ok</strong> (verde)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-card" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">🗂️ Outros Componentes</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">.badge</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  Selo/etiqueta com cantos <strong>muito arredondados</strong> (<code>999px</code> = pílula). Fonte pequena monoespaçada.
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">details.ls-group</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  Elemento HTML nativo <code>&lt;details&gt;</code> — acordeão que abre/fecha nativamente <strong>sem JavaScript</strong>!
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">.ls-expand</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  <code>display: none</code> por padrão. O JS usa para mostrar/ocultar a área de edição expandida.
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">.mut</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  Texto "mutado" — cor mais clara e fonte menor para informações secundárias.
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">#ls-mini</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  Dock miniatura. <code>z-index: 2147483647</code> — valor MÁXIMO possível, fica na frente de TUDO, inclusive do painel principal!
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                <strong style="color:var(--accent);font-family:monospace">#ls-panel *</strong>
+                <p style="font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6">
+                  <code>min-width: 0</code> em todos os filhos. Correção para quando containers aninhados com transform causam overflow.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: RESPONSIVO -->
+        <div id="tab-responsivo" style="display:none">
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:6px">📱 Media Queries — Design Responsivo</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:20px">
+              Seu código tem <strong>3 breakpoints</strong> (pontos de quebra) para adaptar o painel em diferentes tamanhos de tela. O <code>@media</code> é como um "if" do CSS: "SE a tela tiver estas características, ENTÃO aplique estes estilos".
+            </p>
+            <div class="code-block mb-4">
+<span class="cmt">/* Telas médias: até 960px de largura */</span>
+<span class="sel">@media (max-width: 960px)</span> {
+  <span class="sel">.ls-head, .ls-row, #ls-new</span> {
+    <span class="prop">grid-template-columns</span>: <span class="val">220px 1fr 150px</span>
+  }
+}
+
+<span class="cmt">/* Telas pequenas: até 720px */</span>
+<span class="sel">@media (max-width: 720px)</span> {
+  <span class="sel">#ls-panel</span> {
+    <span class="prop">left</span>: <span class="val">16px</span>;
+    <span class="prop">right</span>: <span class="val">16px</span>;
+    <span class="prop">max-width</span>: <span class="val">unset</span>
+  }
+}
+
+<span class="cmt">/* Telas MUITO pequenas (celulares): até 480px */</span>
+<span class="sel">@media (max-width: 480px)</span> {
+  <span class="sel">.ls-head, .ls-row</span> {
+    <span class="prop">grid-template-columns</span>: <span class="val">1fr</span>;
+  }
+  <span class="sel">.ls-head</span> {
+    <span class="prop">display</span>: <span class="val">none</span>;
+  }
+}
+            </div>
+          </div>
+
+          <div class="section-card mb-6" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">📏 Breakpoints Explicados</h3>
+            <div style="display:flex;flex-direction:column;gap:16px">
+
+              <div style="padding:18px;border-radius:12px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-left:4px solid var(--accent)">
+                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+                  <strong style="font-size:17px;color:var(--text)">🖥️ → 📱 @media (max-width: 960px)</strong>
+                  <span style="font-family:monospace;font-size:12px;background:var(--card);padding:4px 10px;border-radius:6px;border:1px solid var(--border)">Tablets / laptops pequenos</span>
+                </div>
+                <p style="color:var(--muted);font-size:14px;line-height:1.6">
+                  Apenas <strong>reduz as colunas do grid</strong> de 280px → 220px e 170px → 150px. Layout continua o mesmo, só mais compacto.
+                </p>
+              </div>
+
+              <div style="padding:18px;border-radius:12px;background:linear-gradient(90deg,var(--accent2-soft),transparent);border-left:4px solid var(--accent2)">
+                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+                  <strong style="font-size:17px;color:var(--text)">📱 @media (max-width: 720px)</strong>
+                  <span style="font-family:monospace;font-size:12px;background:var(--card);padding:4px 10px;border-radius:6px;border:1px solid var(--border)">Celulares grandes</span>
+                </div>
+                <p style="color:var(--muted);font-size:14px;line-height:1.6">
+                  <strong>Mudança importante!</strong> O painel deixa de estar só no canto direito e passa a ter <code>left: 16px</code> também — fica <strong>centralizado com margens iguais</strong> dos dois lados. <code>max-width: unset</code> remove a limitação de largura máxima.
+                </p>
+              </div>
+
+              <div style="padding:18px;border-radius:12px;background:linear-gradient(90deg,rgba(124,58,237,.12),transparent);border-left:4px solid #7c3aed">
+                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+                  <strong style="font-size:17px;color:var(--text)">📲 @media (max-width: 480px)</strong>
+                  <span style="font-family:monospace;font-size:12px;background:var(--card);padding:4px 10px;border-radius:6px;border:1px solid var(--border)">Celulares pequenos / iPhone</span>
+                </div>
+                <p style="color:var(--muted);font-size:14px;line-height:1.6">
+                  <strong>Reestruturação total!</strong> O grid de 3 colunas vira <strong>1 coluna só</strong> (<code>1fr</code>). O cabeçalho da tabela é <strong>escondido</strong> (<code>display: none</code>). Botões ficam maiores (40px) para toque fácil com dedo. Tudo adaptado para tela estreita!
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="section-card" style="padding:24px;border-radius:14px;background:var(--card);border:1px solid var(--border)">
+            <h3 style="font-weight:700;font-size:20px;color:var(--text);margin-bottom:16px">💡 Pontos Interessantes do Seu Código</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+              <div style="padding:16px;border-radius:10px;background:var(--accent-soft);border-left:3px solid var(--accent)">
+                <strong style="color:var(--accent);font-size:15px">🎯 z-index estratégico</strong>
+                <p style="font-size:13px;color:var(--text);margin-top:6px;line-height:1.6">
+                  <code>#ls-panel</code> = 2147483646, <code>#ls-mini</code> = 2147483647. O dock mini fica <strong>1 nível acima</strong> do painel principal!
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:rgba(124,58,237,.10);border-left:3px solid #7c3aed">
+                <strong style="color:#7c3aed;font-size:15px">✨ Efeito vidro fosco</strong>
+                <p style="font-size:13px;color:var(--text);margin-top:6px;line-height:1.6">
+                  <code>backdrop-filter: blur(12px)</code> + <code>rgba(...,.97)</code> = visual moderno e elegante.
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:var(--accent2-soft);border-left:3px solid var(--accent2)">
+                <strong style="color:var(--accent2);font-size:15px">🔒 min-width: 0</strong>
+                <p style="font-size:13px;color:var(--text);margin-top:6px;line-height:1.6">
+                  <code>#ls-panel * { min-width: 0 }</code> corrige um bug comum de overflow em grids/flex com containers aninhados.
+                </p>
+              </div>
+              <div style="padding:16px;border-radius:10px;background:rgba(8,145,178,.10);border-left:3px solid #0891b2">
+                <strong style="color:#0891b2;font-size:15px">📐 position: sticky</strong>
+                <p style="font-size:13px;color:var(--text);margin-top:6px;line-height:1.6">
+                  Cabeçalho da tabela fica "grudado" no topo durante a rolagem. Excelente UX para tabelas longas!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FOOTER -->
+      <div class="mt-16 pt-6" style="border-top:1px solid var(--border)">
+        <p class="text-center text-sm" style="color:var(--muted);line-height:1.7">
+          📚 Resumo: <strong>ID</strong> (<code>#</code>) = único · <strong>Classe</strong> (<code>.</code>) = reutilizável · <strong>@media</strong> = responsivo · <strong>flex/grid</strong> = layout moderno
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  window.switchTab = function(tabName) {
+    ['conceitos', 'estrutura', 'painel', 'componentes', 'responsivo'].forEach(function(t) {
+      var el = document.getElementById('tab-' + t);
+      if (el) el.style.display = (t === tabName) ? 'block' : 'none';
+    });
+    document.querySelectorAll('.tab-btn').forEach(function(b) {
+      b.classList.toggle('active', b.dataset.tab === tabName);
+    });
+  };
+})();
+</script>
+</html>

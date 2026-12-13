@@ -1,0 +1,109 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = ':root{--bg:#faf9f4;--card:#ffffff;--text:#0f172a;--muted:#64748b;--accent:#297a2e;--accent-soft:rgba(41,122,46,.14);--accent2:#d97706;--accent2-soft:rgba(217,119,6,.14);--border:rgba(15,23,42,.08)}.playground{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--card)}.pg-editors{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--border)}.pg-editor{display:flex;flex-direction:column}.pg-editor:first-child{border-right:1px solid var(--border)}.pg-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border);font-family:ui-monospace,monospace}.pg-code{width:100%;min-height:140px;padding:12px;border:none;outline:none;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;resize:vertical;background:#0f172a;color:#e2e8f0;tab-size:2}.pg-preview-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border)}.pg-preview{padding:16px;min-height:120px;background:#0f172a}.pg-preview iframe{width:100%;min-height:140px;border:none;background:transparent;border-radius:8px}.concept-card{transition:all .25s ease}.concept-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}.reset-btn{padding:4px 10px;font-size:11px;border-radius:6px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font-weight:600}.reset-btn:hover{color:var(--accent);border-color:var(--accent)}.section-hint{background:rgba(124,58,237,.10);border-left:3px solid #7c3aed;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:var(--text);line-height:1.6}';
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+  <div style="color:var(--text);font-family:'Fredoka',sans-serif;background:var(--bg)">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+
+      <div class="mb-8">
+        <p style="font-family:monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)">CAPÍTULO 4</p>
+        <h1 class="text-3xl font-bold" style="color:var(--text);letter-spacing:-0.01em;line-height:1.15">Componentes — Botões, Badges, Grid, Tabela</h1>
+        <p style="color:var(--muted);margin-top:8px;font-size:15px">Cada componente do seu sistema com playground editável!</p>
+      </div>
+
+      <!-- ICON-BTN -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">🔘 <code>.icon-btn</code> + Modificadores <code>.warn</code> / <code>.ok</code></h2>
+          <div class="section-hint" style="margin-top:12px">
+            Padrão de classes modificadoras: a base <code>.icon-btn</code> + <code>.warn</code> ou <code>.ok</code> mudam só as cores!
+          </div>
+        </div>
+        <div class="playground" id="pg11" data-default-css='.icon-btn {&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  width: 38px;&#10;  height: 38px;&#10;  border-radius: 10px;&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cfe6ff;&#10;  cursor: pointer;&#10;  font-size: 16px;&#10;  margin-right: 8px;&#10;  transition: all .15s;&#10;}&#10;&#10;.icon-btn:hover {&#10;  transform: scale(1.1);&#10;  background: #142538;&#10;}&#10;&#10;.icon-btn.warn {&#10;  background: #2a1212;&#10;  border-color: #703333;&#10;  color: #ffd0d0;&#10;}&#10;&#10;.icon-btn.warn:hover {&#10;  background: #3d1a1a;&#10;}&#10;&#10;.icon-btn.ok {&#10;  background: #0f2a1e;&#10;  border-color: #2f7a56;&#10;  color: #c9ffe7;&#10;}&#10;&#10;.icon-btn.ok:hover {&#10;  background: #163d2a;&#10;}&#10;&#10;.demo {&#10;  padding: 30px;&#10;  background: #0a0e14;&#10;  border-radius: 12px;&#10;  text-align: center;&#10;}' data-default-html='<div class="demo">&#10;  <button class="icon-btn" title="Editar">✎</button>&#10;  <button class="icon-btn" title="Copiar">⧉</button>&#10;  <button class="icon-btn ok" title="Salvar">✓</button>&#10;  <button class="icon-btn warn" title="Excluir">✕</button>&#10;  <button class="icon-btn" title="Olho">👁</button>&#10;  <p style="color:#6b7280;font-size:12px;margin-top:16px;font-family:system-ui">Passe o mouse nos botões!</p>&#10;</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor"><div class="pg-label">CSS</div><textarea class="pg-code pg-css"></textarea></div>
+            <div class="pg-editor"><div class="pg-label">HTML</div><textarea class="pg-code pg-html"></textarea></div>
+          </div>
+          <div class="pg-preview-label"><span>PREVIEW</span><button class="reset-btn" style="float:right" onclick="resetPg('pg11')">↺ Resetar</button></div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+      <!-- BADGE + STICKY HEADER -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">🏷️ <code>.badge</code> + Tabela com Cabeçalho Sticky</h2>
+          <div class="section-hint" style="margin-top:12px">
+            <code>position: sticky; top: 0</code> faz o cabeçalho "grudar" no topo durante a rolagem! Role o preview para ver.
+          </div>
+        </div>
+        <div class="playground" id="pg12" data-default-css='.tabela {&#10;  background: #0a0e14;&#10;  border-radius: 12px;&#10;  overflow: hidden;&#10;  font-family: ui-monospace, monospace;&#10;  font-size: 12px;&#10;}&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 160px 1fr 100px;&#10;  gap: 8px;&#10;  padding: 10px 12px;&#10;}&#10;&#10;.ls-head {&#10;  position: sticky;&#10;  top: 0;&#10;  background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,0));&#10;  backdrop-filter: blur(6px);&#10;  z-index: 1;&#10;  border-bottom: 1px solid #ffffff18;&#10;}&#10;&#10;.ls-head div {&#10;  color: #a9c7ff;&#10;  font-weight: 700;&#10;  text-transform: uppercase;&#10;  letter-spacing: .06em;&#10;  font-size: 11px;&#10;}&#10;&#10;.ls-row {&#10;  border-bottom: 1px dashed #ffffff10;&#10;  color: #cfe6ff;&#10;  align-items: start;&#10;}&#10;&#10;.ls-k { color: #a9c7ff; }&#10;&#10;.badge {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  border-radius: 999px;&#10;  padding: 2px 10px;&#10;  color: #cfe6ff;&#10;  font-size: 11px;&#10;  display: inline-block;&#10;}&#10;&#10;.scroll-area { max-height: 240px; overflow: auto; }' data-default-html='<div class="tabela">&#10;  <div class="scroll-area">&#10;    <div class="ls-head">&#10;      <div>Chave</div>&#10;      <div>Valor</div>&#10;      <div>Status</div>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">uno:theme</span>&#10;      <span>custom</span>&#10;      <span><span class="badge">ativo</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">dual.keys.openrouter</span>&#10;      <span>sk-demo-AAA111...</span>&#10;      <span><span class="badge">ok</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">infodose:userName</span>&#10;      <span>KODUX</span>&#10;      <span><span class="badge">user</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">almas:ritual:enabled</span>&#10;      <span>true</span>&#10;      <span><span class="badge">on</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">__almas_bluecup_fused__</span>&#10;      <span>1</span>&#10;      <span><span class="badge">fusão ok</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">kblx:bau:organizado</span>&#10;      <span>{estrutura fractal JSON grande...}</span>&#10;      <span><span class="badge">dados</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">userSymbol</span>&#10;      <span>SVG VÉSICA PSI 640×640</span>&#10;      <span><span class="badge">svg</span></span>&#10;    </div>&#10;    <div class="ls-row">&#10;      <span class="ls-k">dual_tabs_session-iframe</span>&#10;      <span>{estado das abas JSON}</span>&#10;      <span><span class="badge">sessão</span></span>&#10;    </div>&#10;  </div>&#10;</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor"><div class="pg-label">CSS</div><textarea class="pg-code pg-css"></textarea></div>
+            <div class="pg-editor"><div class="pg-label">HTML</div><textarea class="pg-code pg-html"></textarea></div>
+          </div>
+          <div class="pg-preview-label"><span>PREVIEW — ROLE PARA VER STICKY!</span><button class="reset-btn" style="float:right" onclick="resetPg('pg12')">↺ Resetar</button></div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+      <!-- LS-MINI DOCK -->
+      <div class="concept-card" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">⚓ <code>#ls-mini</code> — Dock Miniatura</h2>
+          <div class="section-hint" style="margin-top:12px">
+            O dock pequeno que aparece quando o painel está fechado. Note o <code>z-index: 2147483647</code> — valor MÁXIMO possível!
+          </div>
+        </div>
+        <div class="playground" id="pg13" data-default-css='#ls-mini {&#10;  position: fixed;&#10;  right: 12px;&#10;  bottom: 12px;&#10;  z-index: 2147483647;&#10;}&#10;&#10;#ls-mini .dock {&#10;  background: rgba(10,14,20,.98);&#10;  border: 1px solid #ffffff24;&#10;  border-radius: 14px;&#10;  padding: 8px;&#10;  display: flex;&#10;  gap: 8px;&#10;  align-items: center;&#10;  box-shadow: 0 12px 32px rgba(0,0,0,.5);&#10;  backdrop-filter: blur(12px);&#10;}&#10;&#10;#ls-mini .icon {&#10;  width: 38px;&#10;  height: 38px;&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  border-radius: 10px;&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cfe6ff;&#10;  cursor: pointer;&#10;  font-size: 16px;&#10;  transition: all .15s;&#10;}&#10;&#10;#ls-mini .icon:hover {&#10;  background: #142538;&#10;  transform: scale(1.08);&#10;}&#10;&#10;#ls-mini .icon.warn {&#10;  background: #2a1212;&#10;  border-color: #703333;&#10;  color: #ffd0d0;&#10;}&#10;&#10;#ls-mini .icon.ok {&#10;  background: #0f2a1e;&#10;  border-color: #2f7a56;&#10;  color: #c9ffe7;&#10;}&#10;&#10;#ls-mini .sep {&#10;  width: 1px;&#10;  height: 26px;&#10;  background: #ffffff18;&#10;  margin: 0 4px;&#10;}&#10;&#10;#ls-mini .pill {&#10;  font: 11px ui-monospace, monospace;&#10;  color: #a9c7ff;&#10;  background: #0e1724;&#10;  border: 1px solid #294461;&#10;  border-radius: 999px;&#10;  padding: 4px 10px;&#10;}&#10;&#10;.bg-demo {&#10;  height: 180px;&#10;  background: linear-gradient(135deg, #1a1a2e, #16213e);&#10;  border-radius: 12px;&#10;  position: relative;&#10;}' data-default-html='<div class="bg-demo">&#10;  <div id="ls-mini">&#10;    <div class="dock">&#10;      <div class="icon" title="Abrir painel">📦</div>&#10;      <div class="icon ok" title="Sincronizado">✓</div>&#10;      <div class="sep"></div>&#10;      <div class="icon" title="Config">⚙</div>&#10;      <div class="icon warn" title="Limpar">🗑</div>&#10;      <div class="sep"></div>&#10;      <span class="pill">42 itens</span>&#10;    </div>&#10;  </div>&#10;</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor"><div class="pg-label">CSS</div><textarea class="pg-code pg-css"></textarea></div>
+            <div class="pg-editor"><div class="pg-label">HTML</div><textarea class="pg-code pg-html"></textarea></div>
+          </div>
+          <div class="pg-preview-label"><span>PREVIEW</span><button class="reset-btn" style="float:right" onclick="resetPg('pg13')">↺ Resetar</button></div>
+          <div class="pg-preview"><iframe class="pg-frame"></iframe></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function updateFrame(pg) {
+    var css = pg.querySelector('.pg-css').value;
+    var html = pg.querySelector('.pg-html').value;
+    var frame = pg.querySelector('.pg-frame');
+    var doc = frame.contentDocument || frame.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>' + css + '</style></head><body style="margin:0;font-family:system-ui,sans-serif">' + html + '</body></html>');
+    doc.close();
+    frame.style.height = Math.min(400, Math.max(160, doc.body.scrollHeight + 20)) + 'px';
+  }
+  function setupPlayground(id) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    pg.querySelector('.pg-html').value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    pg.querySelector('.pg-css').addEventListener('input', function(){ updateFrame(pg); });
+    pg.querySelector('.pg-html').addEventListener('input', function(){ updateFrame(pg); });
+    setTimeout(function(){ updateFrame(pg); }, 50);
+  }
+  window.resetPg = function(id) {
+    var pg = document.getElementById(id);
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    pg.querySelector('.pg-html').value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    updateFrame(pg);
+  };
+  ['pg11','pg12','pg13'].forEach(setupPlayground);
+})();
+</script>
+</html>

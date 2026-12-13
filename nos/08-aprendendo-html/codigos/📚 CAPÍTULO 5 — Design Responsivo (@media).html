@@ -1,0 +1,139 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = ':root{--bg:#faf9f4;--card:#ffffff;--text:#0f172a;--muted:#64748b;--accent:#297a2e;--accent-soft:rgba(41,122,46,.14);--accent2:#d97706;--accent2-soft:rgba(217,119,6,.14);--border:rgba(15,23,42,.08)}.playground{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--card)}.pg-editors{display:grid;grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--border)}.pg-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border);font-family:ui-monospace,monospace}.pg-code{width:100%;min-height:200px;padding:12px;border:none;outline:none;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;resize:vertical;background:#0f172a;color:#e2e8f0;tab-size:2}.pg-preview-label{padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--border)}.pg-preview{padding:0;background:#e5e7eb;position:relative}.resize-frame{width:100%;border:none;background:white;display:block;transition:width .3s ease}.size-controls{display:flex;gap:8px;padding:10px 12px;background:var(--bg);border-bottom:1px solid var(--border);align-items:center;flex-wrap:wrap}.size-btn{padding:6px 14px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;font-size:12px;font-weight:600;transition:all .15s}.size-btn:hover,.size-btn.active{background:var(--accent);color:white;border-color:var(--accent)}.size-info{font-family:ui-monospace,monospace;font-size:12px;color:var(--muted);margin-left:auto}.concept-card{transition:all .25s ease}.concept-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}.reset-btn{padding:4px 10px;font-size:11px;border-radius:6px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font-weight:600}.reset-btn:hover{color:var(--accent);border-color:var(--accent)}.section-hint{background:var(--accent2-soft);border-left:3px solid var(--accent2);padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:var(--text);line-height:1.6}.bp-card{padding:16px;border-radius:12px;border:1px solid var(--border);background:var(--bg)}.bp-card.desktop{border-left:4px solid var(--accent)}.bp-card.tablet{border-left:4px solid var(--accent2)}.bp-card.mobile{border-left:4px solid #7c3aed}';
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+  <div style="color:var(--text);font-family:'Fredoka',sans-serif;background:var(--bg)">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+
+      <div class="mb-8">
+        <p style="font-family:monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)">CAPÍTULO 5</p>
+        <h1 class="text-3xl font-bold" style="color:var(--text);letter-spacing:-0.01em;line-height:1.15">Design Responsivo — <code>@media</code> Queries</h1>
+        <p style="color:var(--muted);margin-top:8px;font-size:15px">Use os botões para simular diferentes tamanhos de tela e veja como o layout se adapta!</p>
+      </div>
+
+      <!-- BREAKPOINTS EXPLICAÇÃO -->
+      <div class="mb-8" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
+        <div class="bp-card desktop">
+          <strong style="color:var(--accent);font-size:15px">🖥️ Desktop</strong>
+          <p style="font-size:13px;color:var(--muted);margin-top:6px">Acima de 960px — layout completo com 3 colunas</p>
+          <code style="font-size:11px;background:var(--card);padding:3px 8px;border-radius:6px;border:1px solid var(--border)">grid: 280px 1fr 170px</code>
+        </div>
+        <div class="bp-card tablet">
+          <strong style="color:var(--accent2);font-size:15px">📱 Tablet</strong>
+          <p style="font-size:13px;color:var(--muted);margin-top:6px">≤ 960px — colunas mais compactas</p>
+          <code style="font-size:11px;background:var(--card);padding:3px 8px;border-radius:6px;border:1px solid var(--border)">grid: 220px 1fr 150px</code>
+        </div>
+        <div class="bp-card mobile">
+          <strong style="color:#7c3aed;font-size:15px">📲 Celular</strong>
+          <p style="font-size:13px;color:var(--muted);margin-top:6px">≤ 480px — 1 coluna só, header escondido</p>
+          <code style="font-size:11px;background:var(--card);padding:3px 8px;border-radius:6px;border:1px solid var(--border)">grid: 1fr</code>
+        </div>
+      </div>
+
+      <!-- SIMULADOR RESPONSIVO -->
+      <div class="concept-card mb-8" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">📐 Simulador Responsivo — Mude o Tamanho!</h2>
+          <div class="section-hint" style="margin-top:12px">
+            Clique nos botões de tamanho para ver como os <code>@media</code> queries do seu código ativam e mudam o layout!
+          </div>
+        </div>
+
+        <div class="size-controls" id="sizeControls1">
+          <button class="size-btn active" onclick="setSize('frame1', '100%', this)">🖥️ Desktop (100%)</button>
+          <button class="size-btn" onclick="setSize('frame1', '820px', this)">📱 Tablet (820px)</button>
+          <button class="size-btn" onclick="setSize('frame1', '680px', this)">📱 Celular grande (680px)</button>
+          <button class="size-btn" onclick="setSize('frame1', '400px', this)">📲 Celular pequeno (400px)</button>
+          <span class="size-info" id="sizeInfo1">Largura: 100%</span>
+        </div>
+
+        <div class="playground" id="pg14" data-default-css='* { box-sizing: border-box; }&#10;body {&#10;  margin: 0;&#10;  padding: 16px;&#10;  font-family: ui-monospace, monospace;&#10;  background: #0a0e14;&#10;  color: #cfe6ff;&#10;}&#10;&#10;#painel {&#10;  background: rgba(10,14,20,.97);&#10;  border: 1px solid #ffffff26;&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;}&#10;&#10;header {&#10;  display: flex;&#10;  flex-wrap: wrap;&#10;  gap: 10px;&#10;  align-items: center;&#10;  padding: 12px 14px;&#10;  border-bottom: 1px solid #ffffff18;&#10;}&#10;&#10;#titulo { font-weight: 800; margin-right: auto; color: #a9c7ff; }&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 280px 1fr 170px;&#10;  gap: 8px;&#10;  padding: 10px 12px;&#10;  align-items: start;&#10;}&#10;&#10;.ls-head {&#10;  background: rgba(255,255,255,.05);&#10;  border-bottom: 1px solid #ffffff18;&#10;  color: #a9c7ff;&#10;  font-weight: 700;&#10;  font-size: 11px;&#10;  text-transform: uppercase;&#10;  letter-spacing: .06em;&#10;}&#10;&#10;.ls-row { border-bottom: 1px dashed #ffffff10; }&#10;&#10;.ls-k { color: #a9c7ff; }&#10;&#10;.ls-preview {&#10;  background: #0e1724;&#10;  border: 1px solid #294461;&#10;  border-radius: 8px;&#10;  padding: 6px 10px;&#10;  color: #d9e6ff;&#10;  font-size: 12px;&#10;}&#10;&#10;.btn {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cfe6ff;&#10;  border-radius: 8px;&#10;  padding: 6px 10px;&#10;  cursor: pointer;&#10;  font-size: 12px;&#10;}&#10;&#10;/* ====== RESPONSIVO ====== */&#10;@media (max-width: 960px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 220px 1fr 150px;&#10;  }&#10;}&#10;&#10;@media (max-width: 720px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 160px 1fr 120px;&#10;  }&#10;}&#10;&#10;@media (max-width: 480px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 1fr;&#10;    gap: 4px;&#10;  }&#10;  .ls-head { display: none; }&#10;  .ls-k { font-weight: 800; font-size: 13px; }&#10;  .btn { width: 100%; padding: 10px; }&#10;}' data-default-html='<div id="painel">&#10;  <header>&#10;    <span id="titulo">📦 Baú LS</span>&#10;    <button class="btn">+ Novo</button>&#10;    <button class="btn">⚙</button>&#10;  </header>&#10;  <div class="ls-head">&#10;    <div>Chave</div>&#10;    <div>Valor</div>&#10;    <div>Ações</div>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">uno:theme</span>&#10;    <span class="ls-preview">custom</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">dual.keys.openrouter</span>&#10;    <span class="ls-preview">sk-demo-AAA111...</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">infodose:userName</span>&#10;    <span class="ls-preview">KODUX</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;</div>'>
+          <div class="pg-editors">
+            <div class="pg-editor"><div class="pg-label">CSS (edite os @media!)</div><textarea class="pg-code pg-css"></textarea></div>
+          </div>
+          <div class="pg-preview-label">
+            <span>PREVIEW REDIMENSIONÁVEL</span>
+            <button class="reset-btn" style="float:right" onclick="resetPg('pg14')">↺ Resetar</button>
+          </div>
+          <div class="pg-preview" style="padding:20px">
+            <div style="display:flex;justify-content:center">
+              <iframe id="frame1" class="resize-frame" style="width:100%;max-width:100%;border:2px solid #9ca3af;border-radius:8px;min-height:380px;background:white"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPERIMENTO: Z-INDEX -->
+      <div class="concept-card" style="border-radius:14px;background:var(--card);border:1px solid var(--border);overflow:hidden">
+        <div style="padding:18px 20px;border-bottom:1px solid var(--border)">
+          <h2 style="font-weight:700;font-size:18px;color:var(--text)">🎯 <code>z-index</code> — Camadas de Profundidade</h2>
+          <div class="section-hint" style="margin-top:12px">
+            Maior <code>z-index</code> = fica na frente. No seu código: <code>#ls-panel</code> = 2147483646 e <code>#ls-mini</code> = 2147483647 (o máximo possível!).
+          </div>
+        </div>
+        <div class="playground" id="pg15" data-default-css='.container {&#10;  position: relative;&#10;  height: 220px;&#10;  background: #f3f4f6;&#10;  border-radius: 12px;&#10;}&#10;&#10;.camada {&#10;  position: absolute;&#10;  width: 140px;&#10;  height: 140px;&#10;  border-radius: 12px;&#10;  display: flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  color: white;&#10;  font-weight: bold;&#10;  font-size: 14px;&#10;  box-shadow: 0 4px 16px rgba(0,0,0,.2);&#10;}&#10;&#10;.c1 {&#10;  background: #297a2e;&#10;  top: 20px;&#10;  left: 20px;&#10;  z-index: 1;&#10;}&#10;&#10;.c2 {&#10;  background: #d97706;&#10;  top: 50px;&#10;  left: 80px;&#10;  z-index: 2;&#10;}&#10;&#10;.c3 {&#10;  background: #7c3aed;&#10;  top: 80px;&#10;  left: 140px;&#10;  z-index: 3;&#10;}&#10;&#10;.camada span {&#10;  display: block;&#10;  font-size: 11px;&#10;  opacity: .85;&#10;  margin-top: 4px;&#10;}' data-default-html='<div class="container">&#10;  <div class="camada c1">CAMADA 1<span>z-index: 1</span></div>&#10;  <div class="camada c2">CAMADA 2<span>z-index: 2</span></div>&#10;  <div class="camada c3">CAMADA 3<span>z-index: 3</span></div>&#10;</div>&#10;<p style="color:#6b7280;font-size:13px;margin-top:12px;font-family:system-ui">💡 Troque os valores de z-index no CSS para mudar quem fica na frente!</p>'>
+          <div class="pg-editors">
+            <div class="pg-editor"><div class="pg-label">CSS</div><textarea class="pg-code pg-css"></textarea></div>
+          </div>
+          <div class="pg-preview-label"><span>PREVIEW</span><button class="reset-btn" style="float:right" onclick="resetPg('pg15')">↺ Resetar</button></div>
+          <div class="pg-preview" style="background:#fafafa;padding:16px"><iframe id="frame2" class="resize-frame" style="width:100%;min-height:280px;border-radius:8px"></iframe></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function updateFrame(pg, frameId) {
+    var css = pg.querySelector('.pg-css').value;
+    var html = pg.querySelector('.pg-html').value;
+    var frame = document.getElementById(frameId);
+    var doc = frame.contentDocument || frame.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>' + css + '</style></head><body>' + html + '</body></html>');
+    doc.close();
+  }
+
+  window.setSize = function(frameId, width, btn) {
+    var frame = document.getElementById(frameId);
+    frame.style.width = width;
+    var info = document.getElementById('sizeInfo1');
+    if (info) info.textContent = 'Largura: ' + width;
+    document.querySelectorAll('#sizeControls1 .size-btn').forEach(function(b){ b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+  };
+
+  function setupPlayground(id, frameId) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    var htmlEl = pg.querySelector('.pg-html');
+    if (htmlEl) htmlEl.value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    pg.querySelector('.pg-css').addEventListener('input', function(){ updateFrame(pg, frameId); });
+    if (htmlEl) htmlEl.addEventListener('input', function(){ updateFrame(pg, frameId); });
+    setTimeout(function(){ updateFrame(pg, frameId); }, 50);
+  }
+
+  window.resetPg = function(id) {
+    var pg = document.getElementById(id);
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    var htmlEl = pg.querySelector('.pg-html');
+    if (htmlEl) htmlEl.value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    var frameId = (id === 'pg14') ? 'frame1' : 'frame2';
+    updateFrame(pg, frameId);
+  };
+
+  setupPlayground('pg14', 'frame1');
+  setupPlayground('pg15', 'frame2');
+})();
+</script>
+</html>

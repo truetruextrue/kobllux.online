@@ -1,0 +1,624 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = `
+:root{
+  --bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;
+  --border:rgba(148,163,184,.15);
+  --c1:#22d3ee;--c1s:rgba(34,211,238,.14);
+  --c2:#a78bfa;--c2s:rgba(167,139,250,.14);
+  --c3:#f472b6;--c3s:rgba(244,114,182,.14);
+  --c4:#34d399;--c4s:rgba(52,211,153,.14);
+  --c5:#fbbf24;--c5s:rgba(251,191,36,.14);
+  --codebg:#0b1120;--codefg:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{margin:0}
+.main-wrap{font-family:'Fredoka',sans-serif;background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#0f172a 100%);min-height:100%;color:var(--text);padding:24px}
+.container{max-width:1400px;margin:0 auto}
+
+/* HEADER */
+.top-header{text-align:center;padding:28px 16px 36px}
+.top-header .eyebrow{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--c1);margin-bottom:10px}
+.top-header h1{font-size:clamp(28px,4vw,44px);font-weight:700;margin:0;line-height:1.15;background:linear-gradient(100deg,var(--c1),var(--c2),var(--c3),var(--c4));-webkit-background-clip:text;background-clip:text;color:transparent}
+.top-header p{color:var(--muted);margin-top:12px;font-size:15px}
+
+/* ABAS */
+.tabs-nav{display:flex;gap:4px;border-bottom:2px solid rgba(148,163,184,.12);margin-bottom:24px;flex-wrap:wrap;justify-content:center}
+.tab-btn{padding:14px 22px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px;position:relative;transition:all .2s;border-bottom:3px solid transparent;font-family:'Fredoka',sans-serif;border-radius:10px 10px 0 0}
+.tab-btn:hover{color:var(--text);background:rgba(255,255,255,.03)}
+.tab-btn.active{color:var(--text);background:var(--card)}
+.tab-btn[data-tab="0"].active{border-bottom-color:var(--c1);color:var(--c1)}
+.tab-btn[data-tab="1"].active{border-bottom-color:var(--c2);color:var(--c2)}
+.tab-btn[data-tab="2"].active{border-bottom-color:var(--c3);color:var(--c3)}
+.tab-btn[data-tab="3"].active{border-bottom-color:var(--c4);color:var(--c4)}
+.tab-btn[data-tab="4"].active{border-bottom-color:var(--c5);color:var(--c5)}
+.tab-btn .num{display:inline-block;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.08);text-align:center;line-height:24px;margin-right:8px;font-size:12px;font-weight:700}
+.tab-btn[data-tab="0"].active .num{background:var(--c1s);color:var(--c1)}
+.tab-btn[data-tab="1"].active .num{background:var(--c2s);color:var(--c2)}
+.tab-btn[data-tab="2"].active .num{background:var(--c3s);color:var(--c3)}
+.tab-btn[data-tab="3"].active .num{background:var(--c4s);color:var(--c4)}
+.tab-btn[data-tab="4"].active .num{background:var(--c5s);color:var(--c5)}
+
+.tab-content{display:none;animation:fadeIn .35s ease}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* CAPITULO HEADER */
+.cap-header{padding:24px;border-radius:18px;margin-bottom:24px;position:relative;overflow:hidden}
+.cap-header::before{content:'';position:absolute;top:-50%;right:-10%;width:300px;height:300px;border-radius:50%;opacity:.15;filter:blur(60px)}
+.cap-header.cap0{background:linear-gradient(135deg,rgba(34,211,238,.12),transparent);border:1px solid rgba(34,211,238,.2)}
+.cap-header.cap0::before{background:var(--c1)}
+.cap-header.cap1{background:linear-gradient(135deg,rgba(167,139,250,.12),transparent);border:1px solid rgba(167,139,250,.2)}
+.cap-header.cap1::before{background:var(--c2)}
+.cap-header.cap2{background:linear-gradient(135deg,rgba(244,114,182,.12),transparent);border:1px solid rgba(244,114,182,.2)}
+.cap-header.cap2::before{background:var(--c3)}
+.cap-header.cap3{background:linear-gradient(135deg,rgba(52,211,153,.12),transparent);border:1px solid rgba(52,211,153,.2)}
+.cap-header.cap3::before{background:var(--c4)}
+.cap-header.cap4{background:linear-gradient(135deg,rgba(251,191,36,.12),transparent);border:1px solid rgba(251,191,36,.2)}
+.cap-header.cap4::before{background:var(--c5)}
+.cap-header h2{font-size:26px;font-weight:700;margin:0 0 8px;position:relative;z-index:1}
+.cap-header.cap0 h2{color:var(--c1)}
+.cap-header.cap1 h2{color:var(--c2)}
+.cap-header.cap2 h2{color:var(--c3)}
+.cap-header.cap3 h2{color:var(--c4)}
+.cap-header.cap4 h2{color:var(--c5)}
+.cap-header p{color:var(--muted);margin:0;font-size:14px;position:relative;z-index:1;line-height:1.6}
+
+/* PLAYGROUND */
+.playground{background:var(--card);border-radius:16px;overflow:hidden;margin-bottom:24px;border:1px solid var(--border);transition:all .25s}
+.playground:hover{border-color:rgba(148,163,184,.25);box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.pg-title{padding:18px 22px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pg-title .dot{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+.pg-title h3{font-size:17px;font-weight:700;margin:0;color:var(--text)}
+.pg-title .desc{color:var(--muted);font-size:13px;margin-left:auto;max-width:500px;line-height:1.5}
+
+.pg-editors{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--border)}
+.pg-editor{display:flex;flex-direction:column;min-width:0;position:relative}
+.pg-editor:first-child{border-right:1px solid var(--border)}
+.pg-label{padding:10px 16px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border);font-family:ui-monospace,monospace}
+.pg-editor.css .pg-label{color:var(--c1)}
+.pg-editor.html .pg-label{color:var(--c4)}
+
+/* ===== EDITOR COM SYNTAX HIGHLIGHTING ===== */
+.code-editor-wrap{position:relative;background:var(--codebg);overflow:hidden}
+.code-editor-wrap textarea,
+.code-editor-wrap pre{
+  margin:0;padding:16px;border:none;outline:none;
+  font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:1.7;
+  tab-size:2;white-space:pre;word-wrap:normal;overflow:auto;
+  width:100%;min-height:280px;
+}
+.code-editor-wrap textarea{
+  position:absolute;top:0;left:0;right:0;bottom:0;
+  color:transparent;caret-color:#f1f5f9;
+  background:transparent;resize:vertical;z-index:2;
+  letter-spacing:inherit;
+}
+.code-editor-wrap pre{
+  position:relative;z-index:1;color:var(--codefg);pointer-events:none;
+}
+.code-editor-wrap pre code{font-family:inherit;font-size:inherit;line-height:inherit;background:transparent;padding:0}
+
+/* ===== CORES DO SYNTAX HIGHLIGHTING ===== */
+/* CSS */
+.tok-css-sel{color:#f472b6;font-weight:700}
+.tok-css-prop{color:#60a5fa}
+.tok-css-val{color:#fbbf24}
+.tok-css-num{color:#34d399}
+.tok-css-str{color:#86efac}
+.tok-css-fn{color:#22d3ee}
+.tok-css-com{color:#64748b;font-style:italic}
+.tok-css-punc{color:#94a3b8}
+.tok-css-id{color:#c084fc;font-weight:700}
+.tok-css-cls{color:#a78bfa;font-weight:700}
+.tok-css-pse{color:#fb923c}
+/* HTML */
+.tok-html-tag{color:#f472b6;font-weight:700}
+.tok-html-atr{color:#60a5fa}
+.tok-html-val{color:#86efac}
+.tok-html-com{color:#64748b;font-style:italic}
+.tok-html-ent{color:#fbbf24}
+.tok-html-text{color:#e2e8f0}
+.tok-html-doctype{color:#a78bfa;font-weight:700}
+
+.pg-bottom{display:flex;align-items:center;padding:10px 16px;background:rgba(255,255,255,.02);border-bottom:1px solid var(--border)}
+.pg-bottom .label-preview{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--c3);font-family:ui-monospace,monospace}
+.reset-btn{margin-left:auto;padding:7px 16px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,.05);color:var(--muted);cursor:pointer;font-weight:600;font-size:12px;font-family:'Fredoka',sans-serif;transition:all .15s}
+.reset-btn:hover{color:var(--text);border-color:var(--c3);background:rgba(244,114,182,.1)}
+
+.pg-preview-wrap{padding:20px;background:linear-gradient(135deg,#1e293b,#0f172a);position:relative}
+.pg-preview-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4),var(--c5))}
+.pg-preview{width:100%;min-height:340px;border:none;background:white;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.3);display:block}
+
+/* SIZE CONTROLS */
+.size-controls{display:flex;gap:8px;padding:12px 16px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border);align-items:center;flex-wrap:wrap}
+.size-btn{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer;font-size:12px;font-weight:600;transition:all .15s;font-family:'Fredoka',sans-serif}
+.size-btn:hover{border-color:var(--c5)}
+.size-btn.active{background:var(--c5s);border-color:var(--c5);color:var(--c5)}
+.size-info{font-family:ui-monospace,monospace;font-size:12px;color:var(--muted);margin-left:auto}
+
+/* PROPERTY GRID */
+.prop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.prop-item{padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--border)}
+.prop-item code{color:var(--c1);font-family:ui-monospace,monospace;font-size:13px;background:rgba(34,211,238,.1);padding:3px 10px;border-radius:6px}
+.prop-item p{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.5}
+
+/* DISSECAO */
+.dissection{font-family:ui-monospace,monospace;font-size:14px;line-height:2;background:var(--codebg);padding:20px 24px;border-radius:12px;border:1px solid var(--border);overflow-x:auto}
+.dissection .sel{color:#f472b6;font-weight:700}
+.dissection .prop{color:#60a5fa}
+.dissection .val{color:#fbbf24;font-weight:600}
+.dissection .cmt{color:#64748b;font-style:italic;margin-left:10px}
+.dissection .punct{color:#94a3b8}
+
+/* LEGENDA CORES EDITOR */
+.legend-hl{display:flex;gap:14px;flex-wrap:wrap;padding:10px 16px;background:rgba(0,0,0,.2);font-size:11px;font-family:ui-monospace,monospace;border-top:1px solid var(--border)}
+.legend-hl span{display:flex;align-items:center;gap:5px;color:#94a3b8}
+.legend-hl i{display:inline-block;width:10px;height:10px;border-radius:2px}
+
+.footer-note{text-align:center;padding:32px 16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);margin-top:32px}
+.footer-note strong{color:var(--c1)}
+  `;
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+<div class="main-wrap">
+<div class="container">
+
+<!-- HEADER -->
+<div class="top-header">
+  <div class="eyebrow">✦ CSS Playground Interativo ✦</div>
+  <h1>Guia Completo do Seu Código LS-Panel</h1>
+  <p>5 capítulos · 15 playgrounds · Editores com <strong style="color:#f472b6">Syntax Highlighting Colorido</strong> ✨</p>
+</div>
+
+<!-- NAV ABAS -->
+<nav class="tabs-nav">
+  <button class="tab-btn active" data-tab="0" onclick="switchTab(0)"><span class="num">1</span>Conceitos Básicos</button>
+  <button class="tab-btn" data-tab="1" onclick="switchTab(1)"><span class="num">2</span>Anatomia & Propriedades</button>
+  <button class="tab-btn" data-tab="2" onclick="switchTab(2)"><span class="num">3</span>Bloco #ls-panel</button>
+  <button class="tab-btn" data-tab="3" onclick="switchTab(3)"><span class="num">4</span>Componentes</button>
+  <button class="tab-btn" data-tab="4" onclick="switchTab(4)"><span class="num">5</span>Design Responsivo</button>
+</nav>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 1 -->
+<!-- ============================================================ -->
+<div class="tab-content active" id="tab-0">
+  <div class="cap-header cap0">
+    <h2>📘 Capítulo 1 — Conceitos Básicos</h2>
+    <p>Aprenda os fundamentos. Os editores agora estão <strong style="color:var(--c1)">COLORIDOS</strong> com syntax highlighting!</p>
+  </div>
+  <div id="pg1" class="playground" data-type="css+html" data-default-css=".minha-caixa {&#10;  background: linear-gradient(135deg, #22d3ee, #0891b2);&#10;  color: white;&#10;  padding: 30px;&#10;  border-radius: 16px;&#10;  font-size: 20px;&#10;  font-weight: bold;&#10;  text-align: center;&#10;  box-shadow: 0 10px 30px rgba(34,211,238,.3);&#10;}&#10;.minha-caixa:hover {&#10;  transform: scale(1.03) rotate(-1deg);&#10;}" data-default-html='<div class="minha-caixa">🎨 Olá! Eu sou uma caixa estilizada.<br><span style="font-size:14px;opacity:.85">Edite o CSS ao lado e me veja mudar!</span></div>'></div>
+  <div id="pg2" class="playground" data-type="css+html" data-default-css=".botao {&#10;  padding: 14px 28px;&#10;  border-radius: 12px;&#10;  border: none;&#10;  cursor: pointer;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;  margin-right: 10px;&#10;  margin-bottom: 10px;&#10;  transition: all .2s;&#10;}&#10;&#10;#especial {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  box-shadow: 0 6px 20px rgba(167,139,250,.4);&#10;}&#10;&#10;#especial:hover {&#10;  transform: translateY(-3px) scale(1.05);&#10;}&#10;&#10;.normal {&#10;  background: #334155;&#10;  color: #cbd5e1;&#10;}" data-default-html='<button id="especial" class="botao">✨ Botão ESPECIAL (tem ID)</button>&#10;<button class="botao normal">Botão normal (só classe)</button>&#10;<button class="botao normal">Outro normal (reutiliza classe)</button>'></div>
+  <div id="pg3" class="playground" data-type="css+html" data-default-css=".container {&#10;  padding: 20px;&#10;  background: #1e293b;&#10;  border-radius: 14px;&#10;}&#10;&#10;.container p {&#10;  color: #22d3ee;&#10;  margin: 10px 0;&#10;}&#10;&#10;.container > .destaque {&#10;  background: linear-gradient(135deg, #f472b6, #ec4899);&#10;  color: white;&#10;  padding: 12px 16px;&#10;  border-radius: 10px;&#10;  font-weight: bold;&#10;}&#10;&#10;.item {&#10;  padding: 12px 16px;&#10;  background: #334155;&#10;  border-radius: 10px;&#10;  margin: 8px 0;&#10;  cursor: pointer;&#10;  transition: all .2s;&#10;  color: #cbd5e1;&#10;}&#10;&#10;.item:hover {&#10;  background: linear-gradient(90deg, #22d3ee, #0891b2);&#10;  color: white;&#10;  transform: translateX(10px);&#10;}" data-default-html='<div class="container">&#10;  <p>📌 Parágrafo dentro do container</p>&#10;  <div class="destaque">⭐ Este é filho DIRETO (>)</div>&#10;  <div><p>📎 Parágrafo aninhado também pega!</p></div>&#10;  <div class="item">🖱️ Passe o mouse aqui</div>&#10;  <div class="item">🎯 E aqui também!</div>&#10;</div>'></div>
+  <div id="pg4" class="playground" data-type="css+html" data-default-css=".caixa {&#10;  padding: 24px;&#10;  border-radius: 14px;&#10;  margin-bottom: 14px;&#10;  color: white;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;}&#10;&#10;.caixa-hex {&#10;  background: #22d3ee;&#10;  color: #0f172a;&#10;}&#10;&#10;.caixa-rgba {&#10;  background: rgba(34, 211, 238, 0.45);&#10;  border: 2px dashed #22d3ee;&#10;}&#10;&#10;.caixa-hexalpha {&#10;  background: #22d3ee22;&#10;  border: 2px dashed #22d3ee;&#10;}&#10;&#10;.fundo {&#10;  background: linear-gradient(135deg, #1e293b, #334155);&#10;  padding: 20px;&#10;  border-radius: 14px;&#10;}" data-default-html='<div class="fundo">&#10;  <div class="caixa caixa-hex">🎨 HEX: #22d3ee</div>&#10;  <div class="caixa caixa-rgba">🔍 RGBA: rgba(34,211,238, 0.45)</div>&#10;  <div class="caixa caixa-hexalpha">✨ Hex+Alpha: #22d3ee22</div>&#10;</div>'></div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 2 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-1">
+  <div class="cap-header cap1">
+    <h2>🔬 Capítulo 2 — Anatomia & Propriedades</h2>
+    <p>Dissecação e experimentação com as propriedades principais. Repare nas <strong style="color:var(--c2)">cores diferentes</strong> para seletores, propriedades e valores!</p>
+  </div>
+
+  <div class="playground" style="padding:24px">
+    <div class="pg-title" style="padding:0 0 16px;border:none"><span class="dot" style="background:var(--c2)"></span><h3>🔍 Dissecação de Uma Regra CSS</h3></div>
+    <div class="dissection">
+<span class="sel">#ls-panel</span> <span class="punct">{</span><br>
+&nbsp;&nbsp;<span class="prop">position</span><span class="punct">:</span> <span class="val">fixed</span><span class="punct">;</span>
+<span class="cmt">← fixa na tela, não rola</span><br>
+&nbsp;&nbsp;<span class="prop">right</span><span class="punct">:</span> <span class="val">16px</span><span class="punct">;</span>
+<span class="cmt">← 16px da borda direita</span><br>
+&nbsp;&nbsp;<span class="prop">background</span><span class="punct">:</span> <span class="val">rgba(10,14,20,.97)</span><span class="punct">;</span>
+<span class="cmt">← fundo escuro translúcido</span><br>
+&nbsp;&nbsp;<span class="prop">border-radius</span><span class="punct">:</span> <span class="val">16px</span><span class="punct">;</span>
+<span class="cmt">← cantos arredondados</span><br>
+<span class="punct">}</span>
+    </div>
+    <div class="legend-hl" style="margin-top:16px;border-radius:10px;border:1px solid var(--border)">
+      <span><i style="background:#f472b6"></i>Seletor/ID/Classe</span>
+      <span><i style="background:#60a5fa"></i>Propriedade</span>
+      <span><i style="background:#fbbf24"></i>Valor</span>
+      <span><i style="background:#64748b"></i>Comentário</span>
+      <span><i style="background:#94a3b8"></i>Pontuação</span>
+    </div>
+  </div>
+
+  <div id="pg5" class="playground" data-type="css+html" data-default-css=".caixa-flutuante {&#10;  width: 180px;&#10;  height: 100px;&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  border-radius: 14px;&#10;  display: flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;  position: fixed;&#10;  right: 30px;&#10;  bottom: 30px;&#10;  box-shadow: 0 12px 40px rgba(167,139,250,.45);&#10;}&#10;&#10;.conteudo {&#10;  height: 350px;&#10;  background: linear-gradient(180deg, #1e293b, #334155);&#10;  border-radius: 14px;&#10;  padding: 24px;&#10;  color: #94a3b8;&#10;}" data-default-html='<div class="conteudo">📜 Role para baixo... a caixa roxa fica FIXA!</div>&#10;<div class="caixa-flutuante">📌 position: fixed</div>'></div>
+  <div id="pg6" class="playground" data-type="css+html" data-default-css=".flex-container {&#10;  display: flex;&#10;  gap: 14px;&#10;  align-items: center;&#10;  justify-content: flex-start;&#10;  padding: 20px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border-radius: 14px;&#10;  flex-wrap: wrap;&#10;}&#10;&#10;.item {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  padding: 14px 22px;&#10;  border-radius: 12px;&#10;  font-weight: bold;&#10;}&#10;&#10;.titulo {&#10;  margin-right: auto;&#10;  font-weight: 800;&#10;  font-size: 20px;&#10;}" data-default-html='<div class="flex-container">&#10;  <div class="item titulo">🏠 Título</div>&#10;  <div class="item">Botão 1</div>&#10;  <div class="item">Botão 2</div>&#10;  <div class="item">⚙️</div>&#10;</div>'></div>
+  <div id="pg7" class="playground" data-type="css+html" data-default-css=".grid-container {&#10;  display: grid;&#10;  grid-template-columns: 220px 1fr 140px;&#10;  gap: 12px;&#10;  padding: 20px;&#10;  background: #1e293b;&#10;  border-radius: 14px;&#10;}&#10;&#10;.celula {&#10;  padding: 18px;&#10;  border-radius: 12px;&#10;  font-weight: bold;&#10;  text-align: center;&#10;  color: white;&#10;}&#10;&#10;.c1 { background: linear-gradient(135deg, #22d3ee, #0891b2); }&#10;.c2 { background: linear-gradient(135deg, #a78bfa, #7c3aed); }&#10;.c3 { background: linear-gradient(135deg, #f472b6, #ec4899); }&#10;.c4 { background: linear-gradient(135deg, #34d399, #059669); }" data-default-html='<div class="grid-container">&#10;  <div class="celula c1">📋 Chave (220px)</div>&#10;  <div class="celula c2">📊 Valor (1fr)</div>&#10;  <div class="celula c3">⚡ Ações</div>&#10;  <div class="celula c4">uno:theme</div>&#10;  <div class="celula c1">custom</div>&#10;  <div class="celula c2">✎ ✕</div>&#10;</div>'></div>
+  <div id="pg8" class="playground" data-type="css+html" data-default-css=".card {&#10;  width: 280px;&#10;  padding: 32px;&#10;  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 50%, #f472b6 100%);&#10;  color: white;&#10;  border-radius: 24px;&#10;  box-shadow: 0 20px 60px rgba(167,139,250,.45);&#10;  font-weight: bold;&#10;  text-align: center;&#10;  transition: all .35s;&#10;  cursor: pointer;&#10;}&#10;&#10;.card:hover {&#10;  transform: translateY(-8px) scale(1.03);&#10;}&#10;&#10;.wrap {&#10;  padding: 40px;&#10;  background: #0f172a;&#10;  border-radius: 14px;&#10;  display: flex;&#10;  justify-content: center;&#10;}" data-default-html='<div class="wrap"><div class="card">✨ Passe o mouse!<br><br><span style="font-size:12px;opacity:.85">border-radius + box-shadow</span></div></div>'></div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 3 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-2">
+  <div class="cap-header cap2">
+    <h2>💖 Capítulo 3 — Bloco <code style="font-size:22px">#ls-panel</code></h2>
+    <p>O painel completo. Repare como o editor CSS mostra <strong style="color:var(--c3)">seletores em rosa</strong>, <strong style="color:#60a5fa">propriedades em azul</strong>, <strong style="color:#fbbf24">valores em dourado</strong>!</p>
+  </div>
+  <div id="pg9" class="playground" data-type="css+html" data-default-css='/* ====== PANEL CORE ====== */&#10;#ls-panel {&#10;  position: fixed;&#10;  right: 20px;&#10;  bottom: 20px;&#10;  width: min(560px, 92vw);&#10;  max-height: 75vh;&#10;  overflow: hidden;&#10;  z-index: 9999;&#10;  background: rgba(10,14,20,.97);&#10;  border: 1px solid #ffffff26;&#10;  border-radius: 18px;&#10;  backdrop-filter: blur(16px);&#10;  box-shadow: 0 20px 60px rgba(0,0,0,.6);&#10;  font-family: ui-monospace, monospace;&#10;}&#10;&#10;/* HEADER */&#10;#ls-panel header {&#10;  display: flex;&#10;  gap: 10px;&#10;  align-items: center;&#10;  padding: 14px 16px;&#10;  border-bottom: 1px solid #ffffff18;&#10;  color: #cfe6ff;&#10;}&#10;&#10;#ls-title {&#10;  font-weight: 800;&#10;  margin-right: auto;&#10;  color: #f472b6;&#10;}&#10;&#10;.btn {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cfe6ff;&#10;  border-radius: 10px;&#10;  padding: 8px 14px;&#10;  cursor: pointer;&#10;}&#10;&#10;.btn:hover {&#10;  border-color: #f472b6;&#10;  color: #f472b6;&#10;}' data-default-html='<div style="height:450px;background:linear-gradient(135deg,#1e1b4b,#312e81);padding:20px;color:#94a3b8">📄 Página de fundo...</div>&#10;<div id="ls-panel">&#10;  <header>&#10;    <span id="ls-title">📦 Baú LS Painel</span>&#10;    <button class="btn">+ Novo</button>&#10;    <button class="btn">⚙</button>&#10;  </header>&#10;  <div style="padding:16px;color:#cfe6ff;font-size:12px;font-family:ui-monospace">&#10;    <div style="margin-bottom:14px">&#10;      <span style="display:inline-block;padding:6px 12px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.25);border-radius:8px;margin-right:6px"><b style="color:#22d3ee">42</b> chaves</span>&#10;    </div>&#10;    <div style="display:grid;grid-template-columns:160px 1fr auto;gap:10px;padding:10px;border-bottom:1px dashed #ffffff10">&#10;      <span style="color:#a78bfa">uno:theme</span><span>custom</span><button class="btn">✎</button>&#10;    </div>&#10;    <div style="display:grid;grid-template-columns:160px 1fr auto;gap:10px;padding:10px">&#10;      <span style="color:#a78bfa">userName</span><span>KODUX</span><button class="btn">✎</button>&#10;    </div>&#10;  </div>&#10;</div>'></div>
+  <div id="pg10" class="playground" data-type="css+html" data-default-css='.fundo {&#10;  position: relative;&#10;  height: 320px;&#10;  background: linear-gradient(135deg, #f472b6 0%, #a78bfa 35%, #22d3ee 70%, #34d399 100%);&#10;  border-radius: 16px;&#10;  display: flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  color: white;&#10;  font-size: 32px;&#10;  font-weight: 900;&#10;  overflow: hidden;&#10;}&#10;&#10;.painel-vidro {&#10;  position: absolute;&#10;  top: 50%;&#10;  left: 50%;&#10;  transform: translate(-50%, -50%);&#10;  background: rgba(255,255,255,.18);&#10;  backdrop-filter: blur(16px) saturate(180%);&#10;  border: 1px solid rgba(255,255,255,.35);&#10;  border-radius: 22px;&#10;  padding: 36px 56px;&#10;  color: white;&#10;  font-weight: 800;&#10;  font-size: 22px;&#10;  box-shadow: 0 12px 48px rgba(0,0,0,.25);&#10;}' data-default-html='<div class="fundo">&#10;  TEXTO DE FUNDO&#10;  <div class="painel-vidro">✨ Vidro Fosco<br><small style="font-size:13px;opacity:.9">backdrop-filter: blur(16px)</small></div>&#10;</div>'></div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 4 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-3">
+  <div class="cap-header cap3">
+    <h2>🧩 Capítulo 4 — Componentes</h2>
+    <p>Botões, badges, tabela sticky e dock mini. Editores HTML agora mostram <strong style="color:#f472b6">tags em rosa</strong>, <strong style="color:#60a5fa">atributos em azul</strong>, <strong style="color:#86efac">valores em verde</strong>!</p>
+  </div>
+  <div id="pg11" class="playground" data-type="css+html" data-default-css='.icon-btn {&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  width: 44px;&#10;  height: 44px;&#10;  border-radius: 12px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border: 1px solid #334155;&#10;  color: #cbd5e1;&#10;  cursor: pointer;&#10;  font-size: 18px;&#10;  margin-right: 10px;&#10;  margin-bottom: 10px;&#10;  transition: all .2s;&#10;}&#10;&#10;.icon-btn:hover {&#10;  transform: translateY(-3px) scale(1.1);&#10;  border-color: #22d3ee;&#10;  color: #22d3ee;&#10;}&#10;&#10;.icon-btn.warn {&#10;  background: linear-gradient(135deg, #3d1a1a, #1e0f0f);&#10;  border-color: #7f1d1d;&#10;  color: #fca5a5;&#10;}&#10;&#10;.icon-btn.warn:hover {&#10;  border-color: #f87171;&#10;  color: #f87171;&#10;}&#10;&#10;.icon-btn.ok {&#10;  background: linear-gradient(135deg, #0f3d2e, #052e16);&#10;  border-color: #14532d;&#10;  color: #86efac;&#10;}&#10;&#10;.icon-btn.ok:hover {&#10;  border-color: #34d399;&#10;  color: #34d399;&#10;}&#10;&#10;.demo {&#10;  padding: 40px;&#10;  background: linear-gradient(135deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  text-align: center;&#10;}' data-default-html='<div class="demo">&#10;  <button class="icon-btn">✎</button>&#10;  <button class="icon-btn">⧉</button>&#10;  <button class="icon-btn ok">✓</button>&#10;  <button class="icon-btn warn">✕</button>&#10;  <p style="color:#94a3b8;font-size:13px;margin-top:16px;font-family:system-ui">🖱️ Passe o mouse!</p>&#10;</div>'></div>
+  <div id="pg12" class="playground" data-type="css+html" data-default-css='.tabela {&#10;  background: linear-gradient(180deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;  font-family: ui-monospace, monospace;&#10;  font-size: 13px;&#10;}&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 180px 1fr 110px;&#10;  gap: 10px;&#10;  padding: 12px 16px;&#10;}&#10;&#10;.ls-head {&#10;  position: sticky;&#10;  top: 0;&#10;  background: linear-gradient(180deg, rgba(52,211,153,.15), rgba(52,211,153,.02));&#10;  backdrop-filter: blur(10px);&#10;  z-index: 10;&#10;  border-bottom: 1px solid rgba(52,211,153,.3);&#10;  color: #34d399;&#10;  font-weight: 800;&#10;  font-size: 11px;&#10;  text-transform: uppercase;&#10;}&#10;&#10;.ls-row {&#10;  border-bottom: 1px dashed rgba(148,163,184,.12);&#10;  color: #cbd5e1;&#10;}&#10;&#10;.ls-k { color: #22d3ee; font-weight: 600; }&#10;&#10;.badge {&#10;  display: inline-block;&#10;  background: rgba(167,139,250,.15);&#10;  border: 1px solid rgba(167,139,250,.35);&#10;  border-radius: 999px;&#10;  padding: 3px 12px;&#10;  color: #c4b5fd;&#10;  font-size: 11px;&#10;  font-weight: 600;&#10;}&#10;&#10;.scroll-area { max-height: 320px; overflow: auto; }' data-default-html='<div class="tabela">&#10;  <div class="scroll-area">&#10;    <div class="ls-head">&#10;      <div>🔑 Chave</div><div>📊 Valor</div><div>🏷️ Status</div>&#10;    </div>&#10;    <div class="ls-row"><span class="ls-k">uno:theme</span><span>custom</span><span class="badge">ativo</span></div>&#10;    <div class="ls-row"><span class="ls-k">dual.keys</span><span>sk-demo-AAA111</span><span class="badge">ok</span></div>&#10;    <div class="ls-row"><span class="ls-k">userName</span><span>KODUX</span><span class="badge">usuário</span></div>&#10;    <div class="ls-row"><span class="ls-k">almas:ritual</span><span>true</span><span class="badge">ON</span></div>&#10;    <div class="ls-row"><span class="ls-k">kblx:bau</span><span>{estrutura fractal JSON...}</span><span class="badge">dados</span></div>&#10;    <div class="ls-row"><span class="ls-k">userSymbol</span><span>SVG VÉSICA PSI</span><span class="badge">svg</span></div>&#10;  </div>&#10;</div>'></div>
+  <div id="pg13" class="playground" data-type="css+html" data-default-css='#ls-mini {&#10;  position: fixed;&#10;  right: 16px;&#10;  bottom: 16px;&#10;  z-index: 2147483647;&#10;}&#10;&#10;#ls-mini .dock {&#10;  background: rgba(10,14,20,.98);&#10;  border: 1px solid rgba(251,191,36,.3);&#10;  border-radius: 18px;&#10;  padding: 10px;&#10;  display: flex;&#10;  gap: 10px;&#10;  align-items: center;&#10;  box-shadow: 0 16px 50px rgba(0,0,0,.55);&#10;  backdrop-filter: blur(16px);&#10;}&#10;&#10;#ls-mini .icon {&#10;  width: 42px;&#10;  height: 42px;&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  border-radius: 12px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border: 1px solid #334155;&#10;  color: #cbd5e1;&#10;  cursor: pointer;&#10;  font-size: 18px;&#10;  transition: all .2s;&#10;}&#10;&#10;#ls-mini .icon:hover {&#10;  transform: scale(1.12) translateY(-2px);&#10;  border-color: #fbbf24;&#10;  color: #fbbf24;&#10;}&#10;&#10;#ls-mini .pill {&#10;  font: 12px ui-monospace, monospace;&#10;  color: #fbbf24;&#10;  background: rgba(251,191,36,.1);&#10;  border: 1px solid rgba(251,191,36,.3);&#10;  border-radius: 999px;&#10;  padding: 5px 14px;&#10;  font-weight: 700;&#10;}&#10;&#10;.bg-demo {&#10;  height: 240px;&#10;  background: linear-gradient(135deg, #1e1b4b, #312e81);&#10;  border-radius: 16px;&#10;  position: relative;&#10;}' data-default-html='<div class="bg-demo">&#10;  <div style="padding:24px;color:#94a3b8;font-family:system-ui">📄 Página de fundo...</div>&#10;  <div id="ls-mini">&#10;    <div class="dock">&#10;      <div class="icon">📦</div>&#10;      <div class="icon" style="border-color:#14532d;color:#86efac;background:linear-gradient(135deg,#0f3d2e,#052e16)">✓</div>&#10;      <div style="width:1px;height:28px;background:rgba(148,163,184,.2)"></div>&#10;      <div class="icon">⚙</div>&#10;      <span class="pill">42 itens</span>&#10;    </div>&#10;  </div>&#10;</div>'></div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 5 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-4">
+  <div class="cap-header cap4">
+    <h2>📱 Capítulo 5 — Design Responsivo & <code>@media</code></h2>
+    <p>Simulador de tamanhos e experimento com z-index. Os editores coloridos facilitam MUITO a leitura!</p>
+  </div>
+
+  <div id="pg14" class="playground" data-type="css" data-default-css='* { box-sizing: border-box; }&#10;body {&#10;  margin: 0;&#10;  padding: 16px;&#10;  font-family: ui-monospace, monospace;&#10;  background: #0a0e14;&#10;  color: #cbd5e1;&#10;}&#10;&#10;#painel {&#10;  background: rgba(10,14,20,.97);&#10;  border: 1px solid rgba(251,191,36,.25);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;}&#10;&#10;header {&#10;  display: flex;&#10;  flex-wrap: wrap;&#10;  gap: 10px;&#10;  align-items: center;&#10;  padding: 14px 16px;&#10;  border-bottom: 1px solid rgba(251,191,36,.15);&#10;}&#10;&#10;#titulo {&#10;  font-weight: 800;&#10;  margin-right: auto;&#10;  color: #fbbf24;&#10;}&#10;&#10;.btn {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cbd5e1;&#10;  border-radius: 10px;&#10;  padding: 8px 14px;&#10;  cursor: pointer;&#10;}&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 280px 1fr 170px;&#10;  gap: 10px;&#10;  padding: 12px 16px;&#10;  align-items: start;&#10;}&#10;&#10;.ls-head {&#10;  background: rgba(251,191,36,.08);&#10;  border-bottom: 1px solid rgba(251,191,36,.2);&#10;  color: #fbbf24;&#10;  font-weight: 800;&#10;  font-size: 11px;&#10;  text-transform: uppercase;&#10;}&#10;&#10;.ls-row {&#10;  border-bottom: 1px dashed rgba(148,163,184,.12);&#10;  color: #cbd5e1;&#10;}&#10;&#10;.ls-k { color: #22d3ee; font-weight: 600; }&#10;&#10;/* ====== @MEDIA QUERIES ====== */&#10;@media (max-width: 960px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 220px 1fr 150px;&#10;  }&#10;}&#10;&#10;@media (max-width: 720px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 160px 1fr 120px;&#10;  }&#10;}&#10;&#10;@media (max-width: 480px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 1fr;&#10;    gap: 6px;&#10;  }&#10;  .ls-head { display: none; }&#10;  .ls-k { font-weight: 800; color: #fbbf24; }&#10;  .btn { width: 100%; padding: 12px; }&#10;}'></div>
+
+  <div id="pg15" class="playground" data-type="css+html" data-default-css='.container {&#10;  position: relative;&#10;  height: 320px;&#10;  background: linear-gradient(135deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;}&#10;&#10;.camada {&#10;  position: absolute;&#10;  width: 180px;&#10;  height: 180px;&#10;  border-radius: 20px;&#10;  display: flex;&#10;  flex-direction: column;&#10;  align-items: center;&#10;  justify-content: center;&#10;  color: white;&#10;  font-weight: 800;&#10;  font-size: 18px;&#10;  box-shadow: 0 12px 40px rgba(0,0,0,.35);&#10;  transition: all .3s;&#10;}&#10;&#10;.c1 {&#10;  background: linear-gradient(135deg, #22d3ee, #0891b2);&#10;  top: 30px; left: 30px;&#10;  z-index: 1;&#10;}&#10;&#10;.c2 {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  top: 70px; left: 130px;&#10;  z-index: 2;&#10;}&#10;&#10;.c3 {&#10;  background: linear-gradient(135deg, #f472b6, #ec4899);&#10;  top: 110px; left: 230px;&#10;  z-index: 3;&#10;}&#10;&#10;.camada span {&#10;  font-size: 13px;&#10;  opacity: .9;&#10;  margin-top: 6px;&#10;}' data-default-html='<div class="container">&#10;  <div class="camada c1">CAMADA 1<span>z-index: 1</span></div>&#10;  <div class="camada c2">CAMADA 2<span>z-index: 2</span></div>&#10;  <div class="camada c3">CAMADA 3<span>z-index: 3</span></div>&#10;</div>&#10;<p style="color:#94a3b8;font-size:13px;margin-top:12px;font-family:system-ui">💡 Troque os z-index no CSS!</p>'></div>
+</div>
+
+<div class="footer-note">
+  ✨ <strong>Syntax Highlighting Colorido</strong> ativado em todos os 15 editores · CSS e HTML com cores diferentes para cada elemento sintático
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+(function(){
+  // ====== SISTEMA DE ABAS ======
+  window.switchTab = function(idx) {
+    document.querySelectorAll('.tab-content').forEach(function(t, i){
+      t.classList.toggle('active', i === idx);
+    });
+    document.querySelectorAll('.tab-btn').forEach(function(b, i){
+      b.classList.toggle('active', i === idx);
+    });
+    setTimeout(syncAllEditors, 50);
+  };
+
+  // ====== SYNTAX HIGHLIGHTING: CSS ======
+  function highlightCSS(code) {
+    code = code.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    var out = '';
+    var i = 0;
+    while (i < code.length) {
+      // Comentário /* ... */
+      if (code.substr(i, 2) === '/*') {
+        var end = code.indexOf('*/', i + 2);
+        if (end === -1) end = code.length;
+        out += '<span class="tok-css-com">' + code.substr(i, end - i + 2) + '</span>';
+        i = end + 2; continue;
+      }
+      // Comentário //
+      if (code.substr(i, 2) === '//') {
+        var end = code.indexOf('\n', i);
+        if (end === -1) end = code.length;
+        out += '<span class="tok-css-com">' + code.substr(i, end - i) + '</span>';
+        i = end; continue;
+      }
+      // String "..."
+      if (code[i] === '"') {
+        var end = i + 1;
+        while (end < code.length && code[end] !== '"') { if (code[end] === '\\') end++; end++; }
+        out += '<span class="tok-css-str">' + code.substr(i, Math.min(end - i + 1, code.length - i)) + '</span>';
+        i = Math.min(end + 1, code.length); continue;
+      }
+      // String '...'
+      if (code[i] === "'") {
+        var end = i + 1;
+        while (end < code.length && code[end] !== "'") { if (code[end] === '\\') end++; end++; }
+        out += '<span class="tok-css-str">' + code.substr(i, Math.min(end - i + 1, code.length - i)) + '</span>';
+        i = Math.min(end + 1, code.length); continue;
+      }
+      // Número (com unidade opcional)
+      if (/[0-9]/.test(code[i]) || (code[i] === '.' && /[0-9]/.test(code[i+1]))) {
+        var m = code.substr(i).match(/^-?\d*\.?\d+(%|[a-z]+)?/i);
+        if (m) {
+          out += '<span class="tok-css-num">' + m[0] + '</span>';
+          i += m[0].length; continue;
+        }
+      }
+      // Função rgb/rgba/hsl/linear-gradient/calc/min/max/clamp/blur etc
+      if (/[a-zA-Z-]/.test(code[i])) {
+        var m = code.substr(i).match(/^[a-zA-Z-]+(?=\s*\()/);
+        if (m) {
+          out += '<span class="tok-css-fn">' + m[0] + '</span>';
+          i += m[0].length; continue;
+        }
+      }
+      // Seletor @media / @keyframes etc
+      if (code[i] === '@') {
+        var m = code.substr(i).match(/^@[a-zA-Z-]+/);
+        if (m) {
+          out += '<span class="tok-css-sel">' + m[0] + '</span>';
+          i += m[0].length; continue;
+        }
+      }
+      // ID (#algo) na parte de seletor (antes de {)
+      if (code[i] === '#' && /[a-zA-Z0-9_-]/.test(code[i+1])) {
+        var m = code.substr(i).match(/^#[a-zA-Z0-9_-]+/);
+        if (m) { out += '<span class="tok-css-id">' + m[0] + '</span>'; i += m[0].length; continue; }
+      }
+      // Classe (.algo)
+      if (code[i] === '.' && /[a-zA-Z0-9_-]/.test(code[i+1])) {
+        var m = code.substr(i).match(/^\.[a-zA-Z0-9_-]+/);
+        if (m) { out += '<span class="tok-css-cls">' + m[0] + '</span>'; i += m[0].length; continue; }
+      }
+      // Pseudo-classe/elemento :hover ::before etc
+      if (code[i] === ':' && /[a-zA-Z-]/.test(code[i+1])) {
+        var m = code.substr(i).match(/^::?[a-zA-Z-]+(\([^)]*\))?/);
+        if (m) { out += '<span class="tok-css-pse">' + m[0] + '</span>'; i += m[0].length; continue; }
+      }
+      // Chave: propriedade (dentro de bloco { ... })
+      // Detecta como propriedade se for palavra seguida de :
+      if (/[a-zA-Z-]/.test(code[i])) {
+        var rest = code.substr(i);
+        var colonMatch = rest.match(/^([a-zA-Z-]+)\s*:/);
+        if (colonMatch) {
+          out += '<span class="tok-css-prop">' + colonMatch[1] + '</span>';
+          i += colonMatch[1].length; continue;
+        }
+        // Senão, é seletor/tag
+        var selMatch = rest.match(/^[a-zA-Z-]+/);
+        if (selMatch) {
+          out += '<span class="tok-css-sel">' + selMatch[0] + '</span>';
+          i += selMatch[0].length; continue;
+        }
+      }
+      // Pontuação
+      if (/[{};:,>+~]/.test(code[i])) {
+        out += '<span class="tok-css-punc">' + code[i] + '</span>';
+        i++; continue;
+      }
+      out += code[i];
+      i++;
+    }
+    return out;
+  }
+
+  // ====== SYNTAX HIGHLIGHTING: HTML ======
+  function highlightHTML(code) {
+    code = code.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    var out = '';
+    var i = 0;
+    while (i < code.length) {
+      // Comentário <!-- ... -->
+      if (code.substr(i, 4) === '&lt;!--') {
+        var end = code.indexOf('--&gt;', i + 4);
+        if (end === -1) end = code.length;
+        out += '<span class="tok-html-com">' + code.substr(i, end - i + 6) + '</span>';
+        i = end + 6; continue;
+      }
+      // DOCTYPE
+      if (code.substr(i, 9) === '&lt;!DOCTYPE') {
+        var end = code.indexOf('&gt;', i);
+        if (end === -1) end = code.length;
+        out += '<span class="tok-html-doctype">' + code.substr(i, end - i + 4) + '</span>';
+        i = end + 4; continue;
+      }
+      // Tag <...>
+      if (code.substr(i, 4) === '&lt;') {
+        var end = code.indexOf('&gt;', i);
+        if (end === -1) { out += code[i]; i++; continue; }
+        var tagContent = code.substr(i, end - i + 4);
+        var colored = tagContent
+          // Fechamento </tag>
+          .replace(/^(&lt;\/)([a-zA-Z0-9-]+)/, '$1<span class="tok-html-tag">$2</span>')
+          // Abertura <tag ou <tag/
+          .replace(/^(&lt;)([a-zA-Z0-9-]+)/, '$1<span class="tok-html-tag">$2</span>')
+          // Atributos com valores: atributo="valor"
+          .replace(/\s([a-zA-Z0-9:-]+)(=)("[^"]*")/g, ' <span class="tok-html-atr">$1</span>$2<span class="tok-html-val">$3</span>')
+          .replace(/\s([a-zA-Z0-9:-]+)(=)('[^']*')/g, ' <span class="tok-html-atr">$1</span>$2<span class="tok-html-val">$3</span>')
+          // Atributos booleanos (sem valor)
+          .replace(/\s([a-zA-Z0-9:-]+)(?=[\s\/&])/g, ' <span class="tok-html-atr">$1</span>');
+        out += colored;
+        i = end + 4; continue;
+      }
+      // Entidade &nbsp; etc
+      if (code[i] === '&') {
+        var m = code.substr(i).match(/^&[a-zA-Z0-9#]+;/);
+        if (m) { out += '<span class="tok-html-ent">' + m[0] + '</span>'; i += m[0].length; continue; }
+      }
+      out += code[i];
+      i++;
+    }
+    return out;
+  }
+
+  // ====== CRIAR EDITORES ======
+  function makeEditor(container, type, initialCode) {
+    var wrap = document.createElement('div');
+    wrap.className = 'code-editor-wrap';
+
+    var pre = document.createElement('pre');
+    pre.innerHTML = '<code>' + (type === 'css' ? highlightCSS(initialCode) : highlightHTML(initialCode)) + '</code>';
+
+    var ta = document.createElement('textarea');
+    ta.value = initialCode;
+    ta.spellcheck = false;
+
+    wrap.appendChild(pre);
+    wrap.appendChild(ta);
+    container.appendChild(wrap);
+
+    function sync() {
+      pre.querySelector('code').innerHTML = type === 'css' ? highlightCSS(ta.value) : highlightHTML(ta.value);
+      pre.scrollTop = ta.scrollTop;
+      pre.scrollLeft = ta.scrollLeft;
+    }
+    ta.addEventListener('input', sync);
+    ta.addEventListener('scroll', function(){
+      pre.scrollTop = ta.scrollTop;
+      pre.scrollLeft = ta.scrollLeft;
+    });
+
+    return { textarea: ta, sync: sync, pre: pre };
+  }
+
+  // ====== PREVIEW ENGINE ======
+  function updateFrame(pg, editors, frame) {
+    try {
+      var css = editors.css ? editors.css.textarea.value : pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+      var html = editors.html ? editors.html.textarea.value : (pg.dataset.defaultHtml || '').replace(/&#10;/g, '\n');
+      if (pg.id === 'pg14') {
+        html = '<div id="painel"><header><span id="titulo">📦 Baú LS Painel</span><button class="btn">+ Novo</button><button class="btn">⚙</button></header><div class="ls-head"><div>🔑 Chave</div><div>📊 Valor</div><div>⚡ Ações</div></div><div class="ls-row"><span class="ls-k">uno:theme</span><span class="ls-preview" style="background:#0e1724;border:1px solid #294461;border-radius:8px;padding:6px 10px;color:#d9e6ff;font-size:12px">custom</span><button class="btn">✎ Editar</button></div><div class="ls-row"><span class="ls-k">dual.keys</span><span class="ls-preview" style="background:#0e1724;border:1px solid #294461;border-radius:8px;padding:6px 10px;color:#d9e6ff;font-size:12px">sk-demo-AAA111</span><button class="btn">✎ Editar</button></div><div class="ls-row"><span class="ls-k">userName</span><span class="ls-preview" style="background:#0e1724;border:1px solid #294461;border-radius:8px;padding:6px 10px;color:#d9e6ff;font-size:12px">KODUX</span><button class="btn">✎ Editar</button></div></div>';
+      }
+      var doc = frame.contentDocument || frame.contentWindow.document;
+      doc.open();
+      doc.write('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>' + css + '</style></head><body style="margin:0;font-family:system-ui,sans-serif">' + html + '</body></html>');
+      doc.close();
+      if (frame.id !== 'frame1') {
+        frame.style.height = Math.min(500, Math.max(300, doc.body.scrollHeight + 30)) + 'px';
+      }
+    } catch(e) {}
+  }
+
+  // ====== SETUP PLAYGROUND ======
+  var allEditors = {};
+
+  function setupPlayground(id) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    var type = pg.dataset.type || 'css+html';
+    var editors = {};
+
+    // Título
+    var titleEl = pg.querySelector('.pg-title');
+    if (!titleEl) {
+      titleEl = document.createElement('div');
+      titleEl.className = 'pg-title';
+      titleEl.style.padding = '18px 22px';
+      titleEl.style.borderBottom = '1px solid var(--border)';
+      titleEl.innerHTML = '<span class="dot" style="background:var(--c' + ((parseInt(id.replace('pg','')) % 5) + 1) + ')"></span><h3 style="font-size:17px;font-weight:700;margin:0;color:var(--text)">Playground ' + id.replace('pg','') + '</h3>';
+      pg.insertBefore(titleEl, pg.firstChild);
+    }
+
+    // Editors container
+    var editorsDiv = document.createElement('div');
+    editorsDiv.className = 'pg-editors';
+
+    if (type.indexOf('css') !== -1) {
+      var ed1 = document.createElement('div');
+      ed1.className = 'pg-editor css';
+      var lab1 = document.createElement('div');
+      lab1.className = 'pg-label';
+      lab1.textContent = '🎨 CSS';
+      ed1.appendChild(lab1);
+      var e1 = makeEditor(ed1, 'css', pg.dataset.defaultCss.replace(/&#10;/g, '\n'));
+      editors.css = e1;
+      editorsDiv.appendChild(ed1);
+    }
+
+    if (type.indexOf('html') !== -1) {
+      var ed2 = document.createElement('div');
+      ed2.className = 'pg-editor html';
+      var lab2 = document.createElement('div');
+      lab2.className = 'pg-label';
+      lab2.textContent = '📄 HTML';
+      ed2.appendChild(lab2);
+      var e2 = makeEditor(ed2, 'html', (pg.dataset.defaultHtml || '').replace(/&#10;/g, '\n'));
+      editors.html = e2;
+      editorsDiv.appendChild(ed2);
+    }
+
+    pg.appendChild(editorsDiv);
+
+    // Bottom bar
+    var bottom = document.createElement('div');
+    bottom.className = 'pg-bottom';
+    bottom.innerHTML = '<span class="label-preview">👁️ Preview Ao Vivo</span>';
+    var resetBtn = document.createElement('button');
+    resetBtn.className = 'reset-btn';
+    resetBtn.textContent = '↺ Resetar';
+    resetBtn.onclick = function(){ resetPg(id); };
+    bottom.appendChild(resetBtn);
+    pg.appendChild(bottom);
+
+    // Preview
+    var previewWrap = document.createElement('div');
+    previewWrap.className = 'pg-preview-wrap';
+    var frame = document.createElement('iframe');
+    frame.className = 'pg-preview pg-frame';
+    if (id === 'pg14') frame.id = 'frame1';
+    if (id === 'pg15') frame.id = 'frame2';
+    previewWrap.appendChild(frame);
+    pg.appendChild(previewWrap);
+
+    // Size controls para pg14
+    if (id === 'pg14') {
+      var sc = document.createElement('div');
+      sc.className = 'size-controls';
+      sc.innerHTML = '<button class="size-btn active" onclick="setSize(\'frame1\', \'100%\', this, \'100%\')">🖥️ Desktop (100%)</button><button class="size-btn" onclick="setSize(\'frame1\', \'880px\', this, \'880px\')">📱 Tablet (880px)</button><button class="size-btn" onclick="setSize(\'frame1\', \'680px\', this, \'680px\')">📱 Celular G (680px)</button><button class="size-btn" onclick="setSize(\'frame1\', \'400px\', this, \'400px\')">📲 Celular P (400px)</button><span class="size-info" id="sizeInfo1">📏 Largura: 100%</span>';
+      pg.insertBefore(sc, editorsDiv);
+    }
+
+    allEditors[id] = editors;
+
+    function update(){ updateFrame(pg, editors, frame); }
+    if (editors.css) editors.css.textarea.addEventListener('input', update);
+    if (editors.html) editors.html.textarea.addEventListener('input', update);
+    setTimeout(update, 100);
+  }
+
+  window.resetPg = function(id) {
+    var pg = document.getElementById(id);
+    var eds = allEditors[id];
+    if (!pg || !eds) return;
+    if (eds.css) {
+      eds.css.textarea.value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+      eds.css.sync();
+    }
+    if (eds.html) {
+      eds.html.textarea.value = (pg.dataset.defaultHtml || '').replace(/&#10;/g, '\n');
+      eds.html.sync();
+    }
+    var frame = document.getElementById(id === 'pg14' ? 'frame1' : (id === 'pg15' ? 'frame2' : ''));
+    if (!frame) frame = pg.querySelector('.pg-frame');
+    updateFrame(pg, eds, frame);
+  };
+
+  window.setSize = function(frameId, width, btn, label) {
+    var frame = document.getElementById(frameId);
+    frame.style.width = width;
+    var info = document.getElementById('sizeInfo1');
+    if (info) info.textContent = '📏 Largura: ' + label;
+    document.querySelectorAll('.size-controls .size-btn').forEach(function(b){ b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+  };
+
+  function syncAllEditors() {
+    Object.values(allEditors).forEach(function(eds){
+      if (eds.css) eds.css.sync();
+      if (eds.html) eds.html.sync();
+    });
+  }
+
+  // ====== INICIALIZAR ======
+  ['pg1','pg2','pg3','pg4','pg5','pg6','pg7','pg8','pg9','pg10','pg11','pg12','pg13','pg15'].forEach(setupPlayground);
+  setupPlayground('pg14');
+
+})();
+</script>
+</html>

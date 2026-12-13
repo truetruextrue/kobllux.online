@@ -1,0 +1,494 @@
+<html style="margin:0;padding:0;">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+(function(){
+  var s = document.createElement('style');
+  s.textContent = `
+:root{
+  --bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;
+  --border:rgba(148,163,184,.15);
+  --c1:#22d3ee;--c1s:rgba(34,211,238,.14);
+  --c2:#a78bfa;--c2s:rgba(167,139,250,.14);
+  --c3:#f472b6;--c3s:rgba(244,114,182,.14);
+  --c4:#34d399;--c4s:rgba(52,211,153,.14);
+  --c5:#fbbf24;--c5s:rgba(251,191,36,.14);
+  --codebg:#0b1120;--codefg:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{margin:0}
+.main-wrap{font-family:'Fredoka',sans-serif;background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#0f172a 100%);min-height:100%;color:var(--text);padding:24px}
+.container{max-width:1400px;margin:0 auto}
+
+/* HEADER */
+.top-header{text-align:center;padding:28px 16px 36px}
+.top-header .eyebrow{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--c1);margin-bottom:10px}
+.top-header h1{font-size:clamp(28px,4vw,44px);font-weight:700;margin:0;line-height:1.15;background:linear-gradient(100deg,var(--c1),var(--c2),var(--c3),var(--c4));-webkit-background-clip:text;background-clip:text;color:transparent}
+.top-header p{color:var(--muted);margin-top:12px;font-size:15px}
+
+/* ABAS */
+.tabs-nav{display:flex;gap:4px;border-bottom:2px solid rgba(148,163,184,.12);margin-bottom:24px;flex-wrap:wrap;justify-content:center}
+.tab-btn{padding:14px 22px;background:transparent;border:none;color:var(--muted);cursor:pointer;font-weight:600;font-size:14px;position:relative;transition:all .2s;border-bottom:3px solid transparent;font-family:'Fredoka',sans-serif;border-radius:10px 10px 0 0}
+.tab-btn:hover{color:var(--text);background:rgba(255,255,255,.03)}
+.tab-btn.active{color:var(--text);background:var(--card)}
+.tab-btn[data-tab="0"].active{border-bottom-color:var(--c1);color:var(--c1)}
+.tab-btn[data-tab="1"].active{border-bottom-color:var(--c2);color:var(--c2)}
+.tab-btn[data-tab="2"].active{border-bottom-color:var(--c3);color:var(--c3)}
+.tab-btn[data-tab="3"].active{border-bottom-color:var(--c4);color:var(--c4)}
+.tab-btn[data-tab="4"].active{border-bottom-color:var(--c5);color:var(--c5)}
+.tab-btn .num{display:inline-block;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.08);text-align:center;line-height:24px;margin-right:8px;font-size:12px;font-weight:700}
+.tab-btn[data-tab="0"].active .num{background:var(--c1s);color:var(--c1)}
+.tab-btn[data-tab="1"].active .num{background:var(--c2s);color:var(--c2)}
+.tab-btn[data-tab="2"].active .num{background:var(--c3s);color:var(--c3)}
+.tab-btn[data-tab="3"].active .num{background:var(--c4s);color:var(--c4)}
+.tab-btn[data-tab="4"].active .num{background:var(--c5s);color:var(--c5)}
+
+.tab-content{display:none;animation:fadeIn .35s ease}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* CAPITULO HEADER */
+.cap-header{padding:24px;border-radius:18px;margin-bottom:24px;position:relative;overflow:hidden}
+.cap-header::before{content:'';position:absolute;top:-50%;right:-10%;width:300px;height:300px;border-radius:50%;opacity:.15;filter:blur(60px)}
+.cap-header.cap0{background:linear-gradient(135deg,rgba(34,211,238,.12),transparent);border:1px solid rgba(34,211,238,.2)}
+.cap-header.cap0::before{background:var(--c1)}
+.cap-header.cap1{background:linear-gradient(135deg,rgba(167,139,250,.12),transparent);border:1px solid rgba(167,139,250,.2)}
+.cap-header.cap1::before{background:var(--c2)}
+.cap-header.cap2{background:linear-gradient(135deg,rgba(244,114,182,.12),transparent);border:1px solid rgba(244,114,182,.2)}
+.cap-header.cap2::before{background:var(--c3)}
+.cap-header.cap3{background:linear-gradient(135deg,rgba(52,211,153,.12),transparent);border:1px solid rgba(52,211,153,.2)}
+.cap-header.cap3::before{background:var(--c4)}
+.cap-header.cap4{background:linear-gradient(135deg,rgba(251,191,36,.12),transparent);border:1px solid rgba(251,191,36,.2)}
+.cap-header.cap4::before{background:var(--c5)}
+.cap-header h2{font-size:26px;font-weight:700;margin:0 0 8px;position:relative;z-index:1}
+.cap-header.cap0 h2{color:var(--c1)}
+.cap-header.cap1 h2{color:var(--c2)}
+.cap-header.cap2 h2{color:var(--c3)}
+.cap-header.cap3 h2{color:var(--c4)}
+.cap-header.cap4 h2{color:var(--c5)}
+.cap-header p{color:var(--muted);margin:0;font-size:14px;position:relative;z-index:1;line-height:1.6}
+
+/* PLAYGROUND */
+.playground{background:var(--card);border-radius:16px;overflow:hidden;margin-bottom:24px;border:1px solid var(--border);transition:all .25s}
+.playground:hover{border-color:rgba(148,163,184,.25);box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.pg-title{padding:18px 22px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pg-title .dot{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+.pg-title h3{font-size:17px;font-weight:700;margin:0;color:var(--text)}
+.pg-title .desc{color:var(--muted);font-size:13px;margin-left:auto;max-width:500px;line-height:1.5}
+
+.pg-editors{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--border)}
+.pg-editor{display:flex;flex-direction:column;min-width:0}
+.pg-editor:first-child{border-right:1px solid var(--border)}
+.pg-label{padding:10px 16px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border);font-family:ui-monospace,monospace}
+.pg-editor.css .pg-label{color:var(--c1)}
+.pg-editor.html .pg-label{color:var(--c4)}
+.pg-code{width:100%;min-height:260px;padding:16px;border:none;outline:none;font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:1.7;resize:vertical;background:var(--codebg);color:var(--codefg);tab-size:2}
+.pg-code:focus{box-shadow:inset 0 0 0 2px rgba(34,211,238,.25)}
+
+.pg-bottom{display:flex;align-items:center;padding:10px 16px;background:rgba(255,255,255,.02);border-bottom:1px solid var(--border)}
+.pg-bottom .label-preview{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--c3);font-family:ui-monospace,monospace}
+.reset-btn{margin-left:auto;padding:7px 16px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,.05);color:var(--muted);cursor:pointer;font-weight:600;font-size:12px;font-family:'Fredoka',sans-serif;transition:all .15s}
+.reset-btn:hover{color:var(--text);border-color:var(--c3);background:rgba(244,114,182,.1)}
+
+.pg-preview-wrap{padding:20px;background:linear-gradient(135deg,#1e293b,#0f172a);position:relative}
+.pg-preview-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4),var(--c5))}
+.pg-preview{width:100%;min-height:320px;border:none;background:white;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.3);display:block}
+
+/* SIZE CONTROLS (cap 5) */
+.size-controls{display:flex;gap:8px;padding:12px 16px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border);align-items:center;flex-wrap:wrap}
+.size-btn{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer;font-size:12px;font-weight:600;transition:all .15s;font-family:'Fredoka',sans-serif}
+.size-btn:hover{border-color:var(--c5)}
+.size-btn.active{background:var(--c5s);border-color:var(--c5);color:var(--c5)}
+.size-info{font-family:ui-monospace,monospace;font-size:12px;color:var(--muted);margin-left:auto}
+
+/* PROPERTY GRID */
+.prop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.prop-item{padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--border)}
+.prop-item code{color:var(--c1);font-family:ui-monospace,monospace;font-size:13px;background:rgba(34,211,238,.1);padding:3px 10px;border-radius:6px}
+.prop-item p{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.5}
+
+/* DISSECAO */
+.dissection{font-family:ui-monospace,monospace;font-size:14px;line-height:2;background:var(--codebg);padding:20px 24px;border-radius:12px;border:1px solid var(--border);overflow-x:auto}
+.dissection .sel{color:#f472b6;font-weight:700}
+.dissection .prop{color:#2d3ee}
+.dissection .val{color:#fbbf24;font-weight:600}
+.dissection .cmt{color:#64748b;font-style:italic;margin-left:10px}
+.dissection .punct{color:#94a3b8}
+
+/* FOOTER */
+.footer-note{text-align:center;padding:32px 16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);margin-top:32px}
+.footer-note strong{color:var(--c1)}
+  `;
+  document.head.appendChild(s);
+})();
+</script>
+<div style="background-color:transparent;box-sizing:border-box;">
+<div class="main-wrap">
+<div class="container">
+
+<!-- HEADER -->
+<div class="top-header">
+  <div class="eyebrow">✦ CSS Playground Interativo ✦</div>
+  <h1>Guia Completo do Seu Código LS-Panel</h1>
+  <p>5 capítulos · 15 playgrounds editáveis · Edite CSS e HTML e veja o resultado AO VIVO</p>
+</div>
+
+<!-- NAV ABAS -->
+<nav class="tabs-nav">
+  <button class="tab-btn active" data-tab="0" onclick="switchTab(0)"><span class="num">1</span>Conceitos Básicos</button>
+  <button class="tab-btn" data-tab="1" onclick="switchTab(1)"><span class="num">2</span>Anatomia & Propriedades</button>
+  <button class="tab-btn" data-tab="2" onclick="switchTab(2)"><span class="num">3</span>Bloco #ls-panel</button>
+  <button class="tab-btn" data-tab="3" onclick="switchTab(3)"><span class="num">4</span>Componentes</button>
+  <button class="tab-btn" data-tab="4" onclick="switchTab(4)"><span class="num">5</span>Design Responsivo</button>
+</nav>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 1 -->
+<!-- ============================================================ -->
+<div class="tab-content active" id="tab-0">
+  <div class="cap-header cap0">
+    <h2>📘 Capítulo 1 — Conceitos Básicos</h2>
+    <p>Aprenda os fundamentos: sintaxe, ID (#) vs Classe (.), seletores combinados e formatos de cor. Edite cada exemplo!</p>
+  </div>
+
+  <!-- PG 1 -->
+  <div class="playground" id="pg1" data-default-css=".minha-caixa {&#10;  background: linear-gradient(135deg, #22d3ee, #0891b2);&#10;  color: white;&#10;  padding: 30px;&#10;  border-radius: 16px;&#10;  font-size: 20px;&#10;  font-weight: bold;&#10;  text-align: center;&#10;  box-shadow: 0 10px 30px rgba(34,211,238,.3);&#10;}&#10;.minha-caixa:hover {&#10;  transform: scale(1.03) rotate(-1deg);&#10;}" data-default-html='<div class="minha-caixa">🎨 Olá! Eu sou uma caixa estilizada.<br><span style="font-size:14px;opacity:.85">Edite o CSS ao lado e me veja mudar!</span></div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c1)"></span><h3>1. Sintaxe Básica do CSS</h3><span class="desc"><strong>Seletor</strong> { <strong>propriedade</strong>: <strong>valor</strong>; } — Mude cores, tamanhos, sombras!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg1')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 2 -->
+  <div class="playground" id="pg2" data-default-css=".botao {&#10;  padding: 14px 28px;&#10;  border-radius: 12px;&#10;  border: none;&#10;  cursor: pointer;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;  margin-right: 10px;&#10;  margin-bottom: 10px;&#10;  transition: all .2s;&#10;}&#10;&#10;#especial {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  box-shadow: 0 6px 20px rgba(167,139,250,.4);&#10;}&#10;&#10;#especial:hover {&#10;  transform: translateY(-3px) scale(1.05);&#10;  box-shadow: 0 12px 30px rgba(167,139,250,.5);&#10;}&#10;&#10;.normal {&#10;  background: #334155;&#10;  color: #cbd5e1;&#10;}&#10;&#10;.normal:hover {&#10;  background: #475569;&#10;}" data-default-html='<button id="especial" class="botao">✨ Botão ESPECIAL (tem ID)</button>&#10;<button class="botao normal">Botão normal (só classe)</button>&#10;<button class="botao normal">Outro normal (reutiliza classe)</button>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c2)"></span><h3>2. ID (#) vs Classe (.)</h3><span class="desc"><strong>ID</strong> = único · <strong>Classe</strong> = reutilizável. Note que o ID #especial sobresai!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg2')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 3 -->
+  <div class="playground" id="pg3" data-default-css=".container {&#10;  padding: 20px;&#10;  background: #1e293b;&#10;  border-radius: 14px;&#10;}&#10;&#10;.container p {&#10;  color: #22d3ee;&#10;  margin: 10px 0;&#10;}&#10;&#10;.container > .destaque {&#10;  background: linear-gradient(135deg, #f472b6, #ec4899);&#10;  color: white;&#10;  padding: 12px 16px;&#10;  border-radius: 10px;&#10;  font-weight: bold;&#10;}&#10;&#10;.item {&#10;  padding: 12px 16px;&#10;  background: #334155;&#10;  border-radius: 10px;&#10;  margin: 8px 0;&#10;  cursor: pointer;&#10;  transition: all .2s;&#10;  color: #cbd5e1;&#10;}&#10;&#10;.item:hover {&#10;  background: linear-gradient(90deg, #22d3ee, #0891b2);&#10;  color: white;&#10;  transform: translateX(10px);&#10;  padding-left: 26px;&#10;}" data-default-html='<div class="container">&#10;  <p>📌 Parágrafo dentro do container</p>&#10;  <div class="destaque">⭐ Este é filho DIRETO (>)</div>&#10;  <div><p>📎 Parágrafo aninhado também pega!</p></div>&#10;  <div class="item">🖱️ Passe o mouse aqui (hover)</div>&#10;  <div class="item">🎯 E aqui também!</div>&#10;  <div class="item">✨ Efeito de deslizar!</div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c3)"></span><h3>3. Seletores Combinados</h3><span class="desc">Espaço = descendente · <code>></code> = filho direto · <code>:hover</code> = mouse em cima</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg3')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 4 -->
+  <div class="playground" id="pg4" data-default-css=".caixa {&#10;  padding: 24px;&#10;  border-radius: 14px;&#10;  margin-bottom: 14px;&#10;  color: white;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;}&#10;&#10;.caixa-hex {&#10;  background: #22d3ee;&#10;  color: #0f172a;&#10;}&#10;&#10;.caixa-rgba {&#10;  background: rgba(34, 211, 238, 0.45);&#10;  border: 2px dashed #22d3ee;&#10;  color: #e2e8f0;&#10;}&#10;&#10;.caixa-hexalpha {&#10;  background: #22d3ee22;&#10;  border: 2px dashed #22d3ee;&#10;  color: #e2e8f0;&#10;}&#10;&#10;.fundo {&#10;  background: linear-gradient(135deg, #1e293b, #334155);&#10;  padding: 20px;&#10;  border-radius: 14px;&#10;}" data-default-html='<div class="fundo">&#10;  <div class="caixa caixa-hex">🎨 HEX: #22d3ee (100% opaco)</div>&#10;  <div class="caixa caixa-rgba">🔍 RGBA: rgba(34,211,238, 0.45) = 45% opaco — veja o fundo através!</div>&#10;  <div class="caixa caixa-hexalpha">✨ Hex+Alpha: #22d3ee22 (22 = ~13% opaco)</div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c4)"></span><h3>4. Formatos de Cor</h3><span class="desc">Hex · RGBA · Hex com Alpha. Mude os valores para ver a transparência!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg4')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 2 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-1">
+  <div class="cap-header cap1">
+    <h2>🔬 Capítulo 2 — Anatomia & Propriedades</h2>
+    <p>Dissecação de uma regra CSS e experimentação com as propriedades mais importantes: position, flex, grid, border-radius, box-shadow.</p>
+  </div>
+
+  <!-- DISSECAÇÃO -->
+  <div class="playground" style="padding:24px">
+    <div class="pg-title" style="padding:0 0 16px;border:none"><span class="dot" style="background:var(--c2)"></span><h3>🔍 Dissecação de Uma Regra CSS</h3></div>
+    <div class="dissection">
+<span class="sel">#ls-panel</span> <span class="punct">{</span><br>
+&nbsp;&nbsp;<span class="prop">position</span><span class="punct">:</span> <span class="val">fixed</span><span class="punct">;</span>
+<span class="cmt">← fixa na tela, não rola</span><br>
+&nbsp;&nbsp;<span class="prop">right</span><span class="punct">:</span> <span class="val">16px</span><span class="punct">;</span>
+<span class="cmt">← 16px da borda direita</span><br>
+&nbsp;&nbsp;<span class="prop">bottom</span><span class="punct">:</span> <span class="val">16px</span><span class="punct">;</span>
+<span class="cmt">← 16px da borda inferior</span><br>
+&nbsp;&nbsp;<span class="prop">background</span><span class="punct">:</span> <span class="val">rgba(10,14,20,.97)</span><span class="punct">;</span>
+<span class="cmt">← fundo escuro translúcido</span><br>
+&nbsp;&nbsp;<span class="prop">border-radius</span><span class="punct">:</span> <span class="val">16px</span><span class="punct">;</span>
+<span class="cmt">← cantos arredondados</span><br>
+&nbsp;&nbsp;<span class="prop">backdrop-filter</span><span class="punct">:</span> <span class="val">blur(12px)</span><span class="punct">;</span>
+<span class="cmt">← efeito vidro fosco</span><br>
+<span class="punct">}</span>
+    </div>
+    <div class="prop-grid">
+      <div class="prop-item"><code>position</code><p>Como o elemento se posiciona na página</p></div>
+      <div class="prop-item"><code>display</code><p>Como é exibido: flex, grid, block, none...</p></div>
+      <div class="prop-item"><code>padding</code><p>Espaçamento INTERNO dentro da borda</p></div>
+      <div class="prop-item"><code>margin</code><p>Espaçamento EXTERNO fora da borda</p></div>
+      <div class="prop-item"><code>gap</code><p>Espaço entre itens (só flex/grid)</p></div>
+      <div class="prop-item"><code>border</code><p>Borda: espessura · estilo · cor</p></div>
+      <div class="prop-item"><code>z-index</code><p>Camada de profundidade (maior = frente)</p></div>
+      <div class="prop-item"><code>overflow</code><p>O que fazer com conteúdo que transborda</p></div>
+    </div>
+  </div>
+
+  <!-- PG 5: POSITION -->
+  <div class="playground" id="pg5" data-default-css=".caixa-flutuante {&#10;  width: 180px;&#10;  height: 100px;&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  border-radius: 14px;&#10;  display: flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  font-weight: bold;&#10;  font-size: 15px;&#10;  position: fixed;&#10;  right: 30px;&#10;  bottom: 30px;&#10;  box-shadow: 0 12px 40px rgba(167,139,250,.45);&#10;  z-index: 9999;&#10;}&#10;&#10;.conteudo {&#10;  height: 350px;&#10;  background: linear-gradient(180deg, #1e293b, #334155);&#10;  border-radius: 14px;&#10;  padding: 24px;&#10;  color: #94a3b8;&#10;  font-size: 14px;&#10;  line-height: 1.8;&#10;}" data-default-html='<div class="conteudo">&#10;  📜 Conteúdo da página...<br><br>&#10;  Role para baixo e veja que a caixa roxa<br>&#10;  fica FIXA no canto inferior direito!<br><br>&#10;  💡 position: fixed = não acompanha a rolagem<br>&#10;  💡 Experimente mudar para: static, relative, absolute<br>&#10;  💡 Mude right/top para reposicionar<br><br>&#10;  (role para ver o efeito...)&#10;  <br><br><br><br><br><br><br><br><br>&#10;  Continue rolando... a caixa continua lá!&#10;</div>&#10;<div class="caixa-flutuante">📌 position: fixed</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c2)"></span><h3>📌 <code>position</code> — Fixed no #ls-panel</h3><span class="desc">Mude <code>fixed</code> para <code>absolute</code> ou <code>relative</code> e veja a diferença!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg5')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 6: FLEX -->
+  <div class="playground" id="pg6" data-default-css=".flex-container {&#10;  display: flex;&#10;  gap: 14px;&#10;  align-items: center;&#10;  justify-content: flex-start;&#10;  padding: 20px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border-radius: 14px;&#10;  flex-wrap: wrap;&#10;}&#10;&#10;.item {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  color: white;&#10;  padding: 14px 22px;&#10;  border-radius: 12px;&#10;  font-weight: bold;&#10;  box-shadow: 0 4px 16px rgba(167,139,250,.3);&#10;}&#10;&#10;.titulo {&#10;  margin-right: auto;&#10;  font-weight: 800;&#10;  font-size: 20px;&#10;  background: linear-gradient(135deg, #22d3ee, #a78bfa);&#10;  -webkit-background-clip: text;&#10;  background-clip: text;&#10;  color: transparent;&#10;}" data-default-html='<div class="flex-container">&#10;  <div class="item titulo">🏠 Título</div>&#10;  <div class="item">Botão 1</div>&#10;  <div class="item">Botão 2</div>&#10;  <div class="item">⚙️</div>&#10;</div>&#10;<p style="color:#94a3b8;font-size:13px;margin-top:14px;font-family:system-ui">💡 Mude <code>justify-content</code> para: <code>center</code>, <code>flex-end</code>, <code>space-between</code>, <code>space-around</code></p>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c1)"></span><h3>🔗 <code>display: flex</code> — Layout do Header</h3><span class="desc">Usado no header do #ls-panel. <code>margin-right: auto</code> empurra o resto para a direita!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg6')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 7: GRID -->
+  <div class="playground" id="pg7" data-default-css=".grid-container {&#10;  display: grid;&#10;  grid-template-columns: 220px 1fr 140px;&#10;  gap: 12px;&#10;  padding: 20px;&#10;  background: #1e293b;&#10;  border-radius: 14px;&#10;}&#10;&#10;.celula {&#10;  padding: 18px;&#10;  border-radius: 12px;&#10;  font-weight: bold;&#10;  text-align: center;&#10;  color: white;&#10;}&#10;&#10;.c1 { background: linear-gradient(135deg, #22d3ee, #0891b2); }&#10;.c2 { background: linear-gradient(135deg, #a78bfa, #7c3aed); }&#10;.c3 { background: linear-gradient(135deg, #f472b6, #ec4899); }&#10;.c4 { background: linear-gradient(135deg, #34d399, #059669); }&#10;.c5 { background: linear-gradient(135deg, #fbbf24, #d97706); color:#1e293b }&#10;.c6 { background: linear-gradient(135deg, #f87171, #dc2626); }&#10;&#10;.header {&#10;  font-size: 11px;&#10;  text-transform: uppercase;&#10;  letter-spacing: .1em;&#10;  opacity: .9;&#10;}" data-default-html='<div class="grid-container">&#10;  <div class="celula c1 header">📋 Chave (220px fixos)</div>&#10;  <div class="celula c2 header">📊 Valor (1fr = flexível)</div>&#10;  <div class="celula c3 header">⚡ Ações (140px)</div>&#10;  <div class="celula c4">uno:theme</div>&#10;  <div class="celula c5">custom</div>&#10;  <div class="celula c6">✎ ✕</div>&#10;  <div class="celula c4">dual.keys</div>&#10;  <div class="celula c5">sk-demo-AAA111...</div>&#10;  <div class="celula c6">✎ ✕</div>&#10;  <div class="celula c4">userName</div>&#10;  <div class="celula c5">KODUX</div>&#10;  <div class="celula c6">✎ ✕</div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c4)"></span><h3>📐 <code>display: grid</code> — Tabela .ls-row</h3><span class="desc"><code>220px 1fr 140px</code> = 3 colunas: fixa · flexível · fixa</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg7')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 8: SOMBRA E RAIO -->
+  <div class="playground" id="pg8" data-default-css=".card {&#10;  width: 280px;&#10;  padding: 32px;&#10;  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 50%, #f472b6 100%);&#10;  color: white;&#10;  border-radius: 24px;&#10;  box-shadow: 0 20px 60px rgba(167,139,250,.45), inset 0 1px 0 rgba(255,255,255,.3);&#10;  font-weight: bold;&#10;  text-align: center;&#10;  transition: all .35s cubic-bezier(.4,0,.2,1);&#10;  cursor: pointer;&#10;}&#10;&#10;.card:hover {&#10;  transform: translateY(-8px) scale(1.03);&#10;  box-shadow: 0 30px 80px rgba(244,114,182,.5), inset 0 1px 0 rgba(255,255,255,.4);&#10;}&#10;&#10;.card .num {&#10;  font-size: 48px;&#10;  display: block;&#10;  margin-bottom: 8px;&#10;}&#10;&#10;.wrap {&#10;  padding: 40px;&#10;  background: #0f172a;&#10;  border-radius: 14px;&#10;  display: flex;&#10;  justify-content: center;&#10;}" data-default-html='<div class="wrap">&#10;  <div class="card">&#10;    <span class="num">✨</span>&#10;    Passe o mouse!<br><br>&#10;    <span style="font-size:12px;opacity:.85">border-radius: 24px<br>box-shadow: 0 20px 60px</span>&#10;  </div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c3)"></span><h3>✨ <code>border-radius</code> & <code>box-shadow</code></h3><span class="desc">Visual moderno do #ls-panel. Aumente/diminua os valores!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg8')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 3 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-2">
+  <div class="cap-header cap2">
+    <h2>💖 Capítulo 3 — Bloco <code style="font-size:22px">#ls-panel</code> Completo</h2>
+    <p>O painel principal do seu sistema LS, renderizado exatamente como funciona. Edite TODO o CSS e veja a mudança em tempo real!</p>
+  </div>
+
+  <!-- PG 9: PAINEL COMPLETO -->
+  <div class="playground" id="pg9" data-default-css='/* ====== PANEL CORE ====== */&#10;#ls-panel {&#10;  position: fixed;&#10;  right: 20px;&#10;  bottom: 20px;&#10;  width: min(560px, 92vw);&#10;  max-height: 75vh;&#10;  overflow: hidden;&#10;  z-index: 9999;&#10;  background: rgba(10,14,20,.97);&#10;  border: 1px solid #ffffff26;&#10;  border-radius: 18px;&#10;  backdrop-filter: blur(16px);&#10;  -webkit-backdrop-filter: blur(16px);&#10;  box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 0 1px rgba(244,114,182,.1);&#10;  font-family: ui-monospace, monospace;&#10;}&#10;&#10;/* HEADER */&#10;#ls-panel header {&#10;  display: flex;&#10;  flex-wrap: wrap;&#10;  gap: 10px;&#10;  align-items: center;&#10;  padding: 14px 16px;&#10;  border-bottom: 1px solid #ffffff18;&#10;  color: #cfe6ff;&#10;  background: linear-gradient(90deg, rgba(244,114,182,.08), transparent);&#10;}&#10;&#10;#ls-title {&#10;  font-weight: 800;&#10;  margin-right: auto;&#10;  font-size: 14px;&#10;  color: #f472b6;&#10;}&#10;&#10;#ls-search {&#10;  min-width: 140px;&#10;  background: #0e1724;&#10;  border: 1px solid #294461;&#10;  border-radius: 10px;&#10;  color: #d9e6ff;&#10;  padding: 8px 12px;&#10;  font: 12px ui-monospace, monospace;&#10;  outline: none;&#10;  transition: border-color .2s;&#10;}&#10;&#10;#ls-search:focus {&#10;  border-color: #f472b6;&#10;  box-shadow: 0 0 0 3px rgba(244,114,182,.15);&#10;}&#10;&#10;.btn {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cfe6ff;&#10;  border-radius: 10px;&#10;  padding: 8px 14px;&#10;  cursor: pointer;&#10;  font-size: 12px;&#10;  font-weight: 600;&#10;  transition: all .15s;&#10;}&#10;&#10;.btn:hover {&#10;  background: #142538;&#10;  border-color: #f472b6;&#10;  color: #f472b6;&#10;  transform: translateY(-1px);&#10;}&#10;&#10;/* BODY */&#10;#ls-body {&#10;  padding: 16px;&#10;  color: #cfe6ff;&#10;  font-size: 12px;&#10;}&#10;&#10;.stat {&#10;  display: inline-block;&#10;  background: linear-gradient(135deg, rgba(34,211,238,.12), rgba(167,139,250,.12));&#10;  border: 1px solid rgba(34,211,238,.25);&#10;  border-radius: 10px;&#10;  padding: 8px 14px;&#10;  margin-right: 8px;&#10;  margin-bottom: 8px;&#10;}&#10;&#10;.stat b { color: #22d3ee; }&#10;&#10;.linha {&#10;  display: grid;&#10;  grid-template-columns: 160px 1fr auto;&#10;  gap: 10px;&#10;  padding: 10px;&#10;  border-bottom: 1px dashed #ffffff10;&#10;  align-items: center;&#10;  transition: background .15s;&#10;}&#10;&#10;.linha:hover {&#10;  background: rgba(244,114,182,.05);&#10;}&#10;&#10;.chave { color: #a78bfa; font-weight: 600; }&#10;&#10;.valor {&#10;  background: #0e1724;&#10;  border: 1px solid #294461;&#10;  border-radius: 8px;&#10;  padding: 8px 12px;&#10;  color: #d9e6ff;&#10;  white-space: pre-wrap;&#10;  word-break: break-word;&#10;}' data-default-html='<div style="height:500px;background:linear-gradient(135deg,#1e1b4b,#312e81,#1e293b);padding:20px;color:#94a3b8;font-family:system-ui;font-size:14px;line-height:1.8">&#10;  📄 Página de fundo... o painel está fixo no canto!&#10;  <br><br>💡 Edite o CSS para mudar cores, sombras, bordas...&#10;</div>&#10;<div id="ls-panel">&#10;  <header>&#10;    <span id="ls-title">📦 Baú LS Painel</span>&#10;    <input id="ls-search" placeholder="🔍 buscar...">&#10;    <button class="btn">+ Novo</button>&#10;    <button class="btn">⚙</button>&#10;  </header>&#10;  <div id="ls-body">&#10;    <div style="margin-bottom:14px">&#10;      <span class="stat"><b>42</b> chaves</span>&#10;      <span class="stat"><b>12</b> grupos</span>&#10;      <span class="stat"><b>18.4KB</b></span>&#10;    </div>&#10;    <div class="linha">&#10;      <span class="chave">uno:theme</span>&#10;      <span class="valor">custom</span>&#10;      <button class="btn">✎</button>&#10;    </div>&#10;    <div class="linha">&#10;      <span class="chave">dual.keys.openrouter</span>&#10;      <span class="valor">sk-demo-AAA111...</span>&#10;      <button class="btn">✎</button>&#10;    </div>&#10;    <div class="linha">&#10;      <span class="chave">infodose:userName</span>&#10;      <span class="valor">KODUX</span>&#10;      <button class="btn">✎</button>&#10;    </div>&#10;    <div class="linha">&#10;      <span class="chave">almas:ritual</span>&#10;      <span class="valor">true</span>&#10;      <button class="btn">✎</button>&#10;    </div>&#10;  </div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c3)"></span><h3>🎨 Painel LS Completo — Edite TUDO!</h3><span class="desc">O painel flutuando exatamente como no seu sistema. Mude <code>backdrop-filter</code>, <code>border-radius</code>, cores...</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS COMPLETO DO PAINEL</div><textarea class="pg-code pg-css" style="min-height:340px"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML DO PAINEL</div><textarea class="pg-code pg-html" style="min-height:340px"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg9')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame" style="min-height:420px"></iframe></div>
+  </div>
+
+  <!-- PG 10: BACKDROP FILTER -->
+  <div class="playground" id="pg10" data-default-css='.fundo {&#10;  position: relative;&#10;  height: 320px;&#10;  background: linear-gradient(135deg, #f472b6 0%, #a78bfa 35%, #22d3ee 70%, #34d399 100%);&#10;  border-radius: 16px;&#10;  display: flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  color: white;&#10;  font-size: 32px;&#10;  font-weight: 900;&#10;  letter-spacing: 2px;&#10;  overflow: hidden;&#10;  text-shadow: 0 2px 10px rgba(0,0,0,.2);&#10;}&#10;&#10;.fundo::before {&#10;  content: "";&#10;  position: absolute;&#10;  inset: -50%;&#10;  background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,.1) 20px, rgba(255,255,255,.1) 40px);&#10;  animation: girar 20s linear infinite;&#10;}&#10;&#10;@keyframes girar {&#10;  to { transform: rotate(360deg); }&#10;}&#10;&#10;.painel-vidro {&#10;  position: absolute;&#10;  top: 50%;&#10;  left: 50%;&#10;  transform: translate(-50%, -50%);&#10;  background: rgba(255,255,255,.18);&#10;  backdrop-filter: blur(16px) saturate(180%);&#10;  -webkit-backdrop-filter: blur(16px) saturate(180%);&#10;  border: 1px solid rgba(255,255,255,.35);&#10;  border-radius: 22px;&#10;  padding: 36px 56px;&#10;  color: white;&#10;  font-weight: 800;&#10;  font-size: 22px;&#10;  box-shadow: 0 12px 48px rgba(0,0,0,.25);&#10;  text-align: center;&#10;  text-shadow: 0 1px 4px rgba(0,0,0,.15);&#10;}&#10;&#10;.painel-vidro small {&#10;  display: block;&#10;  font-size: 13px;&#10;  opacity: .9;&#10;  margin-top: 8px;&#10;  font-weight: 500;&#10;}' data-default-html='<div class="fundo">&#10;  TEXTO DE FUNDO&#10;  <div class="painel-vidro">&#10;    ✨ Efeito Vidro Fosco&#10;    <small>backdrop-filter: blur(16px)</small>&#10;  </div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c1)"></span><h3>🔮 <code>backdrop-filter</code> — Efeito Vidro Fosco</h3><span class="desc">Mude <code>blur(16px)</code> para <code>blur(2px)</code> ou <code>blur(40px)</code>. Experimente também <code>saturate()</code>, <code>brightness()</code>!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg10')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 4 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-3">
+  <div class="cap-header cap3">
+    <h2>🧩 Capítulo 4 — Componentes do Sistema</h2>
+    <p>Botões de ícone, badges, tabela com cabeçalho sticky e dock miniatura. Cada componente reutilizável do seu código!</p>
+  </div>
+
+  <!-- PG 11: ICON-BTN -->
+  <div class="playground" id="pg11" data-default-css='.icon-btn {&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  width: 44px;&#10;  height: 44px;&#10;  border-radius: 12px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border: 1px solid #334155;&#10;  color: #cbd5e1;&#10;  cursor: pointer;&#10;  font-size: 18px;&#10;  margin-right: 10px;&#10;  margin-bottom: 10px;&#10;  transition: all .2s cubic-bezier(.4,0,.2,1);&#10;}&#10;&#10;.icon-btn:hover {&#10;  transform: translateY(-3px) scale(1.1);&#10;  background: linear-gradient(135deg, #334155, #1e293b);&#10;  border-color: #22d3ee;&#10;  color: #22d3ee;&#10;  box-shadow: 0 8px 24px rgba(34,211,238,.3);&#10;}&#10;&#10;.icon-btn:active {&#10;  transform: translateY(0) scale(0.95);&#10;}&#10;&#10;.icon-btn.warn {&#10;  background: linear-gradient(135deg, #3d1a1a, #1e0f0f);&#10;  border-color: #7f1d1d;&#10;  color: #fca5a5;&#10;}&#10;&#10;.icon-btn.warn:hover {&#10;  border-color: #f87171;&#10;  color: #f87171;&#10;  box-shadow: 0 8px 24px rgba(248,113,113,.35);&#10;}&#10;&#10;.icon-btn.ok {&#10;  background: linear-gradient(135deg, #0f3d2e, #052e16);&#10;  border-color: #14532d;&#10;  color: #86efac;&#10;}&#10;&#10;.icon-btn.ok:hover {&#10;  border-color: #34d399;&#10;  color: #34d399;&#10;  box-shadow: 0 8px 24px rgba(52,211,153,.35);&#10;}&#10;&#10;.icon-btn.gold {&#10;  background: linear-gradient(135deg, #3d2e0f, #2e1f05);&#10;  border-color: #78350f;&#10;  color: #fcd34d;&#10;}&#10;&#10;.icon-btn.gold:hover {&#10;  border-color: #fbbf24;&#10;  color: #fbbf24;&#10;  box-shadow: 0 8px 24px rgba(251,191,36,.35);&#10;}&#10;&#10;.demo {&#10;  padding: 40px;&#10;  background: linear-gradient(135deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  text-align: center;&#10;}' data-default-html='<div class="demo">&#10;  <button class="icon-btn" title="Editar">✎</button>&#10;  <button class="icon-btn" title="Copiar">⧉</button>&#10;  <button class="icon-btn" title="Olho">👁</button>&#10;  <button class="icon-btn gold" title="Favorito">★</button>&#10;  <button class="icon-btn ok" title="Salvar">✓</button>&#10;  <button class="icon-btn warn" title="Excluir">✕</button>&#10;  <br><br>&#10;  <p style="color:#94a3b8;font-size:13px;font-family:system-ui;margin:0">🖱️ Passe o mouse nos botões para ver os efeitos!</p>&#10;  <p style="color:#64748b;font-size:11px;font-family:system-ui;margin-top:8px">Classes modificadoras: .warn .ok .gold</p>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c4)"></span><h3>🔘 <code>.icon-btn</code> + Modificadores</h3><span class="desc">Padrão de classes: base + modificador (<code>.warn</code>, <code>.ok</code>, <code>.gold</code>) mudam só as cores!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg11')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 12: TABELA STICKY -->
+  <div class="playground" id="pg12" data-default-css='.tabela {&#10;  background: linear-gradient(180deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;  font-family: ui-monospace, monospace;&#10;  font-size: 13px;&#10;  border: 1px solid rgba(148,163,184,.12);&#10;}&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 180px 1fr 110px;&#10;  gap: 10px;&#10;  padding: 12px 16px;&#10;}&#10;&#10;.ls-head {&#10;  position: sticky;&#10;  top: 0;&#10;  background: linear-gradient(180deg, rgba(52,211,153,.15), rgba(52,211,153,.02));&#10;  backdrop-filter: blur(10px);&#10;  -webkit-backdrop-filter: blur(10px);&#10;  z-index: 10;&#10;  border-bottom: 1px solid rgba(52,211,153,.3);&#10;}&#10;&#10;.ls-head div {&#10;  color: #34d399;&#10;  font-weight: 800;&#10;  text-transform: uppercase;&#10;  letter-spacing: .08em;&#10;  font-size: 11px;&#10;}&#10;&#10;.ls-row {&#10;  border-bottom: 1px dashed rgba(148,163,184,.12);&#10;  color: #cbd5e1;&#10;  align-items: start;&#10;  transition: background .15s;&#10;}&#10;&#10;.ls-row:hover {&#10;  background: rgba(52,211,153,.06);&#10;}&#10;&#10;.ls-k { color: #22d3ee; font-weight: 600; }&#10;&#10;.badge {&#10;  display: inline-block;&#10;  background: linear-gradient(135deg, rgba(167,139,250,.2), rgba(167,139,250,.08));&#10;  border: 1px solid rgba(167,139,250,.35);&#10;  border-radius: 999px;&#10;  padding: 3px 12px;&#10;  color: #c4b5fd;&#10;  font-size: 11px;&#10;  font-weight: 600;&#10;}&#10;&#10;.badge.ok {&#10;  background: linear-gradient(135deg, rgba(52,211,153,.2), rgba(52,211,153,.05));&#10;  border-color: rgba(52,211,153,.35);&#10;  color: #86efac;&#10;}&#10;&#10;.scroll-area { max-height: 320px; overflow: auto; }' data-default-html='<div class="tabela">&#10;  <div class="scroll-area">&#10;    <div class="ls-head">&#10;      <div>🔑 Chave</div>&#10;      <div>📊 Valor</div>&#10;      <div>🏷️ Status</div>&#10;    </div>&#10;    <div class="ls-row"><span class="ls-k">uno:theme</span><span>custom</span><span><span class="badge ok">ativo</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">dual.keys.openrouter</span><span>sk-demo-AAA111-xyz-abc</span><span><span class="badge ok">ok</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">infodose:userName</span><span>KODUX</span><span><span class="badge">usuário</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">infodose:assistantName</span><span>Dual Infodose</span><span><span class="badge">assistente</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">almas:ritual:enabled</span><span>true</span><span><span class="badge ok">ON</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">__almas_bluecup_fused__</span><span>1</span><span><span class="badge ok">fusão ok</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">kblx:bau:organizado</span><span>{estrutura fractal JSON completa com metadata, roots, combos, datas, selos, arvore_delta, prova_matematica}</span><span><span class="badge">dados</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">userSymbol</span><span>SVG VÉSICA PSI 640×640 completo</span><span><span class="badge">svg</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">dual_tabs_session-iframe</span><span>{estado das abas em JSON}</span><span><span class="badge">sessão</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">gallery:img1</span><span>https://images.unsplash.com/photo-1500530855697...</span><span><span class="badge">url</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">di_apiKey</span><span>["sk-demo-AAA111","sk-demo-BBB222","sk-demo-CCC333"]</span><span><span class="badge">array</span></span></div>&#10;    <div class="ls-row"><span class="ls-k">feature:ritual:enabled</span><span>true</span><span><span class="badge ok">ON</span></span></div>&#10;  </div>&#10;</div>&#10;<p style="color:#94a3b8;font-size:12px;margin-top:10px;font-family:system-ui">⬆️ Role para cima e veja o cabeçalho "grudar" no topo!</p>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c1)"></span><h3>📋 Tabela com Cabeçalho Sticky + Badges</h3><span class="desc"><code>position: sticky; top: 0</code> faz o header "grudar". Role o preview!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg12')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+
+  <!-- PG 13: LS-MINI -->
+  <div class="playground" id="pg13" data-default-css='#ls-mini {&#10;  position: fixed;&#10;  right: 16px;&#10;  bottom: 16px;&#10;  z-index: 2147483647;&#10;}&#10;&#10;#ls-mini .dock {&#10;  background: rgba(10,14,20,.98);&#10;  border: 1px solid rgba(251,191,36,.3);&#10;  border-radius: 18px;&#10;  padding: 10px;&#10;  display: flex;&#10;  gap: 10px;&#10;  align-items: center;&#10;  box-shadow: 0 16px 50px rgba(0,0,0,.55), 0 0 0 1px rgba(251,191,36,.05);&#10;  backdrop-filter: blur(16px);&#10;  -webkit-backdrop-filter: blur(16px);&#10;}&#10;&#10;#ls-mini .icon {&#10;  width: 42px;&#10;  height: 42px;&#10;  display: inline-flex;&#10;  align-items: center;&#10;  justify-content: center;&#10;  border-radius: 12px;&#10;  background: linear-gradient(135deg, #1e293b, #0f172a);&#10;  border: 1px solid #334155;&#10;  color: #cbd5e1;&#10;  cursor: pointer;&#10;  font-size: 18px;&#10;  transition: all .2s;&#10;}&#10;&#10;#ls-mini .icon:hover {&#10;  background: linear-gradient(135deg, #334155, #1e293b);&#10;  transform: scale(1.12) translateY(-2px);&#10;  border-color: #fbbf24;&#10;  color: #fbbf24;&#10;  box-shadow: 0 6px 20px rgba(251,191,36,.3);&#10;}&#10;&#10;#ls-mini .icon.warn {&#10;  background: linear-gradient(135deg, #3d1a1a, #1e0f0f);&#10;  border-color: #7f1d1d;&#10;  color: #fca5a5;&#10;}&#10;&#10;#ls-mini .icon.warn:hover {&#10;  border-color: #f87171;&#10;  color: #f87171;&#10;  box-shadow: 0 6px 20px rgba(248,113,113,.35);&#10;}&#10;&#10;#ls-mini .icon.ok {&#10;  background: linear-gradient(135deg, #0f3d2e, #052e16);&#10;  border-color: #14532d;&#10;  color: #86efac;&#10;}&#10;&#10;#ls-mini .icon.ok:hover {&#10;  border-color: #34d399;&#10;  color: #34d399;&#10;  box-shadow: 0 6px 20px rgba(52,211,153,.35);&#10;}&#10;&#10;#ls-mini .sep {&#10;  width: 1px;&#10;  height: 28px;&#10;  background: rgba(148,163,184,.2);&#10;  margin: 0 4px;&#10;}&#10;&#10;#ls-mini .pill {&#10;  font: 12px ui-monospace, monospace;&#10;  color: #fbbf24;&#10;  background: rgba(251,191,36,.1);&#10;  border: 1px solid rgba(251,191,36,.3);&#10;  border-radius: 999px;&#10;  padding: 5px 14px;&#10;  font-weight: 700;&#10;}&#10;&#10;.bg-demo {&#10;  height: 260px;&#10;  background: linear-gradient(135deg, #1e1b4b, #312e81, #1e293b);&#10;  border-radius: 16px;&#10;  position: relative;&#10;  overflow: hidden;&#10;}' data-default-html='<div class="bg-demo">&#10;  <div style="padding:24px;color:#94a3b8;font-family:system-ui;font-size:14px">&#10;    📄 Página de fundo...&#10;    <br><br>💡 z-index: 2147483647 = valor MÁXIMO possível!&#10;  </div>&#10;  <div id="ls-mini">&#10;    <div class="dock">&#10;      <div class="icon" title="Abrir painel">📦</div>&#10;      <div class="icon ok" title="Sincronizado">✓</div>&#10;      <div class="sep"></div>&#10;      <div class="icon" title="Configurações">⚙</div>&#10;      <div class="icon warn" title="Limpar">🗑</div>&#10;      <div class="sep"></div>&#10;      <span class="pill">42 itens</span>&#10;    </div>&#10;  </div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c5)"></span><h3>⚓ <code>#ls-mini</code> — Dock Miniatura</h3><span class="desc">O dock pequeno que aparece quando o painel fecha. <code>z-index</code> máximo!</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg13')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe class="pg-preview pg-frame"></iframe></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- CAPÍTULO 5 -->
+<!-- ============================================================ -->
+<div class="tab-content" id="tab-4">
+  <div class="cap-header cap4">
+    <h2>📱 Capítulo 5 — Design Responsivo & <code>@media</code></h2>
+    <p>Simulador de tamanhos de tela para ver os breakpoints do seu código em ação! + experimento com z-index.</p>
+  </div>
+
+  <!-- PG 14: SIMULADOR RESPONSIVO -->
+  <div class="playground" id="pg14" data-default-css='* { box-sizing: border-box; }&#10;body {&#10;  margin: 0;&#10;  padding: 16px;&#10;  font-family: ui-monospace, monospace;&#10;  background: #0a0e14;&#10;  color: #cbd5e1;&#10;}&#10;&#10;#painel {&#10;  background: rgba(10,14,20,.97);&#10;  border: 1px solid rgba(251,191,36,.25);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;  box-shadow: 0 0 0 1px rgba(251,191,36,.05);&#10;}&#10;&#10;header {&#10;  display: flex;&#10;  flex-wrap: wrap;&#10;  gap: 10px;&#10;  align-items: center;&#10;  padding: 14px 16px;&#10;  border-bottom: 1px solid rgba(251,191,36,.15);&#10;  background: linear-gradient(90deg, rgba(251,191,36,.08), transparent);&#10;}&#10;&#10;#titulo {&#10;  font-weight: 800;&#10;  margin-right: auto;&#10;  color: #fbbf24;&#10;  font-size: 14px;&#10;}&#10;&#10;.btn {&#10;  background: #0d1b2a;&#10;  border: 1px solid #254b70;&#10;  color: #cbd5e1;&#10;  border-radius: 10px;&#10;  padding: 8px 14px;&#10;  cursor: pointer;&#10;  font-size: 12px;&#10;  font-weight: 600;&#10;  transition: all .15s;&#10;}&#10;&#10;.btn:hover {&#10;  border-color: #fbbf24;&#10;  color: #fbbf24;&#10;}&#10;&#10;.ls-head, .ls-row {&#10;  display: grid;&#10;  grid-template-columns: 280px 1fr 170px;&#10;  gap: 10px;&#10;  padding: 12px 16px;&#10;  align-items: start;&#10;}&#10;&#10;.ls-head {&#10;  background: rgba(251,191,36,.08);&#10;  border-bottom: 1px solid rgba(251,191,36,.2);&#10;  color: #fbbf24;&#10;  font-weight: 800;&#10;  font-size: 11px;&#10;  text-transform: uppercase;&#10;  letter-spacing: .08em;&#10;}&#10;&#10;.ls-row {&#10;  border-bottom: 1px dashed rgba(148,163,184,.12);&#10;  color: #cbd5e1;&#10;  transition: background .15s;&#10;}&#10;&#10;.ls-row:hover { background: rgba(251,191,36,.05); }&#10;&#10;.ls-k { color: #22d3ee; font-weight: 600; }&#10;&#10;.ls-preview {&#10;  background: #0e1724;&#10;  border: 1px solid #294461;&#10;  border-radius: 8px;&#10;  padding: 8px 12px;&#10;  color: #d9e6ff;&#10;  font-size: 12px;&#10;}&#10;&#10;/* ====== @MEDIA QUERIES ====== */&#10;@media (max-width: 960px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 220px 1fr 150px;&#10;  }&#10;}&#10;&#10;@media (max-width: 720px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 160px 1fr 120px;&#10;  }&#10;  #titulo { font-size: 13px; }&#10;}&#10;&#10;@media (max-width: 480px) {&#10;  .ls-head, .ls-row {&#10;    grid-template-columns: 1fr;&#10;    gap: 6px;&#10;  }&#10;  .ls-head { display: none; }&#10;  .ls-k { font-weight: 800; color: #fbbf24; }&#10;  .btn { width: 100%; padding: 12px; }&#10;  header { padding: 12px; }&#10;}' data-default-html='<div id="painel">&#10;  <header>&#10;    <span id="titulo">📦 Baú LS Painel</span>&#10;    <button class="btn">+ Novo</button>&#10;    <button class="btn">⚙</button>&#10;  </header>&#10;  <div class="ls-head">&#10;    <div>🔑 Chave</div>&#10;    <div>📊 Valor</div>&#10;    <div>⚡ Ações</div>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">uno:theme</span>&#10;    <span class="ls-preview">custom</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">dual.keys.openrouter</span>&#10;    <span class="ls-preview">sk-demo-AAA111...</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">infodose:userName</span>&#10;    <span class="ls-preview">KODUX</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;  <div class="ls-row">&#10;    <span class="ls-k">almas:ritual</span>&#10;    <span class="ls-preview">true</span>&#10;    <button class="btn">✎ Editar</button>&#10;  </div>&#10;</div>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c5)"></span><h3>📐 Simulador Responsivo — Mude o Tamanho!</h3><span class="desc">Use os botões abaixo para simular telas de diferentes tamanhos e veja os @media ativando!</span></div>
+
+    <div class="size-controls">
+      <button class="size-btn active" onclick="setSize('frame1', '100%', this, '100%')">🖥️ Desktop (100%)</button>
+      <button class="size-btn" onclick="setSize('frame1', '880px', this, '880px')">📱 Tablet (880px)</button>
+      <button class="size-btn" onclick="setSize('frame1', '680px', this, '680px')">📱 Celular G (680px)</button>
+      <button class="size-btn" onclick="setSize('frame1', '400px', this, '400px')">📲 Celular P (400px)</button>
+      <span class="size-info" id="sizeInfo1">📏 Largura: 100%</span>
+    </div>
+
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS — edite os @media no final!</div><textarea class="pg-code pg-css" style="min-height:300px"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Redimensionável</span><button class="reset-btn" onclick="resetPg('pg14')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap" style="display:flex;justify-content:center">
+      <iframe id="frame1" class="pg-preview pg-frame" style="width:100%;max-width:100%;min-height:400px;border:2px solid #475569;transition:width .35s ease"></iframe>
+    </div>
+  </div>
+
+  <!-- PG 15: Z-INDEX -->
+  <div class="playground" id="pg15" data-default-css='.container {&#10;  position: relative;&#10;  height: 320px;&#10;  background: linear-gradient(135deg, #0f172a, #1e293b);&#10;  border-radius: 16px;&#10;  overflow: hidden;&#10;}&#10;&#10;.camada {&#10;  position: absolute;&#10;  width: 180px;&#10;  height: 180px;&#10;  border-radius: 20px;&#10;  display: flex;&#10;  flex-direction: column;&#10;  align-items: center;&#10;  justify-content: center;&#10;  color: white;&#10;  font-weight: 800;&#10;  font-size: 18px;&#10;  box-shadow: 0 12px 40px rgba(0,0,0,.35);&#10;  transition: all .3s;&#10;  cursor: pointer;&#10;}&#10;&#10;.camada:hover {&#10;  transform: scale(1.06);&#10;}&#10;&#10;.camada span {&#10;  font-size: 13px;&#10;  opacity: .9;&#10;  margin-top: 6px;&#10;  font-weight: 500;&#10;}&#10;&#10;.c1 {&#10;  background: linear-gradient(135deg, #22d3ee, #0891b2);&#10;  top: 30px;&#10;  left: 30px;&#10;  z-index: 1;&#10;}&#10;&#10;.c2 {&#10;  background: linear-gradient(135deg, #a78bfa, #7c3aed);&#10;  top: 70px;&#10;  left: 130px;&#10;  z-index: 2;&#10;}&#10;&#10;.c3 {&#10;  background: linear-gradient(135deg, #f472b6, #ec4899);&#10;  top: 110px;&#10;  left: 230px;&#10;  z-index: 3;&#10;}&#10;&#10;.c4 {&#10;  background: linear-gradient(135deg, #fbbf24, #d97706);&#10;  color: #1e293b;&#10;  top: 60px;&#10;  left: 340px;&#10;  z-index: 4;&#10;}&#10;&#10;.legenda {&#10;  margin-top: 14px;&#10;  display: flex;&#10;  gap: 12px;&#10;  flex-wrap: wrap;&#10;  font-family: ui-monospace, monospace;&#10;  font-size: 12px;&#10;  color: #94a3b8;&#10;}&#10;&#10;.legenda-item {&#10;  display: flex;&#10;  align-items: center;&#10;  gap: 6px;&#10;}&#10;&#10;.legenda-dot {&#10;  width: 12px;&#10;  height: 12px;&#10;  border-radius: 4px;&#10;}' data-default-html='<div class="container">&#10;  <div class="camada c1">CAMADA 1<span>z-index: 1</span></div>&#10;  <div class="camada c2">CAMADA 2<span>z-index: 2</span></div>&#10;  <div class="camada c3">CAMADA 3<span>z-index: 3</span></div>&#10;  <div class="camada c4">CAMADA 4<span>z-index: 4</span></div>&#10;</div>&#10;<div class="legenda">&#10;  <div class="legenda-item"><div class="legenda-dot" style="background:#22d3ee"></div>z-index: 1 (atrás)</div>&#10;  <div class="legenda-item"><div class="legenda-dot" style="background:#a78bfa"></div>z-index: 2</div>&#10;  <div class="legenda-item"><div class="legenda-dot" style="background:#f472b6"></div>z-index: 3</div>&#10;  <div class="legenda-item"><div class="legenda-dot" style="background:#fbbf24"></div>z-index: 4 (frente)</div>&#10;</div>&#10;<p style="color:#94a3b8;font-size:13px;margin-top:12px;font-family:system-ui">💡 No CSS: troque os valores de z-index para mudar quem fica na frente!</p>'>
+    <div class="pg-title"><span class="dot" style="background:var(--c2)"></span><h3>🎯 <code>z-index</code> — Camadas de Profundidade</h3><span class="desc">Maior z-index = mais na frente. Seu código usa 2147483646 e 2147483647 (valor máximo!)</span></div>
+    <div class="pg-editors">
+      <div class="pg-editor css"><div class="pg-label">🎨 CSS</div><textarea class="pg-code pg-css"></textarea></div>
+      <div class="pg-editor html"><div class="pg-label">📄 HTML</div><textarea class="pg-code pg-html"></textarea></div>
+    </div>
+    <div class="pg-bottom"><span class="label-preview">👁️ Preview Ao Vivo</span><button class="reset-btn" onclick="resetPg('pg15')">↺ Resetar</button></div>
+    <div class="pg-preview-wrap"><iframe id="frame2" class="pg-preview pg-frame"></iframe></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer-note">
+  ✨ <strong>15 playgrounds</strong> interativos · Tudo em um único HTML · Abas coloridas por capítulo · Editores ampliados · Previews maiores
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+(function(){
+  // ====== SISTEMA DE ABAS ======
+  window.switchTab = function(idx) {
+    document.querySelectorAll('.tab-content').forEach(function(t, i){
+      t.classList.toggle('active', i === idx);
+    });
+    document.querySelectorAll('.tab-btn').forEach(function(b, i){
+      b.classList.toggle('active', i === idx);
+    });
+  };
+
+  // ====== PLAYGROUND ENGINE ======
+  function updateFrame(pg, frame) {
+    try {
+      var css = pg.querySelector('.pg-css').value;
+      var htmlEl = pg.querySelector('.pg-html');
+      var html = htmlEl ? htmlEl.value : pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+      var doc = frame.contentDocument || frame.contentWindow.document;
+      doc.open();
+      doc.write('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>' + css + '</style></head><body style="margin:0;font-family:system-ui,sans-serif">' + html + '</body></html>');
+      doc.close();
+      if (frame.id !== 'frame1') {
+        frame.style.height = Math.min(500, Math.max(280, doc.body.scrollHeight + 30)) + 'px';
+      }
+    } catch(e) {}
+  }
+
+  function setupPlayground(id, frameId) {
+    var pg = document.getElementById(id);
+    if (!pg) return;
+    var cssEl = pg.querySelector('.pg-css');
+    var htmlEl = pg.querySelector('.pg-html');
+    cssEl.value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    if (htmlEl) htmlEl.value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+
+    var frame = frameId ? document.getElementById(frameId) : pg.querySelector('.pg-frame');
+    if (!frame) frame = pg.querySelector('.pg-frame');
+
+    var update = function(){ updateFrame(pg, frame); };
+    cssEl.addEventListener('input', update);
+    if (htmlEl) htmlEl.addEventListener('input', update);
+    setTimeout(update, 80);
+  }
+
+  window.resetPg = function(id) {
+    var pg = document.getElementById(id);
+    pg.querySelector('.pg-css').value = pg.dataset.defaultCss.replace(/&#10;/g, '\n');
+    var htmlEl = pg.querySelector('.pg-html');
+    if (htmlEl) htmlEl.value = pg.dataset.defaultHtml.replace(/&#10;/g, '\n');
+    var frame;
+    if (id === 'pg14') frame = document.getElementById('frame1');
+    else if (id === 'pg15') frame = document.getElementById('frame2');
+    else frame = pg.querySelector('.pg-frame');
+    updateFrame(pg, frame);
+  };
+
+  window.setSize = function(frameId, width, btn, label) {
+    var frame = document.getElementById(frameId);
+    frame.style.width = width;
+    var info = document.getElementById('sizeInfo1');
+    if (info) info.textContent = '📏 Largura: ' + label;
+    document.querySelectorAll('.size-controls .size-btn').forEach(function(b){ b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+  };
+
+  // ====== INICIALIZAR TODOS ======
+  setupPlayground('pg1');
+  setupPlayground('pg2');
+  setupPlayground('pg3');
+  setupPlayground('pg4');
+  setupPlayground('pg5');
+  setupPlayground('pg6');
+  setupPlayground('pg7');
+  setupPlayground('pg8');
+  setupPlayground('pg9');
+  setupPlayground('pg10');
+  setupPlayground('pg11');
+  setupPlayground('pg12');
+  setupPlayground('pg13');
+  setupPlayground('pg14', 'frame1');
+  setupPlayground('pg15', 'frame2');
+})();
+</script>
+</html>
