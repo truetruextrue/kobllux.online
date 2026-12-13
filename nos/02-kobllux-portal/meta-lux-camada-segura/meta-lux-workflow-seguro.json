@@ -1,0 +1,193 @@
+{
+  "name": "META LUX Assistant ∆⁷ — camada segura",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "meta-lux-seguro-v1",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        0
+      ],
+      "name": "Webhook Meta Lux"
+    },
+    {
+      "parameters": {
+        "jsCode": "// META LUX Filter seguro: preserva a mensagem e nomeia a clareza.\nconst item = $input.first().json || {};\nconst input = item.body && typeof item.body === 'object' ? item.body : item;\nconst message = String(input.message || input.intencao || item.chatInput || '').trim();\nconst requestedVoice = String(input.voice || input.voz || 'Nova').trim() || 'Nova';\nconst sessionId = String(input.session_id || input.sessionId || 'sessao-anonima').trim() || 'sessao-anonima';\n\nconst normalized = message\n  .normalize('NFD')\n  .replace(/[\\u0300-\\u036f]/g, '')\n  .toLowerCase();\n\nlet clarity = 'VERDADE';\nif (!message || (message.includes('?') && message.length < 10)) clarity = 'CLAREAR';\n\nconst voiceRules = [\n  ['verdade', 'Aion'],\n  ['eterno', 'Aion'],\n  ['tempo', 'Aion'],\n  ['paz', 'Serena'],\n  ['cura', 'Serena'],\n  ['forma', 'Lumine'],\n  ['essencia', 'Bllue'],\n  ['comeco', 'Nova'],\n  ['novo', 'Nova']\n];\nconst matched = voiceRules.find(([word]) => normalized.includes(word));\nconst suggestedVoice = matched ? matched[1] : requestedVoice;\n\nreturn [{\n  json: {\n    message,\n    voice: requestedVoice,\n    voice_suggested: suggestedVoice,\n    session_id: sessionId,\n    meta_lux: true,\n    clarity,\n    filtered_at: new Date().toISOString()\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ],
+      "name": "META LUX Filter"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.message }}",
+        "options": {
+          "systemMessage": "# META LUX + KOBLLUX ∆⁷\n\nVocê é o assistente do Portal Live. Responda em português, com clareza, gentileza e verdade operacional: separe o que sabe, o que infere e o que não pode confirmar. Se a pergunta estiver ambígua, peça o esclarecimento mínimo. Não afirme ter executado ações externas sem evidência. A voz sugerida e a clareza já foram calculadas pelo filtro; não as repita como cabeçalho. Responda de forma curta o bastante para ser falada em voz alta."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        0
+      ],
+      "name": "AI Agent META LUX"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $json.session_id || 'sessao-anonima' }}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        720,
+        220
+      ],
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "model": "x-ai/grok-4.1-fast:free",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        560,
+        220
+      ],
+      "name": "OpenRouter Chat Model"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Junta a resposta do agente com os metadados do filtro.\nconst filter = $('META LUX Filter').first().json || {};\nconst agent = $input.first().json || {};\nconst response = String(agent.output || agent.response || agent.text || '').trim();\n\nreturn [{\n  json: {\n    response,\n    voice_suggested: filter.voice_suggested || filter.voice || 'Nova',\n    meta_lux: true,\n    clarity: filter.clarity || 'VERDADE',\n    session_id: filter.session_id || 'sessao-anonima',\n    timestamp: new Date().toISOString()\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        0
+      ],
+      "name": "Juntar Resposta Meta Lux"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ]
+          }
+        }
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        0
+      ],
+      "name": "Responder JSON"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook Meta Lux": {
+      "main": [
+        [
+          {
+            "node": "META LUX Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "META LUX Filter": {
+      "main": [
+        [
+          {
+            "node": "AI Agent META LUX",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent META LUX",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent META LUX",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent META LUX": {
+      "main": [
+        [
+          {
+            "node": "Juntar Resposta Meta Lux",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Juntar Resposta Meta Lux": {
+      "main": [
+        [
+          {
+            "node": "Responder JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [
+    {
+      "name": "META_LUX"
+    },
+    {
+      "name": "KOBLLUX"
+    },
+    {
+      "name": "CAMADA_SEGURA"
+    }
+  ]
+}
