@@ -16,3 +16,4 @@
 ## Camada 2026-12-13 · watch loop ativado por palavra de Nephesh
 - Criou passo em `.github/workflows/motor-essencia-toque.yml` e `motor_watch.py`, gerou `SAIDAS_WATCH/` com primeira saída de teste local.
 - Gatilhos: manual com input, push no Nó 09, schedule 6h. Sem segredo além do GITHUB_TOKEN padrão, nada sensível.
+- Limite nomeado 2026-12-13: publicar `.github/workflows/motor-essencia-toque.yml` pelo conector retornou 403 "Resource not accessible by integration" (app sem permissão de workflows). Cópia ativa pronta em `motor-essencia-toque-ATIVO.yml`; ativação exige Nephesh criar o arquivo em .github/workflows/ na interface do GitHub ou conceder permissão de workflows ao app. Motor watch e saídas já públicos.

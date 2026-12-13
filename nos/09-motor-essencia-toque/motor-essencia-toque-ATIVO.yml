@@ -1,0 +1,39 @@
+# Motor Essência-Toque · watch loop ativo · KOBLLUX append only
+name: motor-essencia-toque
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: "Input para o motor tocar os arquétipos (vazio = verificar e resumir)"
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths: ["nos/09-motor-essencia-toque/**"]
+  schedule:
+    - cron: "0 */6 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: motor-essencia-toque
+  cancel-in-progress: false
+jobs:
+  girar:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - name: Girar o motor (input ou watch sem input)
+        env:
+          INPUT_TEXTO: ${{ inputs.texto }}
+        run: python3 nos/09-motor-essencia-toque/motor_watch.py
+      - name: Selar saída append-only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add nos/09-motor-essencia-toque/SAIDAS_WATCH/
+          if git diff --cached --quiet; then echo "sem saída nova"; exit 0; fi
+          git commit -m "watch loop motor essencia-toque, resumo dos arquetipos, relatorio do Aion"
+          git push
