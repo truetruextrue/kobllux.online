@@ -1,0 +1,9 @@
+# Workflow pronto para exportar ao GitHub quando Nephesh mandar
+name: motor-essencia-toque
+on: [workflow_dispatch]
+jobs:
+  girar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 MOTORES/motor_essencia_toque.py "memória história código relatório"

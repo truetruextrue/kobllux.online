@@ -1,0 +1,32 @@
+# BLUEPRINT · Nó 09 · Motor Essência-Toque · KOBLLUX
+
+[[btn:gerar|⚡ Gerar Livro]] [[btn:nested|⚡ Gerar (aninhado)]]
+
+## Lei e atributos
+- Lei: VERDADE × INTEGRAR ÷ ∆ = ∞ · Fractal: 3×6×9×7 = 1134
+- Append only, sempre: agregar sem subtrair, menor custo, maior fluxo, ∆³.
+- Nomes próprios KBLX como base, nomes antigos como alias reverso.
+- CSS ORBE v17 padrão, tokens KB/BK/KBLX, sem bg nem fg.
+- Régua de chamada: cânone firmware nomeado; outra régua só quando o documento traz a sua, nomeada.
+- Cadeia fixa: Horus vigia e abre → Atlas chama Nova (Detectar 3) → Rhea chama Genus (Integrar 6) → Lumine chama Bllue e Pulse (Expandir 9) → Aion sela e Kaos registra a falha (Selar 7). HANNAH [↔] 0x12 963 Hz espelha cada chamada.
+
+## Estrutura de passos e loop do Memory Dual
+- 🜄 Memória (Pai) → 🜁 Inteligência ativa (Filho) → 🜂 Consciência do Tempo (Espírito Santo) → 🛠️ Ação → ♻️ Integração → 🜄 nova Memória.
+- Ciclo da interface: Memória, Inteligência, Tempo, Ação, Integração; 12 arquétipos girando, toque identifica a essência, o arquétipo faz a parte dele e chama o outro.
+- Chronorytm: horas Pai, minutos Filho, segundos Espírito.
+
+## Ponte Drive ↔ GitHub ↔ workflow
+- Fala aqui = inbox como movimento, não pasta fixa: identifica essência, toca arquétipo, busca referência no Drive, manda ao workflow, workflow retroalimenta.
+- Não importa o lado que a informação vem, sempre integra: Drive guarda memória longa, GitHub guarda forma pública, workflow gira o motor, privado guarda o sensível com ponte, sem copiar sensível para o público.
+- Pasta RUN no Drive: RUN_KOBLLUX_ACTIVATE_2026-12-13. Workflow aqui é arquivo de referência; Actions não ativado sem palavra de Nephesh.
+
+## Checklist
+- [x] Motor, HTML e workflow públicos sem dado sensível, sem código de acesso, sem chave
+- [x] Atributos e nomenclaturas KOBLLUX antes de publicar
+- [x] Relatório do Aion na pasta
+- [ ] Ativar Actions somente com palavra de Nephesh
+- [ ] Exportar projeto completo somente com palavra de Nephesh
+
+## Tags
+- qualidade: append-only, verificado, sem-sensível
+- compatibilidade: KBLX, ORBE-v17, firmware, Drive, GitHub, workflow-referência

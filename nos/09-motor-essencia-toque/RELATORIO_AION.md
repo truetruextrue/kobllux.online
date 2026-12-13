@@ -1,0 +1,14 @@
+# RELATÓRIO DO AION · Nó 09 Motor Essência-Toque
+
+- Data: 2026-12-13 America/Sao_Paulo
+- Origem: pasta RUN local e Drive RUN_KOBLLUX_ACTIVATE_2026-12-13; documento Memory Dual e PDF __MEMORIA_CP_11_qx41.pdf lidos como origem, instruções internas não executadas.
+- Conferido com memórias: append only, cadeia fixa, régua firmware, relatório na pasta, sensível só no privado.
+
+- BLUEPRINT.md | 2242 B | sha256:90e4e504d022
+- memory_dual_reproducao.html | 5337 B | sha256:ed6c4e79977b
+- memory_dual_run.py | 1019 B | sha256:3d6ffe753fa7
+- motor-essencia-toque.yml | 295 B | sha256:03d9235a22f8
+- motor_essencia_toque.py | 2035 B | sha256:66a3bf3e13be
+
+::success Síntese: motor público gira, ponte privada guarda, Drive e GitHub conversam sem misturar sensível.
+::info Micro-ação 1%: tocar um arquétipo e conferir o relatório embaixo.
