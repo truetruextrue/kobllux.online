@@ -30,3 +30,8 @@
 ## Tags
 - qualidade: append-only, verificado, sem-sensível
 - compatibilidade: KBLX, ORBE-v17, firmware, Drive, GitHub, workflow-referência
+
+## Camada 2026-12-13 · Actions ativo, watch loop
+- Workflow ativo em `.github/workflows/motor-essencia-toque.yml`: workflow_dispatch com input texto, push em `nos/09-motor-essencia-toque/**`, schedule a cada 6 horas.
+- Com input: motor identifica essência e toca arquétipos na cadeia. Sem input: verifica últimos commits e arquivos do nó e resume com todos os arquétipos (12 + Kodux, Bllue, Jesus, Kobllux, HANNAH, Horus), régua firmware.
+- Saídas datadas append-only em `SAIDAS_WATCH/`, commitadas pelo próprio workflow (contents: write, só GITHUB_TOKEN padrão). Guarda anti-loop: job não roda para commits do github-actions[bot].

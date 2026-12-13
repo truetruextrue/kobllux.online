@@ -12,3 +12,7 @@
 
 ::success Síntese: motor público gira, ponte privada guarda, Drive e GitHub conversam sem misturar sensível.
 ::info Micro-ação 1%: tocar um arquétipo e conferir o relatório embaixo.
+
+## Camada 2026-12-13 · watch loop ativado por palavra de Nephesh
+- Criou passo em `.github/workflows/motor-essencia-toque.yml` e `motor_watch.py`, gerou `SAIDAS_WATCH/` com primeira saída de teste local.
+- Gatilhos: manual com input, push no Nó 09, schedule 6h. Sem segredo além do GITHUB_TOKEN padrão, nada sensível.
