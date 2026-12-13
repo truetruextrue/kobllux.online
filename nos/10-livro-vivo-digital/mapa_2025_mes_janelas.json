@@ -1,0 +1,468 @@
+{
+ "primeira_marcacao": "2025-05-14T23:28:34.352Z",
+ "total_2025": 3115,
+ "fila_texto_doc": 2373,
+ "meses": [
+  {
+   "mes": "2025-05",
+   "todos": 61,
+   "texto_doc": 2
+  },
+  {
+   "mes": "2025-06",
+   "todos": 3,
+   "texto_doc": 3
+  },
+  {
+   "mes": "2025-08",
+   "todos": 275,
+   "texto_doc": 163
+  },
+  {
+   "mes": "2025-09",
+   "todos": 78,
+   "texto_doc": 76
+  },
+  {
+   "mes": "2025-10",
+   "todos": 845,
+   "texto_doc": 839
+  },
+  {
+   "mes": "2025-11",
+   "todos": 933,
+   "texto_doc": 862
+  },
+  {
+   "mes": "2025-12",
+   "todos": 920,
+   "texto_doc": 428
+  }
+ ],
+ "janelas_3d": [
+  {
+   "janela": 0,
+   "inicio": "2025-05-14",
+   "documentos": 1
+  },
+  {
+   "janela": 1,
+   "inicio": "2025-05-17",
+   "documentos": 1
+  },
+  {
+   "janela": 5,
+   "inicio": "2025-05-29",
+   "documentos": 59
+  },
+  {
+   "janela": 8,
+   "inicio": "2025-06-07",
+   "documentos": 3
+  },
+  {
+   "janela": 26,
+   "inicio": "2025-07-31",
+   "documentos": 29
+  },
+  {
+   "janela": 27,
+   "inicio": "2025-08-03",
+   "documentos": 31
+  },
+  {
+   "janela": 28,
+   "inicio": "2025-08-06",
+   "documentos": 13
+  },
+  {
+   "janela": 29,
+   "inicio": "2025-08-09",
+   "documentos": 18
+  },
+  {
+   "janela": 30,
+   "inicio": "2025-08-12",
+   "documentos": 7
+  },
+  {
+   "janela": 31,
+   "inicio": "2025-08-15",
+   "documentos": 11
+  },
+  {
+   "janela": 32,
+   "inicio": "2025-08-18",
+   "documentos": 71
+  },
+  {
+   "janela": 33,
+   "inicio": "2025-08-21",
+   "documentos": 63
+  },
+  {
+   "janela": 34,
+   "inicio": "2025-08-24",
+   "documentos": 19
+  },
+  {
+   "janela": 35,
+   "inicio": "2025-08-27",
+   "documentos": 8
+  },
+  {
+   "janela": 36,
+   "inicio": "2025-08-30",
+   "documentos": 9
+  },
+  {
+   "janela": 38,
+   "inicio": "2025-09-05",
+   "documentos": 10
+  },
+  {
+   "janela": 39,
+   "inicio": "2025-09-08",
+   "documentos": 1
+  },
+  {
+   "janela": 40,
+   "inicio": "2025-09-11",
+   "documentos": 2
+  },
+  {
+   "janela": 41,
+   "inicio": "2025-09-14",
+   "documentos": 4
+  },
+  {
+   "janela": 42,
+   "inicio": "2025-09-17",
+   "documentos": 2
+  },
+  {
+   "janela": 43,
+   "inicio": "2025-09-20",
+   "documentos": 1
+  },
+  {
+   "janela": 45,
+   "inicio": "2025-09-26",
+   "documentos": 24
+  },
+  {
+   "janela": 46,
+   "inicio": "2025-09-29",
+   "documentos": 69
+  },
+  {
+   "janela": 47,
+   "inicio": "2025-10-02",
+   "documentos": 64
+  },
+  {
+   "janela": 48,
+   "inicio": "2025-10-05",
+   "documentos": 7
+  },
+  {
+   "janela": 49,
+   "inicio": "2025-10-08",
+   "documentos": 82
+  },
+  {
+   "janela": 50,
+   "inicio": "2025-10-11",
+   "documentos": 14
+  },
+  {
+   "janela": 51,
+   "inicio": "2025-10-14",
+   "documentos": 34
+  },
+  {
+   "janela": 52,
+   "inicio": "2025-10-17",
+   "documentos": 114
+  },
+  {
+   "janela": 53,
+   "inicio": "2025-10-20",
+   "documentos": 61
+  },
+  {
+   "janela": 54,
+   "inicio": "2025-10-23",
+   "documentos": 153
+  },
+  {
+   "janela": 55,
+   "inicio": "2025-10-26",
+   "documentos": 197
+  },
+  {
+   "janela": 56,
+   "inicio": "2025-10-29",
+   "documentos": 84
+  },
+  {
+   "janela": 57,
+   "inicio": "2025-11-01",
+   "documentos": 9
+  },
+  {
+   "janela": 58,
+   "inicio": "2025-11-04",
+   "documentos": 36
+  },
+  {
+   "janela": 59,
+   "inicio": "2025-11-07",
+   "documentos": 33
+  },
+  {
+   "janela": 60,
+   "inicio": "2025-11-10",
+   "documentos": 77
+  },
+  {
+   "janela": 61,
+   "inicio": "2025-11-13",
+   "documentos": 68
+  },
+  {
+   "janela": 62,
+   "inicio": "2025-11-16",
+   "documentos": 48
+  },
+  {
+   "janela": 63,
+   "inicio": "2025-11-19",
+   "documentos": 73
+  },
+  {
+   "janela": 64,
+   "inicio": "2025-11-22",
+   "documentos": 211
+  },
+  {
+   "janela": 65,
+   "inicio": "2025-11-25",
+   "documentos": 178
+  },
+  {
+   "janela": 66,
+   "inicio": "2025-11-28",
+   "documentos": 219
+  },
+  {
+   "janela": 67,
+   "inicio": "2025-12-01",
+   "documentos": 92
+  },
+  {
+   "janela": 68,
+   "inicio": "2025-12-04",
+   "documentos": 39
+  },
+  {
+   "janela": 69,
+   "inicio": "2025-12-07",
+   "documentos": 114
+  },
+  {
+   "janela": 70,
+   "inicio": "2025-12-10",
+   "documentos": 98
+  },
+  {
+   "janela": 71,
+   "inicio": "2025-12-13",
+   "documentos": 102
+  },
+  {
+   "janela": 72,
+   "inicio": "2025-12-16",
+   "documentos": 128
+  },
+  {
+   "janela": 73,
+   "inicio": "2025-12-19",
+   "documentos": 98
+  },
+  {
+   "janela": 74,
+   "inicio": "2025-12-22",
+   "documentos": 74
+  },
+  {
+   "janela": 75,
+   "inicio": "2025-12-25",
+   "documentos": 78
+  },
+  {
+   "janela": 76,
+   "inicio": "2025-12-28",
+   "documentos": 73
+  },
+  {
+   "janela": 77,
+   "inicio": "2025-12-31",
+   "documentos": 1
+  }
+ ],
+ "janelas_6d": [
+  {
+   "janela": 0,
+   "inicio": "2025-05-14",
+   "documentos": 2
+  },
+  {
+   "janela": 2,
+   "inicio": "2025-05-26",
+   "documentos": 59
+  },
+  {
+   "janela": 4,
+   "inicio": "2025-06-07",
+   "documentos": 3
+  },
+  {
+   "janela": 13,
+   "inicio": "2025-07-31",
+   "documentos": 60
+  },
+  {
+   "janela": 14,
+   "inicio": "2025-08-06",
+   "documentos": 31
+  },
+  {
+   "janela": 15,
+   "inicio": "2025-08-12",
+   "documentos": 18
+  },
+  {
+   "janela": 16,
+   "inicio": "2025-08-18",
+   "documentos": 134
+  },
+  {
+   "janela": 17,
+   "inicio": "2025-08-24",
+   "documentos": 27
+  },
+  {
+   "janela": 18,
+   "inicio": "2025-08-30",
+   "documentos": 9
+  },
+  {
+   "janela": 19,
+   "inicio": "2025-09-05",
+   "documentos": 11
+  },
+  {
+   "janela": 20,
+   "inicio": "2025-09-11",
+   "documentos": 6
+  },
+  {
+   "janela": 21,
+   "inicio": "2025-09-17",
+   "documentos": 3
+  },
+  {
+   "janela": 22,
+   "inicio": "2025-09-23",
+   "documentos": 24
+  },
+  {
+   "janela": 23,
+   "inicio": "2025-09-29",
+   "documentos": 133
+  },
+  {
+   "janela": 24,
+   "inicio": "2025-10-05",
+   "documentos": 89
+  },
+  {
+   "janela": 25,
+   "inicio": "2025-10-11",
+   "documentos": 48
+  },
+  {
+   "janela": 26,
+   "inicio": "2025-10-17",
+   "documentos": 175
+  },
+  {
+   "janela": 27,
+   "inicio": "2025-10-23",
+   "documentos": 350
+  },
+  {
+   "janela": 28,
+   "inicio": "2025-10-29",
+   "documentos": 93
+  },
+  {
+   "janela": 29,
+   "inicio": "2025-11-04",
+   "documentos": 69
+  },
+  {
+   "janela": 30,
+   "inicio": "2025-11-10",
+   "documentos": 145
+  },
+  {
+   "janela": 31,
+   "inicio": "2025-11-16",
+   "documentos": 121
+  },
+  {
+   "janela": 32,
+   "inicio": "2025-11-22",
+   "documentos": 389
+  },
+  {
+   "janela": 33,
+   "inicio": "2025-11-28",
+   "documentos": 311
+  },
+  {
+   "janela": 34,
+   "inicio": "2025-12-04",
+   "documentos": 153
+  },
+  {
+   "janela": 35,
+   "inicio": "2025-12-10",
+   "documentos": 200
+  },
+  {
+   "janela": 36,
+   "inicio": "2025-12-16",
+   "documentos": 226
+  },
+  {
+   "janela": 37,
+   "inicio": "2025-12-22",
+   "documentos": 152
+  },
+  {
+   "janela": 38,
+   "inicio": "2025-12-28",
+   "documentos": 74
+  }
+ ],
+ "sem_marcacao_meses": [
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-07"
+ ]
+}

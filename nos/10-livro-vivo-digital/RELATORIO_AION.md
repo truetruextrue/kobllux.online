@@ -10,3 +10,6 @@ Aplicativo de abas e páginas igual ao desenho do documento, anos 2019–2026, l
 
 ## Camada 2026-12-13 · cores paletas botoes render no lugar
 - index-cores-botoes.html, ordem literal Livro Digital + DESIGN + ORBE v17, clique renderiza no card sem scroll.
+
+## Camada histórias 2025 mês a mês · 2026-12-13
+Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos, página render no lugar.
