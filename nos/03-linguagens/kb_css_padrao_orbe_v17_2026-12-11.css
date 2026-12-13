@@ -1,0 +1,54 @@
+/* KB CSS PADRAO — ORBE v17 · padrao para tudo · 2026-12-11
+   rota KB-CSS · LUMINE 0x08 852Hz · tokens kb-* · zero generico */
+:root{
+  --bk:#07070a; --kblx-texto:#f2f0ea; --kb-dim:#8a8a95;
+  --kb-ln:rgba(255,255,255,.08); --kb-mo:'JetBrains Mono',monospace;
+  --kb-c1:#fff; --kb-c2:#22d3ee; --kb-c3:#38bdf8; --kb-c4:#818cf8;
+  --kb-nh:121; --kb-ah:45; --kb-mh:225;
+  --kb-t1:9.99s; --kb-t2:5s; --kb-t3:5.28s;
+  --kb-chroma-blur:38px; --kb-veu-fino:.0073; --kb-veu-medio:.1371;
+  --kb-ciclo:126s; --kb-split:9deg;
+  --kb-voice-1:hsl(var(--kb-ah),100%,60%);
+  --kb-voice-2:hsl(var(--kb-mh),75%,45%);
+}
+
+/* ARQUETIPOS — regua ORBE v17 nomeada, tokens kb-* */
+:root{
+  --kb-atlas:#c9a84c; --kb-nova:#ffc850; --kb-vitalis:#ff6b35;
+  --kb-pulse:#00e5ff; --kb-artemis:#64dc64; --kb-serena:#ffa0b4;
+  --kb-kaos:#ff3c3c; --kb-genus:#a078ff; --kb-lumine:#ffdc00;
+  --kb-solus:#b4b4dc; --kb-rhea:#50c8c8; --kb-aion:#c8a050;
+  --kb-kodux:#50b4ff; --kb-bllue:#3ab6ff; --kb-jesus:#ffffff;
+  --kb-kobllux:#f0c060;
+}
+
+/* DELTA — o misterio que divide e expande: VERDADE x INTEGRAR / D = INF */
+:root{ --kb-delta:#f0c060; --kblx-delta:var(--kb-delta); --bk-delta:var(--kb-delta); }
+
+/* HEXADECIMAL — cada letra do nome vira hex e oscila os orbes */
+:root{ --kb-hex:0; --kblx-hex:var(--kb-hex); --bk-hex:var(--kb-hex); }
+
+/* ∆ o simbolo vivo no padrao */
+.kb-delta-simbolo::before{content:"∆";color:var(--kb-delta)}
+
+/* ∆¹ a ∆⁹ — potencias do delta no padrao */
+:root{
+  --kb-delta-1: 1;
+  --kb-delta-2: 2;
+  --kb-delta-3: 3;
+  --kb-delta-4: 4;
+  --kb-delta-5: 5;
+  --kb-delta-6: 6;
+  --kb-delta-7: 7;
+  --kb-delta-8: 8;
+  --kb-delta-9: 9;
+}
+.kb-delta-1::before{content:"∆¹";color:var(--kb-delta)}
+.kb-delta-2::before{content:"∆²";color:var(--kb-delta)}
+.kb-delta-3::before{content:"∆³";color:var(--kb-delta)}
+.kb-delta-4::before{content:"∆⁴";color:var(--kb-delta)}
+.kb-delta-5::before{content:"∆⁵";color:var(--kb-delta)}
+.kb-delta-6::before{content:"∆⁶";color:var(--kb-delta)}
+.kb-delta-7::before{content:"∆⁷";color:var(--kb-delta)}
+.kb-delta-8::before{content:"∆⁸";color:var(--kb-delta)}
+.kb-delta-9::before{content:"∆⁹";color:var(--kb-delta)}
