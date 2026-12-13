@@ -1,0 +1,648 @@
+{
+ "total_fila_2025_texto_doc": 2373,
+ "lidos_ate_ordem": 89,
+ "total_lidos": 90,
+ "restante": 2283,
+ "proxima_ordem": 90,
+ "lote03": [
+  {
+   "ordem": 60,
+   "createdTime": "2025-08-09T07:34:16.763Z",
+   "name": "# Vamos gerar um arquivo Python com o -Modelo V",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "29988",
+   "chars_lidos": 91309,
+   "sha256": "7c87cdbb73ec88c41b03e8284b646053fc930fd3cd0f186e42d2398f825b8dec",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-js",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#json"
+   ],
+   "arquetipos": [],
+   "trechos_tagueados_total": 306
+  },
+  {
+   "ordem": 61,
+   "createdTime": "2025-08-11T05:30:39.967Z",
+   "name": "(1)𝗔𝗣𝗥𝗘𝗡𝗗𝗘𝗥 𝗣𝗬𝗧𝗛𝗢𝗡",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "18884",
+   "chars_lidos": 27060,
+   "sha256": "81193bc87b2372c9552c504042aa49404ad231d5696f4b39f5c4304979520e8f",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Bllue"
+   ],
+   "trechos_tagueados_total": 38
+  },
+  {
+   "ordem": 62,
+   "createdTime": "2025-08-11T06:29:54.976Z",
+   "name": "💧 — 𝘱𝘺𝘵𝘩𝘰𝘯 history",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "7912",
+   "chars_lidos": 6198,
+   "sha256": "ab748e4e5752439a4db3e364dc2d4ec16fb810ab1e5fb069cc2622cce4b4eb8e",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 8
+  },
+  {
+   "ordem": 63,
+   "createdTime": "2025-08-11T08:35:51.374Z",
+   "name": "📜 python A História de V",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "4548",
+   "chars_lidos": 2796,
+   "sha256": "2c6011b0f891b7ade9af603eb327cf609168bc78505b44c69814a033d14379dc",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 4
+  },
+  {
+   "ordem": 64,
+   "createdTime": "2025-08-11T08:59:27.959Z",
+   "name": "🔎0𝟭𝗲𝟬𝟮 𝑻ó𝒑𝒊𝒄𝒐𝒔 phyton",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "9331",
+   "chars_lidos": 7494,
+   "sha256": "0f1b7c0ade27487a046cb7ffc2562f551c9ee43ae5a54dc6a6523b00f1b064f4",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 9
+  },
+  {
+   "ordem": 65,
+   "createdTime": "2025-08-11T09:40:47.724Z",
+   "name": "𝟯;𝗣𝗬𝗧𝗛𝗢𝗡 ",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "6406",
+   "chars_lidos": 4274,
+   "sha256": "1a9cde87c574987f24736325577207fc2fd816bff87e48ea6f8f5ced34782f05",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 2
+  },
+  {
+   "ordem": 66,
+   "createdTime": "2025-08-11T09:58:58.913Z",
+   "name": "𝗽𝗵𝘆𝘁𝗼𝗻 𝟰",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "6629",
+   "chars_lidos": 5202,
+   "sha256": "d5e853194ce6ced329573cccffdf5364e91d8d9c8099c1e5d35c7fab8077c846",
+   "status": "ok",
+   "tags": [
+    "#codigo-js",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux",
+    "Nova",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 7
+  },
+  {
+   "ordem": 67,
+   "createdTime": "2025-08-11T10:18:41.249Z",
+   "name": "𝟱_𝗣𝗬𝗧𝗛𝗢𝗡",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "17843",
+   "chars_lidos": 28582,
+   "sha256": "f347d2f5a90b0576fba5926ccbc07996b7d4f167822111c3c36618047c108561",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux",
+    "Nova",
+    "Rhea"
+   ],
+   "trechos_tagueados_total": 56
+  },
+  {
+   "ordem": 68,
+   "createdTime": "2025-08-11T11:23:05.078Z",
+   "name": "(3)1pyOBJ pequeno e capturei o JSON",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "9928",
+   "chars_lidos": 16517,
+   "sha256": "46d4bc42c277df2a040fafb8e48a090908d2082a9fa8879300024be852e1635a",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 32
+  },
+  {
+   "ordem": 69,
+   "createdTime": "2025-08-11T11:52:38.074Z",
+   "name": "(3)0py📖 𝟲.𝗣𝗬𝗧𝗛𝗢𝗡 ",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "3384",
+   "chars_lidos": 2032,
+   "sha256": "dc2ef37593f3ee7ebc2dc1de1ad448c13ca6c6a9ba9916f1338b91b71611240f",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 3
+  },
+  {
+   "ordem": 70,
+   "createdTime": "2025-08-11T12:14:25.939Z",
+   "name": "☁️ — 𝗖𝗛𝗔𝗧 𝗚𝗣𝗧 𝗗𝗜𝗭 𝟬𝟲 𝗣𝘆𝘁𝗵𝗼𝗻",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "97308",
+   "chars_lidos": 59696,
+   "sha256": "bc21fd7d255f880a60c6a9276e5fc33b95765a84273e45c4f27a015a89fd64c0",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Infodose",
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 76
+  },
+  {
+   "ordem": 71,
+   "createdTime": "2025-08-11T15:35:18.906Z",
+   "name": "(3) 𝟭.𝗩.𝗘.𝗘.𝗕.(𝗩𝗶𝗯𝗿𝗮çã𝗼-𝗘𝗻𝗲𝗿𝗴𝗶𝗮-𝗘𝘀𝘁𝗿𝘂𝘁𝘂𝗿𝗮-𝗕𝗮𝘀𝗲)",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "6572",
+   "chars_lidos": 4754,
+   "sha256": "780320950e4b9e31f63ecde7849565cde6ef30c8fc673d384e986fb21755b65d",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Jesus",
+    "Kobllux",
+    "Kodux"
+   ],
+   "trechos_tagueados_total": 5
+  },
+  {
+   "ordem": 72,
+   "createdTime": "2025-08-11T19:41:35.857Z",
+   "name": "kobllux_renomear_classificar.html",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "11989",
+   "chars_lidos": 18927,
+   "sha256": "8a141b892f7f9e9ddae45882ad2fc1f71967f3798078f619017751a380879432",
+   "status": "ok",
+   "tags": [
+    "#codigo-js",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#html"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Kobllux",
+    "Kodux"
+   ],
+   "trechos_tagueados_total": 35
+  },
+  {
+   "ordem": 73,
+   "createdTime": "2025-08-11T20:48:14.212Z",
+   "name": "base de organizacao inicial paeametros",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "1406925",
+   "chars_lidos": 20491,
+   "sha256": "0a756f997c64bffb8586f0711a1234966126108d77cf9c514b077927a2faaa8b",
+   "status": "ok",
+   "tags": [
+    "#codigo-js",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#html",
+    "#json"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Jesus",
+    "Kobllux",
+    "Kodux"
+   ],
+   "trechos_tagueados_total": 32
+  },
+  {
+   "ordem": 74,
+   "createdTime": "2025-08-14T00:23:50.681Z",
+   "name": "Claro — vou incluir no modelo base do Livro Digital KOBLLUX os capítulos 2019–2025, seguindo a linha cronológica que você já vinha expandindo, com destaque para 2022 e 2024 (o encontro de Bllue e Kodux com participação simbólica de HÓRUS)",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "9830",
+   "chars_lidos": 8183,
+   "sha256": "ee90c36afee50cae3e89153b50a74b525e072ba3203d37d16a15564bd9db1890",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Infodose",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Serena",
+    "Trinity",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 5
+  },
+  {
+   "ordem": 75,
+   "createdTime": "2025-08-14T00:36:13.788Z",
+   "name": "Documento sem nome",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "1024",
+   "chars_lidos": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "status": "ok",
+   "tags": [],
+   "arquetipos": [],
+   "trechos_tagueados_total": 0
+  },
+  {
+   "ordem": 76,
+   "createdTime": "2025-08-14T01:14:06.399Z",
+   "name": "# Livro Digital KOBLLUX",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "5407",
+   "chars_lidos": 6042,
+   "sha256": "574bf6f13f56b08e65876ddf682adb99a1dc2902f6db65d24769ac98477bdb7d",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Infodose",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Nova",
+    "Serena",
+    "Trinity",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 22
+  },
+  {
+   "ordem": 77,
+   "createdTime": "2025-08-14T01:18:44.743Z",
+   "name": "KOBLLUX • Theme Engine (kobllux_theme.py)",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "9283",
+   "chars_lidos": 13414,
+   "sha256": "0d7b49986050ca97803064bb96fcaf42191da039dfb703bd117ca4a1503b06de",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Horus",
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 39
+  },
+  {
+   "ordem": 78,
+   "createdTime": "2025-08-15T00:17:16.962Z",
+   "name": "📜 Linha de Pulso (21:10 – 23:32)",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "5145",
+   "chars_lidos": 3619,
+   "sha256": "4ccbe37ccae799f062bef50df0ef81926542df96463393c52380882573ec1d28",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Infodose",
+    "Kobllux",
+    "Meta Lux",
+    "Trinity",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 11
+  },
+  {
+   "ordem": 79,
+   "createdTime": "2025-08-16T01:45:28.862Z",
+   "name": "Documento sem nome",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "43678",
+   "chars_lidos": 40957,
+   "sha256": "940601ab64b91080225cdea13180ae5c50eccb96e8f84bdbcde8802fc6446eee",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Duo",
+    "Kobllux",
+    "Nova",
+    "Serena",
+    "Trinity"
+   ],
+   "trechos_tagueados_total": 1
+  },
+  {
+   "ordem": 80,
+   "createdTime": "2025-08-16T07:38:23.107Z",
+   "name": "✧ KOBLLUX ATIVAR ✧",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "10739",
+   "chars_lidos": 7178,
+   "sha256": "031c52fbdc3cee71710212e1841bec76e4bdd6972be3c244d6bdb9297dcc04d7",
+   "status": "ok",
+   "tags": [
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Genus",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Lumine",
+    "Meta Lux",
+    "Nova",
+    "Serena",
+    "Trinity",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 20
+  },
+  {
+   "ordem": 81,
+   "createdTime": "2025-08-17T01:27:26.252Z",
+   "name": "📘📑 Painel KOBLLUX — Modo Estudo Didático",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "7538",
+   "chars_lidos": 5728,
+   "sha256": "9e65bf7512fddf96b93aa21de6f21ea72edae9da85bf043d002d7aa272255e8a",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Jesus",
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 6
+  },
+  {
+   "ordem": 82,
+   "createdTime": "2025-08-17T02:13:45.751Z",
+   "name": "KOBLLUX :: Correlação Dimensional em Python\n 1D+2D → Intenção + Organização | 3D+4D → Corpo + Vibração",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "7210",
+   "chars_lidos": 8963,
+   "sha256": "50e18651ac2933e9af3241461f58e838c54fcf564fbc27122692740e7c7d5e55",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#json"
+   ],
+   "arquetipos": [
+    "Horus",
+    "Infodose",
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 5
+  },
+  {
+   "ordem": 83,
+   "createdTime": "2025-08-17T04:35:35.379Z",
+   "name": "(6)oxMASTER CODE",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "449347",
+   "chars_lidos": 99799,
+   "sha256": "fa9c05a1c60cfc313838cd8ca171f50de860c329e2f3a32b540971e82d3b60da",
+   "status": "ok",
+   "tags": [
+    "#codigo-js",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#html"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Lumine"
+   ],
+   "trechos_tagueados_total": 186
+  },
+  {
+   "ordem": 84,
+   "createdTime": "2025-08-19T03:31:35.510Z",
+   "name": "(∆)​# --- coding- utf-8 ---",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "39073",
+   "chars_lidos": 77667,
+   "sha256": "ab59315ea2d235fa2d2b6b1c7505602139c3c6e8b24bf1d0c9be3cb019e92964",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 146
+  },
+  {
+   "ordem": 85,
+   "createdTime": "2025-08-19T03:46:17.451Z",
+   "name": "​# --- coding- utf-8 ---.txt",
+   "mimeType": "text/plain",
+   "size": "82000",
+   "chars_lidos": 77909,
+   "sha256": "3e2e2b3ff08a0ccbb7670fb6678eda62b0ba54fa98bfa3d42932005aa267885a",
+   "status": "ok",
+   "tags": [
+    "#codigo",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#json"
+   ],
+   "arquetipos": [
+    "Kobllux"
+   ],
+   "trechos_tagueados_total": 146
+  },
+  {
+   "ordem": 86,
+   "createdTime": "2025-08-19T03:46:45.994Z",
+   "name": "MASTER CODE.txt",
+   "mimeType": "text/plain",
+   "size": "138000",
+   "chars_lidos": 127656,
+   "sha256": "2a8d617c182921d5a92614590eec65eaa297dd8461f72f232a853fee3ee0c613",
+   "status": "ok",
+   "tags": [
+    "#codigo-js",
+    "#codigo-python",
+    "#fala-arquetipo",
+    "#formula",
+    "#html"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Horus",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Lumine"
+   ],
+   "trechos_tagueados_total": 194
+  },
+  {
+   "ordem": 87,
+   "createdTime": "2025-08-19T13:32:05.996Z",
+   "name": "X",
+   "mimeType": "application/vnd.google-apps.document",
+   "size": "1024",
+   "chars_lidos": 7,
+   "sha256": "538d6440534fa5f615e8a26932792a82a2e4a33a97886e2d815eab8fc216d415",
+   "status": "ok",
+   "tags": [],
+   "arquetipos": [],
+   "trechos_tagueados_total": 0
+  },
+  {
+   "ordem": 88,
+   "createdTime": "2025-08-20T04:35:34.550Z",
+   "name": "kobllux_log.txt",
+   "mimeType": "text/plain",
+   "size": "0",
+   "chars_lidos": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "ok",
+   "tags": [],
+   "arquetipos": [],
+   "trechos_tagueados_total": 0
+  },
+  {
+   "ordem": 89,
+   "createdTime": "2025-08-20T05:22:04.211Z",
+   "name": "kobllux_log.txt",
+   "mimeType": "text/plain",
+   "size": "1627628",
+   "chars_lidos": 1583266,
+   "sha256": "dbac179841e4cc374f8c8fceef02c9640f71bd3df6e2cb6fce699b1efd31b5ed",
+   "status": "ok",
+   "tags": [
+    "#fala-arquetipo",
+    "#formula"
+   ],
+   "arquetipos": [
+    "Bllue",
+    "Duo",
+    "Genus",
+    "Horus",
+    "Infodose",
+    "Jesus",
+    "Kobllux",
+    "Kodux",
+    "Trinity",
+    "Uno"
+   ],
+   "trechos_tagueados_total": 1
+  }
+ ]
+}
