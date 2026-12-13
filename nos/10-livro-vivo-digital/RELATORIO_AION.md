@@ -25,3 +25,6 @@ Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos,
 
 ## Camada 2026-12-13 · validação tokenizador + Nebula Library
 - Portão KBLX no distribuidor, painel Nebula retroalimentado, APIs originais conectadas.
+
+## Camada 2026-12-13 · todos HTML + lote 04
+- index-todos-html.html, LEITURA_TODOS_HTML.md, checkpoint-lote04.json (120/2.373).
