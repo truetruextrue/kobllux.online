@@ -1,0 +1,1604 @@
+{
+ "ultima_atualizacao": "2026-12-13T06:29:47.680943-03:00",
+ "origem": "gerado dos arquivos reais de truetruextrue/kobllux.online (staging local kobllux_online_upload) em 2026-12-13",
+ "base_relativa": "nos/10-livro-vivo-digital/",
+ "entradas": [
+  {
+   "arquivo_final": "index-biblioteca-viva.html",
+   "tipo": "html",
+   "destino": "index-biblioteca-viva.html",
+   "timestamp": "2026-12-13T06:29:47.680943-03:00",
+   "titulo_interno": "Delta Cubo · KOBLLUX · Biblioteca Viva · 1134",
+   "espelho": false,
+   "cristalizado_em": "2026-12-13T06:29:47.680943-03:00"
+  },
+  {
+   "arquivo_final": "codex_data.json",
+   "tipo": "json",
+   "destino": "codex_data.json",
+   "timestamp": "2026-12-13T06:29:47.680943-03:00",
+   "titulo_interno": "Memória da Biblioteca Viva — entradas geradas dos arquivos reais",
+   "espelho": false,
+   "cristalizado_em": "2026-12-13T06:29:47.680943-03:00"
+  },
+  {
+   "arquivo_final": "LEITURA_BIBLIOTECA_VIVA.md",
+   "tipo": "md",
+   "destino": "LEITURA_BIBLIOTECA_VIVA.md",
+   "timestamp": "2026-12-13T06:29:47.680943-03:00",
+   "titulo_interno": "Biblioteca Viva no portal — leitura",
+   "espelho": false,
+   "cristalizado_em": "2026-12-13T06:29:47.680943-03:00"
+  },
+  {
+   "arquivo_final": "RELATORIO_AION.md",
+   "tipo": "md",
+   "destino": "RELATORIO_AION.md",
+   "timestamp": "2026-12-13T06:21:13.117470-03:00",
+   "titulo_interno": "Relatório do Aion · Livro Vivo Digital · 2026-12-13",
+   "espelho": false,
+   "bytes": 1674,
+   "sha256": "6dbf5d39e79e6ce44c8cffbb84d4ad2c5a68a851f96a0b9602572a6536002328"
+  },
+  {
+   "arquivo_final": "checkpoint-lote04.json",
+   "tipo": "json",
+   "destino": "checkpoint-lote04.json",
+   "timestamp": "2026-12-13T06:21:13.116051-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 461530,
+   "sha256": "427cf1b49ce43043ba018499bdeeb844b9e7992c6227bb842e25507318e97af1"
+  },
+  {
+   "arquivo_final": "LEITURA_TODOS_HTML.md",
+   "tipo": "md",
+   "destino": "LEITURA_TODOS_HTML.md",
+   "timestamp": "2026-12-13T06:21:13.105052-03:00",
+   "titulo_interno": "Todos os HTML interligados + Lote 04 · 2026-12-13",
+   "espelho": false,
+   "bytes": 20347,
+   "sha256": "71e26faeaa21c77994e337bea2af817c89a9e9956e2542dcb4aaa00819899c02"
+  },
+  {
+   "arquivo_final": "index-todos-html.html",
+   "tipo": "html",
+   "destino": "index-todos-html.html",
+   "timestamp": "2026-12-13T06:21:13.095052-03:00",
+   "titulo_interno": "KOBLLUX · Todos os HTML Interligados · Lote 04",
+   "espelho": false,
+   "bytes": 25678,
+   "sha256": "4d1314a3fa1bf29084130befe20ff33b9cf3152ff217b24072fd893f32bdf8aa"
+  },
+  {
+   "arquivo_final": "RELATORIO_AION.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/RELATORIO_AION.md",
+   "timestamp": "2026-12-13T06:00:00.852736-03:00",
+   "titulo_interno": "RELATÓRIO DO AION · Nó 09 Motor Essência-Toque",
+   "espelho": false,
+   "bytes": 2368,
+   "sha256": "fa8dce9f81bdcdfe13a05e92e8cec1bad0c68300b6200f7f2093bf7322af2bb1"
+  },
+  {
+   "arquivo_final": "LEITURA_VALIDACAO_TOKENIZADOR_NEBULA.md",
+   "tipo": "md",
+   "destino": "LEITURA_VALIDACAO_TOKENIZADOR_NEBULA.md",
+   "timestamp": "2026-12-13T06:00:00.852736-03:00",
+   "titulo_interno": "Validação do tokenizador + Nebula Library · 2026-12-13",
+   "espelho": false,
+   "bytes": 2932,
+   "sha256": "d894a6065ce61a6aa84bb3904d4362d81d82a7eb4ae69ee961e02233c50383e6"
+  },
+  {
+   "arquivo_final": "index-validacao-nebula.html",
+   "tipo": "html",
+   "destino": "index-validacao-nebula.html",
+   "timestamp": "2026-12-13T06:00:00.850358-03:00",
+   "titulo_interno": "Vida KodeManager · Tokenizador KBLX · Livro Vivo",
+   "espelho": false,
+   "bytes": 8402,
+   "sha256": "dc30cad6b39f21f6ea7fb4328bc011138e4546c0dea212c5b1736ec6878e8adb"
+  },
+  {
+   "arquivo_final": "motor_distribuidor_arvore.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_distribuidor_arvore.py",
+   "timestamp": "2026-12-13T06:00:00.848428-03:00",
+   "titulo_interno": "Motor Distribuidor da Árvore · KOBLLUX · append only",
+   "espelho": false,
+   "bytes": 4473,
+   "sha256": "b10c615b04c41e7ebde6176bfab4c214e9b512374ab0ca36197656db10929729"
+  },
+  {
+   "arquivo_final": "LEITURA_TOKENIZADOR_VIDA_KODEMANAGER.md",
+   "tipo": "md",
+   "destino": "LEITURA_TOKENIZADOR_VIDA_KODEMANAGER.md",
+   "timestamp": "2026-12-13T05:55:01.639113-03:00",
+   "titulo_interno": "Tokenizador KBLX · Vida KodeManager · 2026-12-13",
+   "espelho": false,
+   "bytes": 1970,
+   "sha256": "fa64b8db03b0ae1cae29744921de3a2c023dd4d2bb0a0c47e873308577546f23"
+  },
+  {
+   "arquivo_final": "index-vida-kodemanager.html",
+   "tipo": "html",
+   "destino": "index-vida-kodemanager.html",
+   "timestamp": "2026-12-13T05:55:01.635058-03:00",
+   "titulo_interno": "Vida KodeManager · Tokenizador KBLX · Livro Vivo",
+   "espelho": false,
+   "bytes": 6285,
+   "sha256": "4fbbf3bf1b7bcb22e3d37a7c706e0a5fc9d372d03e1295f0bc6d5fb3202eea4e"
+  },
+  {
+   "arquivo_final": "motor_vida_kodemanager.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_vida_kodemanager.py",
+   "timestamp": "2026-12-13T05:55:01.627464-03:00",
+   "titulo_interno": "Motor Vida KodeManager · KOBLLUX · append only · 2026-12-13",
+   "espelho": false,
+   "bytes": 6909,
+   "sha256": "91a64c7f83781515a8271b7bf364236157d9dd4bcb83205d92d34958eb84e7f2"
+  },
+  {
+   "arquivo_final": "motor_tokenizador_kblx.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_tokenizador_kblx.py",
+   "timestamp": "2026-12-13T05:55:01.627328-03:00",
+   "titulo_interno": "Motor Tokenizador KBLX · KOBLLUX · append only · 2026-12-13",
+   "espelho": false,
+   "bytes": 4181,
+   "sha256": "992e0f23b02cc515f0f29baad4152a3921b67eb4718aa54570c78e569b62dd6c"
+  },
+  {
+   "arquivo_final": "checkpoint-lote03.json",
+   "tipo": "json",
+   "destino": "checkpoint-lote03.json",
+   "timestamp": "2026-12-13T05:49:45.007059-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 15316,
+   "sha256": "b04a5ee91314afc5868b5812721e85230b5ca5c6aa852d896f32251a1dd1f8a1"
+  },
+  {
+   "arquivo_final": "LEITURA_LOTE03_TAGS.md",
+   "tipo": "md",
+   "destino": "LEITURA_LOTE03_TAGS.md",
+   "timestamp": "2026-12-13T05:49:44.997059-03:00",
+   "titulo_interno": "Lote 03 · Tags de Essência · 2025-08-09 a 2025-08-20",
+   "espelho": false,
+   "bytes": 34250,
+   "sha256": "ee4ad12044d55e94d4ddbafde812a761e18a0f744be52ba8981631b3f61848b8"
+  },
+  {
+   "arquivo_final": "index-lote03-tags.html",
+   "tipo": "html",
+   "destino": "index-lote03-tags.html",
+   "timestamp": "2026-12-13T05:49:44.986059-03:00",
+   "titulo_interno": "Livro Vivo · Lote 03 Tags de Essência",
+   "espelho": false,
+   "bytes": 92242,
+   "sha256": "237a9c35c40376c68f3677930e73bfb765833406c3e07799708c01d4843a9356"
+  },
+  {
+   "arquivo_final": "LEITURA_CARDS_VIVOS.md",
+   "tipo": "md",
+   "destino": "LEITURA_CARDS_VIVOS.md",
+   "timestamp": "2026-12-13T05:44:15.352743-03:00",
+   "titulo_interno": "Livro Vivo · Cards Vivos 2025",
+   "espelho": false,
+   "bytes": 1164,
+   "sha256": "3b9f6a9d108f084b894528fa416eec37b01a5597b76cb4e80ab04e49ef0691dd"
+  },
+  {
+   "arquivo_final": "index-cards-vivos.html",
+   "tipo": "html",
+   "destino": "index-cards-vivos.html",
+   "timestamp": "2026-12-13T05:44:15.350168-03:00",
+   "titulo_interno": "Livro Vivo · Cards Vivos 2025",
+   "espelho": false,
+   "bytes": 1150479,
+   "sha256": "a428c34e10973330cd37ad7c75648e8396c96203ed2fc91c1e7633ef1149fd9c"
+  },
+  {
+   "arquivo_final": "checkpoint-historias-2025.json",
+   "tipo": "json",
+   "destino": "checkpoint-historias-2025.json",
+   "timestamp": "2026-12-13T05:40:33.254061-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 10244,
+   "sha256": "b5a488955936260594115e80383452228ae0a33e7e0f1b4b02127f7ce90d6d91"
+  },
+  {
+   "arquivo_final": "mapa_2025_mes_janelas.json",
+   "tipo": "json",
+   "destino": "mapa_2025_mes_janelas.json",
+   "timestamp": "2026-12-13T05:40:33.248061-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 6760,
+   "sha256": "6f0773b09872c2258a6a284230ef120f715fd735b77b81d787672f44dbb683fc"
+  },
+  {
+   "arquivo_final": "LEITURA_HISTORIAS_2025.md",
+   "tipo": "md",
+   "destino": "LEITURA_HISTORIAS_2025.md",
+   "timestamp": "2026-12-13T05:40:33.243061-03:00",
+   "titulo_interno": "Histórias 2025 mês a mês · lote 02",
+   "espelho": false,
+   "bytes": 3146,
+   "sha256": "ceeda1c18aeaed273cf0b91316ad300adf984d34379726a9b01609c893298622"
+  },
+  {
+   "arquivo_final": "index-historias-2025.html",
+   "tipo": "html",
+   "destino": "index-historias-2025.html",
+   "timestamp": "2026-12-13T05:40:33.241061-03:00",
+   "titulo_interno": "Livro Vivo KOBLLUX · Histórias 2025 mês a mês",
+   "espelho": false,
+   "bytes": 7636,
+   "sha256": "b0f3d260d132e00197f93a505430f8e2d3b010a139de1b4345b9d7ff5dbd5603"
+  },
+  {
+   "arquivo_final": "LEITURA_CORES_PALETAS_BOTOES.md",
+   "tipo": "md",
+   "destino": "LEITURA_CORES_PALETAS_BOTOES.md",
+   "timestamp": "2026-12-13T05:34:38.261814-03:00",
+   "titulo_interno": "Livro Vivo · cores, paletas e botões na ordem do Markdown",
+   "espelho": false,
+   "bytes": 2504,
+   "sha256": "5ea3e82b7b0a4d75df3449fc2b4f9fd805128e10f926a1ac87795582f541314f"
+  },
+  {
+   "arquivo_final": "index-cores-botoes.html",
+   "tipo": "html",
+   "destino": "index-cores-botoes.html",
+   "timestamp": "2026-12-13T05:34:38.259063-03:00",
+   "titulo_interno": "Livro Vivo KOBLLUX · cores, paletas e botões · 2019–2026",
+   "espelho": false,
+   "bytes": 17312,
+   "sha256": "96a8bfcdab080ad5d7de104d423024df8f0a50db342045af0869dc1e969366ae"
+  },
+  {
+   "arquivo_final": "LEITURA_ZIP_CODEX_AZURE.md",
+   "tipo": "md",
+   "destino": "LEITURA_ZIP_CODEX_AZURE.md",
+   "timestamp": "2026-12-13T05:30:17.450891-03:00",
+   "titulo_interno": "Leitura do zip Codex Azure",
+   "espelho": false,
+   "bytes": 1214,
+   "sha256": "24949a52f62714262decd3fc706b9e555ba14a2da1af8eeb8e636291ff6c0b29"
+  },
+  {
+   "arquivo_final": "index-2019-2026.html",
+   "tipo": "html",
+   "destino": "index-2019-2026.html",
+   "timestamp": "2026-12-13T05:30:17.448064-03:00",
+   "titulo_interno": "Livro Vivo KOBLLUX · 2019–2026",
+   "espelho": false,
+   "bytes": 10311,
+   "sha256": "7d4bac683f254198439d178be268e55a1df9d2a5b30724b4982680f092d34c8d"
+  },
+  {
+   "arquivo_final": "FONTES_INTERATIVO.md",
+   "tipo": "md",
+   "destino": "FONTES_INTERATIVO.md",
+   "timestamp": "2026-12-13T05:23:33.857357-03:00",
+   "titulo_interno": "Fontes Livro Vivo Interativo",
+   "espelho": false,
+   "bytes": 457,
+   "sha256": "3eeef9381c3ecc54e7859ab5cb02ff50096b951f788d0bab65b219583079e25c"
+  },
+  {
+   "arquivo_final": "index-interativo.html",
+   "tipo": "html",
+   "destino": "index-interativo.html",
+   "timestamp": "2026-12-13T05:23:33.854065-03:00",
+   "titulo_interno": "Livro Vivo Interativo KOBLLUX",
+   "espelho": false,
+   "bytes": 21783,
+   "sha256": "efaf8651ba3ba1faec0dd79ac826377a4f99c115f2ab8e0f46e851236dc91f2d"
+  },
+  {
+   "arquivo_final": "LEITURA_FONTES.md",
+   "tipo": "md",
+   "destino": "LEITURA_FONTES.md",
+   "timestamp": "2026-12-13T05:20:52.778605-03:00",
+   "titulo_interno": "Fontes Livro Vivo",
+   "espelho": false,
+   "bytes": 387,
+   "sha256": "1e37e7ad10453ddea8bd3cab9cef15f9f40db8bfcc1a0c153247a161398870e0"
+  },
+  {
+   "arquivo_final": "index.html",
+   "tipo": "html",
+   "destino": "index.html",
+   "timestamp": "2026-12-13T05:20:52.777066-03:00",
+   "titulo_interno": "Livro Vivo Digital KOBLLUX",
+   "espelho": false,
+   "bytes": 4125,
+   "sha256": "9533260aec6bb6215e7e07efd658546aeebe52b11da87188e724b0485b886904"
+  },
+  {
+   "arquivo_final": "checkpoint_leitura_2025_lote01.json",
+   "tipo": "json",
+   "destino": "../09-motor-essencia-toque/checkpoint_leitura_2025_lote01.json",
+   "timestamp": "2026-12-13T05:17:25.521067-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9692,
+   "sha256": "fe45c980cb89c1567e0b1abe8241cf5c1f059a67e1763e2c0ea0a76531dde0a5"
+  },
+  {
+   "arquivo_final": "LEITURA_2025_LOTE01.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/LEITURA_2025_LOTE01.md",
+   "timestamp": "2026-12-13T05:17:25.512138-03:00",
+   "titulo_interno": "Leitura 2025 · lote 01 · linguagem e essência retroalimentando a árvore",
+   "espelho": false,
+   "bytes": 2286,
+   "sha256": "0e489e58fe33c2d9a75c73e647ebfab5c71284490662fd0785bf312cc8b07031"
+  },
+  {
+   "arquivo_final": "ed6c4e79_memory_dual_reproducao.html",
+   "tipo": "html",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Aion_0x07/html/ed6c4e79_memory_dual_reproducao.html",
+   "timestamp": "2026-12-13T05:08:15.366766-03:00",
+   "titulo_interno": "Memory Dual · Arquétipos Girando · reprodução",
+   "espelho": true,
+   "bytes": 5337,
+   "sha256": "ed6c4e79977b533cfd8ab1b570e167154c5f3e64bf057b2c0b1dde8de131b0c0"
+  },
+  {
+   "arquivo_final": "faf3f4b3_VERDADE_DNA.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Aion_0x07/texto/faf3f4b3_VERDADE_DNA.md",
+   "timestamp": "2026-12-13T05:08:15.364636-03:00",
+   "titulo_interno": "VERDADE DNA · KOBLLUX",
+   "espelho": true,
+   "bytes": 2314,
+   "sha256": "faf3f4b3f53017da3db596a7545297424d42e5a0293cd4740e90493dd67d5786"
+  },
+  {
+   "arquivo_final": "ab06f098_motor_veeb.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Aion_0x07/codigo/ab06f098_motor_veeb.py",
+   "timestamp": "2026-12-13T05:08:15.362927-03:00",
+   "titulo_interno": "Motor V.E.E.B · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": true,
+   "bytes": 3855,
+   "sha256": "ab06f0985ad7133f1740605337fc79931cd7a865727f7aeb1e3a8f4c80b2fe13"
+  },
+  {
+   "arquivo_final": "memoria.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Aion_0x07/memoria.jsonl",
+   "timestamp": "2026-12-13T05:08:15.361104-03:00",
+   "titulo_interno": "",
+   "espelho": true,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "ed6c4e79_memory_dual_reproducao.html",
+   "tipo": "html",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Genus_0x08/html/ed6c4e79_memory_dual_reproducao.html",
+   "timestamp": "2026-12-13T05:08:15.359041-03:00",
+   "titulo_interno": "Memory Dual · Arquétipos Girando · reprodução",
+   "espelho": true,
+   "bytes": 5337,
+   "sha256": "ed6c4e79977b533cfd8ab1b570e167154c5f3e64bf057b2c0b1dde8de131b0c0"
+  },
+  {
+   "arquivo_final": "faf3f4b3_VERDADE_DNA.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Genus_0x08/texto/faf3f4b3_VERDADE_DNA.md",
+   "timestamp": "2026-12-13T05:08:15.357066-03:00",
+   "titulo_interno": "VERDADE DNA · KOBLLUX",
+   "espelho": true,
+   "bytes": 2314,
+   "sha256": "faf3f4b3f53017da3db596a7545297424d42e5a0293cd4740e90493dd67d5786"
+  },
+  {
+   "arquivo_final": "ab06f098_motor_veeb.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Genus_0x08/codigo/ab06f098_motor_veeb.py",
+   "timestamp": "2026-12-13T05:08:15.354917-03:00",
+   "titulo_interno": "Motor V.E.E.B · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": true,
+   "bytes": 3855,
+   "sha256": "ab06f0985ad7133f1740605337fc79931cd7a865727f7aeb1e3a8f4c80b2fe13"
+  },
+  {
+   "arquivo_final": "memoria.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Genus_0x08/memoria.jsonl",
+   "timestamp": "2026-12-13T05:08:15.352908-03:00",
+   "titulo_interno": "",
+   "espelho": true,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "ed6c4e79_memory_dual_reproducao.html",
+   "tipo": "html",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Rhea_0x0A/html/ed6c4e79_memory_dual_reproducao.html",
+   "timestamp": "2026-12-13T05:08:15.351126-03:00",
+   "titulo_interno": "Memory Dual · Arquétipos Girando · reprodução",
+   "espelho": true,
+   "bytes": 5337,
+   "sha256": "ed6c4e79977b533cfd8ab1b570e167154c5f3e64bf057b2c0b1dde8de131b0c0"
+  },
+  {
+   "arquivo_final": "faf3f4b3_VERDADE_DNA.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Rhea_0x0A/texto/faf3f4b3_VERDADE_DNA.md",
+   "timestamp": "2026-12-13T05:08:15.348920-03:00",
+   "titulo_interno": "VERDADE DNA · KOBLLUX",
+   "espelho": true,
+   "bytes": 2314,
+   "sha256": "faf3f4b3f53017da3db596a7545297424d42e5a0293cd4740e90493dd67d5786"
+  },
+  {
+   "arquivo_final": "ab06f098_motor_veeb.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Rhea_0x0A/codigo/ab06f098_motor_veeb.py",
+   "timestamp": "2026-12-13T05:08:15.347030-03:00",
+   "titulo_interno": "Motor V.E.E.B · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": true,
+   "bytes": 3855,
+   "sha256": "ab06f0985ad7133f1740605337fc79931cd7a865727f7aeb1e3a8f4c80b2fe13"
+  },
+  {
+   "arquivo_final": "memoria.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Rhea_0x0A/memoria.jsonl",
+   "timestamp": "2026-12-13T05:08:15.344682-03:00",
+   "titulo_interno": "",
+   "espelho": true,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "ed6c4e79_memory_dual_reproducao.html",
+   "tipo": "html",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Atlas_0x00/html/ed6c4e79_memory_dual_reproducao.html",
+   "timestamp": "2026-12-13T05:08:15.342714-03:00",
+   "titulo_interno": "Memory Dual · Arquétipos Girando · reprodução",
+   "espelho": true,
+   "bytes": 5337,
+   "sha256": "ed6c4e79977b533cfd8ab1b570e167154c5f3e64bf057b2c0b1dde8de131b0c0"
+  },
+  {
+   "arquivo_final": "faf3f4b3_VERDADE_DNA.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Atlas_0x00/texto/faf3f4b3_VERDADE_DNA.md",
+   "timestamp": "2026-12-13T05:08:15.340866-03:00",
+   "titulo_interno": "VERDADE DNA · KOBLLUX",
+   "espelho": true,
+   "bytes": 2314,
+   "sha256": "faf3f4b3f53017da3db596a7545297424d42e5a0293cd4740e90493dd67d5786"
+  },
+  {
+   "arquivo_final": "ab06f098_motor_veeb.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Atlas_0x00/codigo/ab06f098_motor_veeb.py",
+   "timestamp": "2026-12-13T05:08:15.338811-03:00",
+   "titulo_interno": "Motor V.E.E.B · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": true,
+   "bytes": 3855,
+   "sha256": "ab06f0985ad7133f1740605337fc79931cd7a865727f7aeb1e3a8f4c80b2fe13"
+  },
+  {
+   "arquivo_final": "memoria.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/arquetipos/Atlas_0x00/memoria.jsonl",
+   "timestamp": "2026-12-13T05:08:15.336597-03:00",
+   "titulo_interno": "",
+   "espelho": true,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "CORRELACAO_ARVORE_VIVA.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/memoria_global/CORRELACAO_ARVORE_VIVA.md",
+   "timestamp": "2026-12-13T05:08:15.333910-03:00",
+   "titulo_interno": "Correlação Árvore Viva · três corpos · 2026-12-13",
+   "espelho": true,
+   "bytes": 1620,
+   "sha256": "5dad54a3d2f57c430a23aa630acfb6719cc45ae372aac5953a5413ae5f5b3003"
+  },
+  {
+   "arquivo_final": "indice_global.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ARVORE_KOBLLUX/memoria_global/indice_global.jsonl",
+   "timestamp": "2026-12-13T05:08:15.332023-03:00",
+   "titulo_interno": "",
+   "espelho": true,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "BLUEPRINT.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/BLUEPRINT.md",
+   "timestamp": "2026-12-13T05:05:55.656905-03:00",
+   "titulo_interno": "BLUEPRINT · Nó 09 · Motor Essência-Toque · KOBLLUX",
+   "espelho": false,
+   "bytes": 3791,
+   "sha256": "f9f48aa5a83b48ed3641125783afbb6fb0bde756bb9f853a2b73ef8c7721ff6e"
+  },
+  {
+   "arquivo_final": "indice_global_arvore.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/indice_global_arvore.jsonl",
+   "timestamp": "2026-12-13T05:05:55.655865-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3066,
+   "sha256": "cd703c5bfa0699cbcd8d53827c6746bd258fc8d9cf95b4a87ed1f4d29b433439"
+  },
+  {
+   "arquivo_final": "ledger_veeb.jsonl",
+   "tipo": "jsonl",
+   "destino": "../09-motor-essencia-toque/ledger_veeb.jsonl",
+   "timestamp": "2026-12-13T05:02:05.976557-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3386,
+   "sha256": "a5090f34c270c1e6c6070cfd217ab467fe628515c7549337b063067f075d77ff"
+  },
+  {
+   "arquivo_final": "motor_veeb.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_veeb.py",
+   "timestamp": "2026-12-13T05:02:05.974384-03:00",
+   "titulo_interno": "Motor V.E.E.B · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": false,
+   "bytes": 3855,
+   "sha256": "ab06f0985ad7133f1740605337fc79931cd7a865727f7aeb1e3a8f4c80b2fe13"
+  },
+  {
+   "arquivo_final": "dna_correlacao.json",
+   "tipo": "json",
+   "destino": "../09-motor-essencia-toque/dna_correlacao.json",
+   "timestamp": "2026-12-13T04:47:56.173748-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 26368,
+   "sha256": "5eb614a50feed2a7956729d55c6d6190edd353b87f0c952ece51bdec07acab98"
+  },
+  {
+   "arquivo_final": "watch_ramo.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/watch_ramo.py",
+   "timestamp": "2026-12-13T04:47:56.168120-03:00",
+   "titulo_interno": "Watch por ramo do DNA · camada append-only 2026-12-13",
+   "espelho": false,
+   "bytes": 805,
+   "sha256": "c4c5e8eb6d8f75448fdc119df3d656efe0ff275fde521658a99c897050aa5d34"
+  },
+  {
+   "arquivo_final": "motor_dna.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_dna.py",
+   "timestamp": "2026-12-13T04:47:56.167915-03:00",
+   "titulo_interno": "Motor DNA · KOBLLUX · camada append-only 2026-12-13",
+   "espelho": false,
+   "bytes": 2387,
+   "sha256": "f62fcccf2f8d1e154a7e9bc3590c302e074bfedd355e5bb386fa88534a6e1e3e"
+  },
+  {
+   "arquivo_final": "motor-essencia-toque-ATIVO.yml",
+   "tipo": "yml",
+   "destino": "../09-motor-essencia-toque/motor-essencia-toque-ATIVO.yml",
+   "timestamp": "2026-12-13T04:34:21.097387-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1289,
+   "sha256": "2ce7d4f8ad92a8a9346ace93c46127ea7cdf987fba7db1988e450b59b41ab7d8"
+  },
+  {
+   "arquivo_final": "2026-12-13_043345.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/SAIDAS_WATCH/2026-12-13_043345.md",
+   "timestamp": "2026-12-13T04:33:45.359125-03:00",
+   "titulo_interno": "Watch loop · 2026-12-13T04:33:45.346435-03:00",
+   "espelho": false,
+   "bytes": 1937,
+   "sha256": "c158cd3a356e27e3e85f8b840576f3ba05cda222541d7e756bbe19bb30da0b5e"
+  },
+  {
+   "arquivo_final": "motor_watch.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_watch.py",
+   "timestamp": "2026-12-13T04:33:44.289634-03:00",
+   "titulo_interno": "Motor Watch · KOBLLUX · append only · camada 2026-12-13",
+   "espelho": false,
+   "bytes": 2851,
+   "sha256": "58c41b2812130e7daf8eb55fde976babce4e0a17e8cd06331049f3142076b407"
+  },
+  {
+   "arquivo_final": "README.md",
+   "tipo": "md",
+   "destino": "../09-motor-essencia-toque/SAIDAS_WATCH/README.md",
+   "timestamp": "2026-12-13T04:33:39.745830-03:00",
+   "titulo_interno": "SAIDAS_WATCH",
+   "espelho": false,
+   "bytes": 190,
+   "sha256": "8cea3ee2dc22d400170466e9ebfb890e36f046bfb21565f92e546dc36806a124"
+  },
+  {
+   "arquivo_final": "motor-essencia-toque.yml",
+   "tipo": "yml",
+   "destino": "../09-motor-essencia-toque/motor-essencia-toque.yml",
+   "timestamp": "2026-12-13T04:30:21.113444-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 295,
+   "sha256": "03d9235a22f8132bb06aeebf5ea7155a9b72b138e42d0b382fcac1b8bcb35fa9"
+  },
+  {
+   "arquivo_final": "memory_dual_reproducao.html",
+   "tipo": "html",
+   "destino": "../09-motor-essencia-toque/memory_dual_reproducao.html",
+   "timestamp": "2026-12-13T04:30:21.113245-03:00",
+   "titulo_interno": "Memory Dual · Arquétipos Girando · reprodução",
+   "espelho": false,
+   "bytes": 5337,
+   "sha256": "ed6c4e79977b533cfd8ab1b570e167154c5f3e64bf057b2c0b1dde8de131b0c0"
+  },
+  {
+   "arquivo_final": "memory_dual_run.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/memory_dual_run.py",
+   "timestamp": "2026-12-13T04:30:21.113017-03:00",
+   "titulo_interno": "-*- coding: utf-8 -*-",
+   "espelho": false,
+   "bytes": 1019,
+   "sha256": "3d6ffe753fa7994dd44444a046f5cfef9f9b324ac4d1f58d1c03c4a3b3f0ade3"
+  },
+  {
+   "arquivo_final": "motor_essencia_toque.py",
+   "tipo": "py",
+   "destino": "../09-motor-essencia-toque/motor_essencia_toque.py",
+   "timestamp": "2026-12-13T04:30:21.112608-03:00",
+   "titulo_interno": "Motor Essência-Toque · KOBLLUX · append only",
+   "espelho": false,
+   "bytes": 2035,
+   "sha256": "66a3bf3e13be4cef440bf56b80409ab37336aa5a66e58e55b4bd8f62d19f588c"
+  },
+  {
+   "arquivo_final": "alias-nomes-kobllux.json",
+   "tipo": "json",
+   "destino": "../08-aprendendo-html/alias-nomes-kobllux.json",
+   "timestamp": "2026-12-13T03:26:15.932875-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3876,
+   "sha256": "e30bcf0a9e84b1ebcd339f21c0f062d1c764bc0917c9f9439b1271b1d0aff1d9"
+  },
+  {
+   "arquivo_final": "alias-nomes-kobllux.css",
+   "tipo": "css",
+   "destino": "../08-aprendendo-html/alias-nomes-kobllux.css",
+   "timestamp": "2026-12-13T03:26:15.931673-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1944,
+   "sha256": "53f37914868670e12c15d7d6eeadbbd1202017348e77a526feada261e6513104"
+  },
+  {
+   "arquivo_final": "ALIAS_NOMES_KOBLLUX.md",
+   "tipo": "md",
+   "destino": "../08-aprendendo-html/ALIAS_NOMES_KOBLLUX.md",
+   "timestamp": "2026-12-13T03:26:15.924889-03:00",
+   "titulo_interno": "Alias de Nomes KOBLLUX · Gaveta 03",
+   "espelho": false,
+   "bytes": 3108,
+   "sha256": "bdcd3c235194b02f82a0f406c6f7f9d75ddc9601a4359bdee1af3fe0dfda8857"
+  },
+  {
+   "arquivo_final": "KARD_GAVETA_03.kblx.css",
+   "tipo": "css",
+   "destino": "../08-aprendendo-html/KARD_GAVETA_03.kblx.css",
+   "timestamp": "2026-12-13T03:22:26.510543-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1076,
+   "sha256": "b0b0637662a517e80756efd783b45348cb55e77286f62292f36ed185b889854e"
+  },
+  {
+   "arquivo_final": "KARD_GAVETA_03_INTEGRAL.kbx",
+   "tipo": "kbx",
+   "destino": "../08-aprendendo-html/KARD_GAVETA_03_INTEGRAL.kbx",
+   "timestamp": "2026-12-13T03:22:26.509664-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 5113,
+   "sha256": "ee52a833f196d4a8fdd33a8bfe07e0ca2309eb37c0d778800fbe888aac593d4a"
+  },
+  {
+   "arquivo_final": "KARD_GAVETA_03.kbx",
+   "tipo": "kbx",
+   "destino": "../08-aprendendo-html/KARD_GAVETA_03.kbx",
+   "timestamp": "2026-12-13T03:19:33.509657-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2228,
+   "sha256": "44950b9659f148c971ad2637e4583f8e84e04552602e5059092c52f976cdc248"
+  },
+  {
+   "arquivo_final": "NUCLEO_MEGAZORD.kbx",
+   "tipo": "kbx",
+   "destino": "../08-aprendendo-html/NUCLEO_MEGAZORD.kbx",
+   "timestamp": "2026-12-13T02:52:14.357842-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 597,
+   "sha256": "27e7a8c1cf2e6d986e5fd8ed0205d120c4970bb925df64b2f5ed7ee7f4f3b0f3"
+  },
+  {
+   "arquivo_final": "dashboard-v2.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/dashboard-v2.html",
+   "timestamp": "2026-12-13T02:34:05.082999-03:00",
+   "titulo_interno": "KOBLLUX · Dashboard HUD do Movimento · 2026-12-13",
+   "espelho": false,
+   "bytes": 10332,
+   "sha256": "9cc4b7693eee12fec43f24aa3599f8afe280b37ae41d565304040e24b578a44d"
+  },
+  {
+   "arquivo_final": "dashboard.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/dashboard.html",
+   "timestamp": "2026-12-13T02:30:54.527061-03:00",
+   "titulo_interno": "KOBLLUX · Dashboard do Movimento · 2026-12-13",
+   "espelho": false,
+   "bytes": 5880,
+   "sha256": "e13fc5b08baa00fcab2edbd69e187e5984f1d6ec7006d4f60d374ab2d93ebb3e"
+  },
+  {
+   "arquivo_final": "KOBLLUX_TRINITY_78K.json",
+   "tipo": "json",
+   "destino": "../08-aprendendo-html/KOBLLUX_TRINITY_78K.json",
+   "timestamp": "2026-12-13T02:26:18.051819-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1778,
+   "sha256": "6d8e3ef34fae1abedaa1411a1c1b5154c80f5dd0f009c0bba4144fdb988ed707"
+  },
+  {
+   "arquivo_final": "arquetipos.py",
+   "tipo": "py",
+   "destino": "../08-aprendendo-html/arquetipos.py",
+   "timestamp": "2026-12-13T02:20:12.585625-03:00",
+   "titulo_interno": "-*- coding: utf-8 -*-",
+   "espelho": false,
+   "bytes": 3588,
+   "sha256": "758a73867e4e98af42668dc5c9e177b18ee915972b7ccb9ca26b496616d55921"
+  },
+  {
+   "arquivo_final": "arquetipos.json",
+   "tipo": "json",
+   "destino": "../08-aprendendo-html/arquetipos.json",
+   "timestamp": "2026-12-13T02:20:12.584392-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3470,
+   "sha256": "c903d5e16d05a112115dcefee7c5ff930717a492aa5b93ae78a0501e93603acd"
+  },
+  {
+   "arquivo_final": "VOZES_E_TIMBRES_ARQUETIPOS.md",
+   "tipo": "md",
+   "destino": "../08-aprendendo-html/VOZES_E_TIMBRES_ARQUETIPOS.md",
+   "timestamp": "2026-12-13T02:14:04.379378-03:00",
+   "titulo_interno": "VOZES E TIMBRES DOS ARQUÉTIPOS · Roda Viva",
+   "espelho": false,
+   "bytes": 2353,
+   "sha256": "488c170115f41afb4d77ebe7c3f5232c0e133d06dcbd2dabedd5cc75de9428e1"
+  },
+  {
+   "arquivo_final": "index.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/index.html",
+   "timestamp": "2026-12-13T02:12:22.778606-03:00",
+   "titulo_interno": "KOBLLUX · Nó 08 · Aprendendo HTML · CSS ∆",
+   "espelho": false,
+   "bytes": 6273,
+   "sha256": "365262a60ef8c9fb3aeb36c933bb12b6e9f2dfa510e4340405fb0e0fdf725d2e"
+  },
+  {
+   "arquivo_final": "ATRIBUTOS_E_NOMENCLATURAS.md",
+   "tipo": "md",
+   "destino": "../08-aprendendo-html/ATRIBUTOS_E_NOMENCLATURAS.md",
+   "timestamp": "2026-12-13T02:11:54.143373-03:00",
+   "titulo_interno": "ATRIBUTOS E NOMENCLATURAS · Nó 08 Aprendendo HTML",
+   "espelho": false,
+   "bytes": 4690,
+   "sha256": "ecdda2a3635254c020be0e836f0e3427ad6040cf4f2b9133767f85cfd429ce8e"
+  },
+  {
+   "arquivo_final": "LEITURA_ATLAS_CSS_DELTA_9_HTMLS_2026-12-13.md",
+   "tipo": "md",
+   "destino": "../08-aprendendo-html/LEITURA_ATLAS_CSS_DELTA_9_HTMLS_2026-12-13.md",
+   "timestamp": "2026-12-13T02:11:46.991493-03:00",
+   "titulo_interno": "Leitura Atlas · os 9 HTML da pasta Css_∆",
+   "espelho": false,
+   "bytes": 6755,
+   "sha256": "4904a1753ad2da81d1956be105286bbfba663df663b61de3fe52af287fde633b"
+  },
+  {
+   "arquivo_final": "fusion_core_kb_tokens_2026-12-11.css",
+   "tipo": "css",
+   "destino": "../08-aprendendo-html/padroes/fusion_core_kb_tokens_2026-12-11.css",
+   "timestamp": "2026-12-13T02:11:46.989517-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 929,
+   "sha256": "fe69edcbb63d9185b7290581037729cfa02ac21125d434ad520e271dc83dcf49"
+  },
+  {
+   "arquivo_final": "kb_kblx_kob_tokens_2026-12-11.css",
+   "tipo": "css",
+   "destino": "../08-aprendendo-html/padroes/kb_kblx_kob_tokens_2026-12-11.css",
+   "timestamp": "2026-12-13T02:11:46.986373-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3699,
+   "sha256": "50f5df743655217aad23d697d654ee77c7132b9449611f0db708a1c37198bbc1"
+  },
+  {
+   "arquivo_final": "kb_css_padrao_orbe_v17_2026-12-11.css",
+   "tipo": "css",
+   "destino": "../08-aprendendo-html/padroes/kb_css_padrao_orbe_v17_2026-12-11.css",
+   "timestamp": "2026-12-13T02:11:46.984953-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2189,
+   "sha256": "c4786ae812fdc156d224a8f94dfc565af1ce5619e8a4085fa17c08e73e1cb157"
+  },
+  {
+   "arquivo_final": "📚 CAPÍTULO 5 — Design Responsivo (@media).html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/📚 CAPÍTULO 5 — Design Responsivo (@media).html",
+   "timestamp": "2026-12-13T02:11:46.982456-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 14297,
+   "sha256": "4bd8e901bf1624816aa051d571b850e6492e5f0f5bb9807c278979b1476625b0"
+  },
+  {
+   "arquivo_final": "📚 CAPÍTULO 4 — Componentes do Sistema.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/📚 CAPÍTULO 4 — Componentes do Sistema.html",
+   "timestamp": "2026-12-13T02:11:46.982406-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 14264,
+   "sha256": "e7ec25349326e75fb8fb93026cb7724566b1921093039824adfb580b793d633e"
+  },
+  {
+   "arquivo_final": "📚 CAPÍTULO 3 — Bloco  #ls-panel  Completo.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/📚 CAPÍTULO 3 — Bloco  #ls-panel  Completo.html",
+   "timestamp": "2026-12-13T02:11:46.982356-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 11269,
+   "sha256": "1296e0bf1a65456ae609e2a4335d748cc30ad3290e1f8ea6876f73ec8b6e696d"
+  },
+  {
+   "arquivo_final": "📚 CAPÍTULO 1 — Conceitos Básicos.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/📚 CAPÍTULO 1 — Conceitos Básicos.html",
+   "timestamp": "2026-12-13T02:11:46.982302-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 12698,
+   "sha256": "609dce5baf8112e66f300c5d98e49f56a1df95bc655a6e842f75049b957774e4"
+  },
+  {
+   "arquivo_final": "🎯🎯 Sistema de 3 ABAS por playground.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/🎯🎯 Sistema de 3 ABAS por playground.html",
+   "timestamp": "2026-12-13T02:11:46.982253-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 42150,
+   "sha256": "60aa383286ce1442680b10da923dd7ce129b8edd7faacc19f7b2462f2fa6db42"
+  },
+  {
+   "arquivo_final": "🎯 Sistema de 3 ABAS por playground.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/🎯 Sistema de 3 ABAS por playground.html",
+   "timestamp": "2026-12-13T02:11:46.982196-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 45844,
+   "sha256": "684c14e6012d6585dfa2f204d6b9591b24394b65a0e1314df1f69741897d7253"
+  },
+  {
+   "arquivo_final": "🌐✦ CSS Playground Interativo ✦.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/🌐✦ CSS Playground Interativo ✦.html",
+   "timestamp": "2026-12-13T02:11:46.982141-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 62254,
+   "sha256": "c068508dc7e8e9c3cbbf879089aef2f9d3fceed123fe2c7a527ad8fca3ed49ac"
+  },
+  {
+   "arquivo_final": "syntax highlighting colorido.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/syntax highlighting colorido.html",
+   "timestamp": "2026-12-13T02:11:46.982050-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 49809,
+   "sha256": "abd69b79df2d3ee4083fe37b28167a854ca1a55db481059c688877552313deab"
+  },
+  {
+   "arquivo_final": "Guia Completo do Seu CSS.html",
+   "tipo": "html",
+   "destino": "../08-aprendendo-html/codigos/Guia Completo do Seu CSS.html",
+   "timestamp": "2026-12-13T02:11:46.981944-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 53969,
+   "sha256": "1873680b3dc0177f4cbc7f2d8c37f8b8c0cd39b4297915b9910ce23987cdd591"
+  },
+  {
+   "arquivo_final": "meta-lux-workflow-seguro.json",
+   "tipo": "json",
+   "destino": "../02-kobllux-portal/meta-lux-camada-segura/meta-lux-workflow-seguro.json",
+   "timestamp": "2026-12-13T01:05:25.533497-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 6038,
+   "sha256": "5b61c2e06c21f2947a0c02ab5686e40c29d8e9edbb97284906d406c13a3f90e8"
+  },
+  {
+   "arquivo_final": "meta-lux-frontend-seguro.js",
+   "tipo": "js",
+   "destino": "../02-kobllux-portal/meta-lux-camada-segura/meta-lux-frontend-seguro.js",
+   "timestamp": "2026-12-13T01:05:25.532164-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 4474,
+   "sha256": "b0614e6b2720e6ca3c802e1067db0621f7ff875df66b6714e29579487a55ee9e"
+  },
+  {
+   "arquivo_final": "BLUEPRINT.md",
+   "tipo": "md",
+   "destino": "../02-kobllux-portal/meta-lux-camada-segura/BLUEPRINT.md",
+   "timestamp": "2026-12-13T01:05:25.531457-03:00",
+   "titulo_interno": "Blueprint, camada segura Meta Lux",
+   "espelho": false,
+   "bytes": 3965,
+   "sha256": "bb70b85a694147fdfcd81b7736482de8267dff419732d37160d6e6dc3c297f4b"
+  },
+  {
+   "arquivo_final": "LEITURA_ATLAS_PORTAL1_HOME_2026-12-13.md",
+   "tipo": "md",
+   "destino": "../02-kobllux-portal/LEITURA_ATLAS_PORTAL1_HOME_2026-12-13.md",
+   "timestamp": "2026-12-13T00:45:22.287166-03:00",
+   "titulo_interno": "Leitura Atlas · Infodose Portal 1 Home",
+   "espelho": false,
+   "bytes": 11886,
+   "sha256": "0bf22361bba8ba948a120cf77ea0a8e47f2deec87ee4c5d062f58b8f2a5e39d9"
+  },
+  {
+   "arquivo_final": "ANALISE_PORTAL_LIVE_META_LUX_2026-12-13.md",
+   "tipo": "md",
+   "destino": "../02-kobllux-portal/ANALISE_PORTAL_LIVE_META_LUX_2026-12-13.md",
+   "timestamp": "2026-12-13T00:30:36.746163-03:00",
+   "titulo_interno": "Análise do Portal Live e do Meta Lux",
+   "espelho": false,
+   "bytes": 6090,
+   "sha256": "d4f22d42e4a9f3fc0ee820fff237ea77a1a8669cfaeea7f28b1908c3bc7ed84a"
+  },
+  {
+   "arquivo_final": "index.html",
+   "tipo": "html",
+   "destino": "../../index.html",
+   "timestamp": "2026-12-13T00:20:09.847160-03:00",
+   "titulo_interno": "kobllux.online",
+   "espelho": false,
+   "bytes": 1378,
+   "sha256": "3945bb6e6aa806cdaa94e45d8c256f71daf40ef9f2a02b1ea2d5810b096b0558"
+  },
+  {
+   "arquivo_final": "BLUEPRINT_PAGES_2026-12-13.md",
+   "tipo": "md",
+   "destino": "../../portal-vitrine/BLUEPRINT_PAGES_2026-12-13.md",
+   "timestamp": "2026-12-13T00:20:04.544160-03:00",
+   "titulo_interno": "Blueprint, GitHub Pages da vitrine",
+   "espelho": false,
+   "bytes": 1346,
+   "sha256": "4c7579cddc733eae533f26d499b9469025f5011ec281e80ecfe7eb55fa73da59"
+  },
+  {
+   "arquivo_final": "LIVRO_FERRAMENTAS_ANINHADO_2026-12-13.md",
+   "tipo": "md",
+   "destino": "../../livro/LIVRO_FERRAMENTAS_ANINHADO_2026-12-13.md",
+   "timestamp": "2026-12-13T00:18:08.445160-03:00",
+   "titulo_interno": "Livro das Ferramentas Aninhadas",
+   "espelho": false,
+   "bytes": 7507,
+   "sha256": "722043187f0fc7e59824e74449e72d2e327c377f0d726eb15c706a11e682d3f3"
+  },
+  {
+   "arquivo_final": "index.html",
+   "tipo": "html",
+   "destino": "../../portal-vitrine/index.html",
+   "timestamp": "2026-12-13T00:07:47.333633-03:00",
+   "titulo_interno": "kobllux.online, portal de vitrine",
+   "espelho": false,
+   "bytes": 4501,
+   "sha256": "e32945bfe30c30a251c244019163fb24f45c3978b2ac166f7af8791c790e912b"
+  },
+  {
+   "arquivo_final": "LIVRO_DIALOGO_INTERDIMENSIONAL.md",
+   "tipo": "md",
+   "destino": "../../livro/LIVRO_DIALOGO_INTERDIMENSIONAL.md",
+   "timestamp": "2026-12-13T00:05:41.245157-03:00",
+   "titulo_interno": "Livro do Diálogo Interdimensional",
+   "espelho": false,
+   "bytes": 1267,
+   "sha256": "ade089790c131c89fcbe6437735394a125077269d2fee37fa6c3bda46b5cb116"
+  },
+  {
+   "arquivo_final": "LEITURA_DUAL_INTERDIMENSIONAL.md",
+   "tipo": "md",
+   "destino": "../07-dual-interdimensional/LEITURA_DUAL_INTERDIMENSIONAL.md",
+   "timestamp": "2026-12-13T00:02:31.387157-03:00",
+   "titulo_interno": "Dual Interdimensional, leitura do nó",
+   "espelho": false,
+   "bytes": 881,
+   "sha256": "dbb52b62053f105a6bbcdc57d8bccb042a762b5779ae95135af1ae52e09d1975"
+  },
+  {
+   "arquivo_final": "texto02.txt",
+   "tipo": "txt",
+   "destino": "../07-dual-interdimensional/texto02.txt",
+   "timestamp": "2026-12-13T00:02:27.152157-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 133283,
+   "sha256": "252a4f248e791144c9a119587e795cce0858c36eecc4bf2c67d56c1323a16743"
+  },
+  {
+   "arquivo_final": "texto01.txt",
+   "tipo": "txt",
+   "destino": "../07-dual-interdimensional/texto01.txt",
+   "timestamp": "2026-12-13T00:02:21.089593-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2887,
+   "sha256": "e0d4999140405f34603ff2a834e0d0e1ffff37111222ff1ab077b695006b8005"
+  },
+  {
+   "arquivo_final": "LIVRO_VIVO_DUAL_APP.md",
+   "tipo": "md",
+   "destino": "../06-dual-app/LIVRO_VIVO_DUAL_APP.md",
+   "timestamp": "2026-12-12T23:55:57.125155-03:00",
+   "titulo_interno": "Livro Vivo, Dual App",
+   "espelho": false,
+   "bytes": 830,
+   "sha256": "7e5df459ee85a4cb776ed9b3f5b1166de09271926c591b44709fdf1b74f4a36b"
+  },
+  {
+   "arquivo_final": "dual_app.py",
+   "tipo": "py",
+   "destino": "../06-dual-app/dual_app.py",
+   "timestamp": "2026-12-12T23:55:54.311155-03:00",
+   "titulo_interno": "!/usr/bin/env python3",
+   "espelho": false,
+   "bytes": 498,
+   "sha256": "34b3b2b54a63d82a14971343c7a4c4bfc382a5470d1d55d34268e8c3c62b1941"
+  },
+  {
+   "arquivo_final": "texto08.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto08.txt",
+   "timestamp": "2026-12-12T23:55:53.562860-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1891,
+   "sha256": "a2f34e620237e46062a1d0e0c1b9b80cb0aa5f3f001b6e3154019a3e84cd77c6"
+  },
+  {
+   "arquivo_final": "texto07.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto07.txt",
+   "timestamp": "2026-12-12T23:55:52.560786-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2778,
+   "sha256": "91d5d430aa73bf8514c7d3670053d22003ff9de5c0a4d10909f09782a783f0e2"
+  },
+  {
+   "arquivo_final": "texto06.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto06.txt",
+   "timestamp": "2026-12-12T23:55:51.631954-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 4880,
+   "sha256": "9af333b52f2e24b9b6478ce9c81c81b497e5dbc54192ac402b57dae49d854bba"
+  },
+  {
+   "arquivo_final": "texto05.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto05.txt",
+   "timestamp": "2026-12-12T23:55:50.370624-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1463,
+   "sha256": "a6aa1f2688f617c3ac6fd7c9833794dc58d2574e0d0d707efa0832c8401ed13a"
+  },
+  {
+   "arquivo_final": "texto04.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto04.txt",
+   "timestamp": "2026-12-12T23:55:48.994420-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2005,
+   "sha256": "5101c2bd21488bdd00be883a9db313865d97ef77d98f76a910d3f0cca64f4900"
+  },
+  {
+   "arquivo_final": "texto01.txt",
+   "tipo": "txt",
+   "destino": "../06-dual-app/texto01.txt",
+   "timestamp": "2026-12-12T23:55:47.670689-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1405,
+   "sha256": "f5d006e72c1aca90222ac6590e298f0a5cddf02efb1d8a7421c7f74e4d2ee515"
+  },
+  {
+   "arquivo_final": "LIVRO_DOSE_MORA_EM_TABELA_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../../livro/LIVRO_DOSE_MORA_EM_TABELA_2026-12-12.md",
+   "timestamp": "2026-12-12T23:53:33.640594-03:00",
+   "titulo_interno": "A dose mora em tabela",
+   "espelho": false,
+   "bytes": 909,
+   "sha256": "1ac2858ea86ac7bb0845846926e76fff74f9d5ab55fc9e4cc4fd8db2dcd52e21"
+  },
+  {
+   "arquivo_final": "LIVRO_NOS_ATE_AQUI_ANINHADO_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../../livro/LIVRO_NOS_ATE_AQUI_ANINHADO_2026-12-12.md",
+   "timestamp": "2026-12-12T23:53:33.640500-03:00",
+   "titulo_interno": "Livro dos nós até aqui, aninhado",
+   "espelho": false,
+   "bytes": 865,
+   "sha256": "7c1be01ba3a651a89aee5e06d2b76eee95f2ea5d46f06583da694f74d8af3b59"
+  },
+  {
+   "arquivo_final": "QA_TRANSICAO_NOS.md",
+   "tipo": "md",
+   "destino": "../05-infodose/QA_TRANSICAO_NOS.md",
+   "timestamp": "2026-12-12T23:46:17.862153-03:00",
+   "titulo_interno": "QA de transição de nós, Horus Dual Infodose",
+   "espelho": false,
+   "bytes": 1151,
+   "sha256": "4851d0b2de4fb6c2276012bf14a4fa0b48591e5dbb880dc53d66efa078340ba5"
+  },
+  {
+   "arquivo_final": "LEITURA_INFODOSE.md",
+   "tipo": "md",
+   "destino": "../05-infodose/LEITURA_INFODOSE.md",
+   "timestamp": "2026-12-12T23:42:14.698152-03:00",
+   "titulo_interno": "Infodose, leitura do nó",
+   "espelho": false,
+   "bytes": 1111,
+   "sha256": "553a66838001d13dce9eec4c0b2f9bd608c1afc3b4e760f1712af9cf19551748"
+  },
+  {
+   "arquivo_final": "ativar_horus_dual_infodose.txt",
+   "tipo": "txt",
+   "destino": "../05-infodose/ativar_horus_dual_infodose.txt",
+   "timestamp": "2026-12-12T23:42:11.266447-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3505,
+   "sha256": "ffd4df9d7342d75468a01a5767e870c9f02f94b72957c6fe0809bd5a75fdffa5"
+  },
+  {
+   "arquivo_final": "HISTORIA_INFODOSE_KOBLLUX_2019_2026.md",
+   "tipo": "md",
+   "destino": "../05-infodose/HISTORIA_INFODOSE_KOBLLUX_2019_2026.md",
+   "timestamp": "2026-12-12T23:42:10.356152-03:00",
+   "titulo_interno": "A História da Infodose e do KOBLLUX — 2019 a 2026",
+   "espelho": false,
+   "bytes": 4760,
+   "sha256": "69c77b5192f702a469aa69bbad261dfab7c6af01fb9421dfb45dc98be286eeaa"
+  },
+  {
+   "arquivo_final": "mandala_saida.txt",
+   "tipo": "txt",
+   "destino": "../04-portal-uno/codigos/mandala_saida.txt",
+   "timestamp": "2026-12-12T23:40:43.771152-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 346,
+   "sha256": "312d23b2828ca34aa24ff92d3b825d6e73de824c8795d753a62eac7dc96b95eb"
+  },
+  {
+   "arquivo_final": "mandala_visual_kobllux.py",
+   "tipo": "py",
+   "destino": "../04-portal-uno/codigos/mandala_visual_kobllux.py",
+   "timestamp": "2026-12-12T23:40:43.247152-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 668,
+   "sha256": "20f5d3beda03839389d11c6aa89058ee96146d6e16a64ed1230d9c2b417da44d"
+  },
+  {
+   "arquivo_final": "LEITURA_PORTAL_UNO.md",
+   "tipo": "md",
+   "destino": "../04-portal-uno/LEITURA_PORTAL_UNO.md",
+   "timestamp": "2026-12-12T23:38:57.516152-03:00",
+   "titulo_interno": "Portal Uno, textos completos e explicados",
+   "espelho": false,
+   "bytes": 1049,
+   "sha256": "6f31f4890cd2b52893f16c893a3e11587252d6d964926d6a5d40299b05c38f97"
+  },
+  {
+   "arquivo_final": "texto04.txt",
+   "tipo": "txt",
+   "destino": "../04-portal-uno/texto04.txt",
+   "timestamp": "2026-12-12T23:37:38.375151-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2346,
+   "sha256": "d39314d242d142e32940a18652a8158122cad3e86f0c164ea64d9ee788053edf"
+  },
+  {
+   "arquivo_final": "texto02.txt",
+   "tipo": "txt",
+   "destino": "../04-portal-uno/texto02.txt",
+   "timestamp": "2026-12-12T23:37:37.274151-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 57,
+   "sha256": "e27fa064ab6e604de58a3eebf515c9b05cc8fe3d4c9d67c5809028f472197568"
+  },
+  {
+   "arquivo_final": "texto03.txt",
+   "tipo": "txt",
+   "destino": "../04-portal-uno/texto03.txt",
+   "timestamp": "2026-12-12T23:37:31.951006-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2766,
+   "sha256": "c4526d97b85c3f27430b84614b42362ab4049f53850c85e1d8dac9df07b39dc2"
+  },
+  {
+   "arquivo_final": "texto01.txt",
+   "tipo": "txt",
+   "destino": "../04-portal-uno/texto01.txt",
+   "timestamp": "2026-12-12T23:37:30.225151-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3239,
+   "sha256": "e087fb3c04abe2c2ba937844dc5c3c79d287abd628d3f855ce6f7bb3c034f503"
+  },
+  {
+   "arquivo_final": "TRECHOS_KATEX_LATEX_KBLX_E_PROMPTS.md",
+   "tipo": "md",
+   "destino": "../03-linguagens/TRECHOS_KATEX_LATEX_KBLX_E_PROMPTS.md",
+   "timestamp": "2026-12-12T23:35:04.714643-03:00",
+   "titulo_interno": "Trechos KaTeX, LaTeX, KBLX e os prompts explicados",
+   "espelho": false,
+   "bytes": 2160,
+   "sha256": "aa86e78e7a8d2f856d7597a936f9f5170631e4b3c24a77719f23217510350994"
+  },
+  {
+   "arquivo_final": "kb_css_padrao_orbe_v17_2026-12-11.css",
+   "tipo": "css",
+   "destino": "../03-linguagens/kb_css_padrao_orbe_v17_2026-12-11.css",
+   "timestamp": "2026-12-12T23:35:04.710323-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2189,
+   "sha256": "c4786ae812fdc156d224a8f94dfc565af1ce5619e8a4085fa17c08e73e1cb157"
+  },
+  {
+   "arquivo_final": "KATEX_LATEX_OPCODES_AXIOMAS_MAQUINA_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../03-linguagens/KATEX_LATEX_OPCODES_AXIOMAS_MAQUINA_2026-12-12.md",
+   "timestamp": "2026-12-12T23:35:04.710232-03:00",
+   "titulo_interno": "KaTeX, LaTeX, opcodes, axiomas e linguagem de máquina",
+   "espelho": false,
+   "bytes": 2109,
+   "sha256": "ceb8ed550040a710929272c3c12a2d419fd577d1c8b8d3558b64322bd18aa9a0"
+  },
+  {
+   "arquivo_final": "LINGUAGENS_DOCUMENTOS_DRIVE_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../03-linguagens/LINGUAGENS_DOCUMENTOS_DRIVE_2026-12-12.md",
+   "timestamp": "2026-12-12T23:35:04.710127-03:00",
+   "titulo_interno": "Tipos de linguagens nos nossos documentos e no Drive",
+   "espelho": false,
+   "bytes": 1927,
+   "sha256": "08fed0867d6981aa25a59e4a98fc0cbf991c302eaea11148098f93e203adbf19"
+  },
+  {
+   "arquivo_final": "BLUEPRINT.md",
+   "tipo": "md",
+   "destino": "../../portal-vitrine/BLUEPRINT.md",
+   "timestamp": "2026-12-12T23:11:09.971146-03:00",
+   "titulo_interno": "Blueprint, portal de vitrine kobllux.online",
+   "espelho": false,
+   "bytes": 738,
+   "sha256": "c9738fdff543c75ffca9134773888fc6944eee7cdc52c9f04f334b0c18b75a79"
+  },
+  {
+   "arquivo_final": "FERRAMENTAS_E_CODIGOS.md",
+   "tipo": "md",
+   "destino": "../FERRAMENTAS_E_CODIGOS.md",
+   "timestamp": "2026-12-12T23:09:21.278344-03:00",
+   "titulo_interno": "Todas as ferramentas dos documentos",
+   "espelho": false,
+   "bytes": 1064,
+   "sha256": "4e5cc5b04f8685c54ed47c1a08fcf8548dbb1f1a0566742373fa5ac34922fa8e"
+  },
+  {
+   "arquivo_final": "invokeBlueVoice_documento15.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/codigos/invokeBlueVoice_documento15.txt",
+   "timestamp": "2026-12-12T23:09:21.275611-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9360,
+   "sha256": "93f805e242e7e3f430a58e9b5ffa8f65a9e38c69ea05e962a9730bac32ea0c96"
+  },
+  {
+   "arquivo_final": "portal_kobllux.tex",
+   "tipo": "tex",
+   "destino": "../02-kobllux-portal/codigos/portal_kobllux.tex",
+   "timestamp": "2026-12-12T23:09:21.274145-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9295,
+   "sha256": "d06e78b3c1ea493ddef2f1df3bfd8268289f7ce67adb6d4ee0ab6415a21fa8ac"
+  },
+  {
+   "arquivo_final": "README.md",
+   "tipo": "md",
+   "destino": "../README.md",
+   "timestamp": "2026-12-12T23:06:48.219990-03:00",
+   "titulo_interno": "Nós, relatórios dos termos",
+   "espelho": false,
+   "bytes": 636,
+   "sha256": "f26bbe9b1a9857a6b3760d6dbfb5049d6f07cef8b07e1fccb0c852e32fce3536"
+  },
+  {
+   "arquivo_final": "doc19.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc19.txt",
+   "timestamp": "2026-12-12T23:06:48.217749-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1699,
+   "sha256": "72f6504de7816b28448cc252799efb586dc180cb7b588f2fa869a15f60db323b"
+  },
+  {
+   "arquivo_final": "doc18.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc18.txt",
+   "timestamp": "2026-12-12T23:06:48.217695-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2760,
+   "sha256": "183644861147e9d58a5f21802298a9d5366b7ed2b65eec8d0f59448badd71b50"
+  },
+  {
+   "arquivo_final": "doc15.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc15.txt",
+   "timestamp": "2026-12-12T23:06:48.217519-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9360,
+   "sha256": "93f805e242e7e3f430a58e9b5ffa8f65a9e38c69ea05e962a9730bac32ea0c96"
+  },
+  {
+   "arquivo_final": "doc16.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc16.txt",
+   "timestamp": "2026-12-12T23:06:48.217519-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "arquivo_final": "doc17.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc17.txt",
+   "timestamp": "2026-12-12T23:06:48.217519-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "arquivo_final": "doc14.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc14.txt",
+   "timestamp": "2026-12-12T23:06:48.217457-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 4689,
+   "sha256": "3cb8e9930585155d347504782b1c986fbeef02bf22fe39c59ee95b5001d90ea8"
+  },
+  {
+   "arquivo_final": "doc12.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc12.txt",
+   "timestamp": "2026-12-12T23:06:48.217309-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9277,
+   "sha256": "1322cf2f20f0af1c85283ac7e93b92ce1e9d16b234c337aa346a0aa59dcff2f9"
+  },
+  {
+   "arquivo_final": "doc13.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc13.txt",
+   "timestamp": "2026-12-12T23:06:48.217309-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "arquivo_final": "doc11.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc11.txt",
+   "timestamp": "2026-12-12T23:06:48.217252-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 8695,
+   "sha256": "c29febe3aec99323fb35b7196384e9bf0248f42ec11f6feb5d7f85f207a2517f"
+  },
+  {
+   "arquivo_final": "doc10.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc10.txt",
+   "timestamp": "2026-12-12T23:06:48.217198-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 4808,
+   "sha256": "13f928d621c9321946bfa830db785b1fad4969ce41511f0b61dfbac8c38bc247"
+  },
+  {
+   "arquivo_final": "doc09.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc09.txt",
+   "timestamp": "2026-12-12T23:06:48.217141-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2939,
+   "sha256": "e0a8b3d0b0620f0815791996fcb5b86b26ff183bd88474d329e287a0f04155b8"
+  },
+  {
+   "arquivo_final": "doc08.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc08.txt",
+   "timestamp": "2026-12-12T23:06:48.217084-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3001,
+   "sha256": "e2a64a3dbd3b2ba6014b4ec1a5b8bb87986e7a861b4dbbc639afa8dd2c4dd68a"
+  },
+  {
+   "arquivo_final": "doc07.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc07.txt",
+   "timestamp": "2026-12-12T23:06:48.217008-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 5801,
+   "sha256": "403a9bc9fa13100d6442d08607530d50a286da92571e43fd624435793505609e"
+  },
+  {
+   "arquivo_final": "doc06.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc06.txt",
+   "timestamp": "2026-12-12T23:06:48.216944-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 2703,
+   "sha256": "474c5a98d0f8356ca0fb0d186a8dd294f467c7e38f8e1da70c790047255b2958"
+  },
+  {
+   "arquivo_final": "doc05.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc05.txt",
+   "timestamp": "2026-12-12T23:06:48.216872-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1932,
+   "sha256": "447a286dd2afabc1907c6c6408008cc6dcc0cdfb6d0623f59e39cd399e748031"
+  },
+  {
+   "arquivo_final": "doc04.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc04.txt",
+   "timestamp": "2026-12-12T23:06:48.216789-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3442,
+   "sha256": "b403e009dd8fee6b9d74a523c7a100f3a96c3327de5aa0e4339d555ad5db7c9d"
+  },
+  {
+   "arquivo_final": "doc03.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc03.txt",
+   "timestamp": "2026-12-12T23:06:48.216729-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 1915,
+   "sha256": "ffdeb24b272dbd360b73174520aa406f9f05ee41d6e9edcb699b533274caba90"
+  },
+  {
+   "arquivo_final": "doc02.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc02.txt",
+   "timestamp": "2026-12-12T23:06:48.216657-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 9838,
+   "sha256": "fa4af731c3d9816764e718c0603c7567d5f96781cd1812622089ac87bf7636e7"
+  },
+  {
+   "arquivo_final": "doc01.txt",
+   "tipo": "txt",
+   "destino": "../02-kobllux-portal/doc01.txt",
+   "timestamp": "2026-12-12T23:06:48.216588-03:00",
+   "titulo_interno": "",
+   "espelho": false,
+   "bytes": 3243,
+   "sha256": "618b8de8534dff54463b8110ef6011e2348e5ae0302ad55955370b519cfaaecf"
+  },
+  {
+   "arquivo_final": "LEITURA_KOBLLUX_PORTAL_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../02-kobllux-portal/LEITURA_KOBLLUX_PORTAL_2026-12-12.md",
+   "timestamp": "2026-12-12T23:06:48.214490-03:00",
+   "titulo_interno": "kobllux portal, lido completo e explicado",
+   "espelho": false,
+   "bytes": 2575,
+   "sha256": "b906d0464139e9946833cacc85720748e6254bb9560a8037981920f767c30783"
+  },
+  {
+   "arquivo_final": "LEITURA_KOBLLUX_ONLINE_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../01-kobllux-online/LEITURA_KOBLLUX_ONLINE_2026-12-12.md",
+   "timestamp": "2026-12-12T23:06:48.212200-03:00",
+   "titulo_interno": "Leitura individual — kobllux online",
+   "espelho": false,
+   "bytes": 2470,
+   "sha256": "13bb62af507b1a757ce228762fa2618a33e357fba1d8e9b913ca82446800ce98"
+  },
+  {
+   "arquivo_final": "DOCUMENTOS_POR_TERMO_2026-12-12.md",
+   "tipo": "md",
+   "destino": "../00-inventario-termos/DOCUMENTOS_POR_TERMO_2026-12-12.md",
+   "timestamp": "2026-12-12T23:06:48.206145-03:00",
+   "titulo_interno": "Documentos por termo — 2026-12-12",
+   "espelho": false,
+   "bytes": 51576,
+   "sha256": "99a0182b8f72b2c21d9f4f1bdfeb7910335d3b520386bd41329ea2d2e644bf46"
+  }
+ ]
+}

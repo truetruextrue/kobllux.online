@@ -28,3 +28,6 @@ Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos,
 
 ## Camada 2026-12-13 · todos HTML + lote 04
 - index-todos-html.html, LEITURA_TODOS_HTML.md, checkpoint-lote04.json (120/2.373).
+
+## Camada 2026-12-13 · Biblioteca Viva no portal
+- index-biblioteca-viva.html + codex_data.json (160 entradas reais: HTML 30, Python 16, códigos 31, documentos 83), abas VITRINE HTML/PYTHON/CODIGOS/DOCUMENTOS/LOG, busca, modal render/código/copiar, a partir do HTML Delta Cubo enviado por Nephesh.
