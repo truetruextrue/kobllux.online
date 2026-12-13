@@ -7,3 +7,6 @@ index-interativo.html: capítulos clicáveis, abas renderizado/markdown/código/
 
 ## Camada 2026-12-13 · Livro Vivo 2019–2026
 Aplicativo de abas e páginas igual ao desenho do documento, anos 2019–2026, lacuna 2020 nomeada, capítulos clicáveis renderizado/markdown/código/hash. Zip Codex Azure lido por inteiro.
+
+## Camada 2026-12-13 · cores paletas botoes render no lugar
+- index-cores-botoes.html, ordem literal Livro Digital + DESIGN + ORBE v17, clique renderiza no card sem scroll.
