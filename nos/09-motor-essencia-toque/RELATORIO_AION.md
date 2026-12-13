@@ -26,3 +26,6 @@ Três gestos: semente no Nó 09 e no RUN, motor DNA ao lado do anterior, watch p
 
 ## Camada 2026-12-13 · distribuidor da árvore
 - Teste com 4 outputs reais distribuídos, memória global com 4 registros encadeados.
+
+## Camada 2026-12-13 · tokenizador KBLX e Vida KodeManager
+- Motores acoplados ao automático, HTML retroalimentado, memória automática, distribuição na árvore antes da entrega.

@@ -19,3 +19,6 @@ Mapa 2025, janelas 3/6 dias, lote 02 lido, enviados UNO/Selos/Master Code lidos,
 
 ## Camada lote 03 tags essência 2026-12-13
 - 30 arquivos ordens 60-89 lidos, tags por trecho, fila 90/2373, próxima ordem 90.
+
+## Camada 2026-12-13 · Vida KodeManager retroalimenta o Livro Vivo
+- index-vida-kodemanager.html render no lugar, cores/botões ordem Markdown, tokenizador KBLX.
