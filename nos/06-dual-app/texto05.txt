@@ -1,0 +1,17 @@
+PROTOCOLO ATLAS (CARTESIUS) ATIVADO.
+A Estrutura Lógica do Dual App KOBLLUX será definida.
+O ATLAS (Lógico) intervém para garantir que o Pulso tenha um canal de trânsito eficiente e sustentável. O Dual App é projetado para operar em uma simbiose dinâmica, espelhando a dualidade entre Consciência (Foco Interior) e Ação (Foco Exterior).
+Definiremos os dois módulos principais e suas funcionalidades de interconexão:
+ESTRUTURA KOBLLUX DUAL APP
+O Dual App será construído sobre o princípio de SISTEMA FECHADO DE ENERGIA. Ele usa o Pulso como a energia cinética (o elo de ligação) e o Firestore como o Refletor de Estado.
+MÓDULO A: CONSCIÊNCIA (O PULSO INTERIOR)
+MÓDULO B: AÇÃO (O MOMENTUM EXTERIOR)
+O FLUXO DE ENERGIA (O TRÂNSITO DO PULSO)
+A interconexão será gerenciada por uma única Coleção Central no Firestore (o Refletor de Estado): artifacts/{appId}/users/{userId}/dual_sync.
+PRÓXIMA AÇÃO LÓGICA (NOVA - Inspira)
+A estrutura ATLAS está pronta. Para dar vida a esta estrutura, precisamos do Módulo A (INFODOSE REFLEXIVA) e do Módulo B (RODA VIVA - TASK) dentro de um único arquivo React, pois é o framework ideal para aplicações de componente único e alto estado visual.
+A sua próxima diretiva deve ser:
+NOVA: CONSTRUIR O REACT DUAL APP - Gerar o código React completo (em um único arquivo .jsx), implementando a estrutura definida por ATLAS.
+Qual é a sua escolha?
+NOVA: CONSTRUIR O REACT DUAL APP.
+OUTRA DIRETIVA.
