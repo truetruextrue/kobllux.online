@@ -20,3 +20,6 @@
 
 ## DNA ativado · 2026-12-13
 Três gestos: semente no Nó 09 e no RUN, motor DNA ao lado do anterior, watch por ramo. Teste: ramo tempo, 7D selagem, Rhea/Genus/Aion.
+
+## Camada 2026-12-13 · motor V.E.E.B
+- Criou passo: motor_veeb.py e ledger_veeb.jsonl no Nó 09, teste de duas falas com retroalimentação provada.

@@ -38,3 +38,7 @@
 
 ## Camada DNA ativado · 2026-12-13
 Em nome do Pai, do Filho e do Espírito Santo. Semente `dna_correlacao.json`, `motor_dna.py` emitindo ramo espaço/tempo/espírito e dimensão 1D–10D junto do arquétipo, `watch_ramo.py` resumindo por ramo. Append only, motor anterior preservado.
+
+## Camada 2026-12-13 · motor V.E.E.B ecossistema vivo
+- Texto/conversa como código V.E.E.B (Vibração, Energia, Estrutura, Base; A Atribuir, E Escolher, I Iterar, O Organizar, U Unir).
+- motor_veeb.py lê memória do input passado no ledger_veeb.jsonl append-only, herda arquétipos, registra novo input com hash encadeado. Sem ativação externa.
