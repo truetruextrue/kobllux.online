@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Dual · Arquétipos Girando · reprodução</title>
+<!-- Reprodução fiel em HTML puro do ArchetypeInterface.jsx encontrado dentro do Memory Dual
+     (espelho_input.txt). Não é o original: o original é JSX React, preservado ao lado em
+     memory_dual_codigo_original.jsx.txt. Sons /sounds/*.mp3 não vieram no documento. -->
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#000,#111827,#000);min-height:100vh;padding:32px}
+.ciclo{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:48px}
+.gira{width:64px;height:64px;border-radius:50%;border:0;background:#fff;color:#000;font-size:28px;cursor:pointer;animation:girar 9s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+.etapa{font-size:20px;letter-spacing:.15em}.chrono{font-size:12px;color:#d1d5db}
+.grade{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;position:relative;z-index:1}
+@media(min-width:768px){.grade{grid-template-columns:repeat(4,1fr)}}
+.card{border:0;border-radius:16px;padding:24px 12px;color:#fff;cursor:pointer;text-align:center;transition:transform .3s}
+.card:hover{transform:scale(1.05)}.card:active{transform:scale(.95)}.card.ativo{outline:3px solid #fff}
+.card .nome{font-size:20px;font-weight:600}.card .frase{font-size:12px;opacity:.9}
+.memoria{margin-top:48px}.memoria ul{font-size:14px;color:#9ca3af;max-height:256px;overflow:auto}
+</style></head><body>
+<div class="ciclo">
+  <button class="gira" id="avancar" aria-label="Avançar ciclo">⟳</button>
+  <div class="etapa" id="etapa"></div>
+  <div class="chrono" id="chrono"></div>
+</div>
+<div class="grade" id="grade"></div>
+<div class="memoria"><h2>📖 Memória Viva</h2><ul id="memoria"></ul></div>
+<script>
+const archetypes=[
+{name:'Atlas',grad:'linear-gradient(135deg,#3b82f6,#1e40af)',sound:'/sounds/atlas.mp3'},
+{name:'Nova',grad:'linear-gradient(135deg,#a855f7,#db2777)',sound:'/sounds/nova.mp3'},
+{name:'Vitalis',grad:'linear-gradient(135deg,#ef4444,#ea580c)',sound:'/sounds/vitalis.mp3'},
+{name:'Pulse',grad:'linear-gradient(135deg,#f472b6,#b91c1c)',sound:'/sounds/pulse.mp3'},
+{name:'Artemis',grad:'linear-gradient(135deg,#16a34a,#0e7490)',sound:'/sounds/artemis.mp3'},
+{name:'Serena',grad:'linear-gradient(135deg,#34d399,#14b8a6)',sound:'/sounds/serena.mp3'},
+{name:'Kaos',grad:'linear-gradient(135deg,#000,#eab308)',sound:'/sounds/kaos.mp3'},
+{name:'Genus',grad:'linear-gradient(135deg,#fb923c,#ca8a04)',sound:'/sounds/genus.mp3'},
+{name:'Lumine',grad:'linear-gradient(135deg,#fde047,#fff)',sound:'/sounds/lumine.mp3'},
+{name:'Solus',grad:'linear-gradient(135deg,#4b5563,#1f2937)',sound:'/sounds/solus.mp3'},
+{name:'Rhea',grad:'linear-gradient(135deg,#4f46e5,#7e22ce)',sound:'/sounds/rhea.mp3'},
+{name:'Aion',grad:'linear-gradient(135deg,#22d3ee,#6366f1)',sound:'/sounds/aion.mp3'}];
+const respostas={Atlas:"Eu organizo o fluxo com sabedoria cósmica.",Nova:"Inspiração viva brota do silêncio eterno.",Vitalis:"Energia vital em expansão harmônica.",Pulse:"Emoção é linguagem que dança.",Artemis:"Descubro o mapa sagrado do invisível.",Serena:"Cuido do campo. Nutro o espaço sagrado.",Kaos:"Eu sou o rompimento que revela a verdade.",Genus:"Mãos moldam o invisível em forma.",Lumine:"A luz dança comigo, leveza é minha lei.",Solus:"Silêncio ritual, espelho da essência.",Rhea:"Estou em comunhão com todos os elos.",Aion:"Sou o tempo vivo, ritmo da eternidade."};
+const ciclo=["🜄 Memória","🜁 Inteligência","🜂 Tempo","🛠️ Ação","♻️ Integração"];
+let etapa=0;
+const chrono=()=>{const n=new Date();return{hora:n.getHours()%12,minuto:n.getMinutes(),segundo:n.getSeconds()}};
+function falar(t){const v=new SpeechSynthesisUtterance(t);v.lang='pt-BR';speechSynthesis.speak(v)}
+function salvar(arquetipo){const m=JSON.parse(localStorage.getItem('banco_kobllux')||'[]');m.push({arquetipo,etapa:ciclo[etapa],tempo:chrono()});localStorage.setItem('banco_kobllux',JSON.stringify(m));renderMemoria()}
+function renderMemoria(){const m=JSON.parse(localStorage.getItem('banco_kobllux')||'[]');document.getElementById('memoria').innerHTML=m.slice(-10).reverse().map(i=>`<li>[${i.tempo.hora}:${i.tempo.minuto}:${i.tempo.segundo}] → <strong>${i.arquetipo}</strong> em <em>${i.etapa}</em></li>`).join('')}
+function render(){document.getElementById('etapa').textContent=ciclo[etapa];const c=chrono();document.getElementById('chrono').textContent=`Hora: ${c.hora} | Minuto: ${c.minuto} | Segundo: ${c.segundo}`}
+const grade=document.getElementById('grade');
+archetypes.forEach(a=>{const b=document.createElement('button');b.className='card';b.style.background=a.grad;b.innerHTML=`<div>✦</div><div class="nome">${a.name}</div><div class="frase">${respostas[a.name]}</div>`;b.onclick=()=>{document.querySelectorAll('.card').forEach(x=>x.classList.remove('ativo'));b.classList.add('ativo');try{new Audio(a.sound).play()}catch(e){}salvar(a.name);falar(respostas[a.name])};grade.appendChild(b)});
+document.getElementById('avancar').onclick=()=>{etapa=(etapa+1)%ciclo.length;render()};
+setInterval(()=>{etapa=chrono().hora%ciclo.length;render()},1000);
+render();renderMemoria();
+</script></body></html>
