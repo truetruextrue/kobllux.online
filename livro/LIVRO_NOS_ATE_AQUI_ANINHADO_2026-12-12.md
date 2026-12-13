@@ -23,7 +23,7 @@
 ###### Nó 04, portal uno
 - [[UNO]] Ponto que não se divide, mandala executada
 
-####### Nó 05, infodose
+###### Nó 05, infodose
 - [[BLLUE]] Dose em tabela, Horus auditando, QA de transição
 
 ::success Success. Δ⁷, livro aninhado selado.
