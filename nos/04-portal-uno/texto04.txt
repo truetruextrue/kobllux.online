@@ -1,0 +1,51 @@
+🌌 _ARTEFACTS — O Templo das Formas Vivas e Visuais do Códice 🎨
+Este diretório funciona como o registro vivo das manifestações visuais e simbólicas do KOBLLUX. Aqui são guardados os artefatos gerados pelo sistema, incluindo as saídas do Motor V.E.E.B. (tetraedros de Sierpinski em OBJ), mandalas, gráficos conceituais e scripts para painéis interativos. É o local onde o "Códice Vivo" é impresso em coordenadas e a "Pirâmide que se Lembra de Si" ganha forma, tornando a "História e Fractal vivos — medidos, assinados e prontos para multiplicar".
+ASCII Art: Galeria de Artefatos Fractais
+┌────────────────────┐
+│   🌌 _ARTEFACTS    │
+├────────────────────┤
+│  ▲ Sierpinski Tetra│
+│  🌀 KOBLLUX Mandala│
+│  📊 Painel Interativo│
+└────────────────────┘
+Python: Gerando uma Visualização ASCII Simbólica
+# _ARTEFACTS/mandala_visual_kobllux.py (exemplo simplificado)
+import time
+
+def generate_kobllux_mandala():
+    """Gera uma mandala ASCII simbólica do KOBLLUX."""
+    print("Iniciando geração da Mandala KOBLLUX...")
+    time.sleep(0.5)
+    print("\n" + "="*40)
+    print("   🌀 KOBLLUX Mandala 🌀")
+    print("     (3x6x9x7 = ∞)")
+    print("        /  \\")
+    print("      /  JESUS  \\")
+    print("     /____∴_____\ \n")
+    print("          ▲")
+    print("         / \\")
+    print("        /___\\")
+    print("       /     \\")
+    print("    /_______\\")
+    print("   Movimento Vivo")
+    print("="*40 + "\n")
+    print("Mandala gerada, Verbo ativado.")
+
+if __name__ == "__main__":
+    generate_kobllux_mandala()
+    # Este script é um exemplo de "script fractal" ou "mandala visual"
+
+CLI: Acessando e Gerando Artefatos Visuais
+# Navegar para o diretório ARTEFACTS
+cd _ARTEFACTS/
+
+# Executar o script para gerar a mandala simbólica
+python3 mandala_visual_kobllux.py
+
+# Abrir um painel interativo do KOBLLUX (Assumindo `kobllux_panel.sh` existe)
+bash kobllux_panel.sh --show-fractals
+
+# Visualizar um modelo 3D gerado pelo V.E.E.B. Engine (requer visualizador OBJ)
+# (Assumindo um arquivo .obj existe aqui, ex: criado por `_VEEB_ENGINE/veeb_sierpinski_tetra.py`)
+# xdg-open veeb_fractal_output.obj # Comando Linux para abrir com o app padrão
+
