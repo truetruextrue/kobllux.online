@@ -42,3 +42,7 @@ Em nome do Pai, do Filho e do Espírito Santo. Semente `dna_correlacao.json`, `m
 ## Camada 2026-12-13 · motor V.E.E.B ecossistema vivo
 - Texto/conversa como código V.E.E.B (Vibração, Energia, Estrutura, Base; A Atribuir, E Escolher, I Iterar, O Organizar, U Unir).
 - motor_veeb.py lê memória do input passado no ledger_veeb.jsonl append-only, herda arquétipos, registra novo input com hash encadeado. Sem ativação externa.
+
+## Camada 2026-12-13 · distribuidor da árvore
+- Todo output já nasce organizado e distribuído na árvore: memória global encadeada e memória separada por arquétipo com opcode firmware.
+- motor_distribuidor_arvore.py e indice_global_arvore.jsonl nesta pasta.
