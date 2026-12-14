@@ -1,0 +1,734 @@
+{
+ "archive": {
+  "name": "apps.7z",
+  "size": 7726893,
+  "md5": "f7651a706dfb1d0ea7964c03833d692b",
+  "files": 139,
+  "content_bytes": 81909825
+ },
+ "generated": "2026-11-16",
+ "root": "apps/",
+ "files": {
+  "AI/ChatGPT/KOBLLUX_DELTA7/README_DELTA7.md": {
+   "size": 2304,
+   "md5": "b4abae52f75d81b769b9d8910c20ecd7",
+   "sha256": "64d8d7cb71003c6daab1e3d6b11a94064906da972179a7afd28f13ee3597f491"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/config/archetype_kobllux.yaml": {
+   "size": 598,
+   "md5": "580c2ad856326c7dcf871a5e6d25c386",
+   "sha256": "dc94c8a82f0b8f4e4d4696aadd332f789776229bb9f75f4219b87bc544bd5d5a"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-313.pyc": {
+   "size": 3849,
+   "md5": "cfe91eca17fcfe30cba2c6e7297e6423",
+   "sha256": "5ff5ac813358b7684c41d57bf2e476a0bf29457f8f5436eae0cf72744fd4e0f4"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-314.pyc": {
+   "size": 4574,
+   "md5": "4c7e3d03beec5e74d5d53d3b183f14a0",
+   "sha256": "bdea0e89c136ef5560558cc1c528a6a2a7742e8d407530e136367dedd0f2bc76"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/engine.cpython-314.pyc": {
+   "size": 13382,
+   "md5": "6997d9afe7332039177654795cf76eb9",
+   "sha256": "6f7fb042ae0f4caa38fda4732bc5053353aaa6c97911a80bafec203ca3970d0c"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/integrator.cpython-314.pyc": {
+   "size": 12226,
+   "md5": "01458cd4e3f6a989e5b697c09891f62b",
+   "sha256": "5e4be23f1b8fd16010d7b797d2c8c0bacf5f18d69afc81cb275aeaba797683d7"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/memory_context.cpython-314.pyc": {
+   "size": 13155,
+   "md5": "ec5a3a31394c7d0571809ed43e38cbce",
+   "sha256": "4e365f8b8b020c4d5c672dce84bf7158d7564c696889ea30a7a51ebcc3f17ae8"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/model_gateway.cpython-314.pyc": {
+   "size": 9973,
+   "md5": "3275eb53f75d0961905d5b2aa4ac4c1c",
+   "sha256": "f5287853ca077231af912033dda0dc9d76338f624f817e160b9e698bd37d1a08"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/scanner.cpython-314.pyc": {
+   "size": 6076,
+   "md5": "f3b0e96a3fb2e4b5ffeb242ef27986be",
+   "sha256": "12d35af282a3904fa4faec78473d2084ca8e1e539c208a7078e20688b624f3a6"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-313.pyc": {
+   "size": 2387,
+   "md5": "bca244d7037164debb8120923d2278d6",
+   "sha256": "ca61ef129ec954582c6c92f472f23aa6367df278ad0da1d1cd483c393df14125"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-314.pyc": {
+   "size": 2459,
+   "md5": "d542dca20dd0bcee7174afd542d431f3",
+   "sha256": "ddf28b4874a181e5e65b4e84e92b9c7178de1752cd5bd618d9366308d71ab2a7"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py": {
+   "size": 2484,
+   "md5": "6f29472f67bbdcbe30281cc3111646ca",
+   "sha256": "099637bf3f4398cad6d3639b998a45cb0979be9541aefe3c36ba1f58d81a3880",
+   "struct_sig": "88956b5aa74af99d6511ec815ca7dd0856992f31104f1dbb20855f6bf1c9bb59"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py": {
+   "size": 7724,
+   "md5": "92ef14e9a5ac9b2ec6df348b50d69304",
+   "sha256": "7a30cf1228087536a0954dd8a202e4dbaa8a1b6b5e06d1af6453b9d87fe4168f",
+   "struct_sig": "a5e6883cfe176f35cc881e97d847692d0b11f739388871189f9e0cd1ef10f5ac"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py": {
+   "size": 10057,
+   "md5": "168c5304e361ac1f8907cc67191ad43f",
+   "sha256": "8a780a33ede4208396eafc5370106cb20e0b1f7512ea9941739119958ac06400",
+   "struct_sig": "a7ec1a92ee55ac83f2daedb664e76bc1bb03676b9a08877fda986ec073cf0cc7"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py": {
+   "size": 6727,
+   "md5": "eea3aca2ea8040555e31c9f126d47e53",
+   "sha256": "e1f90c3a63599e7a7ff337958e6252bf14f84f61ad99e84ce189b388ff9678ff",
+   "struct_sig": "f28cf2631d622faaef7bf6d5a6b83b937f1ee033ee376d29c9946304be831636"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py": {
+   "size": 5636,
+   "md5": "d5372f39acef7345a45f6562dbd18e7b",
+   "sha256": "55b88cd0d1485d62b7e5f7df07512b2c37310deb59a59695fa76338379faddc5",
+   "struct_sig": "ca947b55bf6c9f55ddb1c8b33bf0a15d7c3297feba01b6bb801a434a402acd92"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py": {
+   "size": 12521,
+   "md5": "0d9143f2cc0ac8200cb388c7a32f1457",
+   "sha256": "f5422be979169172263e3bd10b8fed2ceffa1eb4080c792fc893b45663c98ea6",
+   "struct_sig": "671317d50c8c05882eeb258da5b5bb31ab72cd6a67d58572e1d01994f2dc0846"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py": {
+   "size": 3377,
+   "md5": "13307e7e438e175e81270f3c164de9c9",
+   "sha256": "e8451da14365d1001b574cff70acdb2eed749651f0362c75518cd9070c2f2c52",
+   "struct_sig": "5477971451e6112e3744b850a7e72714d3045489cb06369e9a67f89beeefa983"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py": {
+   "size": 1159,
+   "md5": "e32d0e2b7640fc594cf9b2fbdd408e1a",
+   "sha256": "a821e81c503c1ac131ea4ce9e1d36699b460124e5822141a163989fa5cdf8b92",
+   "struct_sig": "8545b91e6344aee5b7c7ff378c1f67d50df234b2b6dc5899b6e86d795abef560"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py": {
+   "size": 2484,
+   "md5": "6f29472f67bbdcbe30281cc3111646ca",
+   "sha256": "099637bf3f4398cad6d3639b998a45cb0979be9541aefe3c36ba1f58d81a3880",
+   "struct_sig": "88956b5aa74af99d6511ec815ca7dd0856992f31104f1dbb20855f6bf1c9bb59"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py": {
+   "size": 10057,
+   "md5": "168c5304e361ac1f8907cc67191ad43f",
+   "sha256": "8a780a33ede4208396eafc5370106cb20e0b1f7512ea9941739119958ac06400",
+   "struct_sig": "a7ec1a92ee55ac83f2daedb664e76bc1bb03676b9a08877fda986ec073cf0cc7"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/observer.py": {
+   "size": 12521,
+   "md5": "0d9143f2cc0ac8200cb388c7a32f1457",
+   "sha256": "f5422be979169172263e3bd10b8fed2ceffa1eb4080c792fc893b45663c98ea6",
+   "struct_sig": "671317d50c8c05882eeb258da5b5bb31ab72cd6a67d58572e1d01994f2dc0846"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/INSTALL_TARGET.txt": {
+   "size": 69,
+   "md5": "133f66c8cf2d59d834942a49619a8e74",
+   "sha256": "dfdf9af80122cb8a557c5421bc51b200e25d9be749d53d360e472569dbbd4895"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/engine.py": {
+   "size": 5185,
+   "md5": "de8217cf84a7408fb2eeacfebead9c97",
+   "sha256": "b4bc7900a2fb3830728c0f20dca42a1a7cd2234fd2954f811097166d1226c4df",
+   "struct_sig": "4fd16dac89153650f8098633d17abba30e705a967a423cc3fd68b929cabfbd04"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/model_gateway.py": {
+   "size": 2454,
+   "md5": "26756e934fdadbbd85b7dc7535e87b52",
+   "sha256": "ca3e5958b1cf844aa6df0e2e402e00e48b01a2d203e63b4f5baf69123ad78ae2",
+   "struct_sig": "58953f3a0976beba68865826893f3f437e7993cd82ee2e4e9fb8c89ff6f841d4"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414655999230Z_fa8371a2.json": {
+   "size": 1477854,
+   "md5": "919b6d5f20c6d621e6076d87a7dce5da",
+   "sha256": "02cccef5850eb080fce99b9f5a978fd310aef46e6d526f920b283fe32695075c"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414772716157Z_b38071a7.json": {
+   "size": 1461117,
+   "md5": "a381da49e48437b327f987a6f2875e02",
+   "sha256": "34d02eba5085b730241a3a2ef9a080df7f2a0d3d017b68e5847800e3b7cb18c2"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414843100376Z_7c8ca830.json": {
+   "size": 1574365,
+   "md5": "634282bd1468b98faef61fd2acc70d68",
+   "sha256": "52362ee58cd6ce4be4fb45bbd2195205496f084933c4989610210159a5da228f"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414904492719Z_2866ac53.json": {
+   "size": 1535550,
+   "md5": "24b82d0074c70ee4f47567eba8cf962b",
+   "sha256": "90a084b7646a1a2b94040f442b666672d3428ac48ef91ee0dd828dfa2e753065"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414962032251Z_a561a432.json": {
+   "size": 1468372,
+   "md5": "60da81784191412dbf38720167e02ce1",
+   "sha256": "1a908c0ecf98f483b1ddfbc1d8ccd5eb4acabf56df8895779448e9aed93ad05c"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415018428605Z_d746cac2.json": {
+   "size": 1629712,
+   "md5": "890cfd709f0d32edb2f3ab54d0c792a4",
+   "sha256": "428f36612f1c048c5ecb69e5ca482fd0357e2154358b427c4dcb9c70ab4453b4"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415077596834Z_5134c326.json": {
+   "size": 1606635,
+   "md5": "77c8d62bf31bb926c2460a00380305e2",
+   "sha256": "38e4f34274be21cd246c5e8d0e6f0c85fd12ae30115483fc692a3238d1dd5424"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415136353084Z_fc19c6bc.json": {
+   "size": 1468868,
+   "md5": "2e9fe1648b657a996292b8b06ae9165b",
+   "sha256": "1e8b3241a847bd42015972b49b15006687cf057fe8bd78d9a1a10159768df761"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415193335376Z_4f34194e.json": {
+   "size": 1536454,
+   "md5": "d133910c2571d32febda3e44c3d1ecec",
+   "sha256": "bd696d0eee7bdaa93456fed49fcb22ede6573cef70ba5298ed082ecf2f222f74"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415250889803Z_0f2e99ea.json": {
+   "size": 1463306,
+   "md5": "529ce19bd764951536cf9c08737ac7bd",
+   "sha256": "87af33e2c8e9ea893a67054cac3a823e1412af7f7a51780e921fa4cfd85c2443"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415307609803Z_f72277c6.json": {
+   "size": 1572223,
+   "md5": "2e3b77212766bfe1d9997389ad0e15bc",
+   "sha256": "fa4bda3df17828ed77ae62097de82db1f5dd119de3908d6bc661d3a30405a9a1"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415365667719Z_1ffeb0f7.json": {
+   "size": 1564273,
+   "md5": "ae2b4990b449a39a40ca74ec6f16e1ab",
+   "sha256": "cbbe5c92277ea1f7d183e551b936d0f195e50ee522b878e36f22886c5ea79d26"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415423869646Z_aae326e5.json": {
+   "size": 1141708,
+   "md5": "75544f279284ec24d7fa38b7a5f1f3a3",
+   "sha256": "932ac77516f1ae7dfa0be939436cea6eb966f26047d15600008de6bd81e80ce5"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415476283084Z_3b7fedde.json": {
+   "size": 1144597,
+   "md5": "7272cdc60b5133ebc350a22a0d5d2541",
+   "sha256": "3fb05ca3e5409eafc98cb0ba58e22da2a16a1ca9d091f80448849ef41b0c551b"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415529203761Z_1989f699.json": {
+   "size": 1142233,
+   "md5": "f5be43f407d7696e8a23a01a73b12547",
+   "sha256": "faf7a557198cb91834ee32b2e56fb0733c22373c33d95080afa42577beccac8f"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415581802250Z_baba388e.json": {
+   "size": 1148814,
+   "md5": "26d4a15321afbc328d4ff52a105d1db4",
+   "sha256": "db34b2746d1cd98c2a31cef69a3b77c10253b88055c32fa7af8be2237ad250d6"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415634492511Z_7540aded.json": {
+   "size": 1144622,
+   "md5": "7c53cc460f27d9ce624bc092e35dc67e",
+   "sha256": "3455cfa5735d6f2f42d8d3e72788ad79a0a8f6e5a5370b400170555daf5f8d50"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415687415636Z_e61f25ee.json": {
+   "size": 1264109,
+   "md5": "39a0111edb049fef5926b1508dc1ea56",
+   "sha256": "34d656e9cde8eedf7a3c19149abc35f061ee43a4bdf04dca97314f4b800ae7ec"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415741791521Z_32402747.json": {
+   "size": 1560095,
+   "md5": "23bf6c5e37fc397015acd8377399ab7a",
+   "sha256": "e107ef30de62ba63ce63cdf0d1a26dc91058f9e1615967fc9da9f5adebc5bde2"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415800532511Z_1fed5ebe.json": {
+   "size": 1581776,
+   "md5": "8c9953da5af53af8e59e920437d7e6b1",
+   "sha256": "a1bc2fe8b44ae295d1dc8063059c5ca0c160f7bebd618cd0e54eb22fbe8b2f13"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415859778448Z_a9328484.json": {
+   "size": 1719167,
+   "md5": "271598201e3ab5301fba8cb61ac89250",
+   "sha256": "a0762fa765b5892c18ee8a31c4af8979891996cd8bb4396b8e0176806c2fd36e"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415920813292Z_4b2552f4.json": {
+   "size": 722498,
+   "md5": "76cb94e323a00ea41511cf7bdbd20dca",
+   "sha256": "9fe1fea0fdf8bfd93449858dbb17309e6d805e1f0b6153beabf675d50c753a7b"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802229693206Z_4e78d3dd.json": {
+   "size": 1477854,
+   "md5": "4cd4efc877c4381dc768435e97249094",
+   "sha256": "6ce2e9e0f7c5d193832b55dd898551278192ea74759d48875a88740d8fbee048"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802346251695Z_5840d46d.json": {
+   "size": 1461117,
+   "md5": "7ade23a1ba8c043b2b4b83b9218165e6",
+   "sha256": "18eb4dd8317b0a463d12e48f4df3f98c6c748a13368f34ce40c8118e55339160"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802419072528Z_30870afa.json": {
+   "size": 1574365,
+   "md5": "bf5d4a7254cd4b0b4455f056a958d6b7",
+   "sha256": "0b0a75a518e24e5e0b939d1b1167699a169a0f1c23687baf35ded7f97bb19ecf"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802481574299Z_3ff67cf3.json": {
+   "size": 1535550,
+   "md5": "f9b8c86c37a539c354f7607e4440b8f2",
+   "sha256": "368e1c3c399e61d451e01b3c47eade6e95a784aa1e01a25f966e174b878228f4"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802538963570Z_23a7311c.json": {
+   "size": 1468372,
+   "md5": "b8b6cb99c3f9d88a833dcf729fbf21f9",
+   "sha256": "771c1bfbdc58b9da700caa40382369a66ba7046ad28834e99eac2bdaea72bd4a"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802595052476Z_9e974f7c.json": {
+   "size": 1629712,
+   "md5": "49ffc3e9fdb4be8596ac546bfb9e6bd6",
+   "sha256": "be03be792ef9b49f13d950c6b4ff0355806194acc1fc8193fbda1d67093a648e"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802653661695Z_669f9cd1.json": {
+   "size": 1606635,
+   "md5": "72852c71afc565593202423990562f85",
+   "sha256": "8030aedd2d07fd67eb9ab48b9adf146388f75188b43aa14b591a8cc54978da02"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802711805862Z_041ae93c.json": {
+   "size": 1468868,
+   "md5": "471620db04ebf05e3a86847773687055",
+   "sha256": "b0b668b059b3c2258b0f64c9bc11fe677e9577f1432bb03eee9ed3810a74a506"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802768327685Z_eb5111ed.json": {
+   "size": 1536454,
+   "md5": "8d1e1eaafbe427982585e2a086506b1d",
+   "sha256": "24931683aaa7b833893c52f8aa27ed2cd81d178046d4e6393c31125011c4350b"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802825205185Z_3fcf43e0.json": {
+   "size": 1463306,
+   "md5": "694de8d84b581746cc7bbb636b1431d1",
+   "sha256": "b5247191c59bcb7fa79fc707af7b91a9063af630710d7c5535dacfb8c5a7aaa4"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802881577893Z_c7c75a24.json": {
+   "size": 1572223,
+   "md5": "fcc1e2055150238173a4eaa8cf25e0ba",
+   "sha256": "0dd36aa1a2ba940d87d45d38d603254aa5d9ee923a087c40787a7f0cc1bb8920"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802939284820Z_9b22739d.json": {
+   "size": 1564273,
+   "md5": "4a931b70ceb091c872f6b44b4c2ccfe9",
+   "sha256": "194d0a31dac9a8dfa937a89738cc452f2fc88590f65a7d8fb6eb71353f21f21f"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802996776487Z_d96102d4.json": {
+   "size": 1141708,
+   "md5": "03f408e0fb5ed6ef975e1d7ae202f57d",
+   "sha256": "943df52571de6366f5f02812a44022f8ac20d3a410547bcc473040b2078a60c9"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803049101382Z_405bbfb4.json": {
+   "size": 1144597,
+   "md5": "1a5cbbbd8178dbf3d4d5e34edc947358",
+   "sha256": "2fe63a31f715531a0ecdb94f2ca6aee09449ef46b2f6b4eb3a92a41ec254eab9"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803101467737Z_178a2e1c.json": {
+   "size": 1142233,
+   "md5": "60161a85fb5c28e5f6bea781fce429bc",
+   "sha256": "630a229819f815072ed07a9c4bf2f58c96c9706a4eaa91347232150209974eeb"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803153210653Z_34118356.json": {
+   "size": 1148814,
+   "md5": "e72dc961d2f4347874e671d15ab230f2",
+   "sha256": "6231904c5941c015b08a5962c03a3ad9a22a893d55d22c3992731ccd911f2263"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803205111018Z_c6fb6b5e.json": {
+   "size": 1144622,
+   "md5": "5b9c915ceb4d47736c0744ab7edda4b4",
+   "sha256": "abd0b12841d3fbc001a1d41cd5ce6ce39c242221d8eb88304190b2052ec63e92"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803257228153Z_01dff4b2.json": {
+   "size": 1304247,
+   "md5": "ad0cf72237886926b5d0976e4e506294",
+   "sha256": "0e827c271e249eeff8425738a1a7f513a38a90d8f2a7e2e305334baad9c4b94d"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803311721278Z_e44f6d67.json": {
+   "size": 1564726,
+   "md5": "ebcaf8c6116143e0116f0360e97a4684",
+   "sha256": "913f4d2b0f4f7ce5ce912e28d445ebf891bcab7fe8df63c67a233bee074cc419"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803369678570Z_7d235791.json": {
+   "size": 1561100,
+   "md5": "c55cb897f59fefba662d6c37c43513df",
+   "sha256": "fcac39a45e33948fa45d4e4aaeb3fff6b7d3ce361794df3e48d4120dcc423b39"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803428535236Z_91684263.json": {
+   "size": 1705025,
+   "md5": "e9ec4ef06d04fb8e7dc15f7fd6767891",
+   "sha256": "25aa5eb3c06fbcc95b3f0ae9b5159b90599921ff7358d4acd2e8571180504789"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803488963674Z_a00eb4cf.json": {
+   "size": 1349649,
+   "md5": "79d850376dc0efd85f8b25df6be666e1",
+   "sha256": "b09ab98a9ca74d14ef2acc0c634a960c74fee085b2b486e4a27ec6e959b099ab"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803543413622Z_cfe23c11.json": {
+   "size": 1803597,
+   "md5": "d910c5d9663d712b7b5d7b66d0e02e5a",
+   "sha256": "572d6932287cc3c569e5f58f2c41e868d42a02acec8fd42ad12bfa6b178aefc5"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803605274924Z_466e679f.json": {
+   "size": 2690123,
+   "md5": "f00acdead64c11e674e4b7956393846c",
+   "sha256": "aee1e5563b04e2683412e0d811d20bd9c92f1c184ffb68a3280a77528114b299"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803681023257Z_aa4a6d91.json": {
+   "size": 2391968,
+   "md5": "cacd46574b38777ddb0e8c6784f2f106",
+   "sha256": "436901dd189aadaa389bea15ffe264ad3edb982c97df15ef432f1e6ae48b14d8"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803750787372Z_37670992.json": {
+   "size": 1916274,
+   "md5": "a1cdcbdbf5f169a8c8abe1b01234ae87",
+   "sha256": "92863ee35530e521f0642bc2bf1cfea1dc9dd9630dda6e6e425c5bcb0f5eb88f"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803812972580Z_288f0b87.json": {
+   "size": 906401,
+   "md5": "27659fb05f782554c084ddaefc83626b",
+   "sha256": "1151f6b322d8e07d8c3d6ed4f3cda1fb25f5f2f71e8792bf5ae207f993734f0c"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/scan_errors_20261116T042415955691573Z_0f6571c4.json": {
+   "size": 132,
+   "md5": "2d65561f3876f71d13eb8de714fc6960",
+   "sha256": "87c75274eb59c23a5e67ad817b6159f4e6fcd553a2702dacd45f28816e212d98"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/scan_errors_20261116T042803840671695Z_2edaec0c.json": {
+   "size": 210,
+   "md5": "4c016231e9f34df8b35d993b9cde4134",
+   "sha256": "79dfb4dae6b8e4deb8711ceb6671a71002eaab6b4069fb74bc58127b08fa5dae"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/logs/SESSION_LOG.jsonl": {
+   "size": 10470,
+   "md5": "46a3812c89d2431769f5227baba9d0e8",
+   "sha256": "bf18a5fab9c125ac549625c51366dadc87391796268f6d15016c3e592999f425"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/expansao_20261116T062150801713726Z_da7d8303.json": {
+   "size": 3854,
+   "md5": "37bb9735de9c4a3fd375b51ce3d23c10",
+   "sha256": "0d9b0f744dece790330b1e9b7f0003ce0eb390f903e0d611e9321e131eb81394"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/observer_trinity_20261116T054257978362689Z_b24fc11a.json": {
+   "size": 14042,
+   "md5": "d04b521398917062d087f55eb12c7ac8",
+   "sha256": "01ffe3952b0d3082721cf2cf8e0659f55b3644cba8683f9f5d0f8c4f847fd8e2"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/observer_trinity_20261116T054410175482192Z_5fba48ae.json": {
+   "size": 14513,
+   "md5": "e41ce9facbc648307ca2ef77f5ae6e6a",
+   "sha256": "91f3d58287da24998bbc88335caef8e3d1704856f77537b040d9cb601cc16027"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions/session_088e04b7418e4b57ac70151fa5187b26.jsonl": {
+   "size": 8260,
+   "md5": "714abcb254a9a0576b3e5284c39225a9",
+   "sha256": "d6b3147e57b1dd5a884f83022ee99bbb7428f1eba54702c46f305b0b46f5173a"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions/session_f9c5a650cb144018b4e2272246f4a7f1.jsonl": {
+   "size": 12000,
+   "md5": "71f935a6c71647d7054e6e36fd409b3d",
+   "sha256": "2a006d9f032cf94ee92d6ffd71eb24e98ba0a021b79d6236d92f43b975bdac52"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/data/tags/tags_20261116T054314157117578Z_eeb91752.json": {
+   "size": 6710448,
+   "md5": "e8d872c88df257cd2ec216ab4ec40e18",
+   "sha256": "ad6dcec82689656bd85f7f4c2afd590931c38529ff2ccab131d020a2dbe5c7de"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh": {
+   "size": 3976,
+   "md5": "a24bccb2bf31d178003b0f5d9a6a9503",
+   "sha256": "b6c9b18efbb5f1ff4c5ec214e8cfb7cf97febd624282b2b57ecdff0b464e25d3"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_core.cpython-314.pyc": {
+   "size": 3225,
+   "md5": "411344a2b68d3579256e5a240062ab08",
+   "sha256": "3947f160e2bcfd998d914ec712917b884031cb692c58013039b07f71d380bd0e"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_groq_integration.cpython-314.pyc": {
+   "size": 3703,
+   "md5": "58a29c2a0290e740c96287fd71923532",
+   "sha256": "bc5d19b1fdc567b4c24b409d6738301864a28bbb6c2433e4e71a6965ae6bf73e"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_core.py": {
+   "size": 978,
+   "md5": "e6d1be119c91afef389a76da7a7f925e",
+   "sha256": "af437ccb3bd6712e6b0e7ff9fdb79fb5e39823033c8913c36c604bbc49ce722e",
+   "struct_sig": "742aa15655187db60227ef12da7e7150f05ce93026fdfe13363105f6c08d5c46"
+  },
+  "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_groq_integration.py": {
+   "size": 1442,
+   "md5": "e707f52fd83bcbb79be4fb60e61e44ad",
+   "sha256": "3e123dc8fac72a7ad6f4cdbad68a9b7a7b8f9b21ab00ad5041e164c466f78631",
+   "struct_sig": "ad0001738be1def2c0737baddf715f80bc7aeec5140fde9d7a126dd20710f321"
+  },
+  "AI/ChatGPT/[backup]_chatgpt_router.py": {
+   "size": 3457,
+   "md5": "f11bc253383085da15981c2572125aed",
+   "sha256": "2ac3038b4e4d7ccfed4488be85db37f24dbc02f3326c5a5223d602ae30ffdeeb",
+   "struct_sig": "e7b79b68037e1c760b71832108adafd3126dc5b5c5bfbfb8922061065587715e"
+  },
+  "AI/ChatGPT/__pycache__/chatgpt_router.cpython-314.pyc": {
+   "size": 6905,
+   "md5": "a51901999b5760064bf5fefc54962082",
+   "sha256": "250e4f2f3595a2562e016cc55bc4813303932f479591fe7fdd4f2c6a420a894e"
+  },
+  "AI/ChatGPT/activate_chatgpt.sh": {
+   "size": 2051,
+   "md5": "6be4e1102b83bc7277c2cef517310caf",
+   "sha256": "1dcf2ede812e713d62666d53cffeb2bb81520852ebf365e177ef89c49ed4a01e"
+  },
+  "AI/ChatGPT/activate_delta7.sh": {
+   "size": 199,
+   "md5": "3bcdd6cb7d8d5ec40c823568717b2081",
+   "sha256": "58143ab6448c19c9cc1427b3ea2a6743e3c8ce8fce2bb22acafb72b565815fa2"
+  },
+  "AI/ChatGPT/bridges/tts_bridge.sh": {
+   "size": 680,
+   "md5": "6f0164d0c9ff72ce9dc6f08c79c17390",
+   "sha256": "d477e17a250562a124eb0b614cc9c91ac5143cc80df3871b68d53a4bfdb2094f"
+  },
+  "AI/ChatGPT/bundle/LICENSE": {
+   "size": 66,
+   "md5": "01c977172e4b4c7f4ba2693b50204ba8",
+   "sha256": "b945919d1166078c6b30025ae4ccb1225c54c4f5a3e631afbc93e5b38fa20961"
+  },
+  "AI/ChatGPT/bundle/README.md": {
+   "size": 2378,
+   "md5": "d10551fd489380b2b37289b6892c6b2b",
+   "sha256": "769a090481885e0c3cf0f971c625ceeae1f89f424e3d3f44ee5903779e93a438"
+  },
+  "AI/ChatGPT/bundle/activate_chatgpt.sh": {
+   "size": 1702,
+   "md5": "1215f5d75cba4c99a6ca4b2410ea1490",
+   "sha256": "8ced8c61b141036bd1c64ae181b8842eec8cd0089616b633a5423fd0bd6a255f"
+  },
+  "AI/ChatGPT/bundle/bridges/tts_bridge.sh": {
+   "size": 680,
+   "md5": "6f0164d0c9ff72ce9dc6f08c79c17390",
+   "sha256": "d477e17a250562a124eb0b614cc9c91ac5143cc80df3871b68d53a4bfdb2094f"
+  },
+  "AI/ChatGPT/bundle/chatgpt_router.py": {
+   "size": 3194,
+   "md5": "034fd3cede8906a6d2e44115a03abd6b",
+   "sha256": "c0647fe9310d315b669bf0dbe8e7eb9ba1c99cad1ea17bf51f8c3afc194d9ddf",
+   "struct_sig": "d1d7b4398bd27f2cceb415be97e52434003a2edc60f9e1364a68c630523320e1"
+  },
+  "AI/ChatGPT/bundle/config/archetype_chatgpt.yaml": {
+   "size": 221,
+   "md5": "0a063d9ca4e12564e0e45a1b70fbc024",
+   "sha256": "a01545c7eec69a67338dc897bbbcc59cb2612164307c7a12ef9037b6c3f10d57"
+  },
+  "AI/ChatGPT/bundle/config/chain.sample.json": {
+   "size": 399,
+   "md5": "e499d1f7f067647858af6c12d5d480b2",
+   "sha256": "8b08da4d4bf684aa94db744e5f1a4d5075beb2fad652832688d0881c644aaed0"
+  },
+  "AI/ChatGPT/bundle/config/chatgpt.cfg": {
+   "size": 245,
+   "md5": "2a26b36616574d0c6e3a36d06717f2a2",
+   "sha256": "ef8baecb16015be4fb89a0ca6a96dfb901a8b07c05c150867ffe275f70b18615"
+  },
+  "AI/ChatGPT/bundle/config/prompts/system_duo.txt": {
+   "size": 177,
+   "md5": "179a37fb43bfbfe10acd273520e4a27f",
+   "sha256": "ba9a369ff5ea2d4cf91c82327f7091fe09e64bae8baca5ea97737de6e6d79946"
+  },
+  "AI/ChatGPT/bundle/config/prompts/system_trinity.txt": {
+   "size": 193,
+   "md5": "11575810ccd7bf1cfb50301afaa24ad4",
+   "sha256": "50acc33fced948f7a84d9939a145464dc4e3759514aefa7b7fad8e4f8df855b5"
+  },
+  "AI/ChatGPT/bundle/config/prompts/system_uno.txt": {
+   "size": 201,
+   "md5": "46f2b6528edd8fe68aa080c7adba8b98",
+   "sha256": "6096ddc0711874b6dc5c6da06f7c88745b29de6724ec76cb203f23b5a5b1a01b"
+  },
+  "AI/ChatGPT/bundle/data/.keep": {
+   "size": 0,
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "AI/ChatGPT/bundle/data/logs/.keep": {
+   "size": 0,
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "AI/ChatGPT/bundle/install.sh": {
+   "size": 1934,
+   "md5": "ab15b5a067a38d2932d97c06a9aaadc0",
+   "sha256": "03c9bb2aca63834b1b06cba6eb947ca9e715705b8bbed1dfd420b441c296fb0e"
+  },
+  "AI/ChatGPT/bundle/panel_chatgpt.sh": {
+   "size": 1732,
+   "md5": "5ea9fba13ce7a1894cd54461cf58332c",
+   "sha256": "51a471d63040ae337a2519759143e90dd849fa25813781c58385cd9bf33088af"
+  },
+  "AI/ChatGPT/bundle/scripts/integrate_tags.py": {
+   "size": 1565,
+   "md5": "29e7ed9047b1abeb16cb9e7c9f54d2c8",
+   "sha256": "0c12212d5018f24323d37f73322db70d0be573c2786465b6d577219be3c70757",
+   "struct_sig": "ad006d5681f9de65436d356ce95f77177a0be974fef014080e4270d00ed0b9e0"
+  },
+  "AI/ChatGPT/bundle/scripts/scan_texts.py": {
+   "size": 2380,
+   "md5": "cc21c11d305e876c2b7093ce9ad43778",
+   "sha256": "740091d0f68e9d6becac478b226a4ee79c81915ffe7244181d8d72824053d5c4",
+   "struct_sig": "a2d37904a5bb4eb8df4559e9046958cadd173647cb67715ab3e255a980bcf326"
+  },
+  "AI/ChatGPT/bundle/termux/shortcuts/ChatGPT_Painel.sh": {
+   "size": 131,
+   "md5": "6cae8330324bdf6931dcbad57d17d6e7",
+   "sha256": "190fb3f08d687575ecda62a4bfc089f742fbb4943ea1c63692abc9a98d18dfc7"
+  },
+  "AI/ChatGPT/chat_cli.py": {
+   "size": 2232,
+   "md5": "325e88c9673d7b4a458ff25d5c89e518",
+   "sha256": "100ced0aa1bff8ddfbea509f55005f1a3c4f96059c7f860f783d7403710fe231",
+   "struct_sig": "d892d578bf6458f09793bf83e160909597e0b4cd4d349d329def372ef898ecda"
+  },
+  "AI/ChatGPT/chatgpt_router.py": {
+   "size": 5236,
+   "md5": "bbb515cb7909a16d315909d138338c09",
+   "sha256": "f04cab726dc820cd5724bb69e298291d6586c44563fa715e0860d68e102b836f",
+   "struct_sig": "5bdf4d3994c98a2eef70c7bbefeceeca1d9214e74f9020f014fb7d3b663afef6"
+  },
+  "AI/ChatGPT/chatgpt_router.py.bak": {
+   "size": 3194,
+   "md5": "034fd3cede8906a6d2e44115a03abd6b",
+   "sha256": "c0647fe9310d315b669bf0dbe8e7eb9ba1c99cad1ea17bf51f8c3afc194d9ddf",
+   "struct_sig": "d1d7b4398bd27f2cceb415be97e52434003a2edc60f9e1364a68c630523320e1"
+  },
+  "AI/ChatGPT/config/archetype_chatgpt.yaml": {
+   "size": 221,
+   "md5": "0a063d9ca4e12564e0e45a1b70fbc024",
+   "sha256": "a01545c7eec69a67338dc897bbbcc59cb2612164307c7a12ef9037b6c3f10d57"
+  },
+  "AI/ChatGPT/config/chain.sample.json": {
+   "size": 399,
+   "md5": "e499d1f7f067647858af6c12d5d480b2",
+   "sha256": "8b08da4d4bf684aa94db744e5f1a4d5075beb2fad652832688d0881c644aaed0"
+  },
+  "AI/ChatGPT/config/chatgpt.cfg": {
+   "size": 483,
+   "md5": "9622588f735406ee73771a7d61d8205d",
+   "sha256": "b945148f296aabd8e86a597a15e72db3d9ae440a078e9fb9db57b1818c8f369d"
+  },
+  "AI/ChatGPT/config/prompts/system_duo.txt": {
+   "size": 177,
+   "md5": "179a37fb43bfbfe10acd273520e4a27f",
+   "sha256": "ba9a369ff5ea2d4cf91c82327f7091fe09e64bae8baca5ea97737de6e6d79946"
+  },
+  "AI/ChatGPT/config/prompts/system_trinity.txt": {
+   "size": 193,
+   "md5": "11575810ccd7bf1cfb50301afaa24ad4",
+   "sha256": "50acc33fced948f7a84d9939a145464dc4e3759514aefa7b7fad8e4f8df855b5"
+  },
+  "AI/ChatGPT/config/prompts/system_uno.txt": {
+   "size": 201,
+   "md5": "46f2b6528edd8fe68aa080c7adba8b98",
+   "sha256": "6096ddc0711874b6dc5c6da06f7c88745b29de6724ec76cb203f23b5a5b1a01b"
+  },
+  "AI/ChatGPT/data/expandir.txt": {
+   "size": 2955,
+   "md5": "9e2200f40872bc724508f027caf35a73",
+   "sha256": "881eb1ceb9b60450c0ca02a9edb2387523c6f284f6d1a281ac281df99677a468"
+  },
+  "AI/ChatGPT/data/index.json": {
+   "size": 2660277,
+   "md5": "caa45bc8adec79d8e9f7ea50144a3c5f",
+   "sha256": "e7ab6ede2b686e12cbdb019851d1a53aafe7aa3cbcadf8fa9526f3b4f44e05c5"
+  },
+  "AI/ChatGPT/data/logs/activate.log": {
+   "size": 2834,
+   "md5": "def41271f47485d7cb9bd37f997ec7ad",
+   "sha256": "cc49d41302781c68440be2d389490bf072f496a4bd07692363fe370152d4096b"
+  },
+  "AI/ChatGPT/data/selado.txt": {
+   "size": 3278,
+   "md5": "082baf1ad5495b1e8ac4b1e43df9ec95",
+   "sha256": "5c5e98f44fe443fa12d2657503a30e785997e6549a25ecc2230663661d3b49d6"
+  },
+  "AI/ChatGPT/data/tags.json": {
+   "size": 19904,
+   "md5": "657a1f0daa1226e081392ffa6d9aa02c",
+   "sha256": "9c3e853ebcbc254d5eb521f62e6c648cd01223e49d6dfa0392875bbf9427250e"
+  },
+  "AI/ChatGPT/data/teste_api.txt": {
+   "size": 5408,
+   "md5": "a5b1b4cdc232bcaa769f7e9ce5c4acf4",
+   "sha256": "c91bf5792827b318825701b8257d11d4b6e7f6f55f411ee0c78f69ef077e60b4"
+  },
+  "AI/ChatGPT/panel_chatgpt.sh": {
+   "size": 1732,
+   "md5": "5ea9fba13ce7a1894cd54461cf58332c",
+   "sha256": "51a471d63040ae337a2519759143e90dd849fa25813781c58385cd9bf33088af"
+  },
+  "AI/ChatGPT/scripts/integrate_tags.py": {
+   "size": 1565,
+   "md5": "29e7ed9047b1abeb16cb9e7c9f54d2c8",
+   "sha256": "0c12212d5018f24323d37f73322db70d0be573c2786465b6d577219be3c70757",
+   "struct_sig": "ad006d5681f9de65436d356ce95f77177a0be974fef014080e4270d00ed0b9e0"
+  },
+  "AI/ChatGPT/scripts/scan_texts.py": {
+   "size": 2380,
+   "md5": "cc21c11d305e876c2b7093ce9ad43778",
+   "sha256": "740091d0f68e9d6becac478b226a4ee79c81915ffe7244181d8d72824053d5c4",
+   "struct_sig": "a2d37904a5bb4eb8df4559e9046958cadd173647cb67715ab3e255a980bcf326"
+  },
+  "AI/Gemini/.env": {
+   "size": 528,
+   "md5": "ceb9a506b9cd9aa678b3ec349a1b10c2",
+   "sha256": "fe2ef56bce38f5ec391d4c5ef11e2f0598e47f4c36af8c67066a1fd889e99a0d"
+  },
+  "AI/Gemini/.env.example": {
+   "size": 311,
+   "md5": "bcdcbdc196ddcd827043253cffc80b1a",
+   "sha256": "5a9e4d761824d5c3503e90f822d567a13c7ef95b468e9cb9afd903da719fb501"
+  },
+  "AI/Gemini/README.md": {
+   "size": 2387,
+   "md5": "0c99ace045a9dcaf772460fedf4eab9a",
+   "sha256": "8435a5c69b60ffac9a08e797f255121f61169cb1bffbb6e1966aad0ab2184f2b"
+  },
+  "AI/Gemini/[backup]_kobllux_gemini.py": {
+   "size": 5244,
+   "md5": "c2851aa34cd2ef71fa7159d274c4ba3b",
+   "sha256": "5f42418c8e26ebb1a6e1f1a742de9a711936698eefadbdac3e63e1ed2115b2da",
+   "struct_sig": "2c404f1ec9d7315ce2ea5fbba65361666a6c30518a03faff0022523c9d8136af"
+  },
+  "AI/Gemini/chain.sample.json": {
+   "size": 250,
+   "md5": "d4c6a13c614c879aad9bd0654b97a424",
+   "sha256": "11b88bb5efc45983197e0810feb15491e08855b7a4c53b24a7a45ee12f834388"
+  },
+  "AI/Gemini/correlacao_gemini.json": {
+   "size": 7744,
+   "md5": "f07e6b0a8028799cc9ed928f1558754b",
+   "sha256": "715b8bd3354035505d83af5c10d6f55fca893975303d7c90e14e31515cbf5929"
+  },
+  "AI/Gemini/kobllux_corr_panel.sh": {
+   "size": 567,
+   "md5": "317f53154362dfe143c34face5463a74",
+   "sha256": "2d38cefe9b588c8567025e0508928690471b6444a68323cf1f1671ddf2026358"
+  },
+  "AI/Gemini/kobllux_gemini.py": {
+   "size": 6313,
+   "md5": "350153d57f2ea52d1a1960823446d6bf",
+   "sha256": "8a8f734a9a6056c4a6ed864088d908be7f89e09087a0a95508e2f4fea915701d",
+   "struct_sig": "23f5823b0065a6c4347112c2b44193d9bf7963f5c3f42ba3316e8e70bc8d79c0"
+  },
+  "AI/Gemini/kobllux_gemini.sh": {
+   "size": 416,
+   "md5": "ec96f9ca2c34acca7e5d9c02a6884f94",
+   "sha256": "6e35fc42698bfeaaef754a1b719b3efb42e6e273526a48c9d80385da06afef73"
+  },
+  "AI/Gemini/requirements.txt": {
+   "size": 54,
+   "md5": "060e0be4347183a05f8e9cc00f8de829",
+   "sha256": "787b42427a3ef5dc09083eec75b37cf2c11b54b4a7185f0d77abd3ab40400a9d"
+  }
+ }
+}

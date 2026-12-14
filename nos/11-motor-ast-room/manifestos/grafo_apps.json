@@ -1,0 +1,4704 @@
+{
+ "@context": {
+  "kobllux": "urn:kobllux:",
+  "id": "@id"
+ },
+ "@type": "kobllux:AppsGraph",
+ "generated": "2026-11-16",
+ "archive": {
+  "name": "apps.7z",
+  "size": 7726893,
+  "md5": "f7651a706dfb1d0ea7964c03833d692b",
+  "files": 139,
+  "content_bytes": 81909825
+ },
+ "equation": "VERDADE×INTEGRAR÷Δ=∞",
+ "seed": "3×6×9×7=1134",
+ "nodes": [
+  {
+   "id": "apps",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "Raiz `apps/` do CODEX: contêiner de aplicações conectadas ao ecossistema KOBLLUX. Hoje só existe `AI/`."
+  },
+  {
+   "id": "AI",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Camada de integração com provedores de IA. Duas pastas = duas instâncias: `ChatGPT/` (OpenAI-compatível/Groq) e `Gemini/` (Google)."
+  },
+  {
+   "id": "AI/ChatGPT",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Instância ChatGPT: camada LEGADA em bash+python (UNO→DUO→TRINITY, `data/` próprio) + camada nova `KOBLLUX_DELTA7/` (engine Python, append-only, `data/` próprio) + `bundle/` (pacote de instalação)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Camada DELTA7 (append-only): pipeline 0x03 DETECTAR → 0x06 INTEGRAR → 0x09 EXPANDIR → 0x07 SELAR. Código em `core/`, estado em `data/`, testes em `tests/`, instalador aditivo com rollback."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/config",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "Identidade declarativa do DELTA7 (YAML). Não é lida por nenhum código; espelha o prompt `SYSTEM` do engine."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Núcleo Python (stdlib). `engine` orquestra; `scanner`(0x03) `integrator`(0x06) `observer`(HORUS) `memory_context` `model_gateway` `tool_router` `common`."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Bytecode gerado (cpython-313 e 314). Artefato derivado — não é fonte de verdade."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Estado e memória do DELTA7. Tudo é append-only: nomes únicos `<prefixo>_<UTC-ns>_<uuid8>.json`, JSONL só acrescenta."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Cópias de segurança criadas pelos instaladores (UPDATE aditivo)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Backup feito por `install_update.sh` em 2026-11-16 05:41:52Z. Os 3 arquivos são idênticos (SHA-256) aos atuais de `core/`."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Cópias de common/integrator/observer (idênticas ao core atual)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Backup do update Groq (2026-11-16 06:19:12Z): `engine.py` e `model_gateway.py` ANTERIORES + `INSTALL_TARGET.txt` com o destino."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Versões anteriores de engine.py e model_gateway.py (diferem das atuais)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Memória 0x03: índices em lotes de 1000 itens (`index_*.json`) + `scan_errors_*.json`. 2 varreduras completas (21.687 e 26.411 itens)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/logs",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Log de eventos append-only `SESSION_LOG.jsonl` (14 eventos, 04:22→06:43Z)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Saídas novas: `expansao_*` (0x09, resposta do LLM) e `observer_trinity_*` (HORUS)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Sessões do chat CLI em JSONL (uma por execução de `cli`)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/tags",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Saída 0x06: tags + buckets da varredura integrada (6,7 MB; buckets guardam TODOS os caminhos)."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Testes `unittest` (stdlib) do núcleo e da integração Groq/memória."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Bytecode (cpython-314) dos testes — consistente com os fontes."
+  },
+  {
+   "id": "AI/ChatGPT/__pycache__",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Bytecode do `chatgpt_router.py`; está OBSOLETO (compilado de uma versão de 3457 B; fonte atual tem 5236 B)."
+  },
+  {
+   "id": "AI/ChatGPT/bridges",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Ponte opcional para TTS (`tts_bridge.sh`) — procura um `tts_router.py` externo."
+  },
+  {
+   "id": "AI/ChatGPT/bundle",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Pacote de instalação v1 (≙ `KOBLLUX_CHATGPT_ACTIVATION` do CODEX). `install.sh` copia para `apps/AI/ChatGPT`. Mantido como espelho histórico."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/bridges",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Cópia do tts_bridge.sh (idêntica à de ../bridges)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "Configuração do pacote v1. `chatgpt.cfg` aqui usa `OPENAI_API_KEY_ENV=\"\"` (sem credencial)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/prompts",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "Prompts de sistema UNO/DUO/TRINITY (idênticos aos de ../../config/prompts)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/data",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Esqueleto de dados (`.keep`)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/data/logs",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Esqueleto de logs (`.keep`)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/scripts",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Cópias de scan_texts.py e integrate_tags.py (idênticas às de ../../scripts)."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/termux",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Integração Termux."
+  },
+  {
+   "id": "AI/ChatGPT/bundle/termux/shortcuts",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Modelo de atalho Termux:Widget (`__APP_ROOT__` é substituído por `install.sh`)."
+  },
+  {
+   "id": "AI/ChatGPT/config",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "Configuração ativa da camada legada: `chatgpt.cfg` (bash), `archetype_chatgpt.yaml`, `chain.sample.json`, `prompts/`."
+  },
+  {
+   "id": "AI/ChatGPT/config/prompts",
+   "type": "dir",
+   "layer": "SEMENTE",
+   "role": "System prompts por ciclo: UNO (detectar), DUO (integrar/12 buckets), TRINITY (selar/resumo incremental)."
+  },
+  {
+   "id": "AI/ChatGPT/data",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Estado da camada LEGADA (índice único truncado em 2000 itens, tags, saídas de texto). Superada por `KOBLLUX_DELTA7/data/`."
+  },
+  {
+   "id": "AI/ChatGPT/data/logs",
+   "type": "dir",
+   "layer": "ESPÍRITO",
+   "role": "Log textual `activate.log` da camada legada."
+  },
+  {
+   "id": "AI/ChatGPT/scripts",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Estágios UNO (`scan_texts.py`) e DUO (`integrate_tags.py`) da camada legada."
+  },
+  {
+   "id": "AI/Gemini",
+   "type": "dir",
+   "layer": "CORPO",
+   "role": "Instância Gemini: CLI Typer (`ask`/`pipe`/`correlate`) via REST com `urllib`, wrappers bash, `.env` local e saída `correlacao_gemini.json`."
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/README_DELTA7.md",
+   "type": "file",
+   "kind": "md",
+   "layer": "SEMENTE",
+   "role": "Manual DELTA7: append-only, pipeline 03→06→09→07, credenciais por env/arquivo local, comandos por `activate_delta7.sh`, limites (PDF/Office/mídia não interpretados).",
+   "size": 2304,
+   "sha256": "64d8d7cb71003c6daab1e3d6b11a94064906da972179a7afd28f13ee3597f491"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/config/archetype_kobllux.yaml",
+   "type": "file",
+   "kind": "yaml",
+   "layer": "SEMENTE",
+   "role": "Identidade/política declarativas (centro, fórmula, matriz 1134, papéis KODUX/BLLUE/INFODOSE/HORUS/META_LUX/KOBLLUX, pipeline por opcode, APPEND_ONLY). Sem leitor no código.",
+   "size": 598,
+   "sha256": "dc94c8a82f0b8f4e4d4696aadd332f789776229bb9f75f4219b87bc544bd5d5a"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-313.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.13 de `common.py` — OBSOLETO (fonte mudou: 1409 B no pyc vs 2484 B hoje).",
+   "size": 3849,
+   "sha256": "5ff5ac813358b7684c41d57bf2e476a0bf29457f8f5436eae0cf72744fd4e0f4"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `common.py` — consistente com o fonte.",
+   "size": 4574,
+   "sha256": "bdea0e89c136ef5560558cc1c528a6a2a7742e8d407530e136367dedd0f2bc76"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/engine.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `engine.py` — consistente com o fonte.",
+   "size": 13382,
+   "sha256": "6f7fb042ae0f4caa38fda4732bc5053353aaa6c97911a80bafec203ca3970d0c"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/integrator.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `integrator.py` — consistente com o fonte.",
+   "size": 12226,
+   "sha256": "5e4be23f1b8fd16010d7b797d2c8c0bacf5f18d69afc81cb275aeaba797683d7"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/memory_context.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `memory_context.py` — consistente com o fonte.",
+   "size": 13155,
+   "sha256": "4e365f8b8b020c4d5c672dce84bf7158d7564c696889ea30a7a51ebcc3f17ae8"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/model_gateway.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `model_gateway.py` — consistente com o fonte.",
+   "size": 9973,
+   "sha256": "f5287853ca077231af912033dda0dc9d76338f624f817e160b9e698bd37d1a08"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/scanner.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `scanner.py` — consistente com o fonte.",
+   "size": 6076,
+   "sha256": "12d35af282a3904fa4faec78473d2084ca8e1e539c208a7078e20688b624f3a6"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-313.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.13 de `tool_router.py` — consistente com o fonte.",
+   "size": 2387,
+   "sha256": "ca61ef129ec954582c6c92f472f23aa6367df278ad0da1d1cd483c393df14125"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `tool_router.py` — consistente com o fonte.",
+   "size": 2459,
+   "sha256": "ddf28b4874a181e5e65b4e84e92b9c7178de1752cd5bd618d9366308d71ab2a7"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Infra: BASE/DATA, cria `data/{indexes,tags,outputs,logs,sessions,backups}` ao importar, `write_new_json` (modo \"x\": nunca sobrescreve), `append_jsonl`, `sha256_file`, `event()` → SESSION_LOG.",
+   "size": 2484,
+   "sha256": "099637bf3f4398cad6d3639b998a45cb0979be9541aefe3c36ba1f58d81a3880",
+   "ast": {
+    "nodes": 379,
+    "imports_std": [
+     "os",
+     "json",
+     "time",
+     "hashlib",
+     "pathlib",
+     "uuid"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [
+     "BASE",
+     "DATA"
+    ],
+    "funcs": [
+     {
+      "name": "stamp",
+      "line": 24,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "iso_now",
+      "line": 31,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "unique_id",
+      "line": 38,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "append_jsonl",
+      "line": 42,
+      "args": [
+       "path",
+       "obj"
+      ],
+      "deco": [],
+      "doc": "Acrescenta um registro JSONL."
+     },
+     {
+      "name": "write_new_json",
+      "line": 66,
+      "args": [
+       "folder",
+       "prefix",
+       "obj"
+      ],
+      "deco": [],
+      "doc": "Cria um novo JSON com nome exclusivo."
+     },
+     {
+      "name": "sha256_file",
+      "line": 94,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": "Calcula SHA-256 de um arquivo."
+     },
+     {
+      "name": "event",
+      "line": 111,
+      "args": [
+       "stage",
+       "status"
+      ],
+      "deco": [],
+      "doc": "Registra eventos sem apagar o histórico."
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "KOBLLUX_SESSION_ID"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [
+     "for-loop @L13 (mkdir)"
+    ],
+    "main_guard": false,
+    "struct_sig": "88956b5aa74af99d6511ec815ca7dd0856992f31104f1dbb20855f6bf1c9bb59"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "ENTRYPOINT/CLI. Subcomandos preflight·uno·duo·trinity·correlacionar·memory-status·cli. `run_trinity` = contexto + gateway + fallback; `cli` com /memory /status /files /github /observer /json.",
+   "size": 7724,
+   "sha256": "7a30cf1228087536a0954dd8a202e4dbaa8a1b6b5e06d1af6453b9d87fe4168f",
+   "ast": {
+    "nodes": 1370,
+    "imports_std": [
+     "sys",
+     "os",
+     "json",
+     "argparse",
+     "pathlib",
+     "textwrap"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "append_jsonl",
+       "event",
+       "iso_now",
+       "unique_id"
+      ]
+     },
+     {
+      "mod": "scanner",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+      "from_names": [
+       "scan"
+      ]
+     },
+     {
+      "mod": "integrator",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+      "from_names": [
+       "integrate"
+      ]
+     },
+     {
+      "mod": "model_gateway",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+      "from_names": [
+       "call",
+       "GatewayError"
+      ]
+     },
+     {
+      "mod": "memory_context",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+      "from_names": [
+       "retrieve",
+       "status"
+      ]
+     },
+     {
+      "mod": "tool_router",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+      "from_names": [
+       "search_files",
+       "github_repo"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "HERE",
+     "DEFAULT_ROOTS",
+     "SYSTEM"
+    ],
+    "funcs": [
+     {
+      "name": "load_context",
+      "line": 18,
+      "args": [
+       "query"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "save_output",
+      "line": 21,
+      "args": [
+       "answer",
+       "status",
+       "provider",
+       "model",
+       "inputs"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "run_trinity",
+      "line": 27,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "cli",
+      "line": 43,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 98,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "SCAN_ROOTS",
+     "KOBLLUX_MEMORY_ITEMS",
+     "KOBLLUX_MEMORY_CHARS"
+    ],
+    "env_set": [
+     "KOBLLUX_SESSION_ID"
+    ],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "STDIN"
+    ],
+    "cli": [
+     "subcmd:preflight",
+     "subcmd:uno",
+     "arg:--roots",
+     "subcmd:duo",
+     "subcmd:trinity",
+     "arg:--prompt",
+     "subcmd:correlacionar",
+     "subcmd:memory-status",
+     "subcmd:cli"
+    ],
+    "side_effects": [
+     "call sys.path.insert()"
+    ],
+    "main_guard": true,
+    "struct_sig": "a5e6883cfe176f35cc881e97d847692d0b11f739388871189f9e0cd1ef10f5ac"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "0x06 INTEGRAR: lê lotes (tolera `\\n` literal), escolhe o scan mais recente, valida lotes ausentes/duplicados, top 96 tokens + 6 buckets → tags/.",
+   "size": 10057,
+   "sha256": "8a780a33ede4208396eafc5370106cb20e0b1f7512ea9941739119958ac06400",
+   "ast": {
+    "nodes": 1332,
+    "imports_std": [
+     "collections",
+     "json",
+     "math",
+     "pathlib",
+     "re"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "event",
+       "iso_now"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read_index",
+      "line": 20,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": "Lê um índice sem modificá-lo."
+     },
+     {
+      "name": "collect_valid_indexes",
+      "line": 62,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_sort_key",
+      "line": 93,
+      "args": [
+       "record"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "latest_indexes",
+      "line": 113,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_load_paths",
+      "line": 150,
+      "args": [
+       "paths"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "integrate",
+      "line": 177,
+      "args": [
+       "paths"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "a7ec1a92ee55ac83f2daedb664e76bc1bb03676b9a08877fda986ec073cf0cc7"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Memória seletiva READ-ONLY: `select_scan` (prefere varredura completa), `retrieve(query)` pontua nome×3·caminho×2·amostra×1, injeta tags+observer; teto 36 itens/18000 car.",
+   "size": 6727,
+   "sha256": "e1f90c3a63599e7a7ff337958e6252bf14f84f61ad99e84ce189b388ff9678ff",
+   "ast": {
+    "nodes": 1511,
+    "imports_std": [
+     "json",
+     "pathlib",
+     "re"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "DATA"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "TOKEN_RE",
+     "STOP"
+    ],
+    "funcs": [
+     {
+      "name": "read_json_tolerant",
+      "line": 10,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_index_candidates",
+      "line": 17,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "select_scan",
+      "line": 21,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_latest_matching_tags",
+      "line": 53,
+      "args": [
+       "scan_id"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_observer_summary",
+      "line": 64,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "retrieve",
+      "line": 80,
+      "args": [
+       "query",
+       "max_items",
+       "max_chars"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "status",
+      "line": 126,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": false,
+    "struct_sig": "f28cf2631d622faaef7bf6d5a6b83b937f1ee033ee376d29c9946304be831636"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Gateway LLM (urllib): groq/OpenAI-compatível (padrão) ou gemini; lê ~/.config/kobllux/ai.env (exige chmod 600); retry com backoff; `GatewayError`; exige HTTPS.",
+   "size": 5636,
+   "sha256": "55b88cd0d1485d62b7e5f7df07512b2c37310deb59a59695fa76338379faddc5",
+   "ast": {
+    "nodes": 1053,
+    "imports_std": [
+     "json",
+     "os",
+     "pathlib",
+     "random",
+     "time",
+     "urllib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "_load_local_env",
+      "line": 11,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "configuration",
+      "line": 42,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call",
+      "line": 51,
+      "args": [
+       "messages",
+       "timeout",
+       "retries",
+       "temperature",
+       "max_tokens"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [
+     {
+      "name": "GatewayError",
+      "line": 6,
+      "bases": [
+       "Exception"
+      ],
+      "methods": [
+       "__init__"
+      ]
+     }
+    ],
+    "env_read": [
+     "GEMINI_MODEL",
+     "OPENAI_MODEL",
+     "OPENAI_API_KEY",
+     "KOBLLUX_AI_ENV",
+     "OPENAI_PROVIDER",
+     "GEMINI_API_KEY",
+     "OPENAI_BASE_URL"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "NET"
+    ],
+    "cli": [],
+    "side_effects": [
+     "call _load_local_env()"
+    ],
+    "main_guard": false,
+    "struct_sig": "ca947b55bf6c9f55ddb1c8b33bf0a15d7c3297feba01b6bb801a434a402acd92"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "HORUS/Observer triangulado (KODUX estrutural · BLLUE semântico · HORUS integridade). Somente leitura; grava outputs/observer_trinity_*.json.",
+   "size": 12521,
+   "sha256": "f5422be979169172263e3bd10b8fed2ceffa1eb4080c792fc893b45663c98ea6",
+   "ast": {
+    "nodes": 1220,
+    "imports_std": [
+     "collections",
+     "json",
+     "pathlib",
+     "re"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "event",
+       "iso_now"
+      ]
+     },
+     {
+      "mod": "integrator",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+      "from_names": [
+       "read_index",
+       "latest_indexes",
+       "collect_valid_indexes"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read_report",
+      "line": 25,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "latest_tags_file",
+      "line": 43,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "observe",
+      "line": 62,
+      "args": [
+       "index_paths",
+       "tags_path"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "671317d50c8c05882eeb258da5b5bb31ab72cd6a67d58572e1d01994f2dc0846"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "0x03 DETECTAR: os.walk sem symlinks, SHA-256 integral de todo arquivo, amostra de texto (2400 car.) p/ extensões textuais ≤5 MiB, lotes de 1000 → indexes/.",
+   "size": 3377,
+   "sha256": "e8451da14365d1001b574cff70acdb2eed749651f0362c75518cd9070c2f2c52",
+   "ast": {
+    "nodes": 751,
+    "imports_std": [
+     "os",
+     "argparse",
+     "mimetypes",
+     "pathlib"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "sha256_file",
+       "event",
+       "iso_now",
+       "unique_id"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "TEXT_EXT",
+     "SKIP_DIRS"
+    ],
+    "funcs": [
+     {
+      "name": "scan",
+      "line": 5,
+      "args": [
+       "roots",
+       "sample_chars",
+       "batch_size"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 47,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [
+     "arg:--roots",
+     "arg:--sample",
+     "arg:--batch-size"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "5477971451e6112e3744b850a7e72714d3045489cb06369e9a67f89beeefa983"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Ferramentas somente leitura do CLI: `search_files` (limite 30) e `github_repo` (`gh repo view`, timeout 20 s). Sem execução arbitrária pelo modelo.",
+   "size": 1159,
+   "sha256": "a821e81c503c1ac131ea4ce9e1d36699b460124e5822141a163989fa5cdf8b92",
+   "ast": {
+    "nodes": 240,
+    "imports_std": [
+     "os",
+     "pathlib",
+     "subprocess"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "search_files",
+      "line": 2,
+      "args": [
+       "term",
+       "roots",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "github_repo",
+      "line": 14,
+      "args": [
+       "repo"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "PROC"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": false,
+    "struct_sig": "8545b91e6344aee5b7c7ff378c1f67d50df234b2b6dc5899b6e86d795abef560"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Infra: BASE/DATA, cria `data/{indexes,tags,outputs,logs,sessions,backups}` ao importar, `write_new_json` (modo \"x\": nunca sobrescreve), `append_jsonl`, `sha256_file`, `event()` → SESSION_LOG.",
+   "size": 2484,
+   "sha256": "099637bf3f4398cad6d3639b998a45cb0979be9541aefe3c36ba1f58d81a3880",
+   "ast": {
+    "nodes": 379,
+    "imports_std": [
+     "os",
+     "json",
+     "time",
+     "hashlib",
+     "pathlib",
+     "uuid"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [
+     "BASE",
+     "DATA"
+    ],
+    "funcs": [
+     {
+      "name": "stamp",
+      "line": 24,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "iso_now",
+      "line": 31,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "unique_id",
+      "line": 38,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "append_jsonl",
+      "line": 42,
+      "args": [
+       "path",
+       "obj"
+      ],
+      "deco": [],
+      "doc": "Acrescenta um registro JSONL."
+     },
+     {
+      "name": "write_new_json",
+      "line": 66,
+      "args": [
+       "folder",
+       "prefix",
+       "obj"
+      ],
+      "deco": [],
+      "doc": "Cria um novo JSON com nome exclusivo."
+     },
+     {
+      "name": "sha256_file",
+      "line": 94,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": "Calcula SHA-256 de um arquivo."
+     },
+     {
+      "name": "event",
+      "line": 111,
+      "args": [
+       "stage",
+       "status"
+      ],
+      "deco": [],
+      "doc": "Registra eventos sem apagar o histórico."
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "KOBLLUX_SESSION_ID"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [
+     "for-loop @L13 (mkdir)"
+    ],
+    "main_guard": false,
+    "struct_sig": "88956b5aa74af99d6511ec815ca7dd0856992f31104f1dbb20855f6bf1c9bb59"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "0x06 INTEGRAR: lê lotes (tolera `\\n` literal), escolhe o scan mais recente, valida lotes ausentes/duplicados, top 96 tokens + 6 buckets → tags/.",
+   "size": 10057,
+   "sha256": "8a780a33ede4208396eafc5370106cb20e0b1f7512ea9941739119958ac06400",
+   "ast": {
+    "nodes": 1332,
+    "imports_std": [
+     "collections",
+     "json",
+     "math",
+     "pathlib",
+     "re"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "event",
+       "iso_now"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read_index",
+      "line": 20,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": "Lê um índice sem modificá-lo."
+     },
+     {
+      "name": "collect_valid_indexes",
+      "line": 62,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_sort_key",
+      "line": 93,
+      "args": [
+       "record"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "latest_indexes",
+      "line": 113,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_load_paths",
+      "line": 150,
+      "args": [
+       "paths"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "integrate",
+      "line": 177,
+      "args": [
+       "paths"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "a7ec1a92ee55ac83f2daedb664e76bc1bb03676b9a08877fda986ec073cf0cc7"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/observer.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "HORUS/Observer triangulado (KODUX estrutural · BLLUE semântico · HORUS integridade). Somente leitura; grava outputs/observer_trinity_*.json.",
+   "size": 12521,
+   "sha256": "f5422be979169172263e3bd10b8fed2ceffa1eb4080c792fc893b45663c98ea6",
+   "ast": {
+    "nodes": 1220,
+    "imports_std": [
+     "collections",
+     "json",
+     "pathlib",
+     "re"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+      "from_names": [
+       "DATA",
+       "write_new_json",
+       "event",
+       "iso_now"
+      ]
+     },
+     {
+      "mod": "integrator",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py",
+      "from_names": [
+       "read_index",
+       "latest_indexes",
+       "collect_valid_indexes"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read_report",
+      "line": 25,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "latest_tags_file",
+      "line": 43,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "observe",
+      "line": 62,
+      "args": [
+       "index_paths",
+       "tags_path"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "671317d50c8c05882eeb258da5b5bb31ab72cd6a67d58572e1d01994f2dc0846"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/INSTALL_TARGET.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "CORPO",
+   "role": "Marca o destino do update Groq (…/apps/AI/ChatGPT/KOBLLUX_DELTA7). O instalador GROQ não está neste pacote.",
+   "size": 69,
+   "sha256": "dfdf9af80122cb8a557c5421bc51b200e25d9be749d53d360e472569dbbd4895"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/engine.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "ENTRYPOINT/CLI. Subcomandos preflight·uno·duo·trinity·correlacionar·memory-status·cli. `run_trinity` = contexto + gateway + fallback; `cli` com /memory /status /files /github /observer /json.",
+   "size": 5185,
+   "sha256": "b4bc7900a2fb3830728c0f20dca42a1a7cd2234fd2954f811097166d1226c4df",
+   "ast": {
+    "nodes": 1030,
+    "imports_std": [
+     "sys",
+     "os",
+     "json",
+     "argparse",
+     "pathlib",
+     "textwrap"
+    ],
+    "imports_ext": [
+     "common",
+     "scanner",
+     "integrator",
+     "tool_router"
+    ],
+    "imports_local": [
+     {
+      "mod": "model_gateway",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/model_gateway.py",
+      "from_names": [
+       "call",
+       "GatewayError"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "HERE",
+     "DEFAULT_ROOTS",
+     "SYSTEM"
+    ],
+    "funcs": [
+     {
+      "name": "latest",
+      "line": 16,
+      "args": [
+       "folder",
+       "pattern"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "load_context",
+      "line": 18,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "save_output",
+      "line": 25,
+      "args": [
+       "answer",
+       "status",
+       "provider",
+       "model",
+       "inputs"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "run_trinity",
+      "line": 29,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "cli",
+      "line": 40,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 64,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "SCAN_ROOTS"
+    ],
+    "env_set": [
+     "KOBLLUX_SESSION_ID"
+    ],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "STDIN"
+    ],
+    "cli": [
+     "subcmd:preflight",
+     "subcmd:uno",
+     "arg:--roots",
+     "subcmd:duo",
+     "subcmd:trinity",
+     "subcmd:correlacionar",
+     "subcmd:cli"
+    ],
+    "side_effects": [
+     "call sys.path.insert()"
+    ],
+    "main_guard": true,
+    "struct_sig": "4fd16dac89153650f8098633d17abba30e705a967a423cc3fd68b929cabfbd04"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/model_gateway.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Gateway LLM (urllib): groq/OpenAI-compatível (padrão) ou gemini; lê ~/.config/kobllux/ai.env (exige chmod 600); retry com backoff; `GatewayError`; exige HTTPS.",
+   "size": 2454,
+   "sha256": "ca3e5958b1cf844aa6df0e2e402e00e48b01a2d203e63b4f5baf69123ad78ae2",
+   "ast": {
+    "nodes": 559,
+    "imports_std": [
+     "os",
+     "json",
+     "time",
+     "urllib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "call",
+      "line": 4,
+      "args": [
+       "messages",
+       "timeout",
+       "retries"
+      ],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [
+     {
+      "name": "GatewayError",
+      "line": 2,
+      "bases": [
+       "Exception"
+      ],
+      "methods": [
+       "__init__"
+      ]
+     }
+    ],
+    "env_read": [
+     "OPENAI_MODEL",
+     "GEMINI_MODEL",
+     "OPENAI_PROVIDER",
+     "OPENAI_API_KEY",
+     "OPENAI_BASE_URL",
+     "GEMINI_API_KEY"
+    ],
+    "env_set": [],
+    "caps": [
+     "NET"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": false,
+    "struct_sig": "58953f3a0976beba68865826893f3f437e7993cd82ee2e4e9fb8c89ff6f841d4"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414655999230Z_fa8371a2.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1477854,
+   "sha256": "02cccef5850eb080fce99b9f5a978fd310aef46e6d526f920b283fe32695075c"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414772716157Z_b38071a7.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1461117,
+   "sha256": "34d02eba5085b730241a3a2ef9a080df7f2a0d3d017b68e5847800e3b7cb18c2"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414843100376Z_7c8ca830.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1574365,
+   "sha256": "52362ee58cd6ce4be4fb45bbd2195205496f084933c4989610210159a5da228f"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414904492719Z_2866ac53.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1535550,
+   "sha256": "90a084b7646a1a2b94040f442b666672d3428ac48ef91ee0dd828dfa2e753065"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042414962032251Z_a561a432.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1468372,
+   "sha256": "1a908c0ecf98f483b1ddfbc1d8ccd5eb4acabf56df8895779448e9aed93ad05c"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415018428605Z_d746cac2.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1629712,
+   "sha256": "428f36612f1c048c5ecb69e5ca482fd0357e2154358b427c4dcb9c70ab4453b4"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415077596834Z_5134c326.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1606635,
+   "sha256": "38e4f34274be21cd246c5e8d0e6f0c85fd12ae30115483fc692a3238d1dd5424"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415136353084Z_fc19c6bc.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1468868,
+   "sha256": "1e8b3241a847bd42015972b49b15006687cf057fe8bd78d9a1a10159768df761"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415193335376Z_4f34194e.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1536454,
+   "sha256": "bd696d0eee7bdaa93456fed49fcb22ede6573cef70ba5298ed082ecf2f222f74"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415250889803Z_0f2e99ea.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1463306,
+   "sha256": "87af33e2c8e9ea893a67054cac3a823e1412af7f7a51780e921fa4cfd85c2443"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415307609803Z_f72277c6.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1572223,
+   "sha256": "fa4bda3df17828ed77ae62097de82db1f5dd119de3908d6bc661d3a30405a9a1"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415365667719Z_1ffeb0f7.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1564273,
+   "sha256": "cbbe5c92277ea1f7d183e551b936d0f195e50ee522b878e36f22886c5ea79d26"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415423869646Z_aae326e5.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1141708,
+   "sha256": "932ac77516f1ae7dfa0be939436cea6eb966f26047d15600008de6bd81e80ce5"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415476283084Z_3b7fedde.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1144597,
+   "sha256": "3fb05ca3e5409eafc98cb0ba58e22da2a16a1ca9d091f80448849ef41b0c551b"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415529203761Z_1989f699.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1142233,
+   "sha256": "faf7a557198cb91834ee32b2e56fb0733c22373c33d95080afa42577beccac8f"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415581802250Z_baba388e.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1148814,
+   "sha256": "db34b2746d1cd98c2a31cef69a3b77c10253b88055c32fa7af8be2237ad250d6"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415634492511Z_7540aded.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1144622,
+   "sha256": "3455cfa5735d6f2f42d8d3e72788ad79a0a8f6e5a5370b400170555daf5f8d50"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415687415636Z_e61f25ee.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1264109,
+   "sha256": "34d656e9cde8eedf7a3c19149abc35f061ee43a4bdf04dca97314f4b800ae7ec"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415741791521Z_32402747.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1560095,
+   "sha256": "e107ef30de62ba63ce63cdf0d1a26dc91058f9e1615967fc9da9f5adebc5bde2"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415800532511Z_1fed5ebe.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1581776,
+   "sha256": "a1bc2fe8b44ae295d1dc8063059c5ca0c160f7bebd618cd0e54eb22fbe8b2f13"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415859778448Z_a9328484.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1719167,
+   "sha256": "a0762fa765b5892c18ee8a31c4af8979891996cd8bb4396b8e0176806c2fd36e"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042415920813292Z_4b2552f4.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 722498,
+   "sha256": "9fe1fea0fdf8bfd93449858dbb17309e6d805e1f0b6153beabf675d50c753a7b"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802229693206Z_4e78d3dd.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1477854,
+   "sha256": "6ce2e9e0f7c5d193832b55dd898551278192ea74759d48875a88740d8fbee048"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802346251695Z_5840d46d.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1461117,
+   "sha256": "18eb4dd8317b0a463d12e48f4df3f98c6c748a13368f34ce40c8118e55339160"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802419072528Z_30870afa.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1574365,
+   "sha256": "0b0a75a518e24e5e0b939d1b1167699a169a0f1c23687baf35ded7f97bb19ecf"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802481574299Z_3ff67cf3.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1535550,
+   "sha256": "368e1c3c399e61d451e01b3c47eade6e95a784aa1e01a25f966e174b878228f4"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802538963570Z_23a7311c.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1468372,
+   "sha256": "771c1bfbdc58b9da700caa40382369a66ba7046ad28834e99eac2bdaea72bd4a"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802595052476Z_9e974f7c.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1629712,
+   "sha256": "be03be792ef9b49f13d950c6b4ff0355806194acc1fc8193fbda1d67093a648e"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802653661695Z_669f9cd1.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1606635,
+   "sha256": "8030aedd2d07fd67eb9ab48b9adf146388f75188b43aa14b591a8cc54978da02"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802711805862Z_041ae93c.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1468868,
+   "sha256": "b0b668b059b3c2258b0f64c9bc11fe677e9577f1432bb03eee9ed3810a74a506"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802768327685Z_eb5111ed.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1536454,
+   "sha256": "24931683aaa7b833893c52f8aa27ed2cd81d178046d4e6393c31125011c4350b"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802825205185Z_3fcf43e0.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1463306,
+   "sha256": "b5247191c59bcb7fa79fc707af7b91a9063af630710d7c5535dacfb8c5a7aaa4"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802881577893Z_c7c75a24.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1572223,
+   "sha256": "0dd36aa1a2ba940d87d45d38d603254aa5d9ee923a087c40787a7f0cc1bb8920"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802939284820Z_9b22739d.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1564273,
+   "sha256": "194d0a31dac9a8dfa937a89738cc452f2fc88590f65a7d8fb6eb71353f21f21f"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042802996776487Z_d96102d4.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1141708,
+   "sha256": "943df52571de6366f5f02812a44022f8ac20d3a410547bcc473040b2078a60c9"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803049101382Z_405bbfb4.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1144597,
+   "sha256": "2fe63a31f715531a0ecdb94f2ca6aee09449ef46b2f6b4eb3a92a41ec254eab9"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803101467737Z_178a2e1c.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1142233,
+   "sha256": "630a229819f815072ed07a9c4bf2f58c96c9706a4eaa91347232150209974eeb"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803153210653Z_34118356.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1148814,
+   "sha256": "6231904c5941c015b08a5962c03a3ad9a22a893d55d22c3992731ccd911f2263"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803205111018Z_c6fb6b5e.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1144622,
+   "sha256": "abd0b12841d3fbc001a1d41cd5ce6ce39c242221d8eb88304190b2052ec63e92"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803257228153Z_01dff4b2.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1304247,
+   "sha256": "0e827c271e249eeff8425738a1a7f513a38a90d8f2a7e2e305334baad9c4b94d"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803311721278Z_e44f6d67.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1564726,
+   "sha256": "913f4d2b0f4f7ce5ce912e28d445ebf891bcab7fe8df63c67a233bee074cc419"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803369678570Z_7d235791.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1561100,
+   "sha256": "fcac39a45e33948fa45d4e4aaeb3fff6b7d3ce361794df3e48d4120dcc423b39"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803428535236Z_91684263.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1705025,
+   "sha256": "25aa5eb3c06fbcc95b3f0ae9b5159b90599921ff7358d4acd2e8571180504789"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803488963674Z_a00eb4cf.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1349649,
+   "sha256": "b09ab98a9ca74d14ef2acc0c634a960c74fee085b2b486e4a27ec6e959b099ab"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803543413622Z_cfe23c11.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1803597,
+   "sha256": "572d6932287cc3c569e5f58f2c41e868d42a02acec8fd42ad12bfa6b178aefc5"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803605274924Z_466e679f.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 2690123,
+   "sha256": "aee1e5563b04e2683412e0d811d20bd9c92f1c184ffb68a3280a77528114b299"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803681023257Z_aa4a6d91.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 2391968,
+   "sha256": "436901dd189aadaa389bea15ffe264ad3edb982c97df15ef432f1e6ae48b14d8"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803750787372Z_37670992.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 1916274,
+   "sha256": "92863ee35530e521f0642bc2bf1cfea1dc9dd9630dda6e6e425c5bcb0f5eb88f"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/index_20261116T042803812972580Z_288f0b87.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Lote do índice 0x03.",
+   "size": 906401,
+   "sha256": "1151f6b322d8e07d8c3d6ed4f3cda1fb25f5f2f71e8792bf5ae207f993734f0c"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/scan_errors_20261116T042415955691573Z_0f6571c4.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Erros da varredura (ROOT_NOT_FOUND etc.).",
+   "size": 132,
+   "sha256": "87c75274eb59c23a5e67ad817b6159f4e6fcd553a2702dacd45f28816e212d98"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes/scan_errors_20261116T042803840671695Z_2edaec0c.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Erros da varredura (ROOT_NOT_FOUND etc.).",
+   "size": 210,
+   "sha256": "79dfb4dae6b8e4deb8711ceb6671a71002eaab6b4069fb74bc58127b08fa5dae"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/logs/SESSION_LOG.jsonl",
+   "type": "file",
+   "kind": "jsonl",
+   "layer": "ESPÍRITO",
+   "role": "Log de eventos append-only (stage/status/timestamp).",
+   "size": 10470,
+   "sha256": "bf18a5fab9c125ac549625c51366dadc87391796268f6d15016c3e592999f425"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/expansao_20261116T062150801713726Z_da7d8303.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "ESPÍRITO",
+   "role": "Saída 0x09: teste de conexão Groq (`GROQ_CONNECTION_OK`, status API_SUCCESS).",
+   "size": 3854,
+   "sha256": "0d9b0f744dece790330b1e9b7f0003ce0eb390f903e0d611e9321e131eb81394"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/observer_trinity_20261116T054257978362689Z_b24fc11a.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "ESPÍRITO",
+   "role": "Relatório HORUS: 26.411 itens, 27 lotes, nenhum ausente, 100% com SHA-256.",
+   "size": 14042,
+   "sha256": "01ffe3952b0d3082721cf2cf8e0659f55b3644cba8683f9f5d0f8c4f847fd8e2"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs/observer_trinity_20261116T054410175482192Z_5fba48ae.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "ESPÍRITO",
+   "role": "Relatório HORUS: 26.411 itens, 27 lotes, nenhum ausente, 100% com SHA-256.",
+   "size": 14513,
+   "sha256": "91f3d58287da24998bbc88335caef8e3d1704856f77537b040d9cb601cc16027"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions/session_088e04b7418e4b57ac70151fa5187b26.jsonl",
+   "type": "file",
+   "kind": "jsonl",
+   "layer": "ESPÍRITO",
+   "role": "Sessão CLI (JSONL): turnos com status API_SUCCESS/LOCAL_FALLBACK e memory_refs.",
+   "size": 8260,
+   "sha256": "d6b3147e57b1dd5a884f83022ee99bbb7428f1eba54702c46f305b0b46f5173a"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions/session_f9c5a650cb144018b4e2272246f4a7f1.jsonl",
+   "type": "file",
+   "kind": "jsonl",
+   "layer": "ESPÍRITO",
+   "role": "Sessão CLI (JSONL): turnos com status API_SUCCESS/LOCAL_FALLBACK e memory_refs.",
+   "size": 12000,
+   "sha256": "2a006d9f032cf94ee92d6ffd71eb24e98ba0a021b79d6236d92f43b975bdac52"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/data/tags/tags_20261116T054314157117578Z_eeb91752.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Saída 0x06 do scan 9fe9363e…: 27 lotes, 6 buckets (CODEX 21776 · TEXTOS 9782 · KOBLLUX 3845 · VOCABULARIO 3789 · CICLOS 1407 · SCRIPTS 1167).",
+   "size": 6710448,
+   "sha256": "ad6dcec82689656bd85f7f4c2afd590931c38529ff2ccab131d020a2dbe5c7de"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Instalador ADITIVO com rollback: valida pacote → backup em data/backups/DELTA7_UPDATE_<UTC> → staging → py_compile → cp .new + mv → `trap rollback ERR`.",
+   "size": 3976,
+   "sha256": "b6c9b18efbb5f1ff4c5ec214e8cfb7cf97febd624282b2b57ecdff0b464e25d3",
+   "ast_sh": {
+    "shebang": "",
+    "opts": [
+     "-Eeuo"
+    ],
+    "funcs": [
+     "rollback"
+    ],
+    "sources": [],
+    "calls": [],
+    "exports": [],
+    "env_refs": [],
+    "modes": [],
+    "traps": [
+     [
+      "rollback",
+      "ERR"
+     ]
+    ],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_core.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `test_core.py` — consistente com o fonte.",
+   "size": 3225,
+   "sha256": "3947f160e2bcfd998d914ec712917b884031cb692c58013039b07f71d380bd0e"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_groq_integration.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `test_groq_integration.py` — consistente com o fonte.",
+   "size": 3703,
+   "sha256": "bc5d19b1fdc567b4c24b409d6738301864a28bbb6c2433e4e71a6965ae6bf73e"
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_core.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "unittest: hash integral, escrita sem sobrescrever, busca de arquivos.",
+   "size": 978,
+   "sha256": "af437ccb3bd6712e6b0e7ff9fdb79fb5e39823033c8913c36c604bbc49ce722e",
+   "ast": {
+    "nodes": 242,
+    "imports_std": [
+     "sys",
+     "tempfile",
+     "pathlib",
+     "hashlib",
+     "unittest"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "common",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+      "from_names": [
+       "sha256_file",
+       "write_new_json"
+      ]
+     },
+     {
+      "mod": "tool_router",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+      "from_names": [
+       "search_files"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "CORE"
+    ],
+    "funcs": [],
+    "classes": [
+     {
+      "name": "CoreTests",
+      "line": 6,
+      "bases": [
+       "unittest.TestCase"
+      ],
+      "methods": [
+       "test_full_hash",
+       "test_append",
+       "test_search"
+      ]
+     }
+    ],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [
+     "call sys.path.insert()"
+    ],
+    "main_guard": true,
+    "struct_sig": "742aa15655187db60227ef12da7e7150f05ce93026fdfe13363105f6c08d5c46"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_groq_integration.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "unittest: provedor padrão = groq, leitura tolerante sem mutar a fonte, forma de retrieve().",
+   "size": 1442,
+   "sha256": "3e123dc8fac72a7ad6f4cdbad68a9b7a7b8f9b21ab00ad5041e164c466f78631",
+   "ast": {
+    "nodes": 281,
+    "imports_std": [
+     "os",
+     "pathlib",
+     "sys",
+     "tempfile",
+     "unittest",
+     "json"
+    ],
+    "imports_ext": [],
+    "imports_local": [
+     {
+      "mod": "memory_context",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+      "from_names": []
+     },
+     {
+      "mod": "model_gateway",
+      "file": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+      "from_names": [
+       "configuration"
+      ]
+     }
+    ],
+    "lazy_imports": [],
+    "consts": [
+     "CORE"
+    ],
+    "funcs": [],
+    "classes": [
+     {
+      "name": "IntegrationTests",
+      "line": 7,
+      "bases": [
+       "unittest.TestCase"
+      ],
+      "methods": [
+       "test_provider_defaults_to_groq",
+       "test_tolerant_json_does_not_mutate_source",
+       "test_retrieval_returns_refs_shape"
+      ]
+     }
+    ],
+    "env_read": [
+     "KOBLLUX_DELTA7_CORE"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [],
+    "side_effects": [
+     "call sys.path.insert()"
+    ],
+    "main_guard": true,
+    "struct_sig": "ad0001738be1def2c0737baddf715f80bc7aeec5140fde9d7a126dd20710f321"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/[backup]_chatgpt_router.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Router v2 (3457 B): urllib, endpoint OpenAI-compat único, sem Gemini. Tamanho = o registrado no .pyc obsoleto.",
+   "size": 3457,
+   "sha256": "2ac3038b4e4d7ccfed4488be85db37f24dbc02f3326c5a5223d602ae30ffdeeb",
+   "ast": {
+    "nodes": 671,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "hashlib",
+     "textwrap",
+     "sys",
+     "urllib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read",
+      "line": 5,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "summarize_local",
+      "line": 10,
+      "args": [
+       "text",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "offline_response",
+      "line": 15,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_api",
+      "line": 23,
+      "args": [
+       "messages",
+       "base_url",
+       "model",
+       "key"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 33,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "OPENAI_API_KEY",
+     "OPENAI_BASE_URL",
+     "OPENAI_MODEL"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "NET"
+    ],
+    "cli": [
+     "arg:--system",
+     "arg:--index",
+     "arg:--tags",
+     "arg:--out",
+     "arg:--model"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "e7b79b68037e1c760b71832108adafd3126dc5b5c5bfbfb8922061065587715e"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/__pycache__/chatgpt_router.cpython-314.pyc",
+   "type": "file",
+   "kind": "pyc",
+   "layer": "CORPO",
+   "role": "Bytecode CPython 3.14 de `chatgpt_router.py` — OBSOLETO (fonte mudou: 3457 B no pyc vs 5236 B hoje).",
+   "size": 6905,
+   "sha256": "250e4f2f3595a2562e016cc55bc4813303932f479591fe7fdd4f2c6a420a894e"
+  },
+  {
+   "id": "AI/ChatGPT/activate_chatgpt.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Orquestrador legado. `source config/chatgpt.cfg`; modos uno|duo|trinity|panel|correlacionar|cli; log em data/logs/activate.log. (A cópia do bundle não tem o modo `cli`.)",
+   "size": 2051,
+   "sha256": "1dcf2ede812e713d62666d53cffeb2bb81520852ebf365e177ef89c49ed4a01e",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [
+     "log",
+     "uno",
+     "duo",
+     "trinity",
+     "panel",
+     "correlacionar",
+     "cli"
+    ],
+    "sources": [
+     "source \"$CFG"
+    ],
+    "calls": [
+     "AI/ChatGPT/config/chatgpt.cfg",
+     "AI/ChatGPT/scripts/scan_texts.py",
+     "AI/ChatGPT/data/index.json",
+     "AI/ChatGPT/scripts/integrate_tags.py",
+     "AI/ChatGPT/data/tags.json",
+     "AI/ChatGPT/chatgpt_router.py",
+     "AI/ChatGPT/config/prompts/system_trinity.txt",
+     "AI/ChatGPT/data/selado.txt",
+     "AI/ChatGPT/bridges/tts_bridge.sh",
+     "AI/ChatGPT/panel_chatgpt.sh",
+     "AI/ChatGPT/chat_cli.py"
+    ],
+    "exports": [
+     "OPENAI_API_KEY",
+     "KOBLLUX_ROOT",
+     "SCAN_ROOTS",
+     "APP_ROOT"
+    ],
+    "env_refs": [
+     "OPENAI_API_KEY",
+     "KOBLLUX_ROOT",
+     "SCAN_ROOTS"
+    ],
+    "modes": [
+     "uno",
+     "duo",
+     "trinity",
+     "panel",
+     "correlacionar",
+     "cli"
+    ],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/activate_delta7.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Lançador: `exec $PYTHON KOBLLUX_DELTA7/core/engine.py \"$@\"`.",
+   "size": 199,
+   "sha256": "58143ab6448c19c9cc1427b3ea2a6743e3c8ce8fce2bb22acafb72b565815fa2",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [],
+    "calls": [
+     "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py"
+    ],
+    "exports": [],
+    "env_refs": [
+     "PYTHON"
+    ],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bridges/tts_bridge.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Ponte TTS opcional: procura `tts_router.py` em 4 caminhos e chama `--in <selado.txt> --voice narrador`.",
+   "size": 680,
+   "sha256": "d477e17a250562a124eb0b614cc9c91ac5143cc80df3871b68d53a4bfdb2094f",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [],
+    "calls": [],
+    "exports": [],
+    "env_refs": [
+     "TXT"
+    ],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/LICENSE",
+   "type": "file",
+   "kind": "license",
+   "layer": "SEMENTE",
+   "role": "Licença curta do pacote.",
+   "size": 66,
+   "sha256": "b945919d1166078c6b30025ae4ccb1225c54c4f5a3e631afbc93e5b38fa20961"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/README.md",
+   "type": "file",
+   "kind": "md",
+   "layer": "SEMENTE",
+   "role": "Guia do pacote v1: instalação Termux, uso do painel, caminhos padrão.",
+   "size": 2378,
+   "sha256": "769a090481885e0c3cf0f971c625ceeae1f89f424e3d3f44ee5903779e93a438"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/activate_chatgpt.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Cópia v1 do orquestrador: mesmos modos (uno|duo|trinity|panel|correlacionar) mas SEM `cli`; lê bundle/config/chatgpt.cfg (sem credencial).",
+   "size": 1702,
+   "sha256": "8ced8c61b141036bd1c64ae181b8842eec8cd0089616b633a5423fd0bd6a255f",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [
+     "log",
+     "uno",
+     "duo",
+     "trinity",
+     "panel",
+     "correlacionar"
+    ],
+    "sources": [
+     "source \"$CFG"
+    ],
+    "calls": [
+     "AI/ChatGPT/bundle/config/chatgpt.cfg",
+     "AI/ChatGPT/bundle/scripts/scan_texts.py",
+     "AI/ChatGPT/bundle/scripts/integrate_tags.py",
+     "AI/ChatGPT/bundle/chatgpt_router.py",
+     "AI/ChatGPT/bundle/config/prompts/system_trinity.txt",
+     "AI/ChatGPT/bundle/bridges/tts_bridge.sh",
+     "AI/ChatGPT/bundle/panel_chatgpt.sh"
+    ],
+    "exports": [
+     "OPENAI_API_KEY",
+     "KOBLLUX_ROOT",
+     "SCAN_ROOTS",
+     "APP_ROOT"
+    ],
+    "env_refs": [
+     "OPENAI_API_KEY",
+     "KOBLLUX_ROOT",
+     "SCAN_ROOTS"
+    ],
+    "modes": [
+     "uno",
+     "duo",
+     "trinity",
+     "panel",
+     "correlacionar"
+    ],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/bridges/tts_bridge.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Cópia v1 da ponte TTS (bytes idênticos a ../../bridges/tts_bridge.sh).",
+   "size": 680,
+   "sha256": "d477e17a250562a124eb0b614cc9c91ac5143cc80df3871b68d53a4bfdb2094f",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [],
+    "calls": [],
+    "exports": [],
+    "env_refs": [
+     "TXT"
+    ],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/chatgpt_router.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Router v1 do pacote (idêntico a ../chatgpt_router.py.bak).",
+   "size": 3194,
+   "sha256": "c0647fe9310d315b669bf0dbe8e7eb9ba1c99cad1ea17bf51f8c3afc194d9ddf",
+   "ast": {
+    "nodes": 535,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "time",
+     "hashlib",
+     "textwrap",
+     "sys"
+    ],
+    "imports_ext": [
+     "requests"
+    ],
+    "imports_local": [],
+    "lazy_imports": [
+     "requests"
+    ],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read",
+      "line": 5,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "summarize_local",
+      "line": 10,
+      "args": [
+       "text",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "offline_response",
+      "line": 17,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_openai",
+      "line": 26,
+      "args": [
+       "messages",
+       "model"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 39,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "OPENAI_API_KEY"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "NET"
+    ],
+    "cli": [
+     "arg:--system",
+     "arg:--index",
+     "arg:--tags",
+     "arg:--out",
+     "arg:--model"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "d1d7b4398bd27f2cceb415be97e52434003a2edc60f9e1364a68c630523320e1"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/archetype_chatgpt.yaml",
+   "type": "file",
+   "kind": "yaml",
+   "layer": "SEMENTE",
+   "role": "Arquétipo ChatGPT: papel \"Oráculo Sintético\", ciclos UNO/DUO/TRINITY, rota. Sem leitor no código.",
+   "size": 221,
+   "sha256": "a01545c7eec69a67338dc897bbbcc59cb2612164307c7a12ef9037b6c3f10d57"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/chain.sample.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "SEMENTE",
+   "role": "Exemplo de cadeia UNO→DUO→TRINITY p/ copiar em CODEX/FITLUX/chain.json.",
+   "size": 399,
+   "sha256": "8b08da4d4bf684aa94db744e5f1a4d5075beb2fad652832688d0881c644aaed0"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/chatgpt.cfg",
+   "type": "file",
+   "kind": "cfg",
+   "layer": "SEMENTE",
+   "role": "Config do pacote v1: `OPENAI_API_KEY_ENV=\"\"` (sem credencial), SCAN_ROOTS.",
+   "size": 245,
+   "sha256": "ef8baecb16015be4fb89a0ca6a96dfb901a8b07c05c150867ffe275f70b18615"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/prompts/system_duo.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt DUO: INTEGRAR/EXPANDIR — 12 buckets/arquétipos + 3 comandos CLI.",
+   "size": 177,
+   "sha256": "ba9a369ff5ea2d4cf91c82327f7091fe09e64bae8baca5ea97737de6e6d79946"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/prompts/system_trinity.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt TRINITY: SELAR — resumo incremental e SELO {UNO, DUO, TRINITY}.",
+   "size": 193,
+   "sha256": "50acc33fced948f7a84d9939a145464dc4e3759514aefa7b7fad8e4f8df855b5"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/config/prompts/system_uno.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt UNO: DETECTAR e listar (sem conclusões).",
+   "size": 201,
+   "sha256": "6096ddc0711874b6dc5c6da06f7c88745b29de6724ec76cb203f23b5a5b1a01b"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/data/.keep",
+   "type": "file",
+   "kind": "keep",
+   "layer": "ESPÍRITO",
+   "role": "Marcador de diretório vazio.",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/data/logs/.keep",
+   "type": "file",
+   "kind": "keep",
+   "layer": "ESPÍRITO",
+   "role": "Marcador de diretório vazio.",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "AI/ChatGPT/bundle/install.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Instala o bundle em `/sdcard/JESUS_VERBO/CODEX/apps/AI/ChatGPT` (cp + install -m), cria atalho Termux:Widget via sed.",
+   "size": 1934,
+   "sha256": "03c9bb2aca63834b1b06cba6eb947ca9e715705b8bbed1dfd420b441c296fb0e",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [],
+    "calls": [
+     "AI/ChatGPT/bundle/activate_chatgpt.sh",
+     "AI/ChatGPT/bundle/panel_chatgpt.sh",
+     "AI/ChatGPT/bundle/chatgpt_router.py",
+     "AI/ChatGPT/bundle/bridges/tts_bridge.sh",
+     "AI/ChatGPT/bundle/scripts/scan_texts.py",
+     "AI/ChatGPT/bundle/scripts/integrate_tags.py",
+     "AI/ChatGPT/bundle/config/chatgpt.cfg",
+     "AI/ChatGPT/bundle/config/archetype_chatgpt.yaml",
+     "AI/ChatGPT/bundle/config/chain.sample.json",
+     "AI/ChatGPT/bundle/config/prompts/system_uno.txt",
+     "AI/ChatGPT/bundle/config/prompts/system_duo.txt",
+     "AI/ChatGPT/bundle/config/prompts/system_trinity.txt"
+    ],
+    "exports": [],
+    "env_refs": [],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/panel_chatgpt.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Cópia v1 do painel (bytes idênticos a ../panel_chatgpt.sh).",
+   "size": 1732,
+   "sha256": "51a471d63040ae337a2519759143e90dd849fa25813781c58385cd9bf33088af",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [
+     "banner"
+    ],
+    "sources": [],
+    "calls": [
+     "AI/ChatGPT/bundle/activate_chatgpt.sh",
+     "AI/ChatGPT/bundle/chatgpt_router.py",
+     "AI/ChatGPT/bundle/config/prompts/system_duo.txt"
+    ],
+    "exports": [],
+    "env_refs": [
+     "PAGER"
+    ],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/scripts/integrate_tags.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "DUO legado: top 48 tokens de caminho + buckets (CODEX, KOBLLUX, SCRIPTS, TEXTOS, CICLOS ≤48 caminhos) → data/tags.json.",
+   "size": 1565,
+   "sha256": "0c12212d5018f24323d37f73322db70d0be573c2786465b6d577219be3c70757",
+   "ast": {
+    "nodes": 409,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "collections",
+     "re",
+     "time"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "heuristics",
+      "line": 5,
+      "args": [
+       "items"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 25,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [
+     "arg:--index",
+     "arg:--out"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "ad006d5681f9de65436d356ce95f77177a0be974fef014080e4270d00ed0b9e0"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/scripts/scan_texts.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "UNO legado: varre `--roots`, 14 extensões, SHA-256 só dos primeiros `--max-bytes` (200 kB), corta em 2000 itens → data/index.json.",
+   "size": 2380,
+   "sha256": "740091d0f68e9d6becac478b226a4ee79c81915ffe7244181d8d72824053d5c4",
+   "ast": {
+    "nodes": 478,
+    "imports_std": [
+     "os",
+     "sys",
+     "time",
+     "json",
+     "argparse",
+     "hashlib",
+     "mimetypes",
+     "pathlib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "sha256_file",
+      "line": 5,
+      "args": [
+       "path",
+       "max_bytes"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "sample_text",
+      "line": 15,
+      "args": [
+       "path",
+       "sample"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 22,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [
+     "arg:--roots",
+     "arg:--out",
+     "arg:--max-bytes",
+     "arg:--sample"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "a2d37904a5bb4eb8df4559e9046958cadd173647cb67715ab3e255a980bcf326"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/bundle/termux/shortcuts/ChatGPT_Painel.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Modelo de atalho: `bash __APP_ROOT__/activate_chatgpt.sh panel`.",
+   "size": 131,
+   "sha256": "190fb3f08d687575ecda62a4bfc089f742fbb4943ea1c63692abc9a98d18dfc7",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [],
+    "funcs": [],
+    "sources": [],
+    "calls": [],
+    "exports": [],
+    "env_refs": [],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/chat_cli.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Chat interativo simples; `requests` importado sob demanda (se faltar → resposta [OFFLINE]); histórico só em memória.",
+   "size": 2232,
+   "sha256": "100ced0aa1bff8ddfbea509f55005f1a3c4f96059c7f860f783d7403710fe231",
+   "ast": {
+    "nodes": 342,
+    "imports_std": [
+     "os",
+     "sys"
+    ],
+    "imports_ext": [
+     "requests"
+    ],
+    "imports_local": [],
+    "lazy_imports": [
+     "requests"
+    ],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "offline_reply",
+      "line": 7,
+      "args": [
+       "msg"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_ai",
+      "line": 10,
+      "args": [
+       "messages",
+       "model",
+       "base_url"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 43,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "OPENAI_MODEL",
+     "OPENAI_BASE_URL",
+     "OPENAI_API_KEY"
+    ],
+    "env_set": [],
+    "caps": [
+     "NET",
+     "STDIN"
+    ],
+    "cli": [],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "d892d578bf6458f09793bf83e160909597e0b4cd4d349d329def372ef898ecda"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/chatgpt_router.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Router v3 (urllib, sem requests): provedor openai-compat (Groq/OpenRouter/OpenAI) ou gemini nativo; User-Agent móvel; fallback OFFLINE; lê index (6000 car.) e tags (3000 car.).",
+   "size": 5236,
+   "sha256": "f04cab726dc820cd5724bb69e298291d6586c44563fa715e0860d68e102b836f",
+   "ast": {
+    "nodes": 957,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "hashlib",
+     "textwrap",
+     "sys",
+     "urllib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [
+     "UA"
+    ],
+    "funcs": [
+     {
+      "name": "read",
+      "line": 10,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "summarize_local",
+      "line": 15,
+      "args": [
+       "text",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "offline_response",
+      "line": 20,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_openai_compat",
+      "line": 28,
+      "args": [
+       "messages",
+       "base_url",
+       "model",
+       "key"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_gemini",
+      "line": 37,
+      "args": [
+       "system",
+       "user_prompt",
+       "model",
+       "key"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "build_prompt",
+      "line": 50,
+      "args": [
+       "idx",
+       "tgs"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 62,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "OPENAI_PROVIDER",
+     "GEMINI_API_KEY",
+     "OPENAI_API_KEY",
+     "OPENAI_BASE_URL",
+     "GEMINI_MODEL",
+     "OPENAI_MODEL"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "NET"
+    ],
+    "cli": [
+     "arg:--system",
+     "arg:--index",
+     "arg:--tags",
+     "arg:--out",
+     "arg:--model"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "5bdf4d3994c98a2eef70c7bbefeceeca1d9214e74f9020f014fb7d3b663afef6"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/chatgpt_router.py.bak",
+   "type": "file",
+   "kind": "py-bak",
+   "layer": "CORPO",
+   "role": "Router v1 (3194 B): só OpenAI (`call_openai`). Bytes idênticos a bundle/chatgpt_router.py.",
+   "size": 3194,
+   "sha256": "c0647fe9310d315b669bf0dbe8e7eb9ba1c99cad1ea17bf51f8c3afc194d9ddf",
+   "ast": {
+    "nodes": 535,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "time",
+     "hashlib",
+     "textwrap",
+     "sys"
+    ],
+    "imports_ext": [
+     "requests"
+    ],
+    "imports_local": [],
+    "lazy_imports": [
+     "requests"
+    ],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "read",
+      "line": 5,
+      "args": [
+       "path"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "summarize_local",
+      "line": 10,
+      "args": [
+       "text",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "offline_response",
+      "line": 17,
+      "args": [
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "call_openai",
+      "line": 26,
+      "args": [
+       "messages",
+       "model"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 39,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "OPENAI_API_KEY"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "NET"
+    ],
+    "cli": [
+     "arg:--system",
+     "arg:--index",
+     "arg:--tags",
+     "arg:--out",
+     "arg:--model"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "d1d7b4398bd27f2cceb415be97e52434003a2edc60f9e1364a68c630523320e1"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/config/archetype_chatgpt.yaml",
+   "type": "file",
+   "kind": "yaml",
+   "layer": "SEMENTE",
+   "role": "Arquétipo ChatGPT: papel \"Oráculo Sintético\", ciclos UNO/DUO/TRINITY, rota. Sem leitor no código.",
+   "size": 221,
+   "sha256": "a01545c7eec69a67338dc897bbbcc59cb2612164307c7a12ef9037b6c3f10d57"
+  },
+  {
+   "id": "AI/ChatGPT/config/chain.sample.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "SEMENTE",
+   "role": "Exemplo de cadeia UNO→DUO→TRINITY p/ copiar em CODEX/FITLUX/chain.json.",
+   "size": 399,
+   "sha256": "8b08da4d4bf684aa94db744e5f1a4d5075beb2fad652832688d0881c644aaed0"
+  },
+  {
+   "id": "AI/ChatGPT/config/chatgpt.cfg",
+   "type": "file",
+   "kind": "cfg",
+   "layer": "SEMENTE",
+   "role": "Config bash (`source`): OPENAI_BASE_URL/MODEL (Groq, gpt-oss-20b), KOBLLUX_ROOT, SCAN_ROOTS. ATENÇÃO: contém valor com formato de chave `gsk_…` (não reproduzido aqui).",
+   "size": 483,
+   "sha256": "b945148f296aabd8e86a597a15e72db3d9ae440a078e9fb9db57b1818c8f369d"
+  },
+  {
+   "id": "AI/ChatGPT/config/prompts/system_duo.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt DUO: INTEGRAR/EXPANDIR — 12 buckets/arquétipos + 3 comandos CLI.",
+   "size": 177,
+   "sha256": "ba9a369ff5ea2d4cf91c82327f7091fe09e64bae8baca5ea97737de6e6d79946"
+  },
+  {
+   "id": "AI/ChatGPT/config/prompts/system_trinity.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt TRINITY: SELAR — resumo incremental e SELO {UNO, DUO, TRINITY}.",
+   "size": 193,
+   "sha256": "50acc33fced948f7a84d9939a145464dc4e3759514aefa7b7fad8e4f8df855b5"
+  },
+  {
+   "id": "AI/ChatGPT/config/prompts/system_uno.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "Prompt UNO: DETECTAR e listar (sem conclusões).",
+   "size": 201,
+   "sha256": "6096ddc0711874b6dc5c6da06f7c88745b29de6724ec76cb203f23b5a5b1a01b"
+  },
+  {
+   "id": "AI/ChatGPT/data/expandir.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "ESPÍRITO",
+   "role": "Saída da opção 5 do painel: 12 buckets/arquétipos + comandos.",
+   "size": 2955,
+   "sha256": "881eb1ceb9b60450c0ca02a9edb2387523c6f284f6d1a281ac281df99677a468"
+  },
+  {
+   "id": "AI/ChatGPT/data/index.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Índice LEGADO: 2000 de 23.548 itens detectados (corte), hash parcial. Superado pelo DELTA7.",
+   "size": 2660277,
+   "sha256": "e7ab6ede2b686e12cbdb019851d1a53aafe7aa3cbcadf8fa9526f3b4f44e05c5"
+  },
+  {
+   "id": "AI/ChatGPT/data/logs/activate.log",
+   "type": "file",
+   "kind": "log",
+   "layer": "ESPÍRITO",
+   "role": "Log textual UNO/DUO/TRINITY da camada legada (2026-11-15).",
+   "size": 2834,
+   "sha256": "cc49d41302781c68440be2d389490bf072f496a4bd07692363fe370152d4096b"
+  },
+  {
+   "id": "AI/ChatGPT/data/selado.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "ESPÍRITO",
+   "role": "Saída TRINITY (texto livre do LLM): resumo incremental + SELO.",
+   "size": 3278,
+   "sha256": "5c5e98f44fe443fa12d2657503a30e785997e6549a25ecc2230663661d3b49d6"
+  },
+  {
+   "id": "AI/ChatGPT/data/tags.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "CORPO",
+   "role": "Tags LEGADO: top 48 + buckets CODEX/TEXTOS/CICLOS/KOBLLUX=48, SCRIPTS=18.",
+   "size": 19904,
+   "sha256": "9c3e853ebcbc254d5eb521f62e6c648cd01223e49d6dfa0392875bbf9427250e"
+  },
+  {
+   "id": "AI/ChatGPT/data/teste_api.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "ESPÍRITO",
+   "role": "Saída de teste de API (12 arquétipos). Nenhum código a escreve por conta própria (gerada com --out).",
+   "size": 5408,
+   "sha256": "c91bf5792827b318825701b8257d11d4b6e7f6f55f411ee0c78f69ef077e60b4"
+  },
+  {
+   "id": "AI/ChatGPT/panel_chatgpt.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Painel interativo (`select`) 1–9; delega a activate_chatgpt.sh; opção 5 chama o router com system_duo.txt → data/expandir.txt.",
+   "size": 1732,
+   "sha256": "51a471d63040ae337a2519759143e90dd849fa25813781c58385cd9bf33088af",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [
+     "banner"
+    ],
+    "sources": [],
+    "calls": [
+     "AI/ChatGPT/activate_chatgpt.sh",
+     "AI/ChatGPT/data/index.json",
+     "AI/ChatGPT/chatgpt_router.py",
+     "AI/ChatGPT/config/prompts/system_duo.txt",
+     "AI/ChatGPT/data/tags.json",
+     "AI/ChatGPT/data/expandir.txt"
+    ],
+    "exports": [],
+    "env_refs": [
+     "PAGER"
+    ],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/ChatGPT/scripts/integrate_tags.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "DUO legado: top 48 tokens de caminho + buckets (CODEX, KOBLLUX, SCRIPTS, TEXTOS, CICLOS ≤48 caminhos) → data/tags.json.",
+   "size": 1565,
+   "sha256": "0c12212d5018f24323d37f73322db70d0be573c2786465b6d577219be3c70757",
+   "ast": {
+    "nodes": 409,
+    "imports_std": [
+     "os",
+     "json",
+     "argparse",
+     "collections",
+     "re",
+     "time"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "heuristics",
+      "line": 5,
+      "args": [
+       "items"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 25,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [
+     "arg:--index",
+     "arg:--out"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "ad006d5681f9de65436d356ce95f77177a0be974fef014080e4270d00ed0b9e0"
+   }
+  },
+  {
+   "id": "AI/ChatGPT/scripts/scan_texts.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "UNO legado: varre `--roots`, 14 extensões, SHA-256 só dos primeiros `--max-bytes` (200 kB), corta em 2000 itens → data/index.json.",
+   "size": 2380,
+   "sha256": "740091d0f68e9d6becac478b226a4ee79c81915ffe7244181d8d72824053d5c4",
+   "ast": {
+    "nodes": 478,
+    "imports_std": [
+     "os",
+     "sys",
+     "time",
+     "json",
+     "argparse",
+     "hashlib",
+     "mimetypes",
+     "pathlib"
+    ],
+    "imports_ext": [],
+    "imports_local": [],
+    "lazy_imports": [],
+    "consts": [],
+    "funcs": [
+     {
+      "name": "sha256_file",
+      "line": 5,
+      "args": [
+       "path",
+       "max_bytes"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "sample_text",
+      "line": 15,
+      "args": [
+       "path",
+       "sample"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "main",
+      "line": 22,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE"
+    ],
+    "cli": [
+     "arg:--roots",
+     "arg:--out",
+     "arg:--max-bytes",
+     "arg:--sample"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "a2d37904a5bb4eb8df4559e9046958cadd173647cb67715ab3e255a980bcf326"
+   }
+  },
+  {
+   "id": "AI/Gemini/.env",
+   "type": "file",
+   "kind": "env",
+   "layer": "SEMENTE",
+   "role": "CREDENCIAL local (GEMINI_API_KEY + 5 variáveis). Valores NÃO reproduzidos. `GEMINI_SYSTEM` nunca é lido pelo código.",
+   "size": 528,
+   "sha256": "fe2ef56bce38f5ec391d4c5ef11e2f0598e47f4c36af8c67066a1fd889e99a0d"
+  },
+  {
+   "id": "AI/Gemini/.env.example",
+   "type": "file",
+   "kind": "env-example",
+   "layer": "SEMENTE",
+   "role": "Modelo de .env. `GEMINI_SYSTEM` sem aspas → `source` quebra nesse arquivo.",
+   "size": 311,
+   "sha256": "5a9e4d761824d5c3503e90f822d567a13c7ef95b468e9cb9afd903da719fb501"
+  },
+  {
+   "id": "AI/Gemini/README.md",
+   "type": "file",
+   "kind": "md",
+   "layer": "SEMENTE",
+   "role": "Guia Gemini (Termux): deps, .env, ask/pipe/correlate, integração com chain.json.",
+   "size": 2387,
+   "sha256": "8435a5c69b60ffac9a08e797f255121f61169cb1bffbb6e1966aad0ab2184f2b"
+  },
+  {
+   "id": "AI/Gemini/[backup]_kobllux_gemini.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "Versão anterior: usava `google.generativeai` (SDK). Superada pela versão REST.",
+   "size": 5244,
+   "sha256": "5f42418c8e26ebb1a6e1f1a742de9a711936698eefadbdac3e63e1ed2115b2da",
+   "ast": {
+    "nodes": 834,
+    "imports_std": [
+     "os",
+     "sys",
+     "json",
+     "time",
+     "pathlib",
+     "typing"
+    ],
+    "imports_ext": [
+     "typer",
+     "rich",
+     "google"
+    ],
+    "imports_local": [],
+    "lazy_imports": [
+     "google.generativeai"
+    ],
+    "consts": [
+     "KOBLLUX_PRIMER",
+     "TEXT_EXT"
+    ],
+    "funcs": [
+     {
+      "name": "_load_env",
+      "line": 10,
+      "args": [
+       "key",
+       "default"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_init_model",
+      "line": 14,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_ask",
+      "line": 31,
+      "args": [
+       "model",
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_wrap_primer",
+      "line": 47,
+      "args": [
+       "user_prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "ask",
+      "line": 51,
+      "args": [
+       "q"
+      ],
+      "deco": [
+       "app.command(help='Pergunta direta (argumento)')"
+      ],
+      "doc": ""
+     },
+     {
+      "name": "pipe",
+      "line": 58,
+      "args": [],
+      "deco": [
+       "app.command(help='Lê do STDIN e responde')"
+      ],
+      "doc": ""
+     },
+     {
+      "name": "_iter_files",
+      "line": 70,
+      "args": [
+       "root",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_sample_file",
+      "line": 79,
+      "args": [
+       "p",
+       "max_chars"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "correlate",
+      "line": 90,
+      "args": [
+       "root",
+       "out",
+       "limit",
+       "snippet"
+      ],
+      "deco": [
+       "app.command(help='Painel de correlação: varre diretório e pede ao GEMINI clusters/tags.')"
+      ],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "GEMINI_API_KEY",
+     "GEMINI_MODEL",
+     "GEMINI_SYSTEM",
+     "GEMINI_TEMP"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "STDIN"
+    ],
+    "cli": [
+     "typer:ask",
+     "typer:pipe",
+     "typer:correlate"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "2c404f1ec9d7315ce2ea5fbba65361666a6c30518a03faff0022523c9d8136af"
+   }
+  },
+  {
+   "id": "AI/Gemini/chain.sample.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "SEMENTE",
+   "role": "Exemplo de entrada de chain p/ `kobllux_gemini.sh` com tags AI/GEMINI/KOBLLUX/UNO/DUO/TRINITY/3697.",
+   "size": 250,
+   "sha256": "11b88bb5efc45983197e0810feb15491e08855b7a4c53b24a7a45ee12f834388"
+  },
+  {
+   "id": "AI/Gemini/correlacao_gemini.json",
+   "type": "file",
+   "kind": "json",
+   "layer": "ESPÍRITO",
+   "role": "Saída do `correlate` — gravada como `{\"raw\": …}` porque a resposta não era JSON válido (texto cortado no meio de um caminho).",
+   "size": 7744,
+   "sha256": "715b8bd3354035505d83af5c10d6f55fca893975303d7c90e14e31515cbf5929"
+  },
+  {
+   "id": "AI/Gemini/kobllux_corr_panel.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Wrapper de correlação: `source .env` + `kobllux_gemini.py correlate --root=… --out=correlacao_gemini.json`.",
+   "size": 567,
+   "sha256": "2d38cefe9b588c8567025e0508928690471b6444a68323cf1f1671ddf2026358",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [
+     "source \"$SCRIPT_DIR/.env"
+    ],
+    "calls": [
+     "AI/Gemini/.env",
+     "AI/Gemini/kobllux_gemini.py"
+    ],
+    "exports": [],
+    "env_refs": [],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/Gemini/kobllux_gemini.py",
+   "type": "file",
+   "kind": "py",
+   "layer": "CORPO",
+   "role": "CLI Typer: ask · pipe · correlate (manifesto ≤120 arquivos × 240 car. → JSON clusters/tags/continuidade/sumario). REST v1 via urllib; .env lido sem dotenv.",
+   "size": 6313,
+   "sha256": "8a8f734a9a6056c4a6ed864088d908be7f89e09087a0a95508e2f4fea915701d",
+   "ast": {
+    "nodes": 1080,
+    "imports_std": [
+     "os",
+     "sys",
+     "json",
+     "time",
+     "pathlib",
+     "typing",
+     "urllib"
+    ],
+    "imports_ext": [
+     "typer",
+     "rich"
+    ],
+    "imports_local": [],
+    "lazy_imports": [
+     "urllib.request",
+     "urllib.error"
+    ],
+    "consts": [
+     "KOBLLUX_PRIMER",
+     "TEXT_EXT"
+    ],
+    "funcs": [
+     {
+      "name": "_load_env",
+      "line": 9,
+      "args": [
+       "key",
+       "default"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_init_model",
+      "line": 25,
+      "args": [],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_ask",
+      "line": 35,
+      "args": [
+       "model_cfg",
+       "prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_wrap_primer",
+      "line": 72,
+      "args": [
+       "user_prompt"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "ask",
+      "line": 76,
+      "args": [
+       "q"
+      ],
+      "deco": [
+       "app.command(help='Pergunta direta (argumento)')"
+      ],
+      "doc": ""
+     },
+     {
+      "name": "pipe",
+      "line": 83,
+      "args": [],
+      "deco": [
+       "app.command(help='Lê do STDIN e responde')"
+      ],
+      "doc": ""
+     },
+     {
+      "name": "_iter_files",
+      "line": 95,
+      "args": [
+       "root",
+       "limit"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "_sample_file",
+      "line": 104,
+      "args": [
+       "p",
+       "max_chars"
+      ],
+      "deco": [],
+      "doc": ""
+     },
+     {
+      "name": "correlate",
+      "line": 115,
+      "args": [
+       "root",
+       "out",
+       "limit",
+       "snippet"
+      ],
+      "deco": [
+       "app.command(help='Painel de correlação: varre diretório e pede ao GEMINI clusters/tags.')"
+      ],
+      "doc": ""
+     }
+    ],
+    "classes": [],
+    "env_read": [
+     "GEMINI_API_KEY",
+     "GEMINI_MODEL",
+     "GEMINI_MAX_OUTPUT",
+     "GEMINI_TIMEOUT",
+     "GEMINI_TEMP"
+    ],
+    "env_set": [],
+    "caps": [
+     "FS_READ",
+     "FS_WRITE",
+     "NET",
+     "STDIN"
+    ],
+    "cli": [
+     "typer:ask",
+     "typer:pipe",
+     "typer:correlate"
+    ],
+    "side_effects": [],
+    "main_guard": true,
+    "struct_sig": "23f5823b0065a6c4347112c2b44193d9bf7963f5c3f42ba3316e8e70bc8d79c0"
+   }
+  },
+  {
+   "id": "AI/Gemini/kobllux_gemini.sh",
+   "type": "file",
+   "kind": "sh",
+   "layer": "CORPO",
+   "role": "Wrapper: `source .env` + `kobllux_gemini.py ask \"$*\"`.",
+   "size": 416,
+   "sha256": "6e35fc42698bfeaaef754a1b719b3efb42e6e273526a48c9d80385da06afef73",
+   "ast_sh": {
+    "shebang": "#!/data/data/com.termux/files/usr/bin/bash",
+    "opts": [
+     "-euo"
+    ],
+    "funcs": [],
+    "sources": [
+     "source \"$SCRIPT_DIR/.env"
+    ],
+    "calls": [
+     "AI/Gemini/.env",
+     "AI/Gemini/kobllux_gemini.py"
+    ],
+    "exports": [],
+    "env_refs": [],
+    "modes": [],
+    "traps": [],
+    "bash_n_ok": true
+   }
+  },
+  {
+   "id": "AI/Gemini/requirements.txt",
+   "type": "file",
+   "kind": "txt",
+   "layer": "SEMENTE",
+   "role": "google-generativeai, typer, rich. `google-generativeai` NÃO é mais importado pela versão atual (drift).",
+   "size": 54,
+   "sha256": "787b42427a3ef5dc09083eec75b37cf2c11b54b4a7185f0d77abd3ab40400a9d"
+  },
+  {
+   "id": "EXT:FITLUX/chain.json",
+   "type": "external"
+  },
+  {
+   "id": "EXT:LLM_API",
+   "type": "external"
+  },
+  {
+   "id": "EXT:SCAN_ROOTS",
+   "type": "external"
+  },
+  {
+   "id": "EXT:ai.env",
+   "type": "external"
+  },
+  {
+   "id": "EXT:gh",
+   "type": "external"
+  },
+  {
+   "id": "EXT:tts_router.py",
+   "type": "external"
+  },
+  {
+   "id": "EXT:~/.shortcuts",
+   "type": "external"
+  }
+ ],
+ "edges": [
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/config/chatgpt.cfg",
+   "kind": "source",
+   "label": "OPENAI_*, SCAN_ROOTS"
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/scripts/scan_texts.py",
+   "kind": "exec",
+   "label": "UNO · 0x03 DETECTAR"
+  },
+  {
+   "src": "AI/ChatGPT/scripts/scan_texts.py",
+   "dst": "AI/ChatGPT/data/index.json",
+   "kind": "writes",
+   "label": "items[:2000]"
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/scripts/integrate_tags.py",
+   "kind": "exec",
+   "label": "DUO · 0x06 INTEGRAR"
+  },
+  {
+   "src": "AI/ChatGPT/scripts/integrate_tags.py",
+   "dst": "AI/ChatGPT/data/index.json",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/scripts/integrate_tags.py",
+   "dst": "AI/ChatGPT/data/tags.json",
+   "kind": "writes",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/chatgpt_router.py",
+   "kind": "exec",
+   "label": "TRINITY · 0x09/0x07"
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "AI/ChatGPT/config/prompts/system_trinity.txt",
+   "kind": "reads",
+   "label": "--system"
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "AI/ChatGPT/data/index.json",
+   "kind": "reads",
+   "label": "6000 car."
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "AI/ChatGPT/data/tags.json",
+   "kind": "reads",
+   "label": "3000 car."
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "AI/ChatGPT/data/selado.txt",
+   "kind": "writes",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "EXT:LLM_API",
+   "kind": "calls_api",
+   "label": "openai-compat | gemini"
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/bridges/tts_bridge.sh",
+   "kind": "exec",
+   "label": "opcional"
+  },
+  {
+   "src": "AI/ChatGPT/bridges/tts_bridge.sh",
+   "dst": "AI/ChatGPT/data/selado.txt",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/bridges/tts_bridge.sh",
+   "dst": "EXT:tts_router.py",
+   "kind": "exec",
+   "label": "4 caminhos candidatos"
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/panel_chatgpt.sh",
+   "kind": "exec",
+   "label": "modo panel"
+  },
+  {
+   "src": "AI/ChatGPT/panel_chatgpt.sh",
+   "dst": "AI/ChatGPT/activate_chatgpt.sh",
+   "kind": "exec",
+   "label": "opções 1,3,4,6,7,8,9"
+  },
+  {
+   "src": "AI/ChatGPT/panel_chatgpt.sh",
+   "dst": "AI/ChatGPT/chatgpt_router.py",
+   "kind": "exec",
+   "label": "opção 5 (DUO)"
+  },
+  {
+   "src": "AI/ChatGPT/panel_chatgpt.sh",
+   "dst": "AI/ChatGPT/config/prompts/system_duo.txt",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/panel_chatgpt.sh",
+   "dst": "AI/ChatGPT/data/expandir.txt",
+   "kind": "writes",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/chat_cli.py",
+   "kind": "exec",
+   "label": "modo cli"
+  },
+  {
+   "src": "AI/ChatGPT/chat_cli.py",
+   "dst": "EXT:LLM_API",
+   "kind": "calls_api",
+   "label": "requests (lazy)"
+  },
+  {
+   "src": "AI/ChatGPT/activate_chatgpt.sh",
+   "dst": "AI/ChatGPT/data/logs/activate.log",
+   "kind": "writes",
+   "label": "log()"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/activate_chatgpt.sh",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/panel_chatgpt.sh",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/chatgpt_router.py",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/bridges/tts_bridge.sh",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/scripts/scan_texts.py",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/scripts/integrate_tags.py",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/chatgpt.cfg",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/archetype_chatgpt.yaml",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/chain.sample.json",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/prompts/system_uno.txt",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/prompts/system_duo.txt",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "AI/ChatGPT/bundle/config/prompts/system_trinity.txt",
+   "kind": "installs",
+   "label": "cp/install -m"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/install.sh",
+   "dst": "EXT:~/.shortcuts",
+   "kind": "generates",
+   "label": "sed __APP_ROOT__"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/termux/shortcuts/ChatGPT_Painel.sh",
+   "dst": "AI/ChatGPT/bundle/activate_chatgpt.sh",
+   "kind": "exec",
+   "label": "panel"
+  },
+  {
+   "src": "AI/ChatGPT/activate_delta7.sh",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "kind": "exec",
+   "label": "exec $PYTHON engine.py \"$@\""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, append_jsonl, event"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "kind": "import",
+   "label": "scan"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "kind": "import",
+   "label": "integrate"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "kind": "import",
+   "label": "call, GatewayError"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "kind": "import",
+   "label": "retrieve, status"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "kind": "import",
+   "label": "search_files, github_repo"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, event, iso_now"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "DATA"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, event, iso_now"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "kind": "import",
+   "label": "read_index, latest_indexes, collect_valid_indexes"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, sha256_file, event"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, event, iso_now"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+   "kind": "import",
+   "label": "DATA, write_new_json, event, iso_now"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py",
+   "kind": "import",
+   "label": "read_index, latest_indexes, collect_valid_indexes"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/model_gateway.py",
+   "kind": "import",
+   "label": "call, GatewayError"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_core.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "import",
+   "label": "sha256_file, write_new_json"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_core.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "kind": "import",
+   "label": "search_files"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_groq_integration.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "kind": "import",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_groq_integration.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "kind": "import",
+   "label": "configuration"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "dst": "EXT:SCAN_ROOTS",
+   "kind": "reads",
+   "label": "os.walk"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes",
+   "kind": "writes",
+   "label": "index_*, scan_errors_*"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/tags",
+   "kind": "writes",
+   "label": "tags_*"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/tags",
+   "kind": "reads",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs",
+   "kind": "writes",
+   "label": "observer_trinity_*"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/indexes",
+   "kind": "reads",
+   "label": "read-only"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/tags",
+   "kind": "reads",
+   "label": "read-only"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs",
+   "kind": "reads",
+   "label": "read-only"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/outputs",
+   "kind": "writes",
+   "label": "expansao_*"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/sessions",
+   "kind": "writes",
+   "label": "session_*.jsonl"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/logs/SESSION_LOG.jsonl",
+   "kind": "writes",
+   "label": "event()"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data",
+   "kind": "writes",
+   "label": "mkdir ao importar"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "dst": "EXT:LLM_API",
+   "kind": "calls_api",
+   "label": "groq | gemini"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "dst": "EXT:ai.env",
+   "kind": "reads",
+   "label": "~/.config/kobllux/ai.env"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "dst": "EXT:gh",
+   "kind": "exec",
+   "label": "gh repo view"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "dst": "EXT:SCAN_ROOTS",
+   "kind": "reads",
+   "label": "search_files"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "installs",
+   "label": "após py_compile"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "kind": "installs",
+   "label": "após py_compile"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "kind": "installs",
+   "label": "após py_compile"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/install_update.sh",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z",
+   "kind": "writes",
+   "label": "backup"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/INSTALL_TARGET.txt",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7",
+   "kind": "documents",
+   "label": "destino do update Groq"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/config/archetype_kobllux.yaml",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "kind": "mirrors",
+   "label": "espelha SYSTEM (sem leitura)"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/README_DELTA7.md",
+   "dst": "AI/ChatGPT/activate_delta7.sh",
+   "kind": "documents",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/engine.py",
+   "kind": "supersedes",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/GROQ_UPDATE_20261116T061912Z/core/model_gateway.py",
+   "kind": "supersedes",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/chatgpt_router.py",
+   "dst": "AI/ChatGPT/[backup]_chatgpt_router.py",
+   "kind": "supersedes",
+   "label": "v3 ▸ v2"
+  },
+  {
+   "src": "AI/ChatGPT/[backup]_chatgpt_router.py",
+   "dst": "AI/ChatGPT/chatgpt_router.py.bak",
+   "kind": "supersedes",
+   "label": "v2 ▸ v1"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7",
+   "dst": "AI/ChatGPT/data",
+   "kind": "supersedes",
+   "label": "DELTA7 não grava em ChatGPT/data"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-313.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte (OBSOLETO)"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/common.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/engine.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/engine.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/integrator.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/memory_context.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/memory_context.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/model_gateway.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/model_gateway.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/scanner.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/scanner.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-313.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/__pycache__/tool_router.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/core/tool_router.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_core.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_core.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/tests/__pycache__/test_groq_integration.cpython-314.pyc",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/tests/test_groq_integration.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte"
+  },
+  {
+   "src": "AI/ChatGPT/__pycache__/chatgpt_router.cpython-314.pyc",
+   "dst": "AI/ChatGPT/chatgpt_router.py",
+   "kind": "derives",
+   "label": "bytecode ⇐ fonte (OBSOLETO)"
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.sh",
+   "dst": "AI/Gemini/.env",
+   "kind": "source",
+   "label": ""
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.sh",
+   "dst": "AI/Gemini/kobllux_gemini.py",
+   "kind": "exec",
+   "label": "ask"
+  },
+  {
+   "src": "AI/Gemini/kobllux_corr_panel.sh",
+   "dst": "AI/Gemini/.env",
+   "kind": "source",
+   "label": ""
+  },
+  {
+   "src": "AI/Gemini/kobllux_corr_panel.sh",
+   "dst": "AI/Gemini/kobllux_gemini.py",
+   "kind": "exec",
+   "label": "correlate --root=…"
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.py",
+   "dst": "AI/Gemini/.env",
+   "kind": "reads",
+   "label": "_load_env()"
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.py",
+   "dst": "EXT:LLM_API",
+   "kind": "calls_api",
+   "label": "Gemini REST v1"
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.py",
+   "dst": "AI/Gemini/correlacao_gemini.json",
+   "kind": "writes",
+   "label": "--out"
+  },
+  {
+   "src": "AI/Gemini/kobllux_gemini.py",
+   "dst": "AI/Gemini/[backup]_kobllux_gemini.py",
+   "kind": "supersedes",
+   "label": "SDK ▸ REST"
+  },
+  {
+   "src": "AI/Gemini/requirements.txt",
+   "dst": "AI/Gemini/kobllux_gemini.py",
+   "kind": "documents",
+   "label": "google-generativeai = drift"
+  },
+  {
+   "src": "AI/Gemini/chain.sample.json",
+   "dst": "EXT:FITLUX/chain.json",
+   "kind": "documents",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/config/chain.sample.json",
+   "dst": "EXT:FITLUX/chain.json",
+   "kind": "documents",
+   "label": ""
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/common.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/common.py",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/integrator.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/integrator.py",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/KOBLLUX_DELTA7/core/observer.py",
+   "dst": "AI/ChatGPT/KOBLLUX_DELTA7/data/backups/DELTA7_UPDATE_20261116T054152Z/core/observer.py",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bridges/tts_bridge.sh",
+   "dst": "AI/ChatGPT/bundle/bridges/tts_bridge.sh",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/chatgpt_router.py",
+   "dst": "AI/ChatGPT/chatgpt_router.py.bak",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/config/archetype_chatgpt.yaml",
+   "dst": "AI/ChatGPT/config/archetype_chatgpt.yaml",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/config/chain.sample.json",
+   "dst": "AI/ChatGPT/config/chain.sample.json",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/config/prompts/system_duo.txt",
+   "dst": "AI/ChatGPT/config/prompts/system_duo.txt",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/config/prompts/system_trinity.txt",
+   "dst": "AI/ChatGPT/config/prompts/system_trinity.txt",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/config/prompts/system_uno.txt",
+   "dst": "AI/ChatGPT/config/prompts/system_uno.txt",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/panel_chatgpt.sh",
+   "dst": "AI/ChatGPT/panel_chatgpt.sh",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/scripts/integrate_tags.py",
+   "dst": "AI/ChatGPT/scripts/integrate_tags.py",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  },
+  {
+   "src": "AI/ChatGPT/bundle/scripts/scan_texts.py",
+   "dst": "AI/ChatGPT/scripts/scan_texts.py",
+   "kind": "duplicates",
+   "label": "bytes idênticos"
+  }
+ ]
+}

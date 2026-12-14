@@ -1,0 +1,794 @@
+{
+ "generated": "2026-11-16",
+ "source": "TREE_CODEX.txt",
+ "md5": "3f2e8047f15156d935df0b8f3bea30e6",
+ "top_level": [
+  {
+   "name": "02_PONTE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "03_MANIFESTO",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 257
+  },
+  {
+   "name": "1_UNO",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 4
+  },
+  {
+   "name": "AGUA",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 5
+  },
+  {
+   "name": "AION",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 3
+  },
+  {
+   "name": "ARCHETYPES",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 5
+  },
+  {
+   "name": "ATLAS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 13
+  },
+  {
+   "name": "CFG",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 7
+  },
+  {
+   "name": "CIENCIAS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 2
+  },
+  {
+   "name": "CONVERGENCIA_FINAL.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "DUAL_INFODOSE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 9
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_cli.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_cover_prompt.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_graph.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_metadata.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_narration.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_script.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_seal.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EP_BLLUE_KOBLLUX_show_notes.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "EVENT_STATUS.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "Eternal Loop_2.mp3",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "FITLUX",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 130
+  },
+  {
+   "name": "GENUS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 320
+  },
+  {
+   "name": "HUB",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 90
+  },
+  {
+   "name": "ICONES",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 3
+  },
+  {
+   "name": "INDICE.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "INFODOSE_DUAL",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 145
+  },
+  {
+   "name": "KAOS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "KOBLLUX",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 105
+  },
+  {
+   "name": "KOBLLUX Trinity Core Prompt\\012Contexto Simbólico.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "KOBLLUX_ATIVACAO",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "KOBLLUX_BASE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 104
+  },
+  {
+   "name": "KOBLLUX_CHATGPT_ACTIVATION",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pacote de ativação ChatGPT — ≙ apps/AI/ChatGPT/bundle (mesma lista de arquivos)",
+   "items_indexed_by_delta7": 18
+  },
+  {
+   "name": "KOBLLUX_CHATGPT_ACTIVATION.zip",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pacote de ativação ChatGPT — ≙ apps/AI/ChatGPT/bundle (mesma lista de arquivos)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "KOBLLUX_Delta_Package",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pacote Delta (README_DELTA.md) — relação com DELTA7 por nome, não verificada",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "KOBLLUX_GEMINI",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pacote Gemini — ≙ apps/AI/Gemini (mesma lista de arquivos)",
+   "items_indexed_by_delta7": 7
+  },
+  {
+   "name": "KOBLLUX_GEMINI_STARTER.zip",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pacote Gemini — ≙ apps/AI/Gemini (mesma lista de arquivos)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "KOBLLUX_MEM",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 179
+  },
+  {
+   "name": "KOBLLUX_MIRROR",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Pipeline espelho m1_detectar→m2_integrar→m3_simbolo→m4_expandir + views HTML",
+   "items_indexed_by_delta7": 29
+  },
+  {
+   "name": "KOBLLUX_QUICKSTART",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "KOBLLUX_SIRI_STARTER.zip",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Ponte de voz/assistente (siri_router, stt_listen, cli_tts)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "KOBLLUX_TRINITY_CORE_PROMPT.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "KOBLLUX_VOZ",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 54
+  },
+  {
+   "name": "KOBLLUX_Δ³",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 17
+  },
+  {
+   "name": "Logs",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 15
+  },
+  {
+   "name": "META",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 29
+  },
+  {
+   "name": "METALUX",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 5
+  },
+  {
+   "name": "MINUZ",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 12
+  },
+  {
+   "name": "MOISES_graph.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "MOISES_seal.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "MOISES_story_polished.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "MOISES_triad_report.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "MYRMIDE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Hub/servidor (myrmide_server.py, VEEB.py, run.sh) + RODA_VIVA_*.md — maior bloco indexado",
+   "items_indexed_by_delta7": 17159
+  },
+  {
+   "name": "NAYRA_HIPERGEOMETRIA",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 4
+  },
+  {
+   "name": "NEPHESH_ELYON",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 2
+  },
+  {
+   "name": "OUT",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 9
+  },
+  {
+   "name": "OUTPUT",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "PAL",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 3
+  },
+  {
+   "name": "PULSE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 4
+  },
+  {
+   "name": "Portal — Livro Vivo.PLANEJAMENTO COSMICO .pdf",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "README.md",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "SCI_ART",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 5
+  },
+  {
+   "name": "SCRIPTS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Scripts de ativação/ciclo (activate_delta*, kblx_*, roda_viva_3_6_9_7, kobllux_uno/dual/trinity)",
+   "items_indexed_by_delta7": 101
+  },
+  {
+   "name": "SEALS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 3
+  },
+  {
+   "name": "SEEDS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 7
+  },
+  {
+   "name": "SELOS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 48
+  },
+  {
+   "name": "SESSOES",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 7
+  },
+  {
+   "name": "SIRI",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Ponte de voz/assistente (siri_router, stt_listen, cli_tts)",
+   "items_indexed_by_delta7": 34
+  },
+  {
+   "name": "TESTE_VOZ",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "TEXTOS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "TREE.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "TRINITY",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 20
+  },
+  {
+   "name": "VEEB",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 9
+  },
+  {
+   "name": "VERBO_AGUA",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "VERDADE × INTEGRAR ÷ ∆  ♾️_KOBLLUX_CORE",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 2
+  },
+  {
+   "name": "VITALIS",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 5
+  },
+  {
+   "name": "VOZ",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 16
+  },
+  {
+   "name": "_DUMP",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 6
+  },
+  {
+   "name": "_index",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 2143
+  },
+  {
+   "name": "_rastro",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 2
+  },
+  {
+   "name": "activated.flag",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Estado/flag de ativação",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "analise_fractal_lei_viva.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "apps",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Aplicações conectadas — LIDO por completo (apps.7z): AI/ChatGPT + AI/Gemini",
+   "items_indexed_by_delta7": 84
+  },
+  {
+   "name": "arquetipos",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 22
+  },
+  {
+   "name": "audio",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 8
+  },
+  {
+   "name": "cards",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 109
+  },
+  {
+   "name": "data",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "integrations",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "kblx_hub_wire.sh",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Scripts de ativação/ciclo (activate_delta*, kblx_*, roda_viva_3_6_9_7, kobllux_uno/dual/trinity)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "kblx_voices_scan.sh",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Scripts de ativação/ciclo (activate_delta*, kblx_*, roda_viva_3_6_9_7, kobllux_uno/dual/trinity)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "kblx_voices_scan.sh.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Scripts de ativação/ciclo (activate_delta*, kblx_*, roda_viva_3_6_9_7, kobllux_uno/dual/trinity)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "kobllux_watch.sh",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Scripts de ativação/ciclo (activate_delta*, kblx_*, roda_viva_3_6_9_7, kobllux_uno/dual/trinity)",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "meu_texto.txt",
+   "type": "file",
+   "children_l2": [],
+   "layer": "SEMENTE",
+   "role": "Conceito/corpus: manifestos, arquétipos, selos, cartas, prompts, livros",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "outputs",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 1
+  },
+  {
+   "name": "refract.json",
+   "type": "file",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Estado/flag de ativação",
+   "items_indexed_by_delta7": 0
+  },
+  {
+   "name": "state",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "ESPÍRITO",
+   "role": "Registro/memória: logs, estado, rastro, índice, dumps, sessões",
+   "items_indexed_by_delta7": 284
+  },
+  {
+   "name": "tools",
+   "type": "dir",
+   "children_l2": [],
+   "layer": "CORPO",
+   "role": "Módulo operacional (config/scripts/queue/ledger)",
+   "items_indexed_by_delta7": 2
+  },
+  {
+   "name": "web",
+   "type": "dir",
+   "children_l2": [
+    "index.html"
+   ],
+   "layer": "ESPÍRITO",
+   "role": "Manifestação: painéis HTML, voz/SSML, renders, episódio BLLUE, história MOISES, áudio",
+   "items_indexed_by_delta7": 1
+  }
+ ],
+ "note": "camada/papel inferidos pelo NOME (conteúdo não lido), exceto apps"
+}

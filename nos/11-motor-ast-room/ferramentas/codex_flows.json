@@ -1,0 +1,65 @@
+{
+  "_nota": "Fluxos INFERIDOS dos NOMES na listagem tree -L2 do CODEX + o que o código de apps/ prova. Cada evidência é conferida contra a listagem (verificada=true/false). Não houve acesso ao conteúdo dessas pastas.",
+  "flows": [
+    {
+      "id": "F1", "nome": "Ciclo central UNO → DUAL → TRINITY (0x03 → 0x06 → 0x09 → 0x07)",
+      "camada": "CORPO",
+      "resumo": "Scripts e pastas com o nome de cada etapa do pipeline 3-6-9-7: detectar (UNO), integrar (DUAL), expandir (TRINITY) e selar. O código de apps/AI/ChatGPT/KOBLLUX_DELTA7 implementa exatamente essa sequência e a declara em archetype_kobllux.yaml.",
+      "evidencias": ["1_UNO/chains", "SCRIPTS/kobllux_uno.sh", "SCRIPTS/kobllux_uno_vivo.sh", "SCRIPTS/kobllux_dual.sh", "SCRIPTS/kobllux_trinity.sh", "SCRIPTS/roda_viva_3_6_9_7.sh", "SCRIPTS/kblx_run_cycle.sh", "SCRIPTS/kblx_selar.sh", "SCRIPTS/kblx_markov_cycle.py", "KOBLLUX/DUAL", "KOBLLUX/MARKOV", "KOBLLUX/CORE", "TRINITY/PRESETS", "TRINITY/CARTAS_TRINITY"]
+    },
+    {
+      "id": "F2", "nome": "Motores M1 → M4 (detectar → integrar → símbolo → expandir)",
+      "camada": "CORPO",
+      "resumo": "Cadeia de quatro motores com cartões (cards/M1..M4) e relatórios em state/ (m1_chars_report.json …). Existe em duas cópias: KOBLLUX_MIRROR (m1_detectar…m4_expandir + pipeline_master_full.py) e SCRIPTS (m1_chars, m2_lang, m3_symbol, m4_fractal). m4 alimenta PAL/ e SCI_ART/ (arte fractal).",
+      "evidencias": ["KOBLLUX_MIRROR/m1_detectar.py", "KOBLLUX_MIRROR/m2_integrar.py", "KOBLLUX_MIRROR/m3_simbolo.py", "KOBLLUX_MIRROR/m4_expandir.py", "KOBLLUX_MIRROR/pipeline_master_full.py", "KOBLLUX_MIRROR/espelho_pool.py", "SCRIPTS/m1_chars.py", "SCRIPTS/m2_lang.py", "SCRIPTS/m3_symbol.py.txt", "SCRIPTS/m4_fractal.py", "cards/M1_CHARS_CARD.md", "cards/M4_FRACTAL_CARD.md", "state/m1_chars_report.json", "state/m4_fractal_report.json", "PAL/m4_sci_art_1.txt", "SCI_ART/viewer_sierpinski.html"]
+    },
+    {
+      "id": "F3", "nome": "SEMENTE → PONTE → MANIFESTO",
+      "camada": "SEMENTE→ESPIRITO",
+      "resumo": "Tríade de pastas numeradas: semente conceitual (1_UNO / MYRMIDE/01_SEMENTE), ponte de indexação (02_PONTE/INDEX) e manifesto de saída (03_MANIFESTO com SSML, TEXTOS, VIEW, VOZ). MYRMIDE repete a tríade como espelho.",
+      "evidencias": ["1_UNO/out", "02_PONTE/INDEX", "03_MANIFESTO/SSML", "03_MANIFESTO/TEXTOS", "03_MANIFESTO/VIEW", "03_MANIFESTO/VOZ", "MYRMIDE/01_SEMENTE", "MYRMIDE/02_PONTE", "MYRMIDE/03_MANIFESTO", "MYRMIDE/MANIFESTO_INDEX.md"]
+    },
+    {
+      "id": "F4", "nome": "Voz / TTS / STT",
+      "camada": "ESPIRITO",
+      "resumo": "Texto selado vira fala: SSML em 03_MANIFESTO e VOZ, mapa de vozes em CFG/voices.json|yaml, roteador TTS em KOBLLUX/kobllux_tts_router.py, scripts de narração, servidor HTTP em HUB/tts_http.py e Siri/STT. A tts_bridge.sh de apps/ procura um tts_router.py que NÃO está nos 4 caminhos testados — o roteador existente tem outro nome e pasta.",
+      "evidencias": ["CFG/voices.json", "CFG/voices.yaml", "CFG/kobllux_audio_map.json", "VOZ/voices.json", "VOZ/SSML", "KOBLLUX/kobllux_tts_router.py", "KOBLLUX_VOZ/scripts", "METALUX/ssml", "SIRI/cli_tts.py", "SIRI/stt_listen.py", "SIRI/siri_router.py", "SCRIPTS/kobllux_tts_ptbr.sh", "SCRIPTS/say_smart.sh", "SCRIPTS/kobllux_narrar_energia.sh", "audio/transcrever.py", "audio/analisar_voz.py", "HUB/tts_http.py", "kblx_voices_scan.sh", "TESTE_VOZ/teste.mp3"]
+    },
+    {
+      "id": "F5", "nome": "Memória, índice e rastro",
+      "camada": "CORPO",
+      "resumo": "Camada de memória do CODEX: índices (_index/index_codex.csv|json, memory.jsonl), rastro (_rastro), banco/ingestão (KOBLLUX_MEM), logs JSONL (Logs/), servidor de memória HTTP (HUB/mem_http.py) e inventários em META/. É o que apps/ replica em escala maior com data/indexes (DELTA7).",
+      "evidencias": ["_index/index_codex.csv", "_index/index_codex.json", "_index/memory.jsonl", "_index/memory_summary.json", "_rastro/rastro.json", "_rastro/rastro.csv", "KOBLLUX_MEM/BANK", "KOBLLUX_MEM/INGEST", "Logs/LOG.jsonl", "Logs/memory.jsonl", "Logs/omega.log.jsonl", "Logs/roda_viva.jsonl", "SCRIPTS/kblx_mem_index.py", "SCRIPTS/kblx_inventory_scan.py", "HUB/mem_http.py", "META/inventory_paths.txt", "META/tree_paths.txt", "TREE.txt", "INDICE.txt"]
+    },
+    {
+      "id": "F6", "nome": "HUB / interface visual",
+      "camada": "ESPIRITO",
+      "resumo": "Frontends HTML de uma página (HUB, KOBLLUX_MIRROR, KOBLLUX_Δ³ editor, web/) com serviços auxiliares HTTP (mem_http, tts_http, myrmide_server.py) e atalhos de ativação.",
+      "evidencias": ["HUB/index.html", "HUB/KOBLLUX_HUB_UNO.html", "HUB/HUB_UNO_UNIFICADO.html", "HUB/VEEB_PAINEL.html", "HUB/delta_visualizer.html", "web/index.html", "KOBLLUX_MIRROR/kobllux_command_center.html", "KOBLLUX_MIRROR/kobllux_dashboard.html", "MYRMIDE/myrmide_server.py", "MYRMIDE/hub.html", "_index/arvore_viva.html", "kobllux_watch.sh"]
+    },
+    {
+      "id": "F7", "nome": "Selos e integridade",
+      "camada": "ESPIRITO",
+      "resumo": "Registro de mérito e verificação: SEALS/ e SELOS/ (selo_vesica_psi.json, selo_autoconsciencia_*.json), selos por episódio (EP_BLLUE_KOBLLUX_seal.json, MOISES_seal.json), META/tree.seal + tree.sha256 e auditorias de árvore.",
+      "evidencias": ["SEALS/items", "SEALS/LOGS", "SEALS/docs", "SELOS/selo_vesica_psi.json", "SELOS/selo_autoconsciencia_20251003232300.json", "SELOS/podcast12", "EP_BLLUE_KOBLLUX_seal.json", "MOISES_seal.json", "META/tree.seal", "META/tree.sha256", "SCRIPTS/tree_audit_plus.sh", "MYRMIDE/_KOBLLUX_AUDIT"]
+    },
+    {
+      "id": "F8", "nome": "Provedores de IA (apps/AI) e pacotes de ativação",
+      "camada": "CORPO",
+      "resumo": "apps/AI/ChatGPT e apps/AI/Gemini. Na raiz do CODEX há os pacotes originais: KOBLLUX_CHATGPT_ACTIVATION (mesma lista de arquivos do apps/AI/ChatGPT/bundle), KOBLLUX_GEMINI (starter do Gemini) e KOBLLUX_SIRI_STARTER.zip. _DUMP guarda árvore+conteúdo dos dois primeiros. integrations/chain.json e FITLUX/chain.json são onde as cadeias de exemplo devem ser coladas.",
+      "evidencias": ["apps/AI", "KOBLLUX_CHATGPT_ACTIVATION/install.sh", "KOBLLUX_CHATGPT_ACTIVATION/activate_chatgpt.sh", "KOBLLUX_CHATGPT_ACTIVATION/chatgpt_router.py", "KOBLLUX_CHATGPT_ACTIVATION.zip", "KOBLLUX_GEMINI/kobllux_gemini.py", "KOBLLUX_GEMINI_STARTER.zip", "KOBLLUX_SIRI_STARTER.zip", "_DUMP/arvore_KOBLLUX_CHATGPT_ACTIVATION.txt", "_DUMP/conteudo_KOBLLUX_GEMINI.txt", "integrations/chain.json", "FITLUX/chain.json", "FITLUX/fitlux_reloop.py"]
+    },
+    {
+      "id": "F9", "nome": "Produção episódica / podcast INFODOSE",
+      "camada": "ESPIRITO",
+      "resumo": "Episódio EP_BLLUE_KOBLLUX_* (script, narração, notas, capa, grafo, selo, CLI), MOISES_*, o par INFODOSE_DUAL / DUAL_INFODOSE, filas VITALIS e artefatos de saída em OUT/ (playlists .m3u, Omega_Agua.mp3).",
+      "evidencias": ["EP_BLLUE_KOBLLUX_script.md", "EP_BLLUE_KOBLLUX_narration.txt", "EP_BLLUE_KOBLLUX_show_notes.md", "EP_BLLUE_KOBLLUX_cover_prompt.txt", "EP_BLLUE_KOBLLUX_graph.json", "EP_BLLUE_KOBLLUX_seal.json", "MOISES_story_polished.txt", "MOISES_triad_report.md", "INFODOSE_DUAL/infodose_dual.py", "INFODOSE_DUAL/INFODOSE_DUAL_HORUS_v3.py", "DUAL_INFODOSE/manifest.json", "OUT/UNO.m3u", "OUT/DUO.m3u", "OUT/Omega_Agua.mp3", "VITALIS/queue", "VITALIS/done", "SCRIPTS/kobllux_podcast_12_essencial.sh", "Eternal Loop_2.mp3"]
+    },
+    {
+      "id": "F10", "nome": "Arquétipos e vocabulário (SEMENTE)",
+      "camada": "SEMENTE",
+      "resumo": "Definições dos arquétipos e do vocabulário: arquetipos/ (ALFA, BLLUE, KARL_DOMINUS, LUMINE, MINUZ, SYMBUS, 12_BUCKETS, kodux.json), ARCHETYPES/, KOBLLUX_BASE, CFG/archetypes.json, META/arquetipos.json, mais os prompts-núcleo e a análise da lei viva.",
+      "evidencias": ["arquetipos/kodux.json", "arquetipos/12_BUCKETS", "arquetipos/BLLUE", "ARCHETYPES/KAEL_DOMINUS", "KOBLLUX_BASE/KOBLLUX_ARQUETIPOS_BASE.jsonl", "KOBLLUX_BASE/KOBLLUX_ARQUETIPOS_META.json", "CFG/archetypes.json", "META/arquetipos.json", "KOBLLUX_TRINITY_CORE_PROMPT.md", "analise_fractal_lei_viva.txt", "CONVERGENCIA_FINAL.txt", "README.md"]
+    }
+  ]
+}
