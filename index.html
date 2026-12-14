@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Delta Cubo · KOBLLUX · Biblioteca Viva · 1134</title>
 <!-- Camada 2026-12-13 · Biblioteca Viva como index principal na raiz (camada append-only; versão Nó 10 preservada), a partir do HTML enviado por Nephesh.
      Estrutura visual, abas VITRINE HTML/PYTHON/CODIGOS/DOCUMENTOS/LOG, busca, cards e
@@ -352,5 +352,32 @@ document.getElementById('kblx-busca-ast').addEventListener('input',e=>{
 document.getElementById('kblx-mais-ast').onclick=render;
 })();
 </script>
+<style>
+/* Camada append-only 2026-12-13 · PREVIEW MOBILE FIT 100% (ordem de Nephesh 21:54).
+   Anterior preservado em index-anterior-preview-desktop-2026-12-13.html.
+   Sem CSS alienígena: só o fix de adaptação responsiva mobile vertical.
+   Modal/preview encaixados no viewport do dispositivo (máx. 100dvw × 100dvh),
+   botões sempre acessíveis no topo fixo do modal, rolagem só interna,
+   pills de navegação em carrossel lateral (overflow-x) quando passarem. */
+html,body{max-width:100dvw;overflow-x:hidden}
+body{width:100%}
+.container-base{width:min(780px,100dvw)}
+main nav{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin;max-width:100%}
+main nav>*{flex:0 0 auto}
+.modal-mascara{width:100dvw;height:100dvh;max-width:100dvw;max-height:100dvh;padding:0;box-sizing:border-box}
+.modal-corpo{width:min(1100px,100dvw);height:100dvh;max-width:100dvw;max-height:100dvh;min-height:0;border-radius:0;box-sizing:border-box}
+@media(min-width:768px){.modal-mascara{padding:12px}.modal-corpo{height:min(900px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);border-radius:16px}}
+.modal-topo{flex-wrap:wrap !important;max-height:none;position:relative;z-index:20}
+.modal-titulos{flex:1 1 0;min-width:0}
+.modal-botoes{order:3;flex:1 1 100%;width:100%;max-width:100%;flex-wrap:nowrap !important;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:2px}
+.modal-botoes>*{flex:0 0 auto}
+.btn-fechar{flex:0 0 auto}
+.modal-conteudo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;min-width:0;overflow:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}
+.modal-conteudo>iframe{flex:1 1 auto;width:100% !important;height:100% !important;min-height:0 !important;max-width:100%;max-height:100%;box-sizing:border-box}
+.modal-conteudo>pre{flex:1 1 auto;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch}
+.modal-conteudo>div,.modal-conteudo>img,.modal-conteudo>video,.modal-conteudo>audio{max-width:100%}
+.modal-conteudo img,.modal-conteudo video{height:auto}
+.kblx-md{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+</style>
 </body>
 </html>
