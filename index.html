@@ -106,7 +106,7 @@
   <section id="aba-log" class="aba card p-2 hidden"><div id="lista-log" class="divide-y divide-[var(--borda)]"></div></section>
   <section id="aba-ast" class="aba card p-3 hidden">
     <div class="quebra" style="color:var(--kblx-texto,#f2f0ea)"><strong>TODOS OS CÓDIGOS AST</strong> · Kodux78k/a-Infodose · 6.948 arquivos · scripts 6.310 · docs 469 · binários 163 · outros 6</div>
-    <p class="text-xs quebra" style="color:var(--kb-dim,#8a8a95)">Dados em ast_codigos_data.json carregados sob demanda ao abrir esta aba. Clique num card: código buscado no repositório público de origem e mostrado no modal; binário abre metadados e link. Árvore local lida pelo motor, igualdade com remoto atual não provada.</p>
+    <p class="text-xs quebra" style="color:var(--kb-dim,#8a8a95)">Dados em ast_codigos_data.json carregados sob demanda ao abrir esta aba. Clique num card: código COMPLETO sem corte buscado no repositório público de origem, com preview renderizado e metadados AST em abas no modal; binário mostra mídia/link sem fingir texto. Árvore local lida pelo motor, igualdade com remoto atual não provada.</p>
     <input id="kblx-busca-ast" type="text" placeholder="Buscar nos 6.948 por caminho, tipo, extensão..." class="w-full px-4 py-3 rounded-xl outline-none text-sm quebra" style="background:var(--bk,#07070a);color:var(--kblx-texto,#f2f0ea);border:1px solid var(--borda)">
     <div id="kblx-status-ast" class="text-xs mt-2" style="color:var(--kb-dim,#8a8a95)">Aguardando abrir a aba…</div>
     <div id="kblx-lista-ast" class="divide-y divide-[var(--borda)]"></div>
@@ -224,15 +224,27 @@ async function carregarTudo(){if(!await carregarMemoria()){arquivos=[];memoria={
 carregarTudo();setInterval(carregarTudo,30000);
 </script>
 
-<style>:root{--bk:#07070a;--kblx-texto:#f2f0ea;--kb-dim:#8a8a95;--kb-c2:#22d3ee;--kb-c3:#38bdf8;--kb-c4:#818cf8}</style>
+
+<style>:root{--bk:#07070a;--kblx-texto:#f2f0ea;--kb-dim:#8a8a95;--kb-c2:#22d3ee;--kb-c3:#38bdf8;--kb-c4:#818cf8}
+.kblx-md{color:var(--kblx-texto);font:15px/1.65 system-ui,sans-serif;padding:18px;max-width:900px;margin:auto}
+.kblx-md h1,.kblx-md h2,.kblx-md h3{color:var(--kb-c3)} .kblx-md code{background:rgba(34,211,238,.12);padding:1px 5px;border-radius:5px}
+.kblx-md pre{background:#0a0f17;padding:14px;border-radius:10px;overflow:auto}.kblx-md a{color:var(--kb-c2)}
+.kblx-meta{color:var(--kblx-texto);font:13px/1.6 ui-monospace,monospace;padding:16px;white-space:pre-wrap;word-break:break-word}
+.kblx-aba-ativa{background:linear-gradient(135deg,var(--kb-c2),var(--kb-c4))!important;color:#07070a!important}</style>
 <script>
-/* Camada append-only 2026-12-13 · aba TODOS OS CÓDIGOS AST · ORBE v17 tokens --bk/--kblx-texto, sem bg/fg.
-   Index anterior preservado em index-anterior-delta3-2026-12-13.html; abas existentes intactas. */
+/* Camada append-only 2026-12-13 · CÓDIGOS COMPLETOS + PREVIEW RENDERIZADO (ordem de Nephesh 21:40).
+   Anterior preservado em index-anterior-aba-ast-2026-12-13.html. Sem corte de 30.000:
+   corpo integral buscado da origem pública Kodux78k/a-Infodose, sha256 conferido no navegador.
+   Preview HTML em iframe sandbox="allow-scripts" SEM allow-same-origin (origem opaca isolada);
+   SVG/imagem via <img> (script não executa); Markdown renderizado após escape total. */
 (function(){
-let dados=null,filtrados=[],mostrados=0;const PAGINA=200;
+let dados=null,runtime=null,filtrados=[],mostrados=0;const PAGINA=200;
+let atual=null,textoCompleto=null,abaModal='codigo';
 const statusEl=()=>document.getElementById('kblx-status-ast');
 function esc(s){return String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
 function enc(p){return p.split('/').map(encodeURIComponent).join('/')}
+const RAW='https://raw.githubusercontent.com/Kodux78k/a-Infodose/main/';
+const BLOB='https://github.com/Kodux78k/a-Infodose/blob/main/';
 async function carregar(){
  if(dados)return;statusEl().textContent='Carregando ast_codigos_data.json (6.948)…';
  try{const r=await fetch('./ast_codigos_data.json?t='+Date.now());if(!r.ok)throw new Error(r.status);
@@ -245,25 +257,93 @@ function render(){
   w.className='item-arquivo linha kblx-item-ast';
   w.innerHTML=`<div class="item-info"><div class="titulo-item font-mono text-sm font-semibold">${esc(path)}</div>
    <div class="flex flex-wrap gap-2 mt-1.5"><span class="tag" style="background:rgba(34,211,238,.15);color:var(--kb-c2)">${esc((ext||kind).toUpperCase())}</span>
-   <span class="text-xs" style="color:var(--kb-dim)">${esc(kind)} · ${bytes} B · sha256 ${esc(sha.slice(0,12))}…</span></div></div>
-   <div class="item-acoes"><button class="acao-btn" aria-label="Abrir código">▶</button></div>`;
+   <span class="text-xs" style="color:var(--kb-dim)">${esc(kind)} · ${bytes} B · sha256 ${esc(sha.slice(0,12))}… · código completo + preview</span></div></div>
+   <div class="item-acoes"><button class="acao-btn" aria-label="Abrir código completo e preview">▶</button></div>`;
   w.querySelector('button').onclick=()=>abrir(a);lista.appendChild(w);}
- statusEl().textContent=`${filtrados.length} arquivos · mostrando ${mostrados}`;
+ statusEl().textContent=`${filtrados.length} arquivos · mostrando ${mostrados} · clique abre código COMPLETO sem corte + preview renderizado`;
  document.getElementById('kblx-mais-ast').style.display=mostrados<filtrados.length?'':'none';}
-async function abrir(a){const[path,kind,ext,bytes,sha]=a;
- const blob='https://github.com/Kodux78k/a-Infodose/blob/main/'+enc(path);
- abrirModalBase('codigo',path,`${kind} · ${bytes} B · sha256 ${sha}`,blob,'plaintext');
- setModo('CÓDIGO AST · '+String(ext||kind).toUpperCase());
- setBotoes(`<a class="modal-btn" href="${blob}" target="_blank" rel="noopener">ABRIR NO GITHUB</a>`+bCopiar());
- const box=document.getElementById('modal-conteudo');
- if(kind==='binario'||bytes>2000000){modalState.codigoCarregado=`// ${path}\n// ${kind} · ${bytes} B · sha256 ${sha}\n// Conteúdo integral no GitHub: ${blob}`;
-  box.innerHTML=`<pre><code>${esc(modalState.codigoCarregado)}</code></pre>`;return;}
- box.innerHTML='<pre><code>carregando código da origem…</code></pre>';
- try{const r=await fetch('https://raw.githubusercontent.com/Kodux78k/a-Infodose/main/'+enc(path));
-  let txt=r.ok?await r.text():'// não encontrado na origem remota atual ('+r.status+')\n// metadados do motor: '+bytes+' B · sha256 '+sha;
-  if(txt.length>30000)txt=txt.slice(0,30000)+'\n\n// … trecho de 30.000 caracteres; integral no GitHub.';
-  modalState.codigoCarregado=txt;box.innerHTML=`<pre><code>${esc(txt)}</code></pre>`;}
- catch(e){box.innerHTML=`<pre><code>${esc('// erro de rede: '+e.message+'\n// integral: '+blob)}</code></pre>`}}
+function lang(ext){return {'.py':'python','.js':'javascript','.mjs':'javascript','.ts':'javascript','.json':'json','.webmanifest':'json','.css':'css','.sh':'bash','.html':'xml','.htm':'xml','.svg':'xml','.xml':'xml'}[ext]||'plaintext'}
+function botoes(){
+ const b=(id,rot)=>`<button class="modal-btn ${abaModal===id?'kblx-aba-ativa':''}" onclick="kblxAbaModal('${id}')">${rot}</button>`;
+ setBotoes(b('codigo','CÓDIGO COMPLETO')+b('preview','PREVIEW RENDERIZADO')+b('meta','METADADOS AST')
+  +`<button class="modal-btn verde" onclick="kblxCopiarCompleto()">COPIAR</button>`
+  +`<a class="modal-btn" href="${RAW+enc(atual[0])}" download target="_blank" rel="noopener">BAIXAR</a>`
+  +`<a class="modal-btn" href="${BLOB+enc(atual[0])}" target="_blank" rel="noopener">GITHUB</a>`);}
+window.kblxCopiarCompleto=async()=>{if(textoCompleto==null){toast('Sem texto carregado (binário)');return}
+ try{await navigator.clipboard.writeText(textoCompleto);toast('Código completo copiado ('+textoCompleto.length+' caracteres)')}
+ catch(e){toast('Erro ao copiar')}};
+window.kblxAbaModal=id=>{abaModal=id;botoes();mostrar()};
+function mdRender(md){
+ let h=esc(md);
+ h=h.replace(/```([\s\S]*?)```/g,(m,c)=>'<pre><code>'+c+'</code></pre>');
+ h=h.replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h1>$1</h1>');
+ h=h.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<code>$1</code>');
+ h=h.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+ h=h.replace(/^- (.*)$/gm,'<li>$1</li>').replace(/(<li>[\s\S]*?<\/li>)/g,'<ul>$1</ul>');
+ return '<div class="kblx-md">'+h.split(/\n{2,}/).map(p=>/^<(h\d|pre|ul)/.test(p.trim())?p:'<p>'+p.replace(/\n/g,'<br>')+'</p>').join('')+'</div>';}
+async function mostrar(){
+ const[path,kind,ext,bytes,sha]=atual;const box=document.getElementById('modal-conteudo');
+ if(abaModal==='meta'){
+  if(ext==='.py'&&!runtime){box.innerHTML='<div class="kblx-meta">carregando ast_runtime_data.json…</div>';
+   try{runtime=await (await fetch('./ast_runtime_data.json?t='+Date.now())).json()}catch(e){runtime={}}}
+  const rt=runtime&&runtime[path];
+  box.innerHTML='<div class="kblx-meta">'+esc(
+   'caminho: '+path+'\ntipo motor: '+kind+'\nextensão: '+(ext||'(sem)')+'\ntamanho motor: '+bytes+' B\nsha256 motor: '+sha+
+   '\norigem: Kodux78k/a-Infodose (público)\n'+(rt?('\nAST Python: nós '+rt.nodes+'\nassinatura estrutural: '+rt.struct_sig+
+   '\nfunções ('+rt.funcs.length+'):\n'+rt.funcs.map(f=>'  '+f.name+'('+f.args.join(', ')+') · linha '+f.line).join('\n')+
+   '\nclasses ('+rt.classes.length+'):\n'+rt.classes.map(c=>'  '+(c.name||c)).join('\n'))
+   :'\nAST profundo: só Python; este arquivo por inventário/hash/arestas do motor.'))+'</div>';return;}
+ if(kind==='binario'&&abaModal==='codigo'){
+  box.innerHTML='<div class="kblx-meta">'+esc(path+'\nbinário · '+bytes+' B · sha256 '+sha+
+   '\nSem fingir texto: corpo integral pelo botão BAIXAR / GITHUB. Preview mostra a mídia quando é imagem/áudio/vídeo.')+'</div>';return;}
+ if(textoCompleto==null&&kind!=='binario'){box.innerHTML='<pre><code>buscando corpo integral da origem…</code></pre>';return;}
+ if(abaModal==='codigo'){
+  setModo('CÓDIGO COMPLETO SEM CORTE · '+String(ext||kind).toUpperCase());
+  const linhas=textoCompleto.split('\n').length;
+  box.innerHTML='<div class="kblx-meta" style="padding:8px 4px">'+esc(textoCompleto.length+' caracteres · '+linhas+' linhas · inteiro, rolagem livre')+'</div>'
+   +`<pre><code class="language-${lang(ext)}">${esc(textoCompleto)}</code></pre>`;
+  if(textoCompleto.length<=300000&&window.hljs)hljs.highlightAll();
+  return;}
+ /* PREVIEW RENDERIZADO */
+ setModo('PREVIEW RENDERIZADO · '+String(ext||kind).toUpperCase());
+ if(ext==='.html'||ext==='.htm'){
+  const f=document.createElement('iframe');
+  f.setAttribute('sandbox','allow-scripts'); /* sem allow-same-origin: origem opaca, isolado do portal */
+  f.style.cssText='width:100%;height:100%;min-height:520px;border:0;border-radius:10px;background:#fff';
+  box.innerHTML='<div class="kblx-meta" style="padding:8px 4px">HTML renderizado em iframe sandbox isolado (scripts rodam sem acesso ao portal; recursos relativos do repo podem não carregar).</div>';
+  box.appendChild(f);f.srcdoc=textoCompleto;return;}
+ if(ext==='.md'){box.innerHTML=mdRender(textoCompleto);return;}
+ if(ext==='.svg'){const u=URL.createObjectURL(new Blob([textoCompleto],{type:'image/svg+xml'}));
+  box.innerHTML=`<div style="text-align:center;padding:20px;background:#fff;border-radius:10px"><img src="${u}" alt="SVG renderizado" style="max-width:100%"></div>`;return;}
+ if(['.png','.jpg','.jpeg','.webp','.gif'].includes(ext)){
+  box.innerHTML=`<div style="text-align:center;padding:12px"><img src="${RAW+enc(path)}" alt="${esc(path)}" style="max-width:100%;border-radius:10px"></div>`;return;}
+ if(['.mp3','.wav','.ogg'].includes(ext)){box.innerHTML=`<audio controls style="width:100%" src="${RAW+enc(path)}"></audio>`;return;}
+ if(['.mp4','.webm'].includes(ext)){box.innerHTML=`<video controls style="width:100%" src="${RAW+enc(path)}"></video>`;return;}
+ if(ext==='.pdf'){box.innerHTML=`<iframe sandbox src="${RAW+enc(path)}" style="width:100%;height:100%;min-height:520px;border:0"></iframe>`;return;}
+ if(ext==='.json'||ext==='.webmanifest'){
+  try{const bonito=JSON.stringify(JSON.parse(textoCompleto),null,2);
+   box.innerHTML=`<pre><code class="language-json">${esc(bonito)}</code></pre>`;if(bonito.length<=300000&&window.hljs)hljs.highlightAll();}
+  catch(e){box.innerHTML='<div class="kblx-meta">JSON não parseou: '+esc(e.message)+'\nCódigo completo na aba ao lado.</div>'}return;}
+ box.innerHTML=`<pre><code class="language-${lang(ext)}">${esc(textoCompleto)}</code></pre>`;
+ if(textoCompleto.length<=300000&&window.hljs)hljs.highlightAll();}
+async function abrir(a){atual=a;textoCompleto=null;abaModal='codigo';
+ const[path,kind,ext,bytes,sha]=a;
+ abrirModalBase('codigo',path,`${kind} · ${bytes} B · sha256 ${sha}`,BLOB+enc(path),'plaintext');
+ botoes();mostrar();
+ if(kind==='binario')return;
+ try{const r=await fetch(RAW+enc(path));
+  if(!r.ok)throw new Error('origem respondeu '+r.status);
+  const buf=await r.arrayBuffer();
+  textoCompleto=new TextDecoder('utf-8',{fatal:false}).decode(buf);
+  modalState.codigoCarregado=textoCompleto;
+  let conf='hash não conferido';
+  try{const d=await crypto.subtle.digest('SHA-256',buf);
+   const hex=[...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('');
+   conf=hex===sha?'sha256 confere com o motor ✓':'sha256 difere do motor (remoto mudou desde o scan) — nomeado, sem esconder';}catch(e){}
+  document.getElementById('modal-sub').textContent=`${kind} · ${bytes} B motor · ${buf.byteLength} B origem · ${conf}`;
+  mostrar();}
+ catch(e){textoCompleto='// erro ao buscar corpo integral: '+e.message+'\n// metadados motor: '+bytes+' B · sha256 '+sha+'\n// integral: '+(BLOB+enc(path));
+  mostrar();}}
 document.querySelector('[data-aba="ast"]').addEventListener('click',carregar);
 document.getElementById('kblx-busca-ast').addEventListener('input',e=>{
  if(!dados)return;const q=e.target.value.toLowerCase().trim();

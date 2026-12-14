@@ -1,0 +1,1853 @@
+{
+ ".github/scripts/Rhea_sync.py": {
+  "nodes": 438,
+  "funcs": [
+   {
+    "name": "_ts",
+    "line": 4,
+    "args": []
+   },
+   {
+    "name": "digital_root",
+    "line": 7,
+    "args": [
+     "n"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "dd457d6237ca3685fb5c72527e1680757e83c8e8d7b32b4112281700a67b8942"
+ },
+ "A-Y-KOBll0X/construir.py": {
+  "nodes": 355,
+  "funcs": [
+   {
+    "name": "expand",
+    "line": 4,
+    "args": [
+     "path"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "9f6ae8eb1ae3afa9d9e8622be5fe55acaf287a0add1fa889ecf82e45a7e14c29"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/00_MINUZ/kblx_cristalizador_v4.py": {
+  "nodes": 1739,
+  "funcs": [
+   {
+    "name": "cristalizar",
+    "line": 72,
+    "args": [
+     "nome_arquivo",
+     "tipo"
+    ]
+   },
+   {
+    "name": "carregar_memoria",
+    "line": 116,
+    "args": []
+   },
+   {
+    "name": "atualizar_memoria",
+    "line": 126,
+    "args": [
+     "memoria",
+     "antes",
+     "depois",
+     "caminho"
+    ]
+   },
+   {
+    "name": "sha256",
+    "line": 138,
+    "args": [
+     "arquivo"
+    ]
+   },
+   {
+    "name": "varrer",
+    "line": 144,
+    "args": []
+   },
+   {
+    "name": "gerar_arvore_texto",
+    "line": 193,
+    "args": [
+     "pasta"
+    ]
+   },
+   {
+    "name": "gerar_fluxograma_mermaid",
+    "line": 203,
+    "args": [
+     "operacoes"
+    ]
+   },
+   {
+    "name": "gravar_metadados_pasta",
+    "line": 217,
+    "args": [
+     "pasta",
+     "operacoes"
+    ]
+   },
+   {
+    "name": "executar",
+    "line": 270,
+    "args": [
+     "operacoes_por_pasta"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 292,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "ef405f4e9898ad2a74fc0c739382a661409152a5ff81e72c79aea44df53733e0"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/00_MINUZ/kblx_inbox_router.py": {
+  "nodes": 2146,
+  "funcs": [
+   {
+    "name": "carregar_db",
+    "line": 88,
+    "args": []
+   },
+   {
+    "name": "atualizar_public",
+    "line": 104,
+    "args": [
+     "registro"
+    ]
+   },
+   {
+    "name": "limpar",
+    "line": 116,
+    "args": [
+     "texto"
+    ]
+   },
+   {
+    "name": "espaco_para_underline",
+    "line": 120,
+    "args": [
+     "texto"
+    ]
+   },
+   {
+    "name": "limitar_palavras",
+    "line": 124,
+    "args": [
+     "texto",
+     "maximo"
+    ]
+   },
+   {
+    "name": "tratar_titulo_comum",
+    "line": 129,
+    "args": [
+     "titulo"
+    ]
+   },
+   {
+    "name": "ler_texto",
+    "line": 136,
+    "args": [
+     "arquivo",
+     "max_bytes"
+    ]
+   },
+   {
+    "name": "extrair_titulo",
+    "line": 145,
+    "args": [
+     "arquivo",
+     "tipo"
+    ]
+   },
+   {
+    "name": "renomear",
+    "line": 224,
+    "args": [
+     "arquivo",
+     "tipo"
+    ]
+   },
+   {
+    "name": "detectar_tipo",
+    "line": 258,
+    "args": [
+     "arquivo"
+    ]
+   },
+   {
+    "name": "assinatura",
+    "line": 267,
+    "args": [
+     "arquivo"
+    ]
+   },
+   {
+    "name": "verificar_espelho",
+    "line": 271,
+    "args": [
+     "arquivo"
+    ]
+   },
+   {
+    "name": "rotear",
+    "line": 280,
+    "args": [
+     "item"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 320,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "d126f5db2ee7e86b054bd6f3a660158c1fc0e37bd7fceb83cfa0a0f13c66d910"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/archetypes.py": {
+  "nodes": 440,
+  "funcs": [
+   {
+    "name": "_mk",
+    "line": 16,
+    "args": [
+     "name",
+     "lemma",
+     "symbol",
+     "essence",
+     "trinity",
+     "palette_key",
+     "visual_prompt"
+    ]
+   },
+   {
+    "name": "get_archetype",
+    "line": 112,
+    "args": [
+     "name"
+    ]
+   },
+   {
+    "name": "list_archetypes",
+    "line": 115,
+    "args": []
+   },
+   {
+    "name": "to_dict",
+    "line": 118,
+    "args": []
+   }
+  ],
+  "classes": [
+   "Archetype"
+  ],
+  "struct_sig": "fc5a6bbb67514a5670781ed7fa22331cdc2237758f666be9e03e54eb22bb8b27"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/cli.py": {
+  "nodes": 255,
+  "funcs": [
+   {
+    "name": "main",
+    "line": 6,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "a0d3c5ff904e79f431293a6583f554f37593723c95117d8e3b0995e27259b7bf"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/colors.py": {
+  "nodes": 77,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "3b6c758f54634782d7195c5c8fceb2dd0bf0f698e7c29c458769b490981f4fbd"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/cycles.py": {
+  "nodes": 108,
+  "funcs": [
+   {
+    "name": "cycle_3_6_9",
+    "line": 3,
+    "args": [
+     "seed"
+    ]
+   },
+   {
+    "name": "spin",
+    "line": 7,
+    "args": [
+     "values"
+    ]
+   },
+   {
+    "name": "triskelion",
+    "line": 13,
+    "args": [
+     "a",
+     "b",
+     "c"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "2512a0a14ac0af72af03d9591786380da6d696f175f6b4ddafb192c3d880d34e"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/examples/demo.py": {
+  "nodes": 48,
+  "funcs": [
+   {
+    "name": "main",
+    "line": 3,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "8f2388212ab1f66b544c71df4ccb5d763c1ae512d59d59edeeb0550fa6931631"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/geometry.py": {
+  "nodes": 45,
+  "funcs": [
+   {
+    "name": "motif",
+    "line": 16,
+    "args": [
+     "name"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "3211d3d8aabeef53d30c43b6b4cadf82c572b3d29b328080f3271e95bce9a008"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/init.py": {
+  "nodes": 39,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "92854c3eb25ae9c3a742b1f6ef3790504319e9f944cee765a345f7ed1b0da1ee"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/narrative.py": {
+  "nodes": 122,
+  "funcs": [
+   {
+    "name": "narrar",
+    "line": 5,
+    "args": []
+   },
+   {
+    "name": "roda_viva",
+    "line": 11,
+    "args": []
+   },
+   {
+    "name": "export_json",
+    "line": 15,
+    "args": [
+     "path"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "fc001db8d93e493af180989b19d345645db0a95a7de951efff3cf56ed16788bb"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/prompts.py": {
+  "nodes": 164,
+  "funcs": [
+   {
+    "name": "build_visual_prompt",
+    "line": 4,
+    "args": [
+     "name"
+    ]
+   },
+   {
+    "name": "build_short_prompt",
+    "line": 17,
+    "args": [
+     "name"
+    ]
+   },
+   {
+    "name": "build_system_prompt",
+    "line": 21,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "764757e1105a211c6c3d1734f208516297ac26a962bf2a469cd810f519aa778e"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/2_MENTE/03_ESPIRITO/1_KOBLLUX/trinity.py": {
+  "nodes": 15,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "1245d2a6596654be2ba7ea30d111909dabdb58ded4805dcab277a231d0247123"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/1_CODEX/00_CORE/kblx_lang.py": {
+  "nodes": 37,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "444a8f6dd3caef149dd519367088f8c374285b6981ebc097c03446e0ef80cb5e"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/1_CODEX/PIPE/choose_canonico.py": {
+  "nodes": 175,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "4775812b030c915a100230c6f9ff69141843c717683f4c4e783e223d5956526a"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/1_CODEX/PIPE/scan_inventario.py": {
+  "nodes": 237,
+  "funcs": [
+   {
+    "name": "sha256",
+    "line": 10,
+    "args": [
+     "p"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "87c6daff60a21177a3353f5f4d1d81c57faf450387ba99be57bef0a6e1e042c6"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/1_CODEX/PIPE/validate_duplicates.py": {
+  "nodes": 285,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "ca52f6ade1cee7715bec76ec1fe3d3881c1ebdd5a39ad0403c553bc53900a32f"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/2_AZURE/3_CODIGOS/Componente_1_fusion-card.py": {
+  "erro": "invalid character '🎯' (U+1F3AF) (<unknown>, line 1)"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/2_AZURE/3_CODIGOS/Write_the_exact.py": {
+  "nodes": 134,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "450b4e90b329b7774a90679113357921bfe6b762535f5cd668ae4db521b5bd0d"
+ },
+ "JESUS_VERBO_INBOX/1_+_1_+_1_=_∆³/3_ESPIRITO/2_AZURE/3_CODIGOS/usrbinenv_python3.py": {
+  "nodes": 1739,
+  "funcs": [
+   {
+    "name": "cristalizar",
+    "line": 72,
+    "args": [
+     "nome_arquivo",
+     "tipo"
+    ]
+   },
+   {
+    "name": "carregar_memoria",
+    "line": 116,
+    "args": []
+   },
+   {
+    "name": "atualizar_memoria",
+    "line": 126,
+    "args": [
+     "memoria",
+     "antes",
+     "depois",
+     "caminho"
+    ]
+   },
+   {
+    "name": "sha256",
+    "line": 138,
+    "args": [
+     "arquivo"
+    ]
+   },
+   {
+    "name": "varrer",
+    "line": 144,
+    "args": []
+   },
+   {
+    "name": "gerar_arvore_texto",
+    "line": 193,
+    "args": [
+     "pasta"
+    ]
+   },
+   {
+    "name": "gerar_fluxograma_mermaid",
+    "line": 203,
+    "args": [
+     "operacoes"
+    ]
+   },
+   {
+    "name": "gravar_metadados_pasta",
+    "line": 217,
+    "args": [
+     "pasta",
+     "operacoes"
+    ]
+   },
+   {
+    "name": "executar",
+    "line": 270,
+    "args": [
+     "operacoes_por_pasta"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 292,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "ef405f4e9898ad2a74fc0c739382a661409152a5ff81e72c79aea44df53733e0"
+ },
+ "KOBLLUX/KOBLLUX-pack-fases-2-6/fases/assemble.py": {
+  "nodes": 402,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "3b4c5c61cea27c4b09e4b4d717d801be608c92f657ec0402dccd54cd2cd5bdf1"
+ },
+ "KOBLLUX/KOBLLUX-pack-fases-2-6/modular/build.py": {
+  "nodes": 2963,
+  "funcs": [
+   {
+    "name": "slug",
+    "line": 31,
+    "args": [
+     "s",
+     "n"
+    ]
+   },
+   {
+    "name": "scan",
+    "line": 35,
+    "args": [
+     "t"
+    ]
+   },
+   {
+    "name": "title_of",
+    "line": 51,
+    "args": [
+     "body"
+    ]
+   },
+   {
+    "name": "name_for",
+    "line": 59,
+    "args": [
+     "k",
+     "it",
+     "body"
+    ]
+   },
+   {
+    "name": "header",
+    "line": 71,
+    "args": [
+     "n",
+     "name",
+     "it",
+     "k"
+    ]
+   },
+   {
+    "name": "split",
+    "line": 76,
+    "args": [
+     "src",
+     "out"
+    ]
+   },
+   {
+    "name": "read_mod",
+    "line": 109,
+    "args": [
+     "path"
+    ]
+   },
+   {
+    "name": "join",
+    "line": 115,
+    "args": [
+     "pdir",
+     "outfile"
+    ]
+   },
+   {
+    "name": "check",
+    "line": 127,
+    "args": [
+     "src"
+    ]
+   },
+   {
+    "name": "css_rules",
+    "line": 134,
+    "args": [
+     "s"
+    ]
+   },
+   {
+    "name": "css_report",
+    "line": 150,
+    "args": [
+     "pdir",
+     "apply"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "b3837c51bfb35808ad80240b3b5d4cafd692ab0220e6090171c9788d3ceaf272"
+ },
+ "KOBLLUX/KOBLLUX-upgrade-fases-2-6/assemble.py": {
+  "nodes": 402,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "3b4c5c61cea27c4b09e4b4d717d801be608c92f657ec0402dccd54cd2cd5bdf1"
+ },
+ "KOBLLUX/KOBLLUX_78_TRINITY_DELTA12_V87/build.py": {
+  "nodes": 119,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "585257b42b3dbf50fa512712567da33de5129d30545bbe45356cfc01977decad"
+ },
+ "KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/VDRP-Simbiose-D7/sync_catalog.py": {
+  "nodes": 142,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "ae7342d0705271c0d1dc9d51d726a90fbb0fa3e87cdab95caf8b7ecfb546db97"
+ },
+ "KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/sync_catalog.py": {
+  "nodes": 74,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "31658adb80945f9ea2017b42adbf432222752cecdc36d10ed1da8e31af62c4f7"
+ },
+ "KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/sync_indexes.py": {
+  "nodes": 166,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "b39ffc5e1ee3fb7f303d9f28e128dceeaa4ab7d45b3195731b1a4c21af1b00ba"
+ },
+ "KOBLLUX/VDR/build_delta29.py": {
+  "nodes": 707,
+  "funcs": [
+   {
+    "name": "build",
+    "line": 8,
+    "args": [
+     "src",
+     "client"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "ff8184e7d893617e83657d9da19e8ed64fafadc8287b64191a9d8c820d1e0a74"
+ },
+ "KOBLLUX/VDR/test_delta29.py": {
+  "nodes": 839,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "ae65eeed2961e259065ea6fe576160fd88069f7dda565b0540e7b9c40b447399"
+ },
+ "KOBLLUX/VDRP/sync_catalog.py": {
+  "nodes": 142,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "ae7342d0705271c0d1dc9d51d726a90fbb0fa3e87cdab95caf8b7ecfb546db97"
+ },
+ "KOBLLUX_MODULAR/html_scanner.py": {
+  "nodes": 1693,
+  "funcs": [
+   {
+    "name": "extract_js_globals",
+    "line": 92,
+    "args": [
+     "code"
+    ]
+   },
+   {
+    "name": "analyze_js_file",
+    "line": 113,
+    "args": [
+     "filepath",
+     "base_dir"
+    ]
+   },
+   {
+    "name": "scan_html",
+    "line": 162,
+    "args": [
+     "html_path",
+     "deep"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 254,
+    "args": []
+   }
+  ],
+  "classes": [
+   "HTMLScanner"
+  ],
+  "struct_sig": "d6dc4717ff85d51071257380ab3789ba72c55a5d67f7e7b3fc48ed2b87f56dd8"
+ },
+ "KOBLLUX_MODULAR/kobllux_tree_printer.py": {
+  "nodes": 3126,
+  "funcs": [
+   {
+    "name": "color",
+    "line": 35,
+    "args": [
+     "txt",
+     "key"
+    ]
+   },
+   {
+    "name": "detect_desincronia",
+    "line": 93,
+    "args": [
+     "node",
+     "all_nodes"
+    ]
+   },
+   {
+    "name": "safe_read_file",
+    "line": 115,
+    "args": [
+     "path",
+     "max_size"
+    ]
+   },
+   {
+    "name": "extract_definitions",
+    "line": 126,
+    "args": [
+     "content",
+     "ext"
+    ]
+   },
+   {
+    "name": "extract_local_imports",
+    "line": 160,
+    "args": [
+     "content",
+     "ext",
+     "project_root",
+     "file_path"
+    ]
+   },
+   {
+    "name": "resolve_import_path",
+    "line": 192,
+    "args": [
+     "import_str",
+     "file_path",
+     "project_root"
+    ]
+   },
+   {
+    "name": "build_dependency_graph",
+    "line": 219,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "topological_order",
+    "line": 240,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "enrich_nodes",
+    "line": 281,
+    "args": [
+     "report",
+     "root_path",
+     "analyze"
+    ]
+   },
+   {
+    "name": "build_tree",
+    "line": 305,
+    "args": [
+     "root_path",
+     "max_depth",
+     "analyze"
+    ]
+   },
+   {
+    "name": "print_tree",
+    "line": 363,
+    "args": [
+     "report",
+     "root_name"
+    ]
+   },
+   {
+    "name": "export_json",
+    "line": 422,
+    "args": [
+     "report",
+     "output_path"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 464,
+    "args": []
+   }
+  ],
+  "classes": [
+   "FileNode",
+   "TreeReport"
+  ],
+  "struct_sig": "aea13275bf419a7cb779d375f1c27a0063da6c8fc739617f7ce585b9671b852c"
+ },
+ "KOBLLUX_MODULAR_0/html_scanner.py": {
+  "nodes": 1693,
+  "funcs": [
+   {
+    "name": "extract_js_globals",
+    "line": 92,
+    "args": [
+     "code"
+    ]
+   },
+   {
+    "name": "analyze_js_file",
+    "line": 113,
+    "args": [
+     "filepath",
+     "base_dir"
+    ]
+   },
+   {
+    "name": "scan_html",
+    "line": 162,
+    "args": [
+     "html_path",
+     "deep"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 254,
+    "args": []
+   }
+  ],
+  "classes": [
+   "HTMLScanner"
+  ],
+  "struct_sig": "d6dc4717ff85d51071257380ab3789ba72c55a5d67f7e7b3fc48ed2b87f56dd8"
+ },
+ "KOBLLUX_MODULAR_0/kobllux_tree_printer.py": {
+  "nodes": 3126,
+  "funcs": [
+   {
+    "name": "color",
+    "line": 35,
+    "args": [
+     "txt",
+     "key"
+    ]
+   },
+   {
+    "name": "detect_desincronia",
+    "line": 93,
+    "args": [
+     "node",
+     "all_nodes"
+    ]
+   },
+   {
+    "name": "safe_read_file",
+    "line": 115,
+    "args": [
+     "path",
+     "max_size"
+    ]
+   },
+   {
+    "name": "extract_definitions",
+    "line": 126,
+    "args": [
+     "content",
+     "ext"
+    ]
+   },
+   {
+    "name": "extract_local_imports",
+    "line": 160,
+    "args": [
+     "content",
+     "ext",
+     "project_root",
+     "file_path"
+    ]
+   },
+   {
+    "name": "resolve_import_path",
+    "line": 192,
+    "args": [
+     "import_str",
+     "file_path",
+     "project_root"
+    ]
+   },
+   {
+    "name": "build_dependency_graph",
+    "line": 219,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "topological_order",
+    "line": 240,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "enrich_nodes",
+    "line": 281,
+    "args": [
+     "report",
+     "root_path",
+     "analyze"
+    ]
+   },
+   {
+    "name": "build_tree",
+    "line": 305,
+    "args": [
+     "root_path",
+     "max_depth",
+     "analyze"
+    ]
+   },
+   {
+    "name": "print_tree",
+    "line": 363,
+    "args": [
+     "report",
+     "root_name"
+    ]
+   },
+   {
+    "name": "export_json",
+    "line": 422,
+    "args": [
+     "report",
+     "output_path"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 464,
+    "args": []
+   }
+  ],
+  "classes": [
+   "FileNode",
+   "TreeReport"
+  ],
+  "struct_sig": "aea13275bf419a7cb779d375f1c27a0063da6c8fc739617f7ce585b9671b852c"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/agents/multi_agent.py": {
+  "nodes": 96,
+  "funcs": [],
+  "classes": [
+   "Agent",
+   "MultiAgent"
+  ],
+  "struct_sig": "60d5c0e8f94c39a5e962018b4c5a163315be36cbf643873be8d0dfa250c4cf50"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/agents/operator_agent.py": {
+  "nodes": 64,
+  "funcs": [],
+  "classes": [
+   "KoblluxAgent"
+  ],
+  "struct_sig": "87aa84c4368d86ca621579bd96aea49ae77721b16bf595070ab2e5a34282b5c6"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/ai/connector.py": {
+  "nodes": 228,
+  "funcs": [],
+  "classes": [
+   "IAConnector"
+  ],
+  "struct_sig": "7b46830115322bb7eb9e0681be985797baa284e5b3f19793396a6c3d6734906e"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/api/main.py": {
+  "nodes": 91,
+  "funcs": [
+   {
+    "name": "health",
+    "line": 31,
+    "args": []
+   },
+   {
+    "name": "core",
+    "line": 48,
+    "args": [
+     "query"
+    ]
+   },
+   {
+    "name": "status",
+    "line": 64,
+    "args": []
+   }
+  ],
+  "classes": [
+   "Query"
+  ],
+  "struct_sig": "0a009102bc113145f19017b5235a58f23a5930678719e5b0bbf2d2c3716790d5"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/api/v9_core.py": {
+  "nodes": 73,
+  "funcs": [],
+  "classes": [
+   "KoblluxV9"
+  ],
+  "struct_sig": "a05570038f2b612cf09edeb1405e4153c7a700e8ae087fefb086f66e9294acaa"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/boot/bootloader.py": {
+  "nodes": 128,
+  "funcs": [],
+  "classes": [
+   "Bootloader"
+  ],
+  "struct_sig": "0477fc2595617004de2574b9952164248ccda868eb9799ec22c2d0b4337b8a5f"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/chromadb/database.py": {
+  "nodes": 82,
+  "funcs": [
+   {
+    "name": "save_memory",
+    "line": 20,
+    "args": [
+     "text",
+     "metadata"
+    ]
+   },
+   {
+    "name": "search_memory",
+    "line": 39,
+    "args": [
+     "query",
+     "limit"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "3c8a5279a8823aa68e9c297bef4168f67489e6133fc3f1c34bd471eeeced5e48"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/context/context_builder.py": {
+  "nodes": 13,
+  "funcs": [],
+  "classes": [
+   "ContextBuilder"
+  ],
+  "struct_sig": "f90ec7faad175f1f7b7ecbf4d0a7d32e39b6f477a09b29bf9f5efc2223124a7a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/index/indexer.py": {
+  "nodes": 31,
+  "funcs": [],
+  "classes": [
+   "Indexer"
+  ],
+  "struct_sig": "43955f8407d2abc0c124afdae9a6edf8315c8d2613d3f022e953995be7c7a900"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/kobllux_core.py": {
+  "nodes": 55,
+  "funcs": [],
+  "classes": [
+   "KoblluxCore"
+  ],
+  "struct_sig": "fb991792deeec1c15b8d4cc6554a86b0527bc2a16d09eb4f91664fea84c3e55a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/memory/fractal_memory.py": {
+  "nodes": 120,
+  "funcs": [],
+  "classes": [
+   "FractalMemory"
+  ],
+  "struct_sig": "324a75b2dc39f15797d9dc5ab315e7ed16cb319527440fa48eed49edf8c64630"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/motor369/motor_369.py": {
+  "nodes": 80,
+  "funcs": [],
+  "classes": [
+   "Motor369"
+  ],
+  "struct_sig": "3b6ebe36f351a01c55c28bdb77d4e97bdff4eadd5b6ac2b9517e4a432264cdb3"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/operator_v7.py": {
+  "nodes": 61,
+  "funcs": [],
+  "classes": [
+   "KoblluxOperator"
+  ],
+  "struct_sig": "b36538c6c178cf9c87195e03e809549ae572b12ee0565aa1a84408cf42f06a6e"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/retrieval/retrieval_engine.py": {
+  "erro": "invalid syntax (<unknown>, line 3)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/core/tl_library/library.py": {
+  "nodes": 134,
+  "funcs": [],
+  "classes": [
+   "TLLibrary"
+  ],
+  "struct_sig": "bcc128a83ac6cc57fde65f6858f0e0bf020de456de8a395773a7f0c434b5456a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/embeddings/engine.py": {
+  "nodes": 32,
+  "funcs": [],
+  "classes": [
+   "EmbeddingEngine"
+  ],
+  "struct_sig": "0328f44c4774bc771474262e7f88f003e714eed789367f449c3ba224013e1e60"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/engine/context/context_builder.py": {
+  "nodes": 17,
+  "funcs": [],
+  "classes": [
+   "ContextBuilder"
+  ],
+  "struct_sig": "f90ec7faad175f1f7b7ecbf4d0a7d32e39b6f477a09b29bf9f5efc2223124a7a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/engine/motor_369.py": {
+  "nodes": 90,
+  "funcs": [],
+  "classes": [
+   "Motor369"
+  ],
+  "struct_sig": "669ee4ec2ef14c10486f696d290171c6ce82d153e2422a324e6319c71cd08cba"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/engine/search/context_search.py": {
+  "nodes": 119,
+  "funcs": [],
+  "classes": [
+   "ContextSearch"
+  ],
+  "struct_sig": "2a29d0e7b6da13bf69a232389c4d23c9c71f93a4b13da808d1110773372ad6a1"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/engine/search/library_indexer.py": {
+  "nodes": 139,
+  "funcs": [],
+  "classes": [
+   "LibraryIndexer"
+  ],
+  "struct_sig": "b9b4314b9e297a8c6db30c822175909bc7f37ca3bdbe9f505d75cf0be1cb4959"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/html_scanner.py": {
+  "nodes": 1693,
+  "funcs": [
+   {
+    "name": "extract_js_globals",
+    "line": 92,
+    "args": [
+     "code"
+    ]
+   },
+   {
+    "name": "analyze_js_file",
+    "line": 113,
+    "args": [
+     "filepath",
+     "base_dir"
+    ]
+   },
+   {
+    "name": "scan_html",
+    "line": 162,
+    "args": [
+     "html_path",
+     "deep"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 254,
+    "args": []
+   }
+  ],
+  "classes": [
+   "HTMLScanner"
+  ],
+  "struct_sig": "d6dc4717ff85d51071257380ab3789ba72c55a5d67f7e7b3fc48ed2b87f56dd8"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_core.py": {
+  "nodes": 37,
+  "funcs": [],
+  "classes": [
+   "KoblluxCore"
+  ],
+  "struct_sig": "fb991792deeec1c15b8d4cc6554a86b0527bc2a16d09eb4f91664fea84c3e55a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/agents/agent_network.py": {
+  "nodes": 97,
+  "funcs": [],
+  "classes": [
+   "Agent",
+   "AgentNetwork"
+  ],
+  "struct_sig": "f7ee830403d71eb2c92318b294f3ac5e90cdcd0e5220be8512846a2d18c87fd2"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/agents/evolving/evolution_agent.py": {
+  "nodes": 111,
+  "funcs": [],
+  "classes": [
+   "EvolutionAgent",
+   "EvolutionManager"
+  ],
+  "struct_sig": "e7f4f7e19386170f4556a671cf872e0e230e999fd13282e5cfd246cff1f0a5b9"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/agents/multiagent.py": {
+  "nodes": 91,
+  "funcs": [],
+  "classes": [
+   "Agent",
+   "MultiAgentSystem"
+  ],
+  "struct_sig": "3abd0a7cb93c29ea18feab3d637b0c672d44e89a6a4f2c8aeea9ffec6a477868"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/agents/swarm.py": {
+  "nodes": 99,
+  "funcs": [],
+  "classes": [
+   "Agent",
+   "AgentSwarm"
+  ],
+  "struct_sig": "4f9ce20c519149aaa33b905fa55473e434367ac1353819bbe138c4a38c24a87d"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/consciousness/api.py": {
+  "erro": "invalid syntax (<unknown>, line 7)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/consciousness/autonomous_loop.py": {
+  "nodes": 51,
+  "funcs": [],
+  "classes": [
+   "AutonomousLoop"
+  ],
+  "struct_sig": "f8c9d56d2c1c78a946ff1ebb0bf303009bada044f452b179afab3e5108d1b099"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/consciousness/orchestrator.py": {
+  "erro": "invalid syntax (<unknown>, line 29)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/core/omniversal_kernel.py": {
+  "nodes": 50,
+  "funcs": [],
+  "classes": [
+   "OmniversalKernel"
+  ],
+  "struct_sig": "77d2f4a252e684e5a4674a2b7fc0f7a7b09e775325e47b108503b628b19c35b9"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/creation_engine/creator.py": {
+  "nodes": 21,
+  "funcs": [],
+  "classes": [
+   "CreationEngine"
+  ],
+  "struct_sig": "14c096a1ad27a3d1010d3945c0a9c1cb0bd2454f22d8d8b2a43da3ede87f0dab"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/digital_twin/digital_twin.py": {
+  "nodes": 58,
+  "funcs": [],
+  "classes": [
+   "DigitalTwin"
+  ],
+  "struct_sig": "43421717b8dccb881dd61fcf56705f5d7940b29bc07a79609f67f21675d126ec"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/digital_twin/twin.py": {
+  "nodes": 55,
+  "funcs": [],
+  "classes": [
+   "DigitalTwin"
+  ],
+  "struct_sig": "43421717b8dccb881dd61fcf56705f5d7940b29bc07a79609f67f21675d126ec"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/economy/agent_economy.py": {
+  "erro": "invalid syntax (<unknown>, line 16)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/evolution/autonomous_learning_loop.py": {
+  "nodes": 51,
+  "funcs": [],
+  "classes": [
+   "EvolutionLoop"
+  ],
+  "struct_sig": "809e11c8bb2556f94f689429872f11acd7873ebfba427ed25aa2070be20e4ae6"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/evolution/evolution_engine.py": {
+  "nodes": 40,
+  "funcs": [],
+  "classes": [
+   "EvolutionEngine"
+  ],
+  "struct_sig": "a915aeff0164105f9a2ed4f4e84ef948d736a2fdacbfaf9f54dd326bb000e30a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/governance/self_governance.py": {
+  "nodes": 38,
+  "funcs": [],
+  "classes": [
+   "Governance"
+  ],
+  "struct_sig": "c5a7d5197bf41be07cde81599d211f802306721f7542b79e125fb19c3821fd31"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/intelligence/intelligence_core.py": {
+  "erro": "invalid syntax (<unknown>, line 15)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/kernel/operator_kodux.py": {
+  "erro": "expected an indented block after class definition on line 2 (<unknown>, line 3)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/kernel.py": {
+  "nodes": 42,
+  "funcs": [],
+  "classes": [
+   "KoblluxOS"
+  ],
+  "struct_sig": "2c1307527625c430fbe56b86df60606e0f83ae1967fba4e5c0b5c4c08c6e29d7"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/kernel_v11.py": {
+  "nodes": 71,
+  "funcs": [],
+  "classes": [
+   "KoblluxKernelV11"
+  ],
+  "struct_sig": "75e8488e1c564b4f28129424d2f31a8fff05009a5dbfb21be30e8244bdfd5897"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/kernel_v12.py": {
+  "erro": "invalid syntax (<unknown>, line 12)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/knowledge/builder.py": {
+  "nodes": 55,
+  "funcs": [],
+  "classes": [
+   "KnowledgeBuilder"
+  ],
+  "struct_sig": "e26c1eaa248a12e20aab1f6418443d19b2fcb6909b471e48f31478534b37c8a4"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/knowledge_graph/graph_memory.py": {
+  "nodes": 48,
+  "funcs": [],
+  "classes": [
+   "KnowledgeGraph"
+  ],
+  "struct_sig": "9797313befa3131f5b8ca3ec5b3d0a1b1c48d8b3dd698e8da9d1c93b41ade886"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/learning/realtime_learning.py": {
+  "nodes": 57,
+  "funcs": [],
+  "classes": [
+   "RealTimeLearning"
+  ],
+  "struct_sig": "e90f9df76594279b9668a7fec8591d4e2c71027173e187f1ea19788c6719aea6"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/learning/self_learning.py": {
+  "nodes": 49,
+  "funcs": [],
+  "classes": [
+   "SelfLearningLoop"
+  ],
+  "struct_sig": "ac6d795038b63eda07ad795f940919e7187a3ca89d0195fd9273e63a18acf59e"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/loop/autonomous_loop.py": {
+  "nodes": 54,
+  "funcs": [],
+  "classes": [
+   "InfiniteLoop"
+  ],
+  "struct_sig": "8f5d52e8a4bfb7bf3faae59da1c2744ee4850c5a48162ddc0a827ccb289ca9b4"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/memory/distributed_memory.py": {
+  "nodes": 105,
+  "funcs": [],
+  "classes": [
+   "DistributedMemory"
+  ],
+  "struct_sig": "362463a7e5530066d64ba687fec3845e4ad0ab78745e1d74590d835e4135a39f"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/memory/graph_memory.py": {
+  "nodes": 111,
+  "funcs": [],
+  "classes": [
+   "GraphMemory"
+  ],
+  "struct_sig": "b8680825526eafeec4eea6126f3ed0b02fd0461d932aabc2260274bcc0edc26c"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/memory/memory_sync.py": {
+  "nodes": 40,
+  "funcs": [],
+  "classes": [
+   "MemorySync"
+  ],
+  "struct_sig": "2b4481d6530c25769fa3833c9249853293d664bd86a45203e26ac8f3da7f1e9a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/memory/tl_library.py": {
+  "nodes": 67,
+  "funcs": [],
+  "classes": [
+   "TLLibrary"
+  ],
+  "struct_sig": "3e12426c061685126c6375970712ec0ad848208f9e49aa64296750961ce46f75"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/memory/vector_memory.py": {
+  "nodes": 72,
+  "funcs": [],
+  "classes": [
+   "VectorMemory"
+  ],
+  "struct_sig": "cc401ed3abf5b4bd1c639da5a606ef4eeacb0e1a25042cf22c7d9ecdfc90d18a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/meta_intelligence/api.py": {
+  "nodes": 20,
+  "funcs": [
+   {
+    "name": "pulse",
+    "line": 11,
+    "args": [
+     "message"
+    ]
+   }
+  ],
+  "classes": [],
+  "struct_sig": "f8a0fbbcaab9e12c012dd24d0fd86ca6e56715b173d5adf772a81ebfae341222"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/meta_intelligence/orchestrator.py": {
+  "erro": "invalid syntax (<unknown>, line 20)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/multimodal/memory_hub.py": {
+  "nodes": 75,
+  "funcs": [],
+  "classes": [
+   "MultimodalMemory"
+  ],
+  "struct_sig": "7f7bf8ea440fffc112c90165b78584507c251fbc5e664d3e9d9775a378f58dff"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/multimodal_agents/multimodal.py": {
+  "nodes": 85,
+  "funcs": [],
+  "classes": [
+   "MultimodalAgent",
+   "MultimodalNetwork"
+  ],
+  "struct_sig": "3929862ca22e9bb7e17f8be176cc0633613e19c640275591a08fa40ec75af8d5"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/neural_graph/neural_graph.py": {
+  "nodes": 110,
+  "funcs": [],
+  "classes": [
+   "NeuralGraph"
+  ],
+  "struct_sig": "e557fc4c0a8e9e894793bd2e741691600c77ee4b4e6115cd068172238756c9e3"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/orchestrator/orchestrator.py": {
+  "erro": "invalid syntax (<unknown>, line 17)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/orchestrator/universal_orchestrator.py": {
+  "nodes": 79,
+  "funcs": [],
+  "classes": [
+   "UniversalOrchestrator"
+  ],
+  "struct_sig": "e95588e21b9a40133efc1f75c6c74cfc35d41a756f9ed1fe834a9a4ef84b673b"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/plugins/plugin_manager.py": {
+  "nodes": 40,
+  "funcs": [],
+  "classes": [
+   "PluginManager"
+  ],
+  "struct_sig": "bd7debbe03607d5cb9e2649c2662cb577207ea3c0bd9d3ee88ef19908478dbe0"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/rag/rag_engine.py": {
+  "erro": "invalid syntax (<unknown>, line 11)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/singularity/orchestrator_v17.py": {
+  "nodes": 72,
+  "funcs": [],
+  "classes": [
+   "SingularityOrchestrator"
+  ],
+  "struct_sig": "7684218ac35f70443ffa7155b20c9b86287f8157a5b4afb83b4d4949a1a66063"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/singularity/singularity_core.py": {
+  "nodes": 55,
+  "funcs": [],
+  "classes": [
+   "SingularityCore"
+  ],
+  "struct_sig": "18925ed88bcfabe68dc8125cb06bc774f44010d73fff51d178692a36f252077b"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/status_v11.py": {
+  "nodes": 18,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "01117de63188fa3586857effcebb668922478a0f73842f1a0f08c0d8d4050e6f"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/swarm/swarm_engine.py": {
+  "nodes": 48,
+  "funcs": [],
+  "classes": [
+   "AgentSwarm"
+  ],
+  "struct_sig": "08c972898ea2aba6c799679c64675618a1413373f4425634b7895dc00afe74ef"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/test_v12.py": {
+  "erro": "invalid syntax (<unknown>, line 7)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/transcendence/core.py": {
+  "erro": "expected an indented block after class definition on line 13 (<unknown>, line 18)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/agents/swarm.py": {
+  "nodes": 92,
+  "funcs": [],
+  "classes": [
+   "Agent",
+   "AgentSwarm"
+  ],
+  "struct_sig": "4f9ce20c519149aaa33b905fa55473e434367ac1353819bbe138c4a38c24a87d"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/evolution_loop.py": {
+  "nodes": 41,
+  "funcs": [],
+  "classes": [
+   "EvolutionLoop"
+  ],
+  "struct_sig": "809e11c8bb2556f94f689429872f11acd7873ebfba427ed25aa2070be20e4ae6"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/matrix/creation_matrix.py": {
+  "nodes": 41,
+  "funcs": [],
+  "classes": [
+   "CreationMatrix"
+  ],
+  "struct_sig": "3167bd22fd420160f5405677615d4be2f9ae13287748ba7b02278c91dd1ebec7"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/memory/graph_memory.py": {
+  "nodes": 113,
+  "funcs": [],
+  "classes": [
+   "MemoryNode",
+   "ConsciousMemoryGraph"
+  ],
+  "struct_sig": "b6a38233c1ae91de3a0bdf81a975c022d879b03ac9dc812b1e94de43589d1d9b"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/memory/memory_sync.py": {
+  "nodes": 52,
+  "funcs": [],
+  "classes": [
+   "MemorySync"
+  ],
+  "struct_sig": "996f0e380304178ae21191500cdf228dc5aafc8c2bb916f9db2be4fe1823ba65"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/orchestrator/orchestrator.py": {
+  "nodes": 94,
+  "funcs": [],
+  "classes": [
+   "InfiniteOrchestrator"
+  ],
+  "struct_sig": "0c2ce8b5b80253a3ab4050e97ae77cd60b1cc1590caf3146937b8e9fa844eb36"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/v18/plugins/plugin_manager.py": {
+  "nodes": 34,
+  "funcs": [],
+  "classes": [
+   "PluginManager"
+  ],
+  "struct_sig": "bd7debbe03607d5cb9e2649c2662cb577207ea3c0bd9d3ee88ef19908478dbe0"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/vector/embedding_engine.py": {
+  "erro": "invalid syntax (<unknown>, line 13)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_os/vector/vector_memory.py": {
+  "erro": "invalid syntax (<unknown>, line 13)"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/kobllux_tree_printer.py": {
+  "nodes": 3126,
+  "funcs": [
+   {
+    "name": "color",
+    "line": 35,
+    "args": [
+     "txt",
+     "key"
+    ]
+   },
+   {
+    "name": "detect_desincronia",
+    "line": 93,
+    "args": [
+     "node",
+     "all_nodes"
+    ]
+   },
+   {
+    "name": "safe_read_file",
+    "line": 115,
+    "args": [
+     "path",
+     "max_size"
+    ]
+   },
+   {
+    "name": "extract_definitions",
+    "line": 126,
+    "args": [
+     "content",
+     "ext"
+    ]
+   },
+   {
+    "name": "extract_local_imports",
+    "line": 160,
+    "args": [
+     "content",
+     "ext",
+     "project_root",
+     "file_path"
+    ]
+   },
+   {
+    "name": "resolve_import_path",
+    "line": 192,
+    "args": [
+     "import_str",
+     "file_path",
+     "project_root"
+    ]
+   },
+   {
+    "name": "build_dependency_graph",
+    "line": 219,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "topological_order",
+    "line": 240,
+    "args": [
+     "nodes",
+     "project_root"
+    ]
+   },
+   {
+    "name": "enrich_nodes",
+    "line": 281,
+    "args": [
+     "report",
+     "root_path",
+     "analyze"
+    ]
+   },
+   {
+    "name": "build_tree",
+    "line": 305,
+    "args": [
+     "root_path",
+     "max_depth",
+     "analyze"
+    ]
+   },
+   {
+    "name": "print_tree",
+    "line": 363,
+    "args": [
+     "report",
+     "root_name"
+    ]
+   },
+   {
+    "name": "export_json",
+    "line": 422,
+    "args": [
+     "report",
+     "output_path"
+    ]
+   },
+   {
+    "name": "main",
+    "line": 464,
+    "args": []
+   }
+  ],
+  "classes": [
+   "FileNode",
+   "TreeReport"
+  ],
+  "struct_sig": "aea13275bf419a7cb779d375f1c27a0063da6c8fc739617f7ce585b9671b852c"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/main.py": {
+  "nodes": 37,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "5f860890b6accca79ce50f0707ebf6967ee824cebc5cc4f0fa36d988bca9b10f"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/memory/memory_manager.py": {
+  "nodes": 45,
+  "funcs": [],
+  "classes": [
+   "MemoryManager"
+  ],
+  "struct_sig": "5bd9f6fac41cbb2c5e65e03e32c4f73071053d2bb34a06b81d7d31e0be6e321c"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/memory/notion/memory.py": {
+  "nodes": 128,
+  "funcs": [],
+  "classes": [
+   "NotionMemory"
+  ],
+  "struct_sig": "06bbc8631ffe5d18415c3fb3574946ebcf2332851e3d4921c71cf301d0d3d7db"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/memory/session_manager.py": {
+  "nodes": 60,
+  "funcs": [],
+  "classes": [
+   "SessionManager"
+  ],
+  "struct_sig": "469a70f0bb4ff6d7e90a99e2d36759308377788d2fdec8677da5dd856ea31bb2"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/plugins/example_plugin.py": {
+  "nodes": 20,
+  "funcs": [],
+  "classes": [
+   "Plugin"
+  ],
+  "struct_sig": "f7995b184f27d9759cad03037762cb073e1ffba4ef487f2dade593b39925f2c1"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/plugins/manager.py": {
+  "nodes": 81,
+  "funcs": [],
+  "classes": [
+   "PluginManager"
+  ],
+  "struct_sig": "c93868bbaae5666e1d003a07285639616a7cf9fc436138a82d37cd141bb97e0c"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/rag/index_library.py": {
+  "nodes": 34,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "1478a5ecb96d1efc3da3d2d3b16802ba8383ac8d299333f7a8d33e5bc15dfc63"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/rag/retriever.py": {
+  "nodes": 27,
+  "funcs": [],
+  "classes": [
+   "RAGRetriever"
+  ],
+  "struct_sig": "5e980851261c5d5857d7a90e649dfa7a4f32ce4d00f2f902e704a1c6515e1cf9"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/rag/tl_library.py": {
+  "nodes": 75,
+  "funcs": [],
+  "classes": [
+   "TLLibrary"
+  ],
+  "struct_sig": "3e12426c061685126c6375970712ec0ad848208f9e49aa64296750961ce46f75"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/render/engine.py": {
+  "nodes": 19,
+  "funcs": [],
+  "classes": [
+   "RenderEngine"
+  ],
+  "struct_sig": "c0c8e3fbecac4a60891e672b41367531cc422ba60acec7aba530dceeb5aa54b1"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/render_engine/engine.py": {
+  "nodes": 26,
+  "funcs": [],
+  "classes": [
+   "RenderEngine"
+  ],
+  "struct_sig": "d311d544e57281709f72535ef1f83212e58a47606fe6a41d3368bf375579d0ab"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/scripts/health_check.py": {
+  "nodes": 40,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "450b4e90b329b7774a90679113357921bfe6b762535f5cd668ae4db521b5bd0d"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/scripts/operator_test_v3.py": {
+  "nodes": 19,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "88bc99bc790d8e50fdde936cec630793f53ccd9ed4848199b93b2caca80b2865"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/scripts/test_api.py": {
+  "nodes": 16,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "4c7ee7688b057056e4be877580d528ab43e46dcd5df8c79cd38d2b52ed3f7973"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/serve_dual_app.py": {
+  "nodes": 63,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "5384e8486a1e10115b79516d1c36d0d37856fa1ea45e48d2700d0d46cec91e14"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/tl_library/library.py": {
+  "nodes": 88,
+  "funcs": [],
+  "classes": [
+   "TLLibrary"
+  ],
+  "struct_sig": "3e12426c061685126c6375970712ec0ad848208f9e49aa64296750961ce46f75"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/twilio/client.py": {
+  "nodes": 57,
+  "funcs": [],
+  "classes": [
+   "TwilioClient"
+  ],
+  "struct_sig": "04da081513fa58df28f6ff512969333125aea9fdd2571f22b392d3f2263c041f"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/vector_memory/vector_store.py": {
+  "nodes": 138,
+  "funcs": [],
+  "classes": [
+   "VectorMemory"
+  ],
+  "struct_sig": "26a8d7dae21ffa9c45049fdc9230f226e02252899e7c1721104dd5ac497e993a"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/webhook/main.py": {
+  "nodes": 53,
+  "funcs": [
+   {
+    "name": "health",
+    "line": 12,
+    "args": []
+   },
+   {
+    "name": "status",
+    "line": 19,
+    "args": []
+   }
+  ],
+  "classes": [],
+  "struct_sig": "6a2ab738c1586367208ab454789108a4c6071fde0f0b8a4a4274718f054863c8"
+ },
+ "oiDual/BLLUE/UNO/KOBLLUX./main/webhook/whatsapp.py": {
+  "nodes": 120,
+  "funcs": [],
+  "classes": [],
+  "struct_sig": "ffb6b9c56f549121cbc26fad949380a3397049ce43fd3ea3982a03c67245bb61"
+ }
+}
