@@ -1,0 +1,118 @@
+{
+ "base_bytes": 362783,
+ "base_sha256": "cb683f7c54dbaa2f7ec520826d75e6a1b069529c01e82940f3cb9a12d44c95d6",
+ "saida_bytes": 559329,
+ "saida_sha256": "426a98a41ec822f95fa2f3e1e5d83bc290f979612eea84c2ca2c69db7974b476",
+ "css_chars": 9361,
+ "css_sha256": "0c64e48f672fceb664771296a69ef4a78f42492a9976bcf8a6e5b516528663d0",
+ "contagens": {
+  "NEBULA": 82,
+  "LIVRO_VIVO": 8,
+  "HTML": 2219,
+  "PYTHON": 132,
+  "CODIGOS": 4092,
+  "DOCUMENTOS": 434,
+  "TODOS_AST": 6785
+ },
+ "embutidos": [
+  {
+   "path": "ASSERTEF/Nebula_Dual_Visualizer_v2.html",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 27971,
+   "sha256": "dd22e57b51fe334836b9665d657ae81ca46e808338059b9e4ce3a648629cf146",
+   "gzip_b64_chars": 9372
+  },
+  {
+   "path": "DevOs/KODUX-iCloud-Nebula-Fusion.html",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 109498,
+   "sha256": "f2a5ef6a17835a6aa97f7c47639d507c38db590b3c39a84e9ec935e1c103c877",
+   "gzip_b64_chars": 38644
+  },
+  {
+   "path": "index-nebula.html",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 35914,
+   "sha256": "e50ad51a27042c8bb0b8c381c913f89f0df338a74f0b7517e5b08034e6e71578",
+   "gzip_b64_chars": 13932
+  },
+  {
+   "path": "js/modules/Nebula_PxR-runtime.js",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 16210,
+   "sha256": "523269f17c75d7482751699e2b07078d774b50e6c80ff1926ed8aaecee629299",
+   "gzip_b64_chars": 5992
+  },
+  {
+   "path": "KOBLLUX/KOBLLUX-Monolith-Modular-v1/modular/fragments/core/19-nebulaFileInput.html",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 103,
+   "sha256": "a232917a6bcef042acc7dc98e70299e4705d83ea1848a8c6b4ee439576a846d2",
+   "gzip_b64_chars": 144
+  },
+  {
+   "path": "KOBLLUX/KODUX/iFSw/IFSW-FULL-Delta65/apps/universo/nebula.html",
+   "cats": [
+    "NEBULA"
+   ],
+   "bytes": 81712,
+   "sha256": "4ab9a63db1d43e5a2ef33e05a45e232d210eafad80d9e7fd1d07bb3307fe8864",
+   "gzip_b64_chars": 26192
+  },
+  {
+   "path": "js/prisma/LivroVivo.js",
+   "cats": [
+    "LIVRO_VIVO"
+   ],
+   "bytes": 4921,
+   "sha256": "f7e06b935e947352d008227da3995ae94a0b20e63004c411dd8fc011f98aefc8",
+   "gzip_b64_chars": 2380
+  },
+  {
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Fusion-1-Almasliber-LivroVivo.html",
+   "cats": [
+    "LIVRO_VIVO"
+   ],
+   "bytes": 90194,
+   "sha256": "836abe9e4be78c049fd78c198008a6ff535852a8f89ff027860c197ee04f6663",
+   "gzip_b64_chars": 32640
+  },
+  {
+   "path": "oiDual/KODUX/78K/APPS/78GW/LivroVivo-Dual-78KArX-369.html",
+   "cats": [
+    "LIVRO_VIVO"
+   ],
+   "bytes": 47620,
+   "sha256": "62e53efc0ad5a4694d8368cc1fde42d85c6e26041fe80b95727497747cf02704",
+   "gzip_b64_chars": 17624
+  },
+  {
+   "path": "oiDual/KODUX/78K/APPS/78GW/LivroVivo-Dual-ArX.html",
+   "cats": [
+    "LIVRO_VIVO"
+   ],
+   "bytes": 61551,
+   "sha256": "e7a2640318fdad6b6a74942d60b0655f7106652ad3fdc81f9512b204c2827fcf",
+   "gzip_b64_chars": 21032
+  },
+  {
+   "path": "oiDual/KODUX/78K/APPS/78NoSolar/js/modules/host-principal-do-primeiro-card-boas-vindas-livro-vivo.js",
+   "cats": [
+    "LIVRO_VIVO"
+   ],
+   "bytes": 2183,
+   "sha256": "a7a7a7a044b255cf9ed422f59199762676ddab055e4da7096df1fd4ecd1b63bc",
+   "gzip_b64_chars": 960
+  }
+ ]
+}
