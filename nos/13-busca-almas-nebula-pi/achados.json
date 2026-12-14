@@ -1,0 +1,2885 @@
+{
+ "total_html_local": 6263,
+ "repos_local": [
+  "truetruextrue/-KODBLLUM-",
+  "truetruextrue/JESUS_VERB-",
+  "truetruextrue/KOB--NODE",
+  "truetruextrue/KOBLLUX",
+  "truetruextrue/KOBLLUX.",
+  "truetruextrue/KOBLLUX_ORGANIZADO",
+  "truetruextrue/VERDADE-INTEGRAR-",
+  "truetruextrue/dual-app-kobllux-online",
+  "truetruextrue/fiat-lux",
+  "truetruextrue/minuz",
+  "truetruextrue/oiDual--Y-",
+  "Kodux78k/A.Dual.Infodose",
+  "Kodux78k/BlueCup",
+  "Kodux78k/Dual-Docs",
+  "Kodux78k/Dual-Editor",
+  "Kodux78k/DualInfodose",
+  "Kodux78k/PortalDual",
+  "Kodux78k/Unouno-",
+  "Kodux78k/a-Infodose",
+  "Kodux78k/dual-app",
+  "Kodux78k/dual.app",
+  "Kodux78k/info-Doc",
+  "Kodux78k/oiDual--Y-",
+  "Kodux78k/oiDual-78Core",
+  "Kodux78k/oiDual-78KxT-v9",
+  "Kodux78k/oiDual-HtMagikv8",
+  "Kodux78k/oiDual-Infusion",
+  "Kodux78k/oiDual-OS-APP",
+  "Kodux78k/oiDual-SknR",
+  "Kodux78k/oiDual-SmB",
+  "Kodux78k/oiDual-Ss",
+  "Kodux78k/oiDual-Uno",
+  "Kodux78k/oiDual-Uno0",
+  "Kodux78k/oiDual-Vivivi-1",
+  "Kodux78k/oiDual-Z3Bneb",
+  "Kodux78k/oiDual-diSyS",
+  "Kodux78k/oiDual-duali",
+  "Kodux78k/oiDual-infodozR",
+  "Kodux78k/oiDual-kChat",
+  "Kodux78k/oiDual-mod",
+  "Kodux78k/oiDual-oiio"
+ ],
+ "counts": {
+  "LIBRARY_NOME_ARQUIVO": 1,
+  "NEBULA_NOME_ARQUIVO": 32,
+  "ALMASLIBER_VARIACAO": 131,
+  "NEBULA_LIBRARY_TITULO": 3,
+  "PI_Π_NOME_TITULO": 3
+ },
+ "items": [
+  {
+   "owner": "truetruextrue",
+   "repo": "JESUS_VERB-",
+   "path": "SÜMBÜS_METAHUMAN_ARCHITECT/systems/library/file-library.html",
+   "size": 28346,
+   "title": "📚 FILE LIBRARY · KOBLLUX CODEX · LUMINE",
+   "sha256": "01e03c856ef48579916bfe89f38f5a5534dd73b45ced1d9ffcb044b1e5e5a204",
+   "link": "https://github.com/truetruextrue/JESUS_VERB-/blob/main/S%C3%9CMB%C3%9CS_METAHUMAN_ARCHITECT/systems/library/file-library.html",
+   "cats": [
+    "LIBRARY_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "truetruextrue",
+   "repo": "oiDual--Y-",
+   "path": "M0D/di_Pad/Nebula-system-ZPR-ifsw-ok.html",
+   "size": 23234,
+   "title": "🍰 500 Receitas de Sobremesas para Diabéticos",
+   "sha256": "07827d77fb447e9571a9f799a96cc0baa0874bca9032bb5268de4ed7aa0ae478",
+   "link": "https://github.com/truetruextrue/oiDual--Y-/blob/main/M0D/di_Pad/Nebula-system-ZPR-ifsw-ok.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "truetruextrue",
+   "repo": "oiDual--Y-",
+   "path": "M0D/dual_reader/DR-nebulaPro.html",
+   "size": 140486,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "fa989569bee4d3ffdfd4ff389170d64e53088584de2e4fac8dfc00ad990136d9",
+   "link": "https://github.com/truetruextrue/oiDual--Y-/blob/main/M0D/dual_reader/DR-nebulaPro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "truetruextrue",
+   "repo": "oiDual--Y-",
+   "path": "M0D/dual_reader/a€”DR-nebulaPro.html",
+   "size": 117255,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "394581aefe89a095852f1b1f1c055c5265820c6588e0ba9fc899ebbaf91d7dd4",
+   "link": "https://github.com/truetruextrue/oiDual--Y-/blob/main/M0D/dual_reader/a%E2%82%AC%E2%80%9DDR-nebulaPro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "truetruextrue",
+   "repo": "oiDual--Y-",
+   "path": "M0D/â€”/KKKXRD_04_Atlas_nanai_nebula.html",
+   "size": 108174,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "fbffb85629bd3a398e6f2c1e6c88404606686038826c6476bf64d193e135937a",
+   "link": "https://github.com/truetruextrue/oiDual--Y-/blob/main/M0D/%C3%A2%E2%82%AC%E2%80%9D/KKKXRD_04_Atlas_nanai_nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "78Dual-v15-[unified-v1]-OK.html",
+   "size": 23673,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "c6f633de9d8aa966b252094a80a8891fb6d6216bf84f45821fd02904c9ce1a25",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/78Dual-v15-%5Bunified-v1%5D-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula.html",
+   "size": 140649,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "83efc4987e0ce5abe38d0c68498a1a9de7f4fb76a3e18921fdedd4755396d4a4",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula_Pro.html",
+   "size": 103140,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "f951f3ee2092e062647e3e4ec27ca09f44a58a6e88b16836a23ba3693fcb79e6",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula_Pro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-+◎-[iFSw]-solar-OK-[in].html",
+   "size": 46781,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "3badc3903636f95e27658aad3d607f495f227a388e492076247697fed324e078",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-solar-OK-%5Bin%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-+◎-[iFSw]-solar-OK.html",
+   "size": 13877,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "793a9eb36e399b06449e74426ae5265104ee4ea65691a4d3459295bb6171d1b8",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-solar-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-+◎globalDUAL.html",
+   "size": 8453,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "2d5cf5525f8757fa79de0e13f05e766e61ea73339173c09fc3b17d5b0b0168ca",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUAL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-+◎globalDUALK.html",
+   "size": 8964,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d7f3458c2b8b4e894e9130b5fb85acadbba5520b64592c5f6a8eb5b3f90e0f2c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-◎globalDUAL-in.html",
+   "size": 18443,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "abbd54b002b6f2cba0d4498de8e81b4dd552bfe47792db1a5e865f2bf21f2042",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%E2%97%8EglobalDUAL-in.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†-◎globalDUAL.html",
+   "size": 10423,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "dd24913fcc1df43c78631648ae0215615cfb8a3eadf5e944cf89ee3cb77f7b2a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%E2%97%8EglobalDUAL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†iFSw-[◎]+.html",
+   "size": 8453,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "2d5cf5525f8757fa79de0e13f05e766e61ea73339173c09fc3b17d5b0b0168ca",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%5B%E2%97%8E%5D%2B.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†iFSw-[◎inM0D].html",
+   "size": 18434,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "59e4be58d6be4bb57ac462526b3997d3f09d9502757accd7b042bbf8c8b68a1d",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%5B%E2%97%8EinM0D%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†iFSw-◎-[m0d].html",
+   "size": 10517,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "a6b8364f6e9fcb13d320c10f59de08848c9b9e0095db2847cf5263145b627f31",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%E2%97%8E-%5Bm0d%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "â€ðŸ¦†iFSw-◎globalDUAL-[m0d].html",
+   "size": 10423,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "dd24913fcc1df43c78631648ae0215615cfb8a3eadf5e944cf89ee3cb77f7b2a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%E2%97%8EglobalDUAL-%5Bm0d%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "index-nebula.html",
+   "size": 35914,
+   "title": "NEBULA PRO · Screen Panel Unified",
+   "sha256": "e50ad51a27042c8bb0b8c381c913f89f0df338a74f0b7517e5b08034e6e71578",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/index-nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "ASSERTEF/Nebula_Dual_Visualizer_v2.html",
+   "size": 27971,
+   "title": "Nebula Dual Visualizer - K∅β Architecture",
+   "sha256": "dd22e57b51fe334836b9665d657ae81ca46e808338059b9e4ce3a648629cf146",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/ASSERTEF/Nebula_Dual_Visualizer_v2.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "DevOs/20_â€ðŸ¦†-+◎-[iFSw]-Nephesh-FULL.html",
+   "size": 128014,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "52ce466ad2dced8830a5ec47b8ac2408945b22c56f07b1a69df5b88dc812a82c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/DevOs/20_a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-Nephesh-FULL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "DevOs/KODUX-iCloud-Nebula-Fusion.html",
+   "size": 109498,
+   "title": "KODUX iCloud · Espaço da Mente + Nébula",
+   "sha256": "f2a5ef6a17835a6aa97f7c47639d507c38db590b3c39a84e9ec935e1c103c877",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/DevOs/KODUX-iCloud-Nebula-Fusion.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KOBLLUX-Monolith-Modular-v1/modular/fragments/core/15-almasliber.html",
+   "size": 278,
+   "title": "",
+   "sha256": "3df8cd2b52331558caa13dfb4358ce3289b95441241a498a0293854ec28d215b",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KOBLLUX-Monolith-Modular-v1/modular/fragments/core/15-almasliber.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KOBLLUX-Monolith-Modular-v1/modular/fragments/core/19-nebulaFileInput.html",
+   "size": 103,
+   "title": "",
+   "sha256": "a232917a6bcef042acc7dc98e70299e4705d83ea1848a8c6b4ee439576a846d2",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KOBLLUX-Monolith-Modular-v1/modular/fragments/core/19-nebulaFileInput.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/index_SW-Persist-tabs-corrigido-v4.2.html",
+   "size": 135611,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "0d66b0facd2ddc14a8feb568d14339c9c55049502033f62127bc7e63e2d791ea",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/index_SW-Persist-tabs-corrigido-v4.2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/apps/universo/domrii.html",
+   "size": 58582,
+   "title": "Almasliber OS · DOMRII Fusion",
+   "sha256": "a69de7575f3132307725efc2c70be39b1f58b533c0f30beefa74299341662076",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/apps/universo/domrii.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/apps/universo/nebula.html",
+   "size": 81712,
+   "title": "NEBULA PRO · Screen Panel Unified",
+   "sha256": "4ab9a63db1d43e5a2ef33e05a45e232d210eafad80d9e7fd1d07bb3307fe8864",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/VDR/VDRP-Workspace-Delta46/apps/universo/nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/boot/index_SW-Persist-tabs-corrigido-v3.1.html",
+   "size": 122499,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "b2dcac208b21b1045dabc3815735cb563fb55797e4350de6fc715ee9e4066bf2",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/boot/index_SW-Persist-tabs-corrigido-v3.1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/boot/index_SW-Persist-tabs-corrigido-v4.html",
+   "size": 146310,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "3b4515dc7b9c199c6aa6f8307756c81114003d1461041a183a1920f60e215604",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/boot/index_SW-Persist-tabs-corrigido-v4.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/â€ðŸ¦†-+◎-[]++.html",
+   "size": 109415,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "9769a536c7cc5a430e6d19c537de8c684cbaabc8939352ff5563574aa4210379",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5B%5D%2B%2B.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/â€ðŸ¦†-+◎-[]-Global.html",
+   "size": 102071,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "9bae524d551b3cc40ee077a8f7d76a9f578ab752e2835916a9a46f7d567c4eb3",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5B%5D-Global.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/â€ðŸ¦†-+◎-[].html",
+   "size": 106190,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "fde8addb09b8f03c65bd6057dd5a6d72b94cff653f75bf7d909885254fed866e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5B%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/â€ðŸ¦†-+◎-[iFSw]-BASE+Nephesh.html",
+   "size": 76303,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "e27fff15d45305b4e0b7b14cc8d8dea13c09563422e8e1f7ea3270c7077d5124",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-BASE%2BNephesh.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/â€ðŸ¦†-+◎-[iFSw]-Global.html",
+   "size": 80597,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "4601a3f33891d5f59ad414644a2aac5d71266488852e316ccdb0f62c2472b9e5",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-Global.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index.bkp.html",
+   "size": 107100,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7f31b12dd81f4f161e6da06eb863ff4a5324ad0f14acb209c3dd32373122a623",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index.bkp.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v3.1.html",
+   "size": 122499,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "b2dcac208b21b1045dabc3815735cb563fb55797e4350de6fc715ee9e4066bf2",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v3.1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.1.html",
+   "size": 134956,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "61e06baeb3d0a6a827bf7bbaa77b155d44c5bd830b596fa1710d56999287ab65",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.2.html",
+   "size": 135611,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "0d66b0facd2ddc14a8feb568d14339c9c55049502033f62127bc7e63e2d791ea",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.html",
+   "size": 146310,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "3b4515dc7b9c199c6aa6f8307756c81114003d1461041a183a1920f60e215604",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido-v4.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido.html",
+   "size": 102619,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "05a640a9b6c89908ed7b332dd2e5149ac8e1ab770ee775e2881898fbaf269583",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/index_SW-Persist-tabs-corrigido.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/global/kobllux_v3_1794026112906.html",
+   "size": 82302,
+   "title": "Almasliber OS — Dual Infodose · Monólito u-base",
+   "sha256": "1bf9e1beebedc4b7054775f07837f6748b585f16fef6c0f9070db66d40a3eb08",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/global/kobllux_v3_1794026112906.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/iFSw/IFSW-FULL-Delta65/apps/universo/domrii.html",
+   "size": 58582,
+   "title": "Almasliber OS · DOMRII Fusion",
+   "sha256": "a69de7575f3132307725efc2c70be39b1f58b533c0f30beefa74299341662076",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/iFSw/IFSW-FULL-Delta65/apps/universo/domrii.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KOBLLUX/KODUX/iFSw/IFSW-FULL-Delta65/apps/universo/nebula.html",
+   "size": 81712,
+   "title": "NEBULA PRO · Screen Panel Unified",
+   "sha256": "4ab9a63db1d43e5a2ef33e05a45e232d210eafad80d9e7fd1d07bb3307fe8864",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KOBLLUX/KODUX/iFSw/IFSW-FULL-Delta65/apps/universo/nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "KXT-pack/NEBULA-Sistema-Unificado.html",
+   "size": 79179,
+   "title": "NEBULA · Sistema Unificado",
+   "sha256": "0045cd4bdd26a3737be636f426c39484685438e06d015bd278b7096c6106c2ed",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/KXT-pack/NEBULA-Sistema-Unificado.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula/Nebula_PxR-fusion.html",
+   "size": 88432,
+   "title": "NEBULA · Unified Live Editor",
+   "sha256": "a34b3c6362e12d43b8f741f8fb3e14dedf7164615e25d7d74ce48cafc45bae56",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula/Nebula_PxR-fusion.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula/Nebula_PxR-runtime-ENG.html",
+   "size": 21623,
+   "title": "DROP → RUNTIME · Monolithic Builder",
+   "sha256": "77f5a959f064db36b6785f2dd400c8055f9764a51a2061af247004a1af2f4224",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula/Nebula_PxR-runtime-ENG.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula/â€ðŸ¦†-+◎globalDUALK.html",
+   "size": 8964,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d7f3458c2b8b4e894e9130b5fb85acadbba5520b64592c5f6a8eb5b3f90e0f2c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "Nebula/nebula-pxr.html",
+   "size": 38326,
+   "title": "NEBULA · Unified Live Editor",
+   "sha256": "a8b007eb618434f33622ccace25a34b351a5ad6b62497f11c0f77dd7901e8072",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/Nebula/nebula-pxr.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/â€ðŸ¦†-+◎-[iFSw]-solar-m0d-v7.html",
+   "size": 14727,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "3e8aca3f102a8590ce6b60d9fdb4f8c9f6ef185a53565bbb3d15f23016ef834b",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-solar-m0d-v7.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/â€ðŸ¦†-+◎[iFSw]_M0D.html",
+   "size": 8225,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "666574e53c5af1fff56c156a2bf9636f493c2c31c1e9c58e17cfb407b3b8a317",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E%5BiFSw%5D_M0D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/dual†⊕global.html",
+   "size": 7358,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "65dccf14710527b7eaa3f2f307468fe98ebe8242352e2caf65d9b2d974756e64",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/dual%E2%80%A0%E2%8A%95global.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/•dual†⊕global*in•.html",
+   "size": 105801,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "38972eae68acd3517858a9ea00836ebb5464107734c5f27e636445c448be4e65",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/%E2%80%A2dual%E2%80%A0%E2%8A%95global%2Ain%E2%80%A2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-BASE.html",
+   "size": 23797,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "e9d40d14b6ce0b8263152a76155440b32beb5b2e889c2f933c5fcfc4751cdbd0",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-BASE.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-K.html",
+   "size": 42790,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "ea678e78ff2aa918becc8de604020eec7afb2d05291b4f709387ce5083026d4b",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-K.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-KTL.html",
+   "size": 46155,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "fe4557dea1a9c73f4e61b982d255f7a456dea0cd7316b8a1d20160ab4d28aa52",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-KTL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-NOVA.html",
+   "size": 60934,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "a760469886fc34efc3c836849f265548f74cc63b45003c4a782bb3d6772b1c2f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-NOVA.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[BASE].html",
+   "size": 26751,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "91dd1f93b9ddd21c94b5bf854db2c134136a7801bf5d1adcc90793269a3e5383",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-%5BBASE%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[iFSw]-OK.html",
+   "size": 45870,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "129fee5c7316494edab874eeea0738ba7f4cfc103b6f1427720d749487571149",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-%5BiFSw%5D-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[iFSw].html",
+   "size": 45870,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "129fee5c7316494edab874eeea0738ba7f4cfc103b6f1427720d749487571149",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78Almas-%5BiFSw%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/78AlmasliberKard-[mono].html",
+   "size": 172476,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7df887bfec1aa7e594895fc809e18d34926b85186863a3b3bb6232bfb6eb9b4c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/78AlmasliberKard-%5Bmono%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-TL.html",
+   "size": 46667,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "fe6b41ef6db645678f34c19af9f2ea898531a1d7a7e3e418e73e043df43a392c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-TL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-minuz.html",
+   "size": 43596,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "25e156f84b3ac0de9531208b8b4e991ad2a0d80916c888909326e7e424169d4a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-minuz.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix-1.html",
+   "size": 43591,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "6d49dc064f97be348d61a735e72a4242f1245ee47487cd93c73a356bc39f3cba",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix-1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix3.html",
+   "size": 43591,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "e3097eeb88f128d9e300f0fc1689445002cc1291fadd94cbced058c01632f093",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix3.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw.html",
+   "size": 43597,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "40fd0f4b878bca05cb5ef3e3fe108af7ed40883925cb288857eca322abf76425",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/A€Almasliber-Kard-[iFSw-m0d]TL.html",
+   "size": 46155,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "fe4557dea1a9c73f4e61b982d255f7a456dea0cd7316b8a1d20160ab4d28aa52",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/A%E2%82%ACAlmasliber-Kard-%5BiFSw-m0d%5DTL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/index.html",
+   "size": 46667,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "fe6b41ef6db645678f34c19af9f2ea898531a1d7a7e3e418e73e043df43a392c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/index.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/kobllux_v3_1786934497839.html",
+   "size": 45870,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "129fee5c7316494edab874eeea0738ba7f4cfc103b6f1427720d749487571149",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/kobllux_v3_1786934497839.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Almas/almasliberkardmod/index.html",
+   "size": 42211,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "b2db52166ff535ae5fd4d9dcb0e527287a15b86c1ae073a90f380b73879f9c34",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Almas/almasliberkardmod/index.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78DOMRII/Domrii-[LITERAL]-2.html",
+   "size": 58582,
+   "title": "Almasliber OS · DOMRII Fusion",
+   "sha256": "a69de7575f3132307725efc2c70be39b1f58b533c0f30beefa74299341662076",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78DOMRII/Domrii-%5BLITERAL%5D-2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/78Dual-v15-[unified-v1]-OK.html",
+   "size": 23673,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "c6f633de9d8aa966b252094a80a8891fb6d6216bf84f45821fd02904c9ce1a25",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/78Dual-v15-%5Bunified-v1%5D-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v13.html",
+   "size": 110572,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "57e3982bb22363cd5959dab6d39ec084f1ae9d984282ce260919db8a4296daa0",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v13.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v15.html",
+   "size": 110458,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "a88810e4902d8c2fe8767bf6def563d774177f22455ec98c589aecbc6baa35b7",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v15.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v12-oOrb.html",
+   "size": 110569,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "53503782cc4489dd22a143565e668ea085882d628e9c7169e71bca86e5df9bce",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v12-oOrb.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v14-oOrb.html",
+   "size": 110572,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d18b623bf1ddfcb10ea8d885c2dd197f38fce2ff35131b54a98ddd8175e68b51",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v14-oOrb.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v2-0.html",
+   "size": 30470,
+   "title": "Almasliber OS — Mobile",
+   "sha256": "532a5c58a9558d11075924fcd3033c5e0d7585aecec5121ed5032aff58846635",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v2-0.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v3.html",
+   "size": 30643,
+   "title": "Almasliber OS — Mobile",
+   "sha256": "5fce698293b7422505fea38abae233a45e0208f441abecf2d3f9d8c71451fa9b",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v3.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v4.html",
+   "size": 29433,
+   "title": "Almasliber OS — Mobile",
+   "sha256": "049407af458284452671cc65e3c3d704bcfe954fdc4c84821910872e3c0c9504",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v4.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v5.html",
+   "size": 36418,
+   "title": "Almasliber OS — Mobile",
+   "sha256": "a6ed2f6e4556c9027b32c662a02e066de16bb599e07c14fd7cc8d888f441bf9d",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v5.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v6.html",
+   "size": 41683,
+   "title": "Almasliber OS — Mobile",
+   "sha256": "4e025903b68c757cbdaa0c609c05f9f66fda59dce472f816270fed8678d5842f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v6.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Fusion-1-Almasliber-LivroVivo.html",
+   "size": 90194,
+   "title": "Fusão KOBLLUX · Almasliber × Livro Vivo",
+   "sha256": "836abe9e4be78c049fd78c198008a6ff535852a8f89ff027860c197ee04f6663",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Fusion-1-Almasliber-LivroVivo.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/Fusion-Final-Almasliber-LivroVivo-Nebula.html",
+   "size": 208552,
+   "title": "Fusão KOBLLUX · Almasliber × Livro Vivo × Nebula Pro",
+   "sha256": "83857a3648bcc3274c9ad1c01b00a256f32c60f1602729e3944fb22b7598995b",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/Fusion-Final-Almasliber-LivroVivo-Nebula.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/iii.html",
+   "size": 23141,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7c68d48ef81e274d041406fbba92ce400d848cf561d6fe66693aa71b08d9fd7e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/iii.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/index 2.html",
+   "size": 23038,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "00b1a7d18bad6e7b78af7bf20bc1cda40b3fb4765b2cc5bf1d0029a5f9416dea",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/index%202.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/index-in.html",
+   "size": 110506,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "b2b36225fb59b99aded7f9bde855decbfbf56a3fc29446a3b5ba2cdafcb7c8e5",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/index-in.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Dual/index.html",
+   "size": 23797,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "e9d40d14b6ce0b8263152a76155440b32beb5b2e889c2f933c5fcfc4751cdbd0",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Dual/index.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/0-â€ðŸ¦†-&plus;◎-[iFSw]-Nephesh-FULL.html",
+   "size": 128014,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "52ce466ad2dced8830a5ec47b8ac2408945b22c56f07b1a69df5b88dc812a82c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/0-a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%26plus%3B%E2%97%8E-%5BiFSw%5D-Nephesh-FULL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/20_â€ðŸ¦†-+◎-[iFSw]-Nephesh-FULL.html",
+   "size": 128017,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "f7184413c893a1fb55c98cc521709e70298cce196fd7a4624a871f9354f1117a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/20_a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-Nephesh-FULL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-0.html",
+   "size": 24301,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "62837e918d60be71b6111ac5e03e4437a1172cb3de23c7c3c92f2cfa900c1580",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-0.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-00.html",
+   "size": 24307,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "ca842837df3aa56fc5fcab9f2c80e99918a0214a377b7516aff2d3094297454e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-00.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-01.html",
+   "size": 24299,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "c4424cafa1098f9acc42148f539dc45c5dba75530da37c638442bcee1dac1859",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-01.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-minuz.html",
+   "size": 24307,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "ca842837df3aa56fc5fcab9f2c80e99918a0214a377b7516aff2d3094297454e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-minuz.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/:oiDual:KODUX:78K:APPS:78GLOBAL:â€ðŸ¦†-+◎globalDUAL.html",
+   "size": 8459,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7513d2d6787c850e06ff93e00eb5c946ce3591892e3e156c64f194e295c1e663",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/%3AoiDual%3AKODUX%3A78K%3AAPPS%3A78GLOBAL%3Aa%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUAL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-a€ArX.html",
+   "size": 166796,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "74fd0a076e6eb92b8ac4b70707c8ecb48bb8022551c5d761d845d1c07163ad43",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-a%E2%82%ACArX.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-REFRACTOR-R1.html",
+   "size": 166872,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "6eaffd1ac414ca1bcebfbc291f89656523236729edf94c3c74f9ade96cff1920",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-REFRACTOR-R1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-inFIX.html",
+   "size": 160272,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "6ea0f3039b89207a2c7fdd2b3683e95791c9f8708f18126c70ca206dbf9fb8e9",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-inFIX.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v4-inFIX.html",
+   "size": 166797,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "b5f9213aaa8ffc5c797847dd6fbf3ab34a33b77f90c67137b4e1179f4a522d91",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v4-inFIX.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-Bkp.html",
+   "size": 110572,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d18b623bf1ddfcb10ea8d885c2dd197f38fce2ff35131b54a98ddd8175e68b51",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-Bkp.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-0-fix.html",
+   "size": 160367,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "4db38ff0daa4bc2a676bed053287c8bfd10afdd45fc6ed354c8028e5a246a209",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-0-fix.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-fix.html",
+   "size": 160446,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "35d62277dd4adcdf96b065f22b2fe0d53362cee8bdeb489fd6b76c74e83090f0",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-fix.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v3-fix.html",
+   "size": 160352,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "a27c9386c51bfdaf5f9ae2bb93ce41710b10c0d2cc48314603c0292bed26cb71",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v3-fix.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/AlmasliberKARD-a€ArX.html",
+   "size": 167200,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7ae847c3b67f7ffcd4cabc5a5fd1d6e02dd87e75367fa2f60e8c87923bae8234",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/AlmasliberKARD-a%E2%82%ACArX.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber_OS-v15.html",
+   "size": 110458,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "a88810e4902d8c2fe8767bf6def563d774177f22455ec98c589aecbc6baa35b7",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber_OS-v15.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Global-OS-Dual-Infodose-bundle.html",
+   "size": 85996,
+   "title": "Almasliber-OS-Dual-Infodose",
+   "sha256": "9643d087c9c4e24e65d24c93c423f7d6f15fdcc9146989d5cef6b91d70a0bf83",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/Global-OS-Dual-Infodose-bundle.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/NEBULA-FUSION-CORE-if.html",
+   "size": 113127,
+   "title": "NEBULA PRO · Screen Panel",
+   "sha256": "ece5d29504b3ae74d55ad0a178755d01c8fe4de4325adc9b3833c9c1b716c3dc",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/NEBULA-FUSION-CORE-if.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/SW_[Nebula-Gallery]-OK-OPENING.html",
+   "size": 33383,
+   "title": "Almasliber OS — Spacetime & Splash",
+   "sha256": "0e9f3f3fc751e6cecca3788abfbd406437759869841f300ca512eaedc65db84d",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/SW_%5BNebula-Gallery%5D-OK-OPENING.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO",
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/SW_[Nebula-Gallery]-OK-TemploLivro.html",
+   "size": 252456,
+   "title": "Portal — Livro Vivo",
+   "sha256": "eb680df788a51aed90469e4292f6dac52fd5881d8b49e288c77553823f97b341",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/SW_%5BNebula-Gallery%5D-OK-TemploLivro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎-[Almas]-Metalux-OS-mod.html",
+   "size": 37355,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "f9cbec52cb16bdf386ff79cc1e6f575d4057dac763914b9437461006cf94a2ee",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BAlmas%5D-Metalux-OS-mod.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎-[iFSwMetalux].html",
+   "size": 60979,
+   "title": "Almasliber OS — Unified",
+   "sha256": "3de76b2f15e0e9db4072c4b1c1c0b2ed39552e1ce8e1d336eca5efabf4201e28",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSwMetalux%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎-[iFSw]-Nephesh-FULL.html",
+   "size": 128014,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "52ce466ad2dced8830a5ec47b8ac2408945b22c56f07b1a69df5b88dc812a82c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-Nephesh-FULL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎-[iFSw]-OS-mod.html",
+   "size": 27014,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "c8c7eca4031370d56e5434a7ac51bc4fe8851b3c1005a9c195bf9fdc531b38ee",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8E-%5BiFSw%5D-OS-mod.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Almas-[MTLX].html",
+   "size": 37354,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "5fb61e66328e35bd84e0993693508a3474925d1c52645fa6c5874091b5a8594f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EAlmas-%5BMTLX%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Almas-[metalux].html",
+   "size": 37354,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "5fb61e66328e35bd84e0993693508a3474925d1c52645fa6c5874091b5a8594f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EAlmas-%5Bmetalux%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎METALUX-[iFSw].html",
+   "size": 89033,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "a3d7d949ccf160735f597a37539738e40b9d7d76a50493c49b417f35190db791",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EMETALUX-%5BiFSw%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Metalux-[OS].html",
+   "size": 59243,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "eef16abc6cd345d36d5e10b25815e9e8fbece316aa62d66f06b202f39a7cf812",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EMetalux-%5BOS%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUAL.html",
+   "size": 8459,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7513d2d6787c850e06ff93e00eb5c946ce3591892e3e156c64f194e295c1e663",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUAL.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw-in]-OSK.html",
+   "size": 57636,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "a8840327550d16ef668be5720f2c35710e85b715e7fe0f95c0c300442fd2f388",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw-in%5D-OSK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw-in]-OSk0.html",
+   "size": 69344,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "68ae972e352e8e43721d0687bfb2c5f7637909cbd85bebb48081e815fb7f3d79",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw-in%5D-OSk0.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw-in].html",
+   "size": 46345,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "0aa4aeb0595be86ab91c542b40470ebf8ea9adf9612c130191909ed7086ea66f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw-in%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw]-FULL-metalux-OK.html",
+   "size": 83769,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "9a0d63cfa03dc870e8434db14eee45f31689fef43e7c8238d250df69e4428119",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw%5D-FULL-metalux-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw]-FULL-metalux-OS-[INDEX].html",
+   "size": 89046,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "f8caf2b928d0bb1937e059ad6dcaaf73efa8d00b196c1c9fc1ff714125939720",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw%5D-FULL-metalux-OS-%5BINDEX%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw]-FULL-metalux-OS-[ok].html",
+   "size": 78793,
+   "title": "Almasliber · KODUX — Fusão de Abas",
+   "sha256": "efccb6e5ea0d2ab48e930628b4227a19b38871d5c822309f3a5da604b9508523",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw%5D-FULL-metalux-OS-%5Bok%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK-[iFSw]-OS-[in].html",
+   "size": 89034,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "8b516d8e7c67df237a335801d3d67dbc685d1797bab80621f7aff03a8d516d7f",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK-%5BiFSw%5D-OS-%5Bin%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎globalDUALK.html",
+   "size": 8964,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d7f3458c2b8b4e894e9130b5fb85acadbba5520b64592c5f6a8eb5b3f90e0f2c",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%2B%E2%97%8EglobalDUALK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-◎globalDUAL-in.html",
+   "size": 18443,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "abbd54b002b6f2cba0d4498de8e81b4dd552bfe47792db1a5e865f2bf21f2042",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0-%E2%97%8EglobalDUAL-in.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†iFSw-[◎]+.html",
+   "size": 8453,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "2d5cf5525f8757fa79de0e13f05e766e61ea73339173c09fc3b17d5b0b0168ca",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%5B%E2%97%8E%5D%2B.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†iFSw-◎globalDUAL-OK.html",
+   "size": 36904,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "15f1b9578174bb510e65e5d6e07e337d02fcf3bedda207d27f25e3af65d94c27",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/a%CC%82%E2%82%AC%C2%9D%C3%B0Y%CC%88%C2%A6%E2%80%A0iFSw-%E2%97%8EglobalDUAL-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/index∆².html",
+   "size": 117694,
+   "title": "Almasliber OS — Dual Infodose (Monólito Patch)",
+   "sha256": "06a2f4d89ac3a4c1a1e2b8c9c82aec5dfce74b9cf276a70b6d0e1a2dd3ae7596",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/index%E2%88%86%C2%B2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/kobllux_v3_1787994622339.html",
+   "size": 8459,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7513d2d6787c850e06ff93e00eb5c946ce3591892e3e156c64f194e295c1e663",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/kobllux_v3_1787994622339.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78GLOBAL/dual-global-bundle-m0d/dual†⊕global 2.html",
+   "size": 7358,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "65dccf14710527b7eaa3f2f307468fe98ebe8242352e2caf65d9b2d974756e64",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78GLOBAL/dual-global-bundle-m0d/dual%E2%80%A0%E2%8A%95global%202.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-Master.html",
+   "size": 13042,
+   "title": "NEBULA · Library Dashboard",
+   "sha256": "4d32be8776281eff16152c5402366c9711600941b8f388c8024390b9d25331fc",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78HERO/Hero-Master.html",
+   "cats": [
+    "NEBULA_LIBRARY_TITULO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78HERO/²[αΠ€]Semente.html",
+   "size": 49688,
+   "title": "",
+   "sha256": "131a790881a749093357cf3f1100fde2cef7da6f843a98026c7e2da183c919a3",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78HERO/%C2%B2%5B%CE%B1%CE%A0%E2%82%AC%5DSemente.html",
+   "cats": [
+    "PI_Π_NOME_TITULO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78HERO/¹[αΠ€]Semente.html",
+   "size": 39423,
+   "title": "",
+   "sha256": "fcb2a20ef1cf370606f86b50be66023538fdaa609f0accb33b2b000ada47d877",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78HERO/%C2%B9%5B%CE%B1%CE%A0%E2%82%AC%5DSemente.html",
+   "cats": [
+    "PI_Π_NOME_TITULO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78HU/Unouno--main-nebula-pro.html",
+   "size": 263302,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "d5909a0732e355ec53f760f56ee72309bda85e49731fda6ad707e8893ffb2631",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78HU/Unouno--main-nebula-pro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78KOB/Quase isso.html",
+   "size": 194781,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "603994c7cf034f6c0450c64657082e202644dc8ea7191c2b69f7875cbf28404a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78KOB/Quase%20isso.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78KOB/[04]_Π_kobllux-symbolbar.html",
+   "size": 3752,
+   "title": "",
+   "sha256": "5ac6d9ac158eb2494ea204c2da6310aab4489406e4cb08f1d3ba8cde5b9c8d2e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78KOB/%5B04%5D_%CE%A0_kobllux-symbolbar.html",
+   "cats": [
+    "PI_Π_NOME_TITULO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Ko0rb/Almasliber-KARD-v3-REFRACTOR-R1.html",
+   "size": 166872,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "6eaffd1ac414ca1bcebfbc291f89656523236729edf94c3c74f9ade96cff1920",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Ko0rb/Almasliber-KARD-v3-REFRACTOR-R1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a€ArX.html",
+   "size": 160251,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "7b694e4c2fe0a7793038d9da30129a6660133316ae36b8e27a9a0a991b5d4f09",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a%E2%82%ACArX.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a€bkpok.html",
+   "size": 160360,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "d46eacce743b935e562693186ac995b97777b5ff78115122635f7deec3919b72",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a%E2%82%ACbkpok.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Ko0rb/index.html",
+   "size": 160357,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "9c396636bb03ee2e0ada4baa51de31fe11c3cfc668cc17d07d03dea10f7a3806",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Ko0rb/index.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78Ko0rb/kobllux_v3_1786512855877.html",
+   "size": 160159,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "0cb90de3f48b8b7ba986b22f9307b27f282cd66c5d55edafd134efcc5b1d8d35",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78Ko0rb/kobllux_v3_1786512855877.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78Global_header-[iFSw-0x0].html",
+   "size": 46032,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "052c3cf37f71a6b01368525720da8263bcced3a3143977a76a640f4489e07957",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78Global_header-%5BiFSw-0x0%5D.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v2-UM1.html",
+   "size": 49944,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "dd706d18b65af70c765f02a9ba789bd8024b6731ae009257ef83be4b3a5dbc02",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v2-UM1.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v2.html",
+   "size": 49829,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "2fecd5e8287dce5cd26eef3db35ee66977fe3418e4980b8d8011ad68f53beddd",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v2.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v3-UM3.html",
+   "size": 72148,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "6f48baa12c7fc6efcc4b65b1052b5a3e37216c5350a18459103bd04c21654f9e",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v3-UM3.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v3.html",
+   "size": 72032,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "98e58dfe35a0b8e433397f91748b7509386301fbfea01ec7913bf20085273fd1",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v3.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v4.html",
+   "size": 81175,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "85ff8ab3ac722e6f21ea74b909487149ac71e3656bb1d6c0e6e09fd6afebb33a",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v4.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v5.html",
+   "size": 86061,
+   "title": "Almasliber OS · DUAL SHELL + Fusion KARD",
+   "sha256": "d10be65af9ecbc67ddca1954d0e476bcf0b6ecb57c694a7a5a38cd3ef487d950",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK-v5.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK.html",
+   "size": 46164,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "c6802751ca4c6c52426b2edcaa5a5661d9a4a47b86e2e307c0ab8c3c6ebbc739",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-seco-v3.html",
+   "size": 34014,
+   "title": "Almasliber OS · DUAL SHELL + Library Nébula",
+   "sha256": "7aac3e7719b57cb6c438832976041ebffc505af6e8822b0b4e75789a39776ca3",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-seco-v3.html",
+   "cats": [
+    "NEBULA_LIBRARY_TITULO",
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-seco-v4.html",
+   "size": 49804,
+   "title": "Almasliber OS · DUAL SHELL + Library Nébula",
+   "sha256": "60722a310be02fc0e35deec7c637b45014cd9637868e8192116d2dce59ec6a6d",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/78header-%5BiFSw%5D-minuz-seco-v4.html",
+   "cats": [
+    "NEBULA_LIBRARY_TITULO",
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/HeaderAlma-bkp.html",
+   "size": 23269,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "8ab445d46d8ebcc4ba35d52cb0fd1f5c1482ea23d5a87b980d846a48689749be",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/HeaderAlma-bkp.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78header/index.html",
+   "size": 49825,
+   "title": "Almasliber OS · DUAL SHELL + Session Window",
+   "sha256": "664e33cdf62340577f67cfebc8dd2527ae9c50c8d76e762ca75673a83973aa04",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78header/index.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78iFSw/78Almasliber-Kard-[minuz-mix-1]-OK.html",
+   "size": 43027,
+   "title": "Almasliber OS — Dual Infodose",
+   "sha256": "59601095e833937b2d53f62dcb5b2c7feab7d4053f454fab0a7cb11fd07f9d21",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78iFSw/78Almasliber-Kard-%5Bminuz-mix-1%5D-OK.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/78iFSw/78iFSAlmasHeaded.html",
+   "size": 86061,
+   "title": "Almasliber OS · DUAL SHELL + Fusion KARD",
+   "sha256": "d10be65af9ecbc67ddca1954d0e476bcf0b6ecb57c694a7a5a38cd3ef487d950",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/78iFSw/78iFSAlmasHeaded.html",
+   "cats": [
+    "ALMASLIBER_VARIACAO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "a-Infodose",
+   "path": "oiDual/KODUX/78K/APPS/a€kobFX/78KnebulaPro-1.html",
+   "size": 141311,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "3cda57577705cb8039a5d6e5f69a707008d9b55accf89b19c8d6b6d4763b9c02",
+   "link": "https://github.com/Kodux78k/a-Infodose/blob/main/oiDual/KODUX/78K/APPS/a%E2%82%ACkobFX/78KnebulaPro-1.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual--Y-",
+   "path": "M0D/di_Pad/Nebula-system-ZPR-ifsw-ok.html",
+   "size": 23234,
+   "title": "🍰 500 Receitas de Sobremesas para Diabéticos",
+   "sha256": "07827d77fb447e9571a9f799a96cc0baa0874bca9032bb5268de4ed7aa0ae478",
+   "link": "https://github.com/Kodux78k/oiDual--Y-/blob/main/M0D/di_Pad/Nebula-system-ZPR-ifsw-ok.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual--Y-",
+   "path": "M0D/dual_reader/DR-nebulaPro.html",
+   "size": 140486,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "fa989569bee4d3ffdfd4ff389170d64e53088584de2e4fac8dfc00ad990136d9",
+   "link": "https://github.com/Kodux78k/oiDual--Y-/blob/main/M0D/dual_reader/DR-nebulaPro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual--Y-",
+   "path": "M0D/dual_reader/a€”DR-nebulaPro.html",
+   "size": 117255,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "394581aefe89a095852f1b1f1c055c5265820c6588e0ba9fc899ebbaf91d7dd4",
+   "link": "https://github.com/Kodux78k/oiDual--Y-/blob/main/M0D/dual_reader/a%E2%82%AC%E2%80%9DDR-nebulaPro.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual--Y-",
+   "path": "M0D/â€”/KKKXRD_04_Atlas_nanai_nebula.html",
+   "size": 108174,
+   "title": "Nebula Pro — Listen to PDFs",
+   "sha256": "fbffb85629bd3a398e6f2c1e6c88404606686038826c6476bf64d193e135937a",
+   "link": "https://github.com/Kodux78k/oiDual--Y-/blob/main/M0D/%C3%A2%E2%82%AC%E2%80%9D/KKKXRD_04_Atlas_nanai_nebula.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual-Z3Bneb",
+   "path": "NebulaPro_editor.html",
+   "size": 25774,
+   "title": "NEBULA PRO // MOBILE COMMAND",
+   "sha256": "5fa2de600cd4cb33993ffdc5a827ed76fb3fc909b1cf3f519016c3e15640fc1d",
+   "link": "https://github.com/Kodux78k/oiDual-Z3Bneb/blob/main/NebulaPro_editor.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  },
+  {
+   "owner": "Kodux78k",
+   "repo": "oiDual-Z3Bneb",
+   "path": "NebulaPro_editor2oai.html",
+   "size": 38519,
+   "title": "NEBULA PRO // Editor - Mobile First",
+   "sha256": "82c74e860a09272bbaebc5a4b8127ac916eff60a099989fa80d6650062ffe931",
+   "link": "https://github.com/Kodux78k/oiDual-Z3Bneb/blob/main/NebulaPro_editor2oai.html",
+   "cats": [
+    "NEBULA_NOME_ARQUIVO"
+   ],
+   "source": "clone_local"
+  }
+ ],
+ "github": {
+  "Nebula Library Kodux78k": {
+   "incomplete_results": false,
+   "items": [
+    {
+     "name": "78HERO-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d4dfc9f768193ad47e0cb49955eccc550b56e286"
+    },
+    {
+     "name": "78Hero-[lib].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78Hero-[lib].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d4dfc9f768193ad47e0cb49955eccc550b56e286"
+    },
+    {
+     "name": "KODUX-iCloud-Nebula-Fusion.html",
+     "path": "DevOs/KODUX-iCloud-Nebula-Fusion.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "c1edf914b5f55d6c654880de685989c487e39e0b"
+    },
+    {
+     "name": "78HERO-OK-Ayor.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-OK-Ayor.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "22d5dc430a0de114ed20d93e7b334687d55500bd"
+    },
+    {
+     "name": "78Hero-[lib]-1.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78Hero-[lib]-1.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "41be301d6d16f6434eb9c6076feb5610fcc3d022"
+    },
+    {
+     "name": "indexv6.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/indexv6.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9721d031f1a2156fbdbf6230c77af941fe5c278e"
+    },
+    {
+     "name": "Hero-Master.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-Master.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "bcc7e93d92af6eef8b7e3aa5bb8016c94ea2d140"
+    },
+    {
+     "name": "78HERO-[iFS-OK].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-[iFS-OK].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "e84f4fea9fd0192c1e2ad6d21782a0f89e03fa3e"
+    },
+    {
+     "name": "index-.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/index-.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "3dfce17ce4ec51c6987b6b823b5c1478dc70d96d"
+    },
+    {
+     "name": "Hd .html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Hd .html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "81a0f604bdb54e018683cdd5983f4300105f0736"
+    },
+    {
+     "name": "index-Up.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/index-Up.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "da25a3205420d18e16f6c8bbba5cb7c57bd912e0"
+    },
+    {
+     "name": "78HERO0.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "a657625b8a452b6bbffed03d8485cf7088c170b6"
+    },
+    {
+     "name": "78HERO00.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO00.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "4b90456f3ff82303861f76285fd8a3cbaf8b609f"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "c803072f04f6ac7effadbd514d087bf9efc0c261"
+    },
+    {
+     "name": "78HERO-di.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-di.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "8e9ce420eb817a1526ec4a91bc112a93d38a8e08"
+    },
+    {
+     "name": "78HERO000.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO000.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "825b37b535a5e9f518fb433cbd21cb4020aa4e74"
+    },
+    {
+     "name": "78HERO0000-inDiv-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0000-inDiv-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "5884c5ecdd795474ddec0a0729a94845e16f1dac"
+    },
+    {
+     "name": "78HERO0000.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0000.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d566a833fe163c90791e641a7bf3ad848f4d1226"
+    },
+    {
+     "name": "iKlOlDi.html",
+     "path": "oiDual/KODUX/78K/APPS/78Unouno/iKlOlDi.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ee758a3ab5469158ee69d3886a41ce358615cee1"
+    },
+    {
+     "name": "78HERO-iFS.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-iFS.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ac19d171a57899460797a60c0b6e131b7bd9e54b"
+    },
+    {
+     "name": "78HERO-BASE.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-BASE.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "a0d3b2e834f2038aa7bb103d9045cbdb7b6d1e73"
+    },
+    {
+     "name": "78HERO-di-v2.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-di-v2.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d2927a79f1b19ddc890ca4616f209bd429c53f90"
+    },
+    {
+     "name": "78HERO0000-unified-m0d.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0000-unified-m0d.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9ee85ce0adf571598e9da5a8cbc2f5520972e655"
+    },
+    {
+     "name": "78HERO-OK-in.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO-OK-in.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "c78f1f606a0b83a0a2184b84ddbee519bbec6754"
+    },
+    {
+     "name": "Hero-Master-[BASE].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-Master-[BASE].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "7ac4d20a039dca5f070884cb550ad54d5eb5b2fd"
+    },
+    {
+     "name": "IKlOlD_KoBBkP.html",
+     "path": "oiDual/KODUX/78K/APPS/78KOB/IKlOlD_KoBBkP.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "e1bcaac039ece17fe6625c73b04263edbf815a32"
+    },
+    {
+     "name": "Hero-[v6]-inDiv-ok.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-[v6]-inDiv-ok.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "6898cb6eb49cc9a5ba095bea83fe3cb0edb60b6f"
+    },
+    {
+     "name": "Hero-Master-[v1].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-Master-[v1].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "437a2ded46fd758d9ee318e26962113a326f391c"
+    },
+    {
+     "name": "IKlOlDI_[BASE].html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[BASE].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "c1edf914b5f55d6c654880de685989c487e39e0b"
+    },
+    {
+     "name": "IKlOlDI_[HERO].html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[HERO].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "5963b1f881ce2660c37a52fa7b13c2fc8a89a2c5"
+    },
+    {
+     "name": "⁹Hero-Master-[v1].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/⁹Hero-Master-[v1].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "6a7e5dc004c9c5533685e1ba048cc4e3f7b2a013"
+    },
+    {
+     "name": "78HERO0000-inDiv-AYOR.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0000-inDiv-AYOR.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "8553e7f6818fea5144bb50289a08b2db177de677"
+    },
+    {
+     "name": "¹Hero-Master-[v1]-svg.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/¹Hero-Master-[v1]-svg.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "5fdffe68bdc3f98d6f9de5dae24707d219aa5655"
+    },
+    {
+     "name": "IKlOlDI_[refactor].html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[refactor].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "69830baaeabb2e96b2a40e9843c3e30a2adec161"
+    },
+    {
+     "name": "IKlOlDI_[CLASS]-in.html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[CLASS]-in.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "78989935fc2d580e64c31c3539f7b770a1a7f56c"
+    },
+    {
+     "name": "¹¹Hero-Master-[v2].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/¹¹Hero-Master-[v2].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "85e1c670085ac87cead69fed90adb99941412d04"
+    },
+    {
+     "name": "¹¹Hero-Master-[v1].html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/¹¹Hero-Master-[v1].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "de38493c37acc6fce79154a9b3c35e2b9d6ff48d"
+    },
+    {
+     "name": "IKlOlDI_[HEROS]-in.html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[HEROS]-in.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "63ea72920984a30522a13ac54dadb7a3e8ed6d24"
+    },
+    {
+     "name": "¹Hero-Master-[v2]-svg.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/¹Hero-Master-[v2]-svg.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "f40462ce37b76d3550c53e3748016e3b52e2595b"
+    },
+    {
+     "name": "kobllux_v3_1785823673108.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/kobllux_v3_1785823673108.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d566a833fe163c90791e641a7bf3ad848f4d1226"
+    },
+    {
+     "name": "IKlOlDI_[refactor]-in.html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[refactor]-in.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "702698f974c947f4a2e764da092b556e48d8d110"
+    },
+    {
+     "name": "⁸Hero-Master-[v2]8ll8.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/⁸Hero-Master-[v2]8ll8.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "8e053625714ed61d639c92904bb73d70a2991bce"
+    },
+    {
+     "name": "IKlOlDI_[Header-Class].html",
+     "path": "oiDual/KODUX/78K/APPS/78IKlOlD/IKlOlDI_[Header-Class].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "88b1c03dac69c2529692e447914cf26742895d9c"
+    },
+    {
+     "name": "Hero-Master-[v1]-PSupremo.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/Hero-Master-[v1]-PSupremo.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "f471fbf87d1f4cbed9f904af811aeb159f63998d"
+    },
+    {
+     "name": "78HERO0000-inDiv-1-v6-v0000.html",
+     "path": "oiDual/KODUX/78K/APPS/78HERO/78HERO0000-inDiv-1-v6-v0000.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "604c3819983ede0f62f6508a0cbcdfb268b34a6d"
+    },
+    {
+     "name": "index-Galery-v3-inEdit02-ok.html",
+     "path": "oiDual/KODUX/78K/APPS/galery-mod/index-Galery-v3-inEdit02-ok.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "2688f92bd7367a2ad1303d24fd93b59950001e76"
+    }
+   ],
+   "total_count": 46
+  },
+  "Nebula Library truetruextrue": {
+   "incomplete_results": false,
+   "items": [
+    {
+     "name": "index-validacao-nebula.html",
+     "path": "nos/10-livro-vivo-digital/index-validacao-nebula.html",
+     "repository": "truetruextrue/kobllux.online",
+     "sha": "6c59d522d51a6b12955e97efdb52a41d7630e9aeac11f71eba73a983d1e7dba7"
+    }
+   ],
+   "total_count": 1
+  },
+  "Library Nébula Kodux78k": {
+   "incomplete_results": false,
+   "items": [
+    {
+     "name": "78Dual-v15-[mix]-inDiv.html",
+     "path": "78Dual-v15-[mix]-inDiv.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "df455077fe002bea625eecca8d2a13cc5d5f4841"
+    },
+    {
+     "name": "78Dual-v15-[unified-v1]-OK.html",
+     "path": "78Dual-v15-[unified-v1]-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "716de4c542316b97dad25c56de64e433680f3f64"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "fcff7874d96572c1e42ca6fa0b1d791fb6ea0d69"
+    },
+    {
+     "name": "iii.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/iii.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d99861d369edbbefef79798e15074815e2880793"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "387b31c05398883a2e4309658443e596838794c5"
+    },
+    {
+     "name": "index 2.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/index 2.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "20a4b06014787f4b82f61902f0b26ad340dc16d3"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "17db55ea3fbebde33074c495d5b7d8e3e0613733"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78Ko0rb/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d01233c631640260cb3f4c4b72c44b07f39f6dd2"
+    },
+    {
+     "name": "HeaderAlma-bkp.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/HeaderAlma-bkp.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ee8a67f0cb614830a382ea0ea55f6f336f79f062"
+    },
+    {
+     "name": "index-in.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/index-in.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "8dbc91ed8807bf0c8a1e3ef9a2ed61c0c5d62001"
+    },
+    {
+     "name": "78Almas-K.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-K.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "dbf38aba36500f1e6416752c1e7bfca0aca1ebe6"
+    },
+    {
+     "name": "Quase isso.html",
+     "path": "oiDual/KODUX/78K/APPS/78KOB/Quase isso.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ee4b41ffb73bd3ed8c8686189c53747c247b35a0"
+    },
+    {
+     "name": "78Almas-BASE.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-BASE.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "387b31c05398883a2e4309658443e596838794c5"
+    },
+    {
+     "name": "78Almas-KTL.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-KTL.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "286fd6237bf0ae01f5d7bb5cb6c945bc2cc8e7c8"
+    },
+    {
+     "name": "78Almas-[BASE].html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[BASE].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "588d1fbd48ce38d6a95702a5ff8276b7eddd9b98"
+    },
+    {
+     "name": "78iFSAlmasHeaded.html",
+     "path": "oiDual/KODUX/78K/APPS/78iFSw/78iFSAlmasHeaded.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ad0ae9827102f563c9a4d8b38883554f107c9564"
+    },
+    {
+     "name": "78Almas-NOVA.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-NOVA.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "e4a081400d9d492a4d371ffc1d36175841b676ff"
+    },
+    {
+     "name": "78Almas-[iFSw].html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[iFSw].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "b137c52fc80d757dc4851f735381f2ac2f0720e9"
+    },
+    {
+     "name": "AlmasliberK-iFSw.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "18f8e57697e7b526a0e354a32d809528c32103a6"
+    },
+    {
+     "name": "78HERO-m0d-Kard-0.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-0.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "038b6526fb5ed0adff0e757c37cf0f0cdc8506d1"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-seco-v3.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-seco-v3.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "022aff8044736d7971bbc8b193be673288fbb166"
+    },
+    {
+     "name": "78HERO-m0d-Kard-01.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-01.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "bcbedcad7e30a10ba5fe7bb96380ef5e608ba840"
+    },
+    {
+     "name": "78HERO-m0d-Kard-00.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-00.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "73b22c9f85a2a7b6d7e9e5071e83dd4416d2ce41"
+    },
+    {
+     "name": "78Almas-[iFSw]-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78Almas-[iFSw]-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "b137c52fc80d757dc4851f735381f2ac2f0720e9"
+    },
+    {
+     "name": "Almasliber_OS-v15.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v15.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "4a3d31eb20a60d0ddd13c5b58450a74f54f50b2e"
+    },
+    {
+     "name": "Almasliber_OS-v13.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS-v13.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "2cbd42f28602fbf7d4574ce334f2ade524813c32"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "a673e00766baa29a01e4c1837e0e7987d2d49a53"
+    },
+    {
+     "name": "AlmasliberK-iFSw-TL.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-TL.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "17db55ea3fbebde33074c495d5b7d8e3e0613733"
+    },
+    {
+     "name": "Almasliber_OS-v15.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber_OS-v15.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "4a3d31eb20a60d0ddd13c5b58450a74f54f50b2e"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v2.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v2.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "36fd9ebe23a576fe86149d18c90ad5ab5f7b4d70"
+    },
+    {
+     "name": "78HERO-m0d-Kard-minuz.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/78HERO-m0d-Kard-minuz.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "73b22c9f85a2a7b6d7e9e5071e83dd4416d2ce41"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v3.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v3.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "cee244208b244f771802e6573c757963d8c072ad"
+    },
+    {
+     "name": "78Global_header-[iFSw-0x0].html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78Global_header-[iFSw-0x0].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "99fa0ad7526e4d24aa1cdb28486cbdb509371020"
+    },
+    {
+     "name": "78Dual-v15-[mix]-inDiv.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/78Dual-v15-[mix]-inDiv.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "df455077fe002bea625eecca8d2a13cc5d5f4841"
+    },
+    {
+     "name": "AlmasliberK-iFSw-mix3.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix3.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "e1f3aeefe1b4c27f40da11944f8b55241e3523bc"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v4.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v4.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "2257d6fbcd316862e45ba9e4c1d3eb5d8e9780fe"
+    },
+    {
+     "name": "NoSolar-Almas_iFSw.html",
+     "path": "oiDual/KODUX/78K/APPS/78NoSolar/NoSolar-Almas_iFSw.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "1464ba03ea2b9396079ad77e75521f059c5b2750"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-seco-v4.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-seco-v4.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "a94abc2e6122f7a1f86456c8836770263aede72e"
+    },
+    {
+     "name": "AlmasliberK-iFSw-mix-1.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-mix-1.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "21319fc65db19c3b58f54196a89085a1d3020589"
+    },
+    {
+     "name": "AlmasliberK-iFSw-minuz.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/AlmasliberK-iFSw-minuz.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "bf2f7dc67929c51b215948fe8325c845add057d1"
+    },
+    {
+     "name": "index.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/almasliberkardmod/index.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "1c2ff109d2a3fe1ac7314d4c0d5eae5f88a3290b"
+    },
+    {
+     "name": "78Dual-v15-[unified-v1]-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/78Dual-v15-[unified-v1]-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "716de4c542316b97dad25c56de64e433680f3f64"
+    },
+    {
+     "name": "Almasliber-Nebula-Bkp.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-Bkp.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9980b3a4d3c3d502adf929bbc5f0faac18e6bd71"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v2-UM1.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v2-UM1.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "8cd7f5ba792062f26acbe29e7516a85265313633"
+    },
+    {
+     "name": "AlmasliberKard-a€ArX.html",
+     "path": "oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a€ArX.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "5aafee547fb808965864aff8b9164dfafaab2eb7"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v3-UM3.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v3-UM3.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "f0d77b02466064a765e06ae1b2abca00d38b187e"
+    },
+    {
+     "name": "kobllux_v3_1786934497839.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/kobllux_v3_1786934497839.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "b137c52fc80d757dc4851f735381f2ac2f0720e9"
+    },
+    {
+     "name": "AlmasliberKARD-a€ArX.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/AlmasliberKARD-a€ArX.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "5baa56e4f8d0b9357b3aad8fb145821817b9d8fc"
+    },
+    {
+     "name": "78AlmasliberKard-[mono].html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/78AlmasliberKard-[mono].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d7f331096dff1d5012329a2af78fc80ceaa39a74"
+    },
+    {
+     "name": "78header-[iFSw]-minuz-OK-v5.html",
+     "path": "oiDual/KODUX/78K/APPS/78header/78header-[iFSw]-minuz-OK-v5.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "ad0ae9827102f563c9a4d8b38883554f107c9564"
+    },
+    {
+     "name": "kobllux_v3_1786512855877.html",
+     "path": "oiDual/KODUX/78K/APPS/78Ko0rb/kobllux_v3_1786512855877.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "968ad57e7daffdf8a1b24f6161a6e5b4422fb25d"
+    },
+    {
+     "name": "AlmasliberKard-a€bkpok.html",
+     "path": "oiDual/KODUX/78K/APPS/78Ko0rb/AlmasliberKard-a€bkpok.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "868fa243736d790a3acb53a673d29893c8e045d7"
+    },
+    {
+     "name": "Almasliber-KARD-a€ArX.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-a€ArX.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "accf1ff4342aedb5c797c33b1e3faace6e2b2b68"
+    },
+    {
+     "name": "Almasliber-KARD-v3-inFIX.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-inFIX.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "d4c8b5431404cd789d8d5ea7fdcbb282903ced2d"
+    },
+    {
+     "name": "Almasliber-KARD-v4-inFIX.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v4-inFIX.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9fa36af61aab30605ee52f2fcc03ec9c03a2628e"
+    },
+    {
+     "name": "Almasliber_OS_Mobile_v12-oOrb.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v12-oOrb.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "7d0353d3e20d786cc35d87f718e21e12a2968ded"
+    },
+    {
+     "name": "Almasliber_OS_Mobile_v14-oOrb.html",
+     "path": "oiDual/KODUX/78K/APPS/78Dual/Almasliber_OS_Mobile_v14-oOrb.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9980b3a4d3c3d502adf929bbc5f0faac18e6bd71"
+    },
+    {
+     "name": "A€Almasliber-Kard-[iFSw-m0d]TL.html",
+     "path": "oiDual/KODUX/78K/APPS/78Almas/A€Almasliber-Kard-[iFSw-m0d]TL.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "286fd6237bf0ae01f5d7bb5cb6c945bc2cc8e7c8"
+    },
+    {
+     "name": "Almasliber-KARD-v3-REFRACTOR-R1.html",
+     "path": "oiDual/KODUX/78K/APPS/78Ko0rb/Almasliber-KARD-v3-REFRACTOR-R1.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "93ca63a011adcf486e24596a9a4e8a68c88e76cd"
+    },
+    {
+     "name": "78Almasliber-Kard-[minuz-mix-1]-OK.html",
+     "path": "oiDual/KODUX/78K/APPS/78iFSw/78Almasliber-Kard-[minuz-mix-1]-OK.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "9e78c2089100233923cec3acac46260c19f33733"
+    },
+    {
+     "name": "â€ðŸ¦†-+◎Almas-[MTLX].html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Almas-[MTLX].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "1bf21cfd878ba50d6b2db5d06b38964e7ed05b4e"
+    },
+    {
+     "name": "Almasliber-KARD-v3-REFRACTOR-R1.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-KARD-v3-REFRACTOR-R1.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "93ca63a011adcf486e24596a9a4e8a68c88e76cd"
+    },
+    {
+     "name": "â€ðŸ¦†-+◎Metalux-[OS].html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Metalux-[OS].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "67c84d6c7a085716d344504385a9c5fe60008f18"
+    },
+    {
+     "name": "â€ðŸ¦†-+◎Almas-[metalux].html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎Almas-[metalux].html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "1bf21cfd878ba50d6b2db5d06b38964e7ed05b4e"
+    },
+    {
+     "name": "Almasliber-Nebula-KARD-Fusion-v3-fix.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v3-fix.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "2f729e18d8f9a19476db8022601aa5142dbd372e"
+    },
+    {
+     "name": "Almasliber-Nebula-KARD-Fusion-v1-fix.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-fix.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "08c9f33701b15c00b7c3f603632e1b86e980642d"
+    },
+    {
+     "name": "Almasliber-Nebula-KARD-Fusion-v1-0-fix.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/Almasliber-Nebula-KARD-Fusion-v1-0-fix.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "379cdf9e9aea5fba364d13b363610a63c1ecc6ae"
+    },
+    {
+     "name": "â€ðŸ¦†-+◎-[Almas]-Metalux-OS-mod.html",
+     "path": "oiDual/KODUX/78K/APPS/78GLOBAL/â€ðŸ¦†-+◎-[Almas]-Metalux-OS-mod.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "669f65d2ac4f2d67083e5d427066d60c806141cd"
+    },
+    {
+     "name": "â€ðŸ¦†-+◎K•dβll°X_++almas.html",
+     "path": "oiDual/KODUX/78K/APPS/78KodBlloX/â€ðŸ¦†-+◎K•dβll°X_++almas.html",
+     "repository": "Kodux78k/a-Infodose",
+     "sha": "3796bc4a9258db9ba475a9cc82352de1a787d807"
+    }
+   ],
+   "total_count": 69
+  }
+ }
+}
