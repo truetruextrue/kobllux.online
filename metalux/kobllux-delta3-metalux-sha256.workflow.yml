@@ -1,0 +1,25 @@
+name: "KOBLLUX · DELTA3 METALUX SHA256"
+on:
+  workflow_dispatch:
+    inputs:
+      metalux_request:
+        description: "Pedido Metalux JSON kobllux.metalux.request.v1"
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  metalux:
+    runs-on: ubuntu-latest
+    env:
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: {ref: main}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: {node-version: "20"}
+      - name: "METALUX · selar recibo"
+        env: {METALUX_REQUEST: "${{ inputs.metalux_request }}"}
+        run: node metalux/metalux-actions-sha256.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with: {name: metalux-receipt, path: metalux-receipt.json, if-no-files-found: error}
