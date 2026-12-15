@@ -1,0 +1,50 @@
+{
+  "schema": "kobllux.delta3.tarball-commit64.v1",
+  "data": "2026-12-15",
+  "repo": "truetruextrue/kobllux.online",
+  "base_main_head_64hex": "03e64b4d6ce7d4c4adeb3ec5e801b5f55253c2c4c5856e815cac87078a12c721",
+  "branch": "delta3/tarball-commit64",
+  "causa": "repo object-format sha256; actions/checkout git sha1 mismatched algorithms; makeReceipt aceitava só commit 40 hex",
+  "correcao": [
+    "workflow cópia nomeada baixa corpo por gh api tarball/${{ github.sha }} sem git",
+    "tar --no-same-owner -xzf --strip-components=1",
+    "metalux makeReceipt aceita commit 40 ou 64 hex, rejeita outros tamanhos"
+  ],
+  "parent": {
+    "selo_kobllux_condicional": "86b2392cbb6b3e112f8d7537b40a29d3142eb4d5fae162ffe94f37392bdfc863",
+    "condicao": "reconstruído se parent colado no KOBLLUX foi selo fiat-lux 8508811b…; artefato real manda, conferir antes de disparar",
+    "pedido": {
+      "schema": "kobllux.metalux.request.v1",
+      "case_id": "a668ad80-411a-444e-9b60-7be5e135c8fe",
+      "window_id": "vida-kodemanager",
+      "mix_mode": "369",
+      "parent_sha256": "86b2392cbb6b3e112f8d7537b40a29d3142eb4d5fae162ffe94f37392bdfc863"
+    }
+  },
+  "arquivos": [
+    {
+      "path": "metalux/metalux.mjs",
+      "bytes": 4105,
+      "sha256": "e4d0575e6b9979d05b5a1d16707c8390e53196c80f0fb8f92ccafb03de80da13",
+      "git_blob_sha256": "0d5fd6ee14e36a0aa7279fcfab78961eb8ee9e90909c4858b24eb1119658471b"
+    },
+    {
+      "path": "metalux/kobllux-delta3-metalux.workflow.yml",
+      "bytes": 931,
+      "sha256": "c7a03d9aa80902abb5fbd20582569c69e2dcc842e04c1c8739296866bcba1573",
+      "git_blob_sha256": "76f7387f0cbdd66559751057cbb8fd4b714d36a5d87ecaf7446f59d3b7f0a61e"
+    }
+  ],
+  "workflow_ativo": "não alterado nesta branch; cópia nomeada aguarda cola de Nephesh por 403 workflows write",
+  "merge": false,
+  "disparo": false,
+  "tags": [
+    "kobllux",
+    "delta3",
+    "metalux",
+    "sha256",
+    "tarball",
+    "commit64",
+    "append-only"
+  ]
+}
