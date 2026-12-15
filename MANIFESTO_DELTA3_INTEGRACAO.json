@@ -1,0 +1,34 @@
+{
+  "schema": "kobllux.delta3.integracao.v1",
+  "repo": "truetruextrue/kobllux.online",
+  "branch": "delta3/integracao",
+  "parent_sha256": "a3843596e660cf047d62c588e21830389cba355300cbf971a60b815e9d7cbd23",
+  "arquivos": {
+    "metalux/kobllux-delta3-metalux.workflow.yml": {
+      "bytes": 681,
+      "sha256": "8c8b678aab79f4fa940092d9f1ebe874a67b4ef9b19c4bb890affec2bb7fdae7"
+    },
+    "metalux/metalux-actions.mjs": {
+      "bytes": 769,
+      "sha256": "3be4170c5e1acb8a7565f0d3e5561200f8e1a48604cdb4c93cc26ae06b8353ea"
+    },
+    "metalux/metalux-browser.mjs": {
+      "bytes": 4154,
+      "sha256": "4ebf7abbe80da765c72b6fbe04f762a5a3be3e5c04599a2490d0c618dd5ad226"
+    },
+    "metalux/metalux.mjs": {
+      "bytes": 4088,
+      "sha256": "6fce7828551f747874ce4f96ecb843b1483e928b366949b32b95dfda983665d1"
+    },
+    "tests/recibos/ler_recibo.py": {
+      "bytes": 666,
+      "sha256": "b6af98b4d6945c321f38bf9509f073e0db9847561f42773a8ac617c0254a4550"
+    }
+  },
+  "workflow": {
+    "copia": "metalux/kobllux-delta3-metalux.workflow.yml",
+    "ativo": ".github/workflows/kobllux-delta3-metalux.yml",
+    "nota": "dispatch manual apenas; contents read; ativacao pode exigir mao de Nephesh por permissao workflows"
+  },
+  "browser": "experimental, somente sintaxe"
+}
