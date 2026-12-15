@@ -1,0 +1,72 @@
+{
+  "chave_unica": "kblx:audio:state:v1",
+  "alias_preservado": [
+    "di_ttsEnabled",
+    "di_sfxEnabled",
+    "kob:voice:click",
+    "kob:voice:announce",
+    "kob:arch:track"
+  ],
+  "paineis": [
+    {
+      "painel": "Header TTS/SFX (59/60)",
+      "ponto": "#tts-dot / #sfx-dot, DualTTS/DualSFX toggle+set",
+      "ligacao": "desligar para motor e solta dono fala/sfx/transicao; preferencia segue nas chaves antigas"
+    },
+    {
+      "painel": "KOBBus (64)",
+      "ponto": "speak / say / stop / setClickMode(off)",
+      "ligacao": "requestPlay fala kob-bus antes; stop solta"
+    },
+    {
+      "painel": "Leitor arquétipos (67)",
+      "ponto": "speakText/startSpeech/toggle/next/prev/stopSpeech, KOBArchRuntime.say",
+      "ligacao": "requestPlay fala leitor; toggle tocando solta; stopSpeech solta"
+    },
+    {
+      "painel": "Barra da aba (84)",
+      "ponto": "botoes data-d55-action d41_read/ttsPrev/ttsNext/soneto/ttsStop",
+      "ligacao": "clique marca dono barra-aba:*; motor embrulhado pede dono; redesenho data-kblx-playing"
+    },
+    {
+      "painel": "Painel sonoro (91)",
+      "ponto": "#d65-sonoro-play, Delta62/65 toggle/playActive/stop, KOBSonoro playActive/stop",
+      "ligacao": "requestPlay soneto; mesmo dono toggle para e solta; clique parar solta apos 300ms"
+    },
+    {
+      "painel": "Fala companheira do Soneto",
+      "ponto": "KOBLLUX.readRemoteBlocks chamado pelo toggle",
+      "ligacao": "entra companions:[fala] no dono soneto, sem parar o soneto; fora da janela de 15s e play de leitor comum e rouba"
+    },
+    {
+      "painel": "Transição melódica (71)",
+      "ponto": "KOBTransition.play/preview, KOBSonoro.transition",
+      "ligacao": "so com pista livre (ifFree); nao rouba de fala/soneto; solta em 1,8s"
+    },
+    {
+      "painel": "SFX curto (60)",
+      "ponto": "KOBSonoro.sfx, DualSFX.sfx",
+      "ligacao": "so com pista livre; solta em 0,8s"
+    },
+    {
+      "painel": "Book actions (68)",
+      "ponto": "KOBBookActions.handle play_trilha/pause_trilha/soneto",
+      "ligacao": "trilha pede dono; pause solta; soneto marca hint"
+    },
+    {
+      "painel": "Login Soneto Full (97) + mídia",
+      "ponto": "HTMLMediaElement.play/pause, clique #kblx-soneto-full",
+      "ligacao": "requestPlay auth login:soneto-full (blob/clique recente) ou midia; pause/ended solta"
+    },
+    {
+      "painel": "Janelas (39)",
+      "ponto": "IFSWCore.setAudio(id,playing)",
+      "ligacao": "transicao para playing pede dono janela:id; parar solta; origem ja conferida por contentWindow no original"
+    },
+    {
+      "painel": "Trinity (68)",
+      "ponto": "TrinityTTS.speak",
+      "ligacao": "requestPlay fala trinity"
+    }
+  ]
+}

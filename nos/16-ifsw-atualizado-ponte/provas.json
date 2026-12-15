@@ -1,0 +1,16 @@
+{
+  "arquivos_originais_identicos": 61,
+  "diferentes": [],
+  "index_original_bytes": 47918,
+  "index_original_sha256": "ef71b2b451f44a96dfa5e6a2e8ce0d23d2b00ea87bbec6764b6e013cd53bf2f8",
+  "index_derivado_bytes": 48004,
+  "index_derivado_sha256": "685dcba2f20eed15c241d644c763e1cf80a619f4ae20cd3e5e749e0fd328e5de",
+  "index_prefixo_identico": true,
+  "index_sufixo_identico": true,
+  "camada_bytes": 18618,
+  "camada_sha256": "3edf36b50408bda8bb6f8b87c1bb13f4af815eea514f91941509b884dfd60ca1",
+  "pacote_arquivos": 63,
+  "tempo_k_pulso": 3918,
+  "tempo_k_selo": "dd1dde70f4b6fd68f93de5f6e82653b5e16e1b8fcab350fd1cf14fd1a80ca1a9",
+  "testes": "node --check OK; simulacao 9/9 (dois plays, companheira, outra aba, alias, header off)"
+}
