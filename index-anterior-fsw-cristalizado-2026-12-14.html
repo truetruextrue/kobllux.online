@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Delta Cubo · KOBLLUX · Biblioteca Viva · 1134</title>
+<!-- Camada 2026-12-13 · Biblioteca Viva como index principal na raiz (camada append-only; versão Nó 10 preservada), a partir do HTML enviado por Nephesh.
+     Estrutura visual, abas VITRINE HTML/PYTHON/CODIGOS/DOCUMENTOS/LOG, busca, cards e
+     modal render/código/copiar preservados. Adaptações nomeadas: memória lê ./codex_data.json
+     (mesma pasta, gerado dos arquivos reais do repositório); nomes/títulos/caminhos escapados
+     antes de innerHTML; caminhos com espaço/emoji codificados por segmento; iframe com sandbox;
+     dedupe por destino (não só por nome) para não esconder arquivos homônimos de nós diferentes. -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css">
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/python.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/javascript.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/json.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/css.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/bash.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/languages/xml.min.js"></script>
+<style>
+  :root{--corpo:#8B5A2B;--mente:#D4A017;--espirito:#2E86AB;--fundo:#0B0F14;--card:#121821;--borda:#1E2633;--texto:#E6EDF3;--muted:#8B98AB;--verde:#10B981;--vermelho:#EF4444}
+  *{box-sizing:border-box} html,body{margin:0;padding:0;overflow-x:hidden}
+  body{background:radial-gradient(1200px 600px at 80% -10%, #1a2540 0%, transparent 60%), var(--fundo);color:var(--texto);font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .quebra{white-space:normal;word-break:break-word;overflow-wrap:anywhere;line-height:1.45}
+  .titulo-item{white-space:normal;word-break:break-word;overflow-wrap:anywhere;line-height:1.35}
+  .container-base{max-width:780px;margin:0 auto;padding:16px;width:100%}
+  .tab-btn.active{background:linear-gradient(135deg,var(--espirito),#1e40af);color:#fff;box-shadow:0 0 18px rgba(46,134,171,.35)}
+  .card{background:var(--card);border:1px solid var(--borda);border-radius:14px;width:100%}
+  .tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.3px;white-space:nowrap}
+  .linha:hover{background:rgba(46,134,171,.08)}
+  .brilho{background:linear-gradient(135deg,var(--mente),#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pulse{animation:pulse 2s infinite} @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  .acao-btn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--borda);background:rgba(255,255,255,.03);color:var(--muted);cursor:pointer;font-size:14px;transition:all .15s;flex-shrink:0}
+  .acao-btn:hover{background:var(--espirito);color:#fff;border-color:var(--espirito)}
+  .acao-btn.copiar:hover{background:var(--mente);color:#0B0F14;border-color:var(--mente)}
+  .acao-btn.ok{background:var(--verde);border-color:var(--verde);color:#fff}
+  .modal-mascara{position:fixed;inset:0;margin:0;padding:12px;background:rgba(5,8,12,.94);backdrop-filter:blur(8px);z-index:9999;display:none;writing-mode:horizontal-tb !important;direction:ltr !important;text-orientation:mixed !important}
+  .modal-mascara.aberto{display:flex;align-items:center;justify-content:center}
+  .modal-corpo{width:100%;max-width:1100px;height:calc(100vh - 40px);max-height:900px;min-height:400px;background:var(--card);border:1px solid var(--borda);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);writing-mode:horizontal-tb !important;direction:ltr !important}
+  .modal-topo{display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;align-items:center !important;justify-content:space-between !important;gap:10px;padding:10px 12px;border-bottom:1px solid var(--borda);flex:0 0 auto !important;min-height:56px;max-height:72px;width:100%;background:var(--card);z-index:10;writing-mode:horizontal-tb !important}
+  .modal-titulos{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:center;writing-mode:horizontal-tb !important;text-align:left !important}
+  .modal-modo{display:block !important;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--espirito);font-weight:800;line-height:1.2;margin:0 0 3px 0;padding:0;writing-mode:horizontal-tb !important;text-orientation:mixed !important;word-break:normal !important;overflow-wrap:normal !important;white-space:nowrap !important;text-align:left !important;width:100%}
+  #modal-titulo{display:block !important;font-family:monospace;font-size:13px;font-weight:700;line-height:1.3;margin:0;padding:0;color:var(--texto);white-space:normal !important;word-break:break-word !important;overflow-wrap:anywhere !important;writing-mode:horizontal-tb !important;text-orientation:mixed !important;text-align:left !important;max-height:34px;overflow:hidden}
+  #modal-sub{display:block !important;font-size:11px;color:var(--muted);line-height:1.2;margin:2px 0 0 0;padding:0;white-space:normal;word-break:break-word;writing-mode:horizontal-tb !important;text-align:left !important}
+  .modal-botoes{display:flex !important;flex-direction:row !important;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto;min-width:min-content}
+  .modal-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:36px;padding:0 10px;border-radius:9px;border:1px solid var(--borda);background:rgba(255,255,255,.04);color:var(--texto);cursor:pointer;font-size:11px;font-weight:700;white-space:nowrap;transition:all .15s;writing-mode:horizontal-tb !important}
+  .modal-btn:hover{background:var(--espirito);border-color:var(--espirito);color:#fff}
+  .modal-btn.ouro:hover{background:var(--mente);border-color:var(--mente);color:#0B0F14}
+  .modal-btn.verde:hover{background:var(--verde);border-color:var(--verde);color:#fff}
+  .btn-fechar{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;border-radius:9px;border:1px solid var(--borda);background:rgba(239,68,68,.1);color:var(--vermelho);cursor:pointer;font-size:16px;font-weight:800;flex:0 0 auto}
+  .btn-fechar:hover{background:var(--vermelho);color:#fff}
+  .modal-conteudo{flex:1 1 auto;min-height:0;overflow:auto !important;padding:12px;background:#0a0f17;width:100%;writing-mode:horizontal-tb !important}
+  .modal-conteudo iframe{display:block !important;width:100% !important;height:100% !important;min-height:500px;border:0;border-radius:10px;background:#fff;margin:0 auto}
+  .modal-conteudo pre{margin:0 !important;padding:0 !important;width:100% !important;height:auto !important;writing-mode:horizontal-tb !important;direction:ltr !important;text-align:left !important}
+  .modal-conteudo pre code.hljs{display:block !important;width:100% !important;min-height:100% !important;background:#0a0f17 !important;border-radius:10px !important;padding:16px !important;margin:0 !important;font-size:12.5px !important;line-height:1.55 !important;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace !important;writing-mode:horizontal-tb !important;direction:ltr !important;text-orientation:mixed !important;text-align:left !important;white-space:pre-wrap !important;word-break:break-word !important;overflow-wrap:anywhere !important;color:#ABB2BF !important}
+  .hljs-keyword{color:#C678DD !important}.hljs-string{color:#98C379 !important}.hljs-number{color:#D19A66 !important}
+  .hljs-function{color:#61AFEF !important}.hljs-tag{color:#E06C75 !important}.hljs-name{color:#E06C75 !important}
+  .hljs-attr{color:#D19A66 !important}.hljs-comment{color:#5C6370 !important;font-style:italic}
+  .item-arquivo{display:flex;align-items:flex-start;gap:10px;padding:12px;border-radius:10px;border:1px solid transparent;width:100%}
+  .item-info{flex:1;min-width:0;width:100%}.item-acoes{display:flex;gap:6px;flex-shrink:0}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(100px);background:var(--verde);color:#fff;padding:10px 18px;border-radius:10px;font-size:13px;font-weight:600;z-index:10000;transition:transform .25s}
+  .toast.aparece{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header class="border-b border-[var(--borda)] sticky top-0 z-40 bg-[rgba(11,15,20,.92)] backdrop-blur">
+  <div class="container-base"><div class="flex flex-wrap items-center justify-between gap-3 py-4">
+    <div class="flex items-center gap-3 min-w-0 flex-1">
+      <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl font-black flex-shrink-0" style="background:linear-gradient(135deg,var(--corpo),var(--mente),var(--espirito));color:#0B0F14">&#916;&#179;</div>
+      <div class="min-w-0 flex-1">
+        <h1 class="text-xl font-black tracking-tight quebra">KOBLLUX <span class="brilho">· Biblioteca Viva</span></h1>
+        <p class="text-xs text-[var(--muted)] mt-0.5 quebra">1+1+1 = &#916;&#179; · Assinatura 3&#215;6&#215;9&#215;7 = <span class="font-mono text-[var(--mente)]">1134</span> · portal Nó 10 · <span id="ultima-atualizacao">carregando...</span></p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 flex-shrink-0">
+      <span class="tag bg-[var(--verde)]/15 text-[var(--verde)] flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-[var(--verde)] pulse"></span>ONLINE</span>
+      <button onclick="carregarTudo()" class="px-3 py-2 rounded-xl text-sm font-semibold transition hover:scale-105 flex items-center gap-1" style="background:var(--espirito);color:#fff">&#8635; ATUALIZAR</button>
+    </div>
+  </div></div>
+</header>
+<main class="container-base pb-20">
+  <nav aria-label="Interligações do portal" class="flex flex-wrap gap-2 my-5">
+    <a class="tag" href="portal-vitrine/">Vitrine</a>
+    <a class="tag" href="nos/08-aprendendo-html/index.html">Nó 08 · HTML</a>
+    <a class="tag" href="nos/09-motor-essencia-toque/memory_dual_reproducao.html">Nó 09 · Motores</a>
+    <a class="tag" href="nos/10-livro-vivo-digital/index.html">Nó 10 · Livro Vivo</a>
+    <a class="tag" href="nos/10-livro-vivo-digital/index-biblioteca-viva.html">Biblioteca Viva · Nó 10</a>
+    <a class="tag" href="nos/14-espaco-delta-colecoes/">ESPAÇO DELTA ∆</a>
+    <a class="tag" href="index-anterior-vitrine-2026-12-13.html">Index anterior preservado</a>
+  </nav>
+  <section id="cards-status" class="grid grid-cols-2 sm:grid-cols-3 gap-3 my-5"></section>
+  <div class="mb-5"><input id="busca" type="text" placeholder="Buscar em TODA a biblioteca por nome, tipo, pasta..." class="w-full px-4 py-3 rounded-xl bg-[var(--card)] border border-[var(--borda)] focus:border-[var(--espirito)] outline-none transition text-sm quebra"></div>
+  <nav class="flex flex-wrap gap-2 mb-5 border-b border-[var(--borda)] pb-2">
+    <button data-aba="html" class="tab-btn active px-3 py-2 rounded-xl text-sm font-semibold transition">VITRINE HTML</button>
+    <button data-aba="py" class="tab-btn px-3 py-2 rounded-xl text-sm font-semibold transition hover:bg-white/5">PYTHON</button>
+    <button data-aba="cod" class="tab-btn px-3 py-2 rounded-xl text-sm font-semibold transition hover:bg-white/5">CODIGOS</button>
+    <button data-aba="doc" class="tab-btn px-3 py-2 rounded-xl text-sm font-semibold transition hover:bg-white/5">DOCUMENTOS</button>
+    <button data-aba="log" class="tab-btn px-3 py-2 rounded-xl text-sm font-semibold transition hover:bg-white/5">LOG</button>
+    <button data-aba="ast" class="tab-btn px-3 py-2 rounded-xl text-sm font-semibold transition hover:bg-white/5">TODOS OS CÓDIGOS AST</button>
+  </nav>
+  <section id="aba-html" class="aba card p-2"><div id="lista-html" class="divide-y divide-[var(--borda)]"></div></section>
+  <section id="aba-py" class="aba card p-2 hidden"><div id="lista-py" class="divide-y divide-[var(--borda)]"></div></section>
+  <section id="aba-cod" class="aba card p-2 hidden"><div id="lista-cod" class="divide-y divide-[var(--borda)]"></div></section>
+  <section id="aba-doc" class="aba card p-2 hidden"><div id="lista-doc" class="divide-y divide-[var(--borda)]"></div></section>
+  <section id="aba-log" class="aba card p-2 hidden"><div id="lista-log" class="divide-y divide-[var(--borda)]"></div></section>
+  <section id="aba-ast" class="aba card p-3 hidden">
+    <div class="quebra" style="color:var(--kblx-texto,#f2f0ea)"><strong>TODOS OS CÓDIGOS AST</strong> · Kodux78k/a-Infodose · 6.948 arquivos · scripts 6.310 · docs 469 · binários 163 · outros 6</div>
+    <p class="text-xs quebra" style="color:var(--kb-dim,#8a8a95)">Dados em ast_codigos_data.json carregados sob demanda ao abrir esta aba. Clique num card: código COMPLETO sem corte buscado no repositório público de origem, com preview renderizado e metadados AST em abas no modal; binário mostra mídia/link sem fingir texto. Árvore local lida pelo motor, igualdade com remoto atual não provada.</p>
+    <input id="kblx-busca-ast" type="text" placeholder="Buscar nos 6.948 por caminho, tipo, extensão..." class="w-full px-4 py-3 rounded-xl outline-none text-sm quebra" style="background:var(--bk,#07070a);color:var(--kblx-texto,#f2f0ea);border:1px solid var(--borda)">
+    <div id="kblx-status-ast" class="text-xs mt-2" style="color:var(--kb-dim,#8a8a95)">Aguardando abrir a aba…</div>
+    <div id="kblx-lista-ast" class="divide-y divide-[var(--borda)]"></div>
+    <button id="kblx-mais-ast" class="modal-btn mt-3" style="display:none">Mostrar mais 200</button>
+  </section>
+</main>
+<div id="modal" class="modal-mascara" role="dialog" aria-modal="true"><div class="modal-corpo">
+  <div class="modal-topo">
+    <div class="modal-titulos"><div id="modal-modo" class="modal-modo">RENDER</div><div id="modal-titulo">—</div><div id="modal-sub">—</div></div>
+    <div id="modal-botoes" class="modal-botoes"></div>
+    <button class="btn-fechar" onclick="fecharModal()" aria-label="Fechar">&#10005;</button>
+  </div>
+  <div id="modal-conteudo" class="modal-conteudo"></div>
+</div></div>
+<div id="toast" class="toast">Copiado</div>
+<footer class="text-center text-xs text-[var(--muted)] py-8 border-t border-[var(--borda)]">&#916;&#179; · KOBLLUX Biblioteca Viva · Assinatura 1134</footer>
+<script>
+/* Memória: mesmo diretório na raiz do portal. Original: ./3_ESPIRITO/1_CODEX/public/codex_data.json */
+const CAMINHO_MEMORIA = "./codex_data.json";
+let memoria={entradas:[]}, arquivos=[];
+const modalState={tipo:null,caminho:null,titulo:null,sub:null,linguagem:null,modo:"render",codigoCarregado:null};
+document.querySelectorAll(".tab-btn").forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove("active"));
+  document.querySelectorAll(".aba").forEach(a=>a.classList.add("hidden"));
+  btn.classList.add("active");document.getElementById("aba-"+btn.dataset.aba).classList.remove("hidden");aplicarBusca();});
+document.getElementById("busca").oninput=aplicarBusca;
+function aplicarBusca(){const q=document.getElementById("busca").value.toLowerCase().trim();
+  document.querySelectorAll(".item-arquivo").forEach(el=>{el.style.display=(!q||(el.dataset.texto||"").toLowerCase().includes(q))?"":"none";});}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
+function codificarCaminho(p){return String(p).split("/").map(s=>s===".."||s==="."?s:encodeURIComponent(s)).join("/")}
+function tagTipo(t){const c={html:"bg-pink-500/15 text-pink-300",htm:"bg-pink-500/15 text-pink-300",py:"bg-yellow-500/15 text-yellow-300",js:"bg-amber-400/15 text-amber-300",ts:"bg-blue-400/15 text-blue-300",json:"bg-emerald-400/15 text-emerald-300",jsonl:"bg-emerald-400/15 text-emerald-300",css:"bg-sky-400/15 text-sky-300",sh:"bg-lime-400/15 text-lime-300",md:"bg-purple-400/15 text-purple-300",txt:"bg-slate-400/15 text-slate-300",pdf:"bg-red-400/15 text-red-300",kbx:"bg-orange-400/15 text-orange-300",tex:"bg-teal-400/15 text-teal-300",yml:"bg-lime-400/15 text-lime-300"};
+  return `<span class="tag ${c[t]||'bg-white/10 text-white'}">${escapeHtml(String(t).toUpperCase())}</span>`;}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("aparece");setTimeout(()=>t.classList.remove("aparece"),1500)}
+function copiarLink(cam){navigator.clipboard.writeText(new URL(cam,window.location.href).href).then(()=>toast("Link copiado"),()=>toast("Erro"))}
+function setModo(t){document.getElementById("modal-modo").textContent=t}
+function setBotoes(h){document.getElementById("modal-botoes").innerHTML=h}
+function abrirModalBase(tipo,titulo,sub,caminho,ling=null){Object.assign(modalState,{tipo,titulo,sub,caminho,linguagem:ling,modo:"render",codigoCarregado:null});
+  document.getElementById("modal-titulo").textContent=titulo;document.getElementById("modal-sub").textContent=sub;
+  document.getElementById("modal").classList.add("aberto");document.body.style.overflow="hidden";}
+function fecharModal(){document.getElementById("modal").classList.remove("aberto");document.body.style.overflow="";modalState.tipo=null;}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")fecharModal()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharModal()});
+async function carregarCodigoAtual(){if(modalState.codigoCarregado)return modalState.codigoCarregado;
+  try{const r=await fetch(modalState.caminho+"?t="+Date.now());modalState.codigoCarregado=r.ok?await r.text():"// erro ao carregar";}
+  catch(e){modalState.codigoCarregado="// "+String(e.message||e);}return modalState.codigoCarregado;}
+function bHtmlFonte(){return `<button class="modal-btn" onclick="trocarHtmlModo()">&#60;/&#62; VER C&#211;DIGO</button>`}
+function bHtmlVoltar(){return `<button class="modal-btn ouro" onclick="trocarHtmlModo()">&#9664; VOLTAR RENDER</button>`}
+function bCopiar(){return `<button class="modal-btn verde" onclick="copiarCodigoModal()">&#9112; COPIAR C&#211;DIGO</button>`}
+const SANDBOX='sandbox="allow-scripts allow-same-origin allow-popups"';
+async function trocarHtmlModo(){
+  if(modalState.modo==="render"){modalState.modo="codigo";const cod=await carregarCodigoAtual();
+    setModo("CÓDIGO FONTE · HTML");setBotoes(bHtmlVoltar()+bCopiar());
+    document.getElementById("modal-conteudo").innerHTML=`<pre><code class="language-xml">${escapeHtml(cod)}</code></pre>`;hljs.highlightAll();}
+  else{modalState.modo="render";setModo("RENDER · VISUALIZAÇÃO");setBotoes(bHtmlFonte());
+    document.getElementById("modal-conteudo").innerHTML=`<iframe ${SANDBOX} src="${modalState.caminho}?t=${Date.now()}"></iframe>`;}}
+async function copiarCodigoModal(){const cod=await carregarCodigoAtual();
+  navigator.clipboard.writeText(cod).then(()=>{toast("Código copiado");
+    const b=document.querySelector("#modal-botoes .verde");if(b){const o=b.innerHTML;b.innerHTML="&#10003; COPIADO";setTimeout(()=>b.innerHTML=o,1200)}},()=>toast("Erro"));}
+function previewHtml(d,cam){abrirModalBase("html",d.nome,d.titulo||"HTML",cam);modalState.modo="render";
+  setModo("RENDER · VISUALIZAÇÃO");setBotoes(bHtmlFonte());
+  document.getElementById("modal-conteudo").innerHTML=`<iframe ${SANDBOX} src="${cam}?t=${Date.now()}"></iframe>`;}
+async function previewCodigo(d,cam,ling){abrirModalBase("codigo",d.nome,d.titulo||ling.toUpperCase(),cam,ling);
+  setModo("CÓDIGO · "+ling.toUpperCase());setBotoes(bCopiar());
+  document.getElementById("modal-conteudo").innerHTML=`<pre><code class="language-${ling}">carregando...</code></pre>`;
+  const cod=await carregarCodigoAtual();document.querySelector("#modal-conteudo code").textContent=cod;hljs.highlightAll();}
+function previewDoc(d,cam){abrirModalBase("doc",d.nome,d.titulo||"Documento",cam);
+  const pdf=String(d.tipo).toLowerCase()==="pdf";setModo(pdf?"DOCUMENTO · PDF":"DOCUMENTO · TEXTO");setBotoes(pdf?"":bCopiar());
+  if(pdf){document.getElementById("modal-conteudo").innerHTML=`<iframe ${SANDBOX} src="${cam}"></iframe>`;}
+  else{fetch(cam+"?t="+Date.now()).then(r=>r.text()).then(txt=>{modalState.codigoCarregado=txt;
+    document.getElementById("modal-conteudo").innerHTML=`<pre style="color:var(--texto);font:13px/1.6 monospace;white-space:pre-wrap;word-break:break-word;margin:0;padding:12px;background:#0a0f17;border-radius:10px">${escapeHtml(txt)}</pre>`;});}}
+function criarItem(d,fn){const cam="./"+codificarCaminho(d.destino||"");const w=document.createElement("div");
+  w.className="item-arquivo linha";w.dataset.texto=`${d.nome||""} ${d.tipo||""} ${d.destino||""} ${d.titulo||""}`;
+  w.innerHTML=`<div class="item-info"><div class="titulo-item font-mono text-sm font-semibold">${escapeHtml(d.nome||"")}</div>
+    <div class="flex flex-wrap items-center gap-2 mt-1.5">${tagTipo(d.tipo||"txt")}${d.titulo?`<span class="text-xs text-[var(--mente)] quebra flex-1 min-w-0">${escapeHtml(d.titulo)}</span>`:""}</div>
+    <div class="text-[11px] text-[var(--muted)] mt-1 quebra">${escapeHtml(d.destino||"")}</div></div>
+    <div class="item-acoes"><button class="acao-btn preview" aria-label="Abrir">&#9654;</button><button class="acao-btn copiar" aria-label="Copiar link">&#9112;</button></div>`;
+  w.querySelector(".preview").onclick=()=>fn(d,cam);
+  w.querySelector(".copiar").onclick=e=>{const b=e.currentTarget;copiarLink(cam);b.classList.add("ok");b.innerHTML="&#10003;";
+    setTimeout(()=>{b.classList.remove("ok");b.innerHTML="&#9112;"},1200);};
+  return w;}
+async function carregarMemoria(){try{const r=await fetch(CAMINHO_MEMORIA+"?t="+Date.now());if(!r.ok)throw 0;
+  memoria=await r.json();memoria.entradas=memoria.entradas||[];const v=new Map();
+  for(const e of memoria.entradas){const n=e.arquivo_final;if(!n)continue;const chave=e.destino||n;
+    if(!v.has(chave)||(e.timestamp||"")>(v.get(chave).timestamp||""))
+      v.set(chave,{nome:n,tipo:e.tipo||(n.split(".").pop()||"txt").toLowerCase(),destino:e.destino||"",timestamp:e.timestamp||"",titulo:e.titulo_interno||""});}
+  arquivos=[...v.values()].sort((a,b)=>(b.timestamp||"").localeCompare(a.timestamp||""));
+  document.getElementById("ultima-atualizacao").textContent=memoria.ultima_atualizacao?new Date(memoria.ultima_atualizacao).toLocaleString("pt-BR"):"—";return 1;}
+  catch(e){document.getElementById("ultima-atualizacao").textContent="memória não encontrada";return 0}}
+function montarCards(){const t=arquivos.length,c=e=>arquivos.filter(a=>e.includes(String(a.tipo).toLowerCase())).length;
+  const d=[{n:"TOTAL",v:t,cor:"var(--texto)",s:"arquivos"},{n:"HTML",v:c(["html","htm"]),cor:"var(--espirito)",s:"vitrine"},
+  {n:"PY",v:c(["py"]),cor:"var(--mente)",s:"python"},{n:"COD",v:c(["js","ts","jsx","tsx","json","jsonl","css","sh","sql","xml","yaml","yml","kbx","tex"]),cor:"#a78bfa",s:"fontes"},
+  {n:"DOCS",v:c(["md","txt","pdf","rtf"]),cor:"var(--corpo)",s:"documentos"}];
+  document.getElementById("cards-status").innerHTML=d.map(x=>`<div class="card p-3"><div class="text-[10px] font-bold uppercase tracking-wider" style="color:${x.cor}">${x.n}</div><div class="text-2xl font-black mt-0.5">${x.v}</div><div class="text-[11px] text-[var(--muted)]">${x.s}</div></div>`).join("");}
+function montarListas(){const L={h:document.getElementById("lista-html"),p:document.getElementById("lista-py"),c:document.getElementById("lista-cod"),d:document.getElementById("lista-doc"),l:document.getElementById("lista-log")};
+  Object.values(L).forEach(e=>e.innerHTML="");
+  const M={js:"javascript",ts:"javascript",json:"json",jsonl:"json",css:"css",sh:"bash",sql:"sql",xml:"xml",yaml:"yaml",yml:"yaml",jsx:"javascript",tsx:"javascript",kbx:"xml",tex:"xml"};
+  arquivos.forEach(a=>{const t=String(a.tipo).toLowerCase();
+    if(["html","htm"].includes(t))L.h.appendChild(criarItem(a,previewHtml));
+    else if(t==="py")L.p.appendChild(criarItem(a,(x,c)=>previewCodigo(x,c,"python")));
+    else if(Object.keys(M).includes(t))L.c.appendChild(criarItem(a,(x,c)=>previewCodigo(x,c,M[t]||"plaintext")));
+    else if(["md","txt","pdf","rtf"].includes(t))L.d.appendChild(criarItem(a,previewDoc));});
+  const ult=[...(memoria.entradas||[])].sort((a,b)=>(b.timestamp||"").localeCompare(a.timestamp||"")).slice(0,40);
+  if(!ult.length)L.l.innerHTML=`<div class="p-4 text-sm text-[var(--muted)] text-center">Sem atividades.</div>`;
+  else ult.forEach(e=>{const t=String(e.tipo||"txt").toLowerCase();const x=document.createElement("div");x.className="p-3 text-sm";
+    x.innerHTML=`<div class="titulo-item font-mono text-xs font-semibold">${escapeHtml(e.arquivo_final||"—")}</div>
+      <div class="flex flex-wrap items-center gap-2 mt-1">${tagTipo(t)}
+      <span class="text-[11px] text-[var(--muted)]">${e.timestamp?new Date(e.timestamp).toLocaleString("pt-BR"):"—"}</span>
+      ${e.titulo_interno?`<span class="text-[11px] text-[var(--mente)] quebra">${escapeHtml(e.titulo_interno)}</span>`:""}
+      ${e.cristalizado_em?`<span class="tag bg-[var(--verde)]/15 text-[var(--verde)]">CRISTALIZADO</span>`:""}
+      ${e.espelho?`<span class="tag bg-pink-500/15 text-pink-300">ESPELHO</span>`:""}</div>
+      <div class="text-[11px] text-[var(--muted)] mt-1 quebra">${escapeHtml(e.destino||"")}</div>`;
+    L.l.appendChild(x);});
+  for(const k of ["h","p","c","d"])if(!L[k].children.length)L[k].innerHTML=`<div class="p-5 text-sm text-[var(--muted)] text-center">Nenhum arquivo.</div>`;}
+async function carregarTudo(){if(!await carregarMemoria()){arquivos=[];memoria={entradas:[]}}montarCards();montarListas();aplicarBusca()}
+carregarTudo();setInterval(carregarTudo,30000);
+</script>
+
+
+<style>:root{--bk:#07070a;--kblx-texto:#f2f0ea;--kb-dim:#8a8a95;--kb-c2:#22d3ee;--kb-c3:#38bdf8;--kb-c4:#818cf8}
+.kblx-md{color:var(--kblx-texto);font:15px/1.65 system-ui,sans-serif;padding:18px;max-width:900px;margin:auto}
+.kblx-md h1,.kblx-md h2,.kblx-md h3{color:var(--kb-c3)} .kblx-md code{background:rgba(34,211,238,.12);padding:1px 5px;border-radius:5px}
+.kblx-md pre{background:#0a0f17;padding:14px;border-radius:10px;overflow:auto}.kblx-md a{color:var(--kb-c2)}
+.kblx-meta{color:var(--kblx-texto);font:13px/1.6 ui-monospace,monospace;padding:16px;white-space:pre-wrap;word-break:break-word}
+.kblx-aba-ativa{background:linear-gradient(135deg,var(--kb-c2),var(--kb-c4))!important;color:#07070a!important}</style>
+<script>
+/* Camada append-only 2026-12-13 · CÓDIGOS COMPLETOS + PREVIEW RENDERIZADO (ordem de Nephesh 21:40).
+   Anterior preservado em index-anterior-aba-ast-2026-12-13.html. Sem corte de 30.000:
+   corpo integral buscado da origem pública Kodux78k/a-Infodose, sha256 conferido no navegador.
+   Preview HTML em iframe sandbox="allow-scripts" SEM allow-same-origin (origem opaca isolada);
+   SVG/imagem via <img> (script não executa); Markdown renderizado após escape total. */
+(function(){
+let dados=null,runtime=null,filtrados=[],mostrados=0;const PAGINA=200;
+let atual=null,textoCompleto=null,abaModal='codigo';
+const statusEl=()=>document.getElementById('kblx-status-ast');
+function esc(s){return String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
+function enc(p){return p.split('/').map(encodeURIComponent).join('/')}
+const RAW='https://raw.githubusercontent.com/Kodux78k/a-Infodose/main/';
+const BLOB='https://github.com/Kodux78k/a-Infodose/blob/main/';
+async function carregar(){
+ if(dados)return;statusEl().textContent='Carregando ast_codigos_data.json (6.948)…';
+ try{const r=await fetch('./ast_codigos_data.json?t='+Date.now());if(!r.ok)throw new Error(r.status);
+  dados=await r.json();filtrados=dados.arquivos;mostrados=0;render();}
+ catch(e){statusEl().textContent='Erro ao carregar dados AST: '+e.message}}
+function render(){
+ const lista=document.getElementById('kblx-lista-ast');lista.innerHTML='';
+ const fatia=filtrados.slice(0,mostrados+PAGINA);mostrados=fatia.length;
+ for(const a of fatia){const[path,kind,ext,bytes,sha]=a;const w=document.createElement('div');
+  w.className='item-arquivo linha kblx-item-ast';
+  w.innerHTML=`<div class="item-info"><div class="titulo-item font-mono text-sm font-semibold">${esc(path)}</div>
+   <div class="flex flex-wrap gap-2 mt-1.5"><span class="tag" style="background:rgba(34,211,238,.15);color:var(--kb-c2)">${esc((ext||kind).toUpperCase())}</span>
+   <span class="text-xs" style="color:var(--kb-dim)">${esc(kind)} · ${bytes} B · sha256 ${esc(sha.slice(0,12))}… · código completo + preview</span></div></div>
+   <div class="item-acoes"><button class="acao-btn" aria-label="Abrir código completo e preview">▶</button></div>`;
+  w.querySelector('button').onclick=()=>abrir(a);lista.appendChild(w);}
+ statusEl().textContent=`${filtrados.length} arquivos · mostrando ${mostrados} · clique abre código COMPLETO sem corte + preview renderizado`;
+ document.getElementById('kblx-mais-ast').style.display=mostrados<filtrados.length?'':'none';}
+function lang(ext){return {'.py':'python','.js':'javascript','.mjs':'javascript','.ts':'javascript','.json':'json','.webmanifest':'json','.css':'css','.sh':'bash','.html':'xml','.htm':'xml','.svg':'xml','.xml':'xml'}[ext]||'plaintext'}
+function botoes(){
+ const b=(id,rot)=>`<button class="modal-btn ${abaModal===id?'kblx-aba-ativa':''}" onclick="kblxAbaModal('${id}')">${rot}</button>`;
+ setBotoes(b('codigo','CÓDIGO COMPLETO')+b('preview','PREVIEW RENDERIZADO')+b('meta','METADADOS AST')
+  +`<button class="modal-btn verde" onclick="kblxCopiarCompleto()">COPIAR</button>`
+  +`<a class="modal-btn" href="${RAW+enc(atual[0])}" download target="_blank" rel="noopener">BAIXAR</a>`
+  +`<a class="modal-btn" href="${BLOB+enc(atual[0])}" target="_blank" rel="noopener">GITHUB</a>`);}
+window.kblxCopiarCompleto=async()=>{if(textoCompleto==null){toast('Sem texto carregado (binário)');return}
+ try{await navigator.clipboard.writeText(textoCompleto);toast('Código completo copiado ('+textoCompleto.length+' caracteres)')}
+ catch(e){toast('Erro ao copiar')}};
+window.kblxAbaModal=id=>{abaModal=id;botoes();mostrar()};
+function mdRender(md){
+ let h=esc(md);
+ h=h.replace(/```([\s\S]*?)```/g,(m,c)=>'<pre><code>'+c+'</code></pre>');
+ h=h.replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h1>$1</h1>');
+ h=h.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<code>$1</code>');
+ h=h.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+ h=h.replace(/^- (.*)$/gm,'<li>$1</li>').replace(/(<li>[\s\S]*?<\/li>)/g,'<ul>$1</ul>');
+ return '<div class="kblx-md">'+h.split(/\n{2,}/).map(p=>/^<(h\d|pre|ul)/.test(p.trim())?p:'<p>'+p.replace(/\n/g,'<br>')+'</p>').join('')+'</div>';}
+async function mostrar(){
+ const[path,kind,ext,bytes,sha]=atual;const box=document.getElementById('modal-conteudo');
+ if(abaModal==='meta'){
+  if(ext==='.py'&&!runtime){box.innerHTML='<div class="kblx-meta">carregando ast_runtime_data.json…</div>';
+   try{runtime=await (await fetch('./ast_runtime_data.json?t='+Date.now())).json()}catch(e){runtime={}}}
+  const rt=runtime&&runtime[path];
+  box.innerHTML='<div class="kblx-meta">'+esc(
+   'caminho: '+path+'\ntipo motor: '+kind+'\nextensão: '+(ext||'(sem)')+'\ntamanho motor: '+bytes+' B\nsha256 motor: '+sha+
+   '\norigem: Kodux78k/a-Infodose (público)\n'+(rt?('\nAST Python: nós '+rt.nodes+'\nassinatura estrutural: '+rt.struct_sig+
+   '\nfunções ('+rt.funcs.length+'):\n'+rt.funcs.map(f=>'  '+f.name+'('+f.args.join(', ')+') · linha '+f.line).join('\n')+
+   '\nclasses ('+rt.classes.length+'):\n'+rt.classes.map(c=>'  '+(c.name||c)).join('\n'))
+   :'\nAST profundo: só Python; este arquivo por inventário/hash/arestas do motor.'))+'</div>';return;}
+ if(kind==='binario'&&abaModal==='codigo'){
+  box.innerHTML='<div class="kblx-meta">'+esc(path+'\nbinário · '+bytes+' B · sha256 '+sha+
+   '\nSem fingir texto: corpo integral pelo botão BAIXAR / GITHUB. Preview mostra a mídia quando é imagem/áudio/vídeo.')+'</div>';return;}
+ if(textoCompleto==null&&kind!=='binario'){box.innerHTML='<pre><code>buscando corpo integral da origem…</code></pre>';return;}
+ if(abaModal==='codigo'){
+  setModo('CÓDIGO COMPLETO SEM CORTE · '+String(ext||kind).toUpperCase());
+  const linhas=textoCompleto.split('\n').length;
+  box.innerHTML='<div class="kblx-meta" style="padding:8px 4px">'+esc(textoCompleto.length+' caracteres · '+linhas+' linhas · inteiro, rolagem livre')+'</div>'
+   +`<pre><code class="language-${lang(ext)}">${esc(textoCompleto)}</code></pre>`;
+  if(textoCompleto.length<=300000&&window.hljs)hljs.highlightAll();
+  return;}
+ /* PREVIEW RENDERIZADO */
+ setModo('PREVIEW RENDERIZADO · '+String(ext||kind).toUpperCase());
+ if(ext==='.html'||ext==='.htm'){
+  const f=document.createElement('iframe');
+  f.setAttribute('sandbox','allow-scripts'); /* sem allow-same-origin: origem opaca, isolado do portal */
+  f.style.cssText='width:100%;height:100%;min-height:520px;border:0;border-radius:10px;background:#fff';
+  box.innerHTML='<div class="kblx-meta" style="padding:8px 4px">HTML renderizado em iframe sandbox isolado (scripts rodam sem acesso ao portal; recursos relativos do repo podem não carregar).</div>';
+  box.appendChild(f);f.srcdoc=textoCompleto;return;}
+ if(ext==='.md'){box.innerHTML=mdRender(textoCompleto);return;}
+ if(ext==='.svg'){const u=URL.createObjectURL(new Blob([textoCompleto],{type:'image/svg+xml'}));
+  box.innerHTML=`<div style="text-align:center;padding:20px;background:#fff;border-radius:10px"><img src="${u}" alt="SVG renderizado" style="max-width:100%"></div>`;return;}
+ if(['.png','.jpg','.jpeg','.webp','.gif'].includes(ext)){
+  box.innerHTML=`<div style="text-align:center;padding:12px"><img src="${RAW+enc(path)}" alt="${esc(path)}" style="max-width:100%;border-radius:10px"></div>`;return;}
+ if(['.mp3','.wav','.ogg'].includes(ext)){box.innerHTML=`<audio controls style="width:100%" src="${RAW+enc(path)}"></audio>`;return;}
+ if(['.mp4','.webm'].includes(ext)){box.innerHTML=`<video controls style="width:100%" src="${RAW+enc(path)}"></video>`;return;}
+ if(ext==='.pdf'){box.innerHTML=`<iframe sandbox src="${RAW+enc(path)}" style="width:100%;height:100%;min-height:520px;border:0"></iframe>`;return;}
+ if(ext==='.json'||ext==='.webmanifest'){
+  try{const bonito=JSON.stringify(JSON.parse(textoCompleto),null,2);
+   box.innerHTML=`<pre><code class="language-json">${esc(bonito)}</code></pre>`;if(bonito.length<=300000&&window.hljs)hljs.highlightAll();}
+  catch(e){box.innerHTML='<div class="kblx-meta">JSON não parseou: '+esc(e.message)+'\nCódigo completo na aba ao lado.</div>'}return;}
+ box.innerHTML=`<pre><code class="language-${lang(ext)}">${esc(textoCompleto)}</code></pre>`;
+ if(textoCompleto.length<=300000&&window.hljs)hljs.highlightAll();}
+async function abrir(a){atual=a;textoCompleto=null;abaModal='codigo';
+ const[path,kind,ext,bytes,sha]=a;
+ abrirModalBase('codigo',path,`${kind} · ${bytes} B · sha256 ${sha}`,BLOB+enc(path),'plaintext');
+ botoes();mostrar();
+ if(kind==='binario')return;
+ try{const r=await fetch(RAW+enc(path));
+  if(!r.ok)throw new Error('origem respondeu '+r.status);
+  const buf=await r.arrayBuffer();
+  textoCompleto=new TextDecoder('utf-8',{fatal:false}).decode(buf);
+  modalState.codigoCarregado=textoCompleto;
+  let conf='hash não conferido';
+  try{const d=await crypto.subtle.digest('SHA-256',buf);
+   const hex=[...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('');
+   conf=hex===sha?'sha256 confere com o motor ✓':'sha256 difere do motor (remoto mudou desde o scan) — nomeado, sem esconder';}catch(e){}
+  document.getElementById('modal-sub').textContent=`${kind} · ${bytes} B motor · ${buf.byteLength} B origem · ${conf}`;
+  mostrar();}
+ catch(e){textoCompleto='// erro ao buscar corpo integral: '+e.message+'\n// metadados motor: '+bytes+' B · sha256 '+sha+'\n// integral: '+(BLOB+enc(path));
+  mostrar();}}
+document.querySelector('[data-aba="ast"]').addEventListener('click',carregar);
+document.getElementById('kblx-busca-ast').addEventListener('input',e=>{
+ if(!dados)return;const q=e.target.value.toLowerCase().trim();
+ filtrados=q?dados.arquivos.filter(a=>a.join(' ').toLowerCase().includes(q)):dados.arquivos;
+ mostrados=0;render();});
+document.getElementById('kblx-mais-ast').onclick=render;
+})();
+</script>
+<style>
+/* Camada append-only 2026-12-13 · PREVIEW MOBILE FIT 100% (ordem de Nephesh 21:54).
+   Anterior preservado em index-anterior-preview-desktop-2026-12-13.html.
+   Sem CSS alienígena: só o fix de adaptação responsiva mobile vertical.
+   Modal/preview encaixados no viewport do dispositivo (máx. 100dvw × 100dvh),
+   botões sempre acessíveis no topo fixo do modal, rolagem só interna,
+   pills de navegação em carrossel lateral (overflow-x) quando passarem. */
+html,body{max-width:100dvw;overflow-x:hidden}
+body{width:100%}
+.container-base{width:min(780px,100dvw)}
+main nav{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin;max-width:100%}
+main nav>*{flex:0 0 auto}
+.modal-mascara{width:100dvw;height:100dvh;max-width:100dvw;max-height:100dvh;padding:0;box-sizing:border-box}
+.modal-corpo{width:min(1100px,100dvw);height:100dvh;max-width:100dvw;max-height:100dvh;min-height:0;border-radius:0;box-sizing:border-box}
+@media(min-width:768px){.modal-mascara{padding:12px}.modal-corpo{height:min(900px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);border-radius:16px}}
+.modal-topo{flex-wrap:wrap !important;max-height:none;position:relative;z-index:20}
+.modal-titulos{flex:1 1 0;min-width:0}
+.modal-botoes{order:3;flex:1 1 100%;width:100%;max-width:100%;flex-wrap:nowrap !important;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:2px}
+.modal-botoes>*{flex:0 0 auto}
+.btn-fechar{flex:0 0 auto}
+.modal-conteudo{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;min-width:0;overflow:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}
+.modal-conteudo>iframe{flex:1 1 auto;width:100% !important;height:100% !important;min-height:0 !important;max-width:100%;max-height:100%;box-sizing:border-box}
+.modal-conteudo>pre{flex:1 1 auto;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch}
+.modal-conteudo>div,.modal-conteudo>img,.modal-conteudo>video,.modal-conteudo>audio{max-width:100%}
+.modal-conteudo img,.modal-conteudo video{height:auto}
+.kblx-md{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+</style>
+</body>
+</html>
