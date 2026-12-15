@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KOBLLUX ∆³ · Gerador Fractal Trinity</title>
+<style>
+:root{--bk:#05030d;--kblx-texto:#f2efff;--kblx-muted:#aaa3c7;--arch:#38BDF8;--arch2:#7cffb2;--p1:#3300FF;--p2:#6600CC;--p3:#990099;--card:rgba(16,10,38,.78);--line:rgba(255,255,255,.13)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:radial-gradient(circle at 50% -10%,#2a0066,var(--bk) 55%);color:var(--kblx-texto);font-family:Montserrat,system-ui,sans-serif}
+body{padding:max(14px,env(safe-area-inset-top)) 14px max(24px,env(safe-area-inset-bottom));overflow-x:hidden}
+#particles{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.75}
+main{position:relative;z-index:1;max-width:980px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.stamp{border:1px solid var(--arch);color:var(--arch);background:rgba(0,0,0,.55);border-radius:99px;padding:8px 13px;font:700 .72rem "JetBrains Mono",monospace;letter-spacing:1.4px;cursor:pointer}
+.stamp b{color:#fff}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--arch);box-shadow:0 0 12px var(--arch);margin-right:7px}
+.orb{width:86px;height:86px;margin:22px auto 8px;border-radius:24px;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 30% 30%,var(--arch2),transparent 58%),radial-gradient(circle at 72% 72%,var(--arch),#0a0a18);box-shadow:0 0 34px var(--arch),inset 0 0 20px #000;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.035)}}
+h1{text-align:center;letter-spacing:4px;font-size:clamp(1.25rem,5vw,2.3rem);margin:8px 0 2px}h1 span{background:linear-gradient(90deg,var(--p1),var(--p2),var(--p3),var(--arch));-webkit-background-clip:text;color:transparent}
+.sub{text-align:center;color:var(--kblx-muted);letter-spacing:2px;font-size:.75rem;text-transform:uppercase}
+.formula{text-align:center;font:700 clamp(.85rem,3.4vw,1.15rem) "JetBrains Mono",monospace;margin:18px 0;color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin:14px 0;backdrop-filter:blur(12px);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+canvas#fractal{width:100%;aspect-ratio:1/1;max-height:68dvh;display:block;border-radius:18px;background:#030109;border:1px solid var(--line);touch-action:manipulation}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.tri{grid-template-columns:1fr}}
+label{font-size:.72rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--kblx-muted);display:block;margin-bottom:6px}
+input,textarea,select{width:100%;background:rgba(0,0,0,.45);color:#fff;border:1px solid var(--line);border-radius:13px;padding:12px;font:inherit}input:focus,textarea:focus{outline:2px solid var(--arch)}
+input[type=range]{accent-color:var(--arch);padding:6px 0}.val{color:var(--arch);font-family:monospace}
+button{border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;border-radius:99px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:46px}button:active{transform:scale(.98)}
+.primary{background:linear-gradient(90deg,var(--p1),var(--p2),var(--p3));border:0;box-shadow:0 0 22px rgba(102,0,204,.55)}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1 1 140px}
+.step{opacity:.45;transition:.35s}.step.on{opacity:1;border-color:var(--arch);box-shadow:0 0 18px color-mix(in srgb,var(--arch) 45%,transparent)}
+.step b{font-size:1.5rem;color:var(--arch)} .tri .card{margin:0}.tri h3{margin:0 0 6px;letter-spacing:2px}.tri p{color:var(--kblx-muted);line-height:1.55;margin:0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.tabs button{flex:0 0 auto;padding:9px 14px}.tabs button.on{background:var(--arch);color:#000}
+pre{white-space:pre-wrap;word-break:break-word;background:#020108;border:1px solid var(--line);border-radius:16px;padding:14px;max-height:46dvh;overflow:auto;font:12px/1.65 "JetBrains Mono",monospace;color:#d9f7ff}
+.log{font:12px/1.7 "JetBrains Mono",monospace;color:var(--arch2);white-space:pre-wrap}.small{color:var(--kblx-muted);font-size:.82rem;line-height:1.6}
+footer{text-align:center;color:var(--kblx-muted);font-size:.75rem;letter-spacing:2px;margin:24px}
+</style></head><body><canvas id="particles"></canvas><main>
+<header><div class="stamp" id="stamp" title="Toque: próximo arquétipo"><span class="dot"></span><b id="archName">ATLAS</b> <span id="archOp">0x02</span></div><div class="stamp">03:03 · SUL · ♾️ ∆ ∴</div></header>
+<div class="orb">≋</div><h1>KOBLLUX <span>GERADOR FRACTAL</span></h1><div class="sub">Trinity Core · Chat Cinematic ∆³</div>
+<div class="formula">3 × 6 × 9 × 7 = 1134 ∴ VERDADE × INTEGRAR ÷ ∆ = ∞</div>
+
+<section class="card"><canvas id="fractal" width="900" height="900" aria-label="Fractal gerado"></canvas>
+<div class="actions"><button class="primary" id="generate">🌀 Gerar ciclo 3·6·9·7</button><button id="transcend">∆ Transcend</button><button id="audio">▶ Áudio fractal</button><button id="png">Baixar PNG</button></div>
+<p class="small" id="status">Pronto. Toque no selo do arquétipo para girar a roda do Chat Cinematic.</p></section>
+
+<section class="card"><div class="grid">
+<div style="grid-column:1/-1"><label>Conceito / entrada</label><textarea id="concept" rows="3">hiperdimensional cristalino, gerar realidade fractal em toroide de luz</textarea></div>
+<div><label>Adjetivos</label><input id="adjectives" value="hiperdimensional cristalino plasmático"></div>
+<div><label>Semente</label><input id="seed" type="number" value="369"></div>
+<div><label>Vibração <span class="val" id="vibVal">432 Hz</span></label><input id="vibration" type="range" min="111" max="963" value="432"></div>
+<div><label>Caos <span class="val" id="chaosVal">3.6</span></label><input id="chaos" type="range" min="0" max="9" step=".1" value="3.6"></div>
+<div><label>Harmônicos <span class="val" id="harmVal">7</span></label><input id="harmonics" type="range" min="1" max="12" value="7"></div>
+<div><label>Geometria</label><select id="geometry"><option value="toroid">Toroide não-euclidiano</option><option value="julia">Julia 3·6·9</option><option value="spiral">Espiral toroidal</option></select></div>
+</div></section>
+
+<section class="tri">
+<article class="card"><h3>UNO ∴</h3><p id="uno">Núcleo: essência detectada.</p></article>
+<article class="card"><h3>DUAL ∴</h3><p id="dual">Relação: contraste que cria fluxo.</p></article>
+<article class="card"><h3>TRINITY ∴</h3><p id="trinity">Integração: síntese viva manifestada.</p></article>
+</section>
+
+<section class="grid" id="pipeline">
+<article class="card step"><b>3</b><h3>Detectar</h3><p class="small">Símbolos, padrões, frequências.</p></article>
+<article class="card step"><b>6</b><h3>Integrar</h3><p class="small">Tema, cores, relações.</p></article>
+<article class="card step"><b>9</b><h3>Expandir</h3><p class="small">HTML, Python, QASM, JSON.</p></article>
+<article class="card step"><b>7</b><h3>Selar</h3><p class="small">Hash, tamanho, tempo, assinatura.</p></article>
+</section>
+
+<section class="card"><div class="tabs" id="tabs">
+<button data-tab="html" class="on">HTML</button><button data-tab="python">Python</button><button data-tab="qasm">QASM simbólico</button><button data-tab="json">JSON</button><button data-tab="log">Log V.E.E.B.</button>
+</div><pre id="output"></pre><div class="actions"><button id="copy">Copiar saída</button><button id="download">Baixar saída</button></div>
+<p class="small">Clareza: o fractal e o áudio rodam no navegador. Python e QASM são textos gerados para uso posterior — não são executados aqui, e QASM não prova computação quântica. PNG sai na resolução do canvas, não 8K.</p></section>
+<footer>UNO ∴ DUAL ∴ TRINITY · PALETA #3300FF #6600CC #990099 · TOURO DE LUZ</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const ARCH=[["ATLAS","0x02","#38BDF8"],["NOVA","0x01","#F97316"],["VITALIS","0x03","#22C55E"],["PULSE","0x0B","#EC4899"],["ARTEMIS","0x05","#A855F7"],["SERENA","0x0A","#7DD3FC"],["KAOS","0x04","#FACC15"],["GENUS","0x09","#E5E7EB"],["LUMINE","0x07","#FDE047"],["SOLUS","0x08","#0EA5E9"],["RHEA","0x06","#16A34A"],["HORUS","0x0C","#5500FF"]];
+let archIdx=0, outputs={}, currentTab="html", audioCtx=null, audioNodes=[], anim=0, cycle=0;
+const palette=["#3300FF","#6600CC","#990099","#38BDF8","#7cffb2"];
+function rng(seed){let x=seed>>>0||369;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return(x>>>0)/4294967296}}
+function params(){return{concept:$("#concept").value.trim(),adjectives:$("#adjectives").value.trim(),seed:+$("#seed").value||369,vibration:+$("#vibration").value,chaos:+$("#chaos").value,harmonics:+$("#harmonics").value,geometry:$("#geometry").value,archetype:ARCH[archIdx][0],opcodeChatCinematic:ARCH[archIdx][1]}}
+function classify(text){
+ const words=(text.toLowerCase().match(/[\p{L}]+/gu)||[]);
+ const verbs=words.filter(w=>/(ar|er|ir|ando|endo|indo|ou|am|em)$/.test(w));
+ const adjs=words.filter(w=>/(oso|osa|al|ico|ica|ino|ina|ável|ível|ante|ente)$/.test(w));
+ const nouns=words.filter(w=>!verbs.includes(w)&&!adjs.includes(w));
+ return{verbs:[...new Set(verbs)].slice(0,8),adjectives:[...new Set(adjs)].slice(0,8),nouns:[...new Set(nouns)].slice(0,8),words};
+}
+function draw(t=0){
+ const c=$("#fractal"),x=c.getContext("2d"),p=params(),r=rng(p.seed+cycle*369),W=c.width,H=c.height,cx=W/2,cy=H/2;
+ x.fillStyle="#030109";x.fillRect(0,0,W,H);
+ const g=x.createRadialGradient(cx,cy,10,cx,cy,W*.62);g.addColorStop(0,"rgba(153,0,153,.34)");g.addColorStop(.55,"rgba(51,0,255,.16)");g.addColorStop(1,"transparent");x.fillStyle=g;x.fillRect(0,0,W,H);
+ if(p.geometry==="julia"){
+  const img=x.createImageData(W,H),d=img.data,cr=-.72+Math.sin(p.seed)*.08+p.chaos*.012,ci=.24+Math.cos(p.seed)*.06;
+  for(let j=0;j<H;j++)for(let i=0;i<W;i++){let zr=(i/W-.5)*3.2,zi=(j/H-.5)*3.2,n=0;while(zr*zr+zi*zi<4&&n<72){const a=zr*zr-zi*zi+cr;zi=2*zr*zi+ci;zr=a;n++}
+   const k=(j*W+i)*4,v=n/72;d[k]=51+180*v;d[k+1]=30+190*Math.pow(v,2);d[k+2]=255-80*v;d[k+3]=255}
+  x.putImageData(img,0,0);
+ }else{
+  for(let ring=0;ring<p.harmonics*3;ring++){
+   x.beginPath();
+   const base=42+ring*(W*.42/(p.harmonics*3)),phase=t*.00035*(ring%2? -1:1)+ring*.37;
+   for(let a=0;a<=Math.PI*2+.03;a+=.025){
+    const wave=Math.sin(a*3+phase)*p.chaos*3+Math.sin(a*6-phase)*p.chaos*1.7+Math.sin(a*9+phase)*p.chaos;
+    const tor=p.geometry==="toroid"?Math.cos(a*3+phase)*22:0,rad=base+wave+tor;
+    const px=cx+Math.cos(a+phase*.12)*rad,py=cy+Math.sin(a+phase*.12)*rad*(p.geometry==="toroid"?.72:1);
+    a===0?x.moveTo(px,py):x.lineTo(px,py);
+   }
+   x.strokeStyle=palette[ring%palette.length];x.globalAlpha=.28+.55*(ring/(p.harmonics*3));x.lineWidth=ring%3===0?2.4:1.1;x.stroke();
+  }
+  x.globalAlpha=1;
+  for(let i=0;i<369;i++){const a=r()*Math.PI*2,rad=Math.pow(r(),.55)*W*.46;x.fillStyle=palette[i%palette.length];x.globalAlpha=.35+r()*.65;x.beginPath();x.arc(cx+Math.cos(a)*rad,cy+Math.sin(a)*rad*.82,1+r()*2.6,0,7);x.fill()}
+  x.globalAlpha=1;
+ }
+ x.fillStyle="#fff";x.font="700 28px monospace";x.textAlign="center";x.fillText("∆",cx,cy+9);
+}
+function particles(){
+ const c=$("#particles"),x=c.getContext("2d");let pts=[];
+ function size(){c.width=innerWidth;c.height=innerHeight;pts=Array.from({length:70},()=>({x:Math.random()*c.width,y:Math.random()*c.height,v:.15+Math.random()*.5,r:Math.random()*1.8+.4}))}
+ size();addEventListener("resize",size);
+ (function loop(){x.clearRect(0,0,c.width,c.height);x.fillStyle=getComputedStyle(document.documentElement).getPropertyValue("--arch");pts.forEach(p=>{p.y-=p.v;if(p.y<0)p.y=c.height;x.globalAlpha=.35;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)})();
+}
+async function seal(text){
+ if(crypto?.subtle){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text));return[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,"0")).join("")}
+ let h=2166136261;for(const ch of text){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return"fnv1a-"+(h>>>0).toString(16);
+}
+async function generate(){
+ cycle++;const p=params(),cls=classify(p.concept+" "+p.adjectives);
+ $$(".step").forEach((el,i)=>setTimeout(()=>{$$(".step").forEach(e=>e.classList.remove("on"));el.classList.add("on")},i*260));
+ draw(performance.now());
+ $("#uno").textContent=`Núcleo: ${cls.nouns[0]||"essência"} · substantivos ${cls.nouns.join(", ")||"—"}.`;
+ $("#dual").textContent=`Relação: verbos ${cls.verbs.join(", ")||"—"} × adjetivos ${cls.adjectives.join(", ")||p.adjectives}.`;
+ $("#trinity").textContent=`Síntese: ${p.geometry}, semente ${p.seed}, ${p.vibration} Hz simbólicos, caos ${p.chaos}, ${p.harmonics} harmônicos.`;
+ const stamp=new Date().toISOString(), core=JSON.stringify({...p,cls,cycle,stamp});
+ const hash=await seal(core);
+ outputs={
+ html:`<!-- KOBLLUX ∆³ · ${p.archetype} ${p.opcodeChatCinematic} · selo ${hash} -->\n<section data-kobllux-fractal data-seed="${p.seed}" data-geometry="${p.geometry}">\n  <h2>${p.concept.replace(/</g,"&lt;")}</h2>\n  <p>UNO ∴ DUAL ∴ TRINITY · 3×6×9×7=1134</p>\n</section>`,
+ python:`from kobllux import FractalEngine\n\nengine = FractalEngine(\n    dimensions=4,\n    seed=${p.seed},\n    palette=["#3300FF", "#6600CC", "#990099"],\n)\nengine.add_adjective(${JSON.stringify(p.adjectives)})\nengine.bend_time(7)\nreality = engine.render()  # conceito: ${p.concept.replace(/\n/g," ")}\n# selo: ${hash}`,
+ qasm:`// KOBLLUX QASM simbólico — texto gerado, não executado\nOPENQASM 3.0;\ninclude "stdgates.inc";\nqubit[3] q; bit[3] c;\nh q[0]; h q[1]; h q[2]; // 3 · 6 · 9\nc = measure q; // selo ${hash.slice(0,16)}…`,
+ json:JSON.stringify({sistema:"KOBLLUX GERADOR FRACTAL",formula:"3×6×9×7=1134",verdade:"VERDADE × INTEGRAR ÷ ∆ = ∞",...p,classificacao:cls,ciclo:cycle,tempo:stamp,selo_sha256:hash,paleta:["#3300FF","#6600CC","#990099"],portal:"03:03",direcao:"Sul",animal_totemico:"Touro de Luz"},null,2),
+ log:`[3] Detectar… ${cls.words.length} palavras\n[6] Integrar… UNO/DUAL/TRINITY\n[9] Expandir… HTML · Python · QASM · JSON\n[7] Selar… ${hash}\n[∞] Movimento contínuo · ciclo ${cycle}\nArquétipo ${p.archetype} ${p.opcodeChatCinematic} (régua do Chat Cinematic)`
+ };
+ showTab(currentTab);
+ localStorage.setItem("kblx:fractal:v1",JSON.stringify(p));
+ $("#status").textContent=`Ciclo ${cycle} selado · ${hash.slice(0,16)}… · ${stamp}`;
+}
+function showTab(tab){currentTab=tab;$$("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));$("#output").textContent=outputs[tab]||"Gere um ciclo para expandir as saídas."}
+function applyArch(){const[name,op,color]=ARCH[archIdx];$("#archName").textContent=name;$("#archOp").textContent=op;document.documentElement.style.setProperty("--arch",color);draw(performance.now())}
+$("#stamp").onclick=()=>{archIdx=(archIdx+1)%ARCH.length;applyArch();generate()};
+$("#generate").onclick=generate;
+$("#transcend").onclick=()=>{cancelAnimationFrame(anim);const start=performance.now();const loop=t=>{draw(t);if(t-start<7000)anim=requestAnimationFrame(loop);else generate()};anim=requestAnimationFrame(loop);$("#status").textContent="Transcend: 7 segundos de giro toroidal…"};
+["vibration","chaos","harmonics"].forEach(id=>$("#"+id).oninput=()=>{$("#vibVal").textContent=$("#vibration").value+" Hz";$("#chaosVal").textContent=$("#chaos").value;$("#harmVal").textContent=$("#harmonics").value;draw(performance.now())});
+$("#geometry").onchange=()=>draw(performance.now());
+$$("#tabs button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+$("#copy").onclick=async()=>{await navigator.clipboard.writeText(outputs[currentTab]||"");$("#status").textContent="Saída copiada."};
+$("#download").onclick=()=>{const ext={html:"html",python:"py",qasm:"qasm",json:"json",log:"txt"}[currentTab];const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([outputs[currentTab]||""],{type:"text/plain"}));a.download=`kobllux-fractal.${ext}`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$("#png").onclick=()=>{const a=document.createElement("a");a.href=$("#fractal").toDataURL("image/png");a.download="kobllux-fractal.png";a.click()};
+$("#audio").onclick=async()=>{
+ if(audioCtx){audioNodes.forEach(n=>{try{n.stop()}catch{}});audioCtx.close();audioCtx=null;$("#audio").textContent="▶ Áudio fractal";return}
+ audioCtx=new(window.AudioContext||window.webkitAudioContext)();const p=params(),master=audioCtx.createGain();master.gain.value=.045;master.connect(audioCtx.destination);
+ [3,6,9].forEach((beat,i)=>{[-1,1].forEach(side=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain(),pan=audioCtx.createStereoPanner();o.frequency.value=p.vibration/2+side*beat/2;pan.pan.value=side*.75;g.gain.value=.33/(i+1);o.connect(g).connect(pan).connect(master);o.start();audioNodes.push(o)})});
+ $("#audio").textContent="■ Parar áudio";$("#status").textContent="Áudio: portadoras em torno da vibração, batidas binaurais simbólicas 3·6·9 Hz. Volume baixo.";
+};
+try{const saved=JSON.parse(localStorage.getItem("kblx:fractal:v1")||"null");if(saved){$("#concept").value=saved.concept||$("#concept").value;$("#adjectives").value=saved.adjectives||$("#adjectives").value;$("#seed").value=saved.seed||369}}catch{}
+particles();applyArch();generate();
+</script></body></html>

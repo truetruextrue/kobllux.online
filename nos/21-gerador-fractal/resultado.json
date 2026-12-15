@@ -1,0 +1,26 @@
+{
+  "data": "2026-12-15",
+  "referencia": {
+    "repo": "truetruextrue/JESUS_VERB-",
+    "commit_link": "653ff9b9b881c523006c8bdb9f5a2e6e1c4488b8",
+    "caminho": "KOBLLUX_∆³_Design_System/Chat Cinematic.html",
+    "bytes_local": 36734,
+    "linhas": 933,
+    "sha256_local": "5398745f0c75509abd653923121c7be39b3e45f03be3f382e89e5e9e64334c02"
+  },
+  "entrega": {
+    "index_bytes": 17596,
+    "index_sha256": "b09bee4e1adcf628268ae5eff85750fdb740fe43a161a1cb7473b30b3b893802",
+    "externos": 0,
+    "js_node_check": "ok",
+    "tokenizador_cobertura": "17420/17420",
+    "tempo_k_pulso_observado": 4799
+  },
+  "publicado": false,
+  "limites": [
+    "sem navegador real",
+    "prova visual celular pendente",
+    "Python/QASM texto gerado não executado",
+    "PNG 900x900 não 8K"
+  ]
+}
