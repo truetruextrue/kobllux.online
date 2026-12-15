@@ -1,0 +1,20 @@
+{
+  "passo": "caminho de volta da IFSW dentro da barra verde, sem barra nova",
+  "data": "2026-12-15",
+  "base": {
+    "arquivo": "monada_barra_verde_2026-12-15/index.html",
+    "bytes": 1251705,
+    "sha256": "96db95d2ed105203daec39d54e9637515e9e9a81cf724515ee0ab7f605aec970"
+  },
+  "camada_bytes": 1803,
+  "saida": {
+    "arquivo": "index.html",
+    "bytes": 1253509,
+    "sha256": "d9f98d3601c06e0e68f77d10ce3f98f71cfcffd7d8b343c0a04da4efefad31d9"
+  },
+  "onde": "#main-header .top-actions (barra verde mantida na foto)",
+  "quando_visivel": "fluxo no header e janela IFSW fechada; some com a IFSW aberta",
+  "barra_vermelha": "segue removida (#kblx-header-abas display none, inert, aria-hidden)",
+  "reversivel": "removendo a camada, volta a base barra verde exata (provado)",
+  "publicado": false
+}
