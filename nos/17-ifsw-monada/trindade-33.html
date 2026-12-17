@@ -1,0 +1,2074 @@
+<html lang="pt-BR" data-theme="night" data-d52-variant="d55" data-d59-variant="contextual"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020" id="metaThemeColor">
+  <title>KOB × iFSw FULL Δ72 · Fusion Safe</title>
+  <link rel="icon" type="image/svg+xml" sizes="192x192" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22192%22%20height%3D%22192%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23132034%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%228%22%20fill%3D%22%2381d8d0%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22192%22%20height%3D%22192%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23132034%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%228%22%20fill%3D%22%2381d8d0%22%2F%3E%3C%2Fsvg%3E">
+
+<link rel="icon-512" href="./icon-512.png">
+
+<!-- iOS Support -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="./icon-192.png">
+
+<!-- Manifest --
+<link rel="manifest" href="./manifest.json">
+-->
+<!-- CSS Safe Area Fix -->
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    width: 100%; height: 100%;
+    overscroll-behavior-y: auto; 
+  }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+</style>
+
+<!-- Tone.js · engine de SFX (usada pelo DualSFX / KOBSonoro) -->
+<!-- Δ72 · Tone.js 14.8.49: bundle local d65-tone-inline, carregado sob demanda. -->
+
+  <link rel="stylesheet" href="kard-b/css/01-ifsw-01.css" data-id="ifsw-style-01" data-source="modules/ifsw-01.css">
+
+  <!-- ═══════════════════════════════════════════════════════════
+       DUAL GLOBAL · TOKENS, TEMAS (NIGHT · DAY · SUNSET) & CONTROLES
+  ═══════════════════════════════════════════════════════════ -->
+  
+
+  <!-- ═══════════════════════════════════════════════════════════
+       KOB BUS · Universal Cross-Frame Bridge + Controle TTS On/Off
+  ═══════════════════════════════════════════════════════════ -->
+
+
+
+<link rel="stylesheet" href="kard-b/css/02-ifsw-02.css" data-id="ifsw-style-02" data-source="modules/ifsw-02.css"><link rel="stylesheet" href="kard-b/css/03-ifsw-03.css" data-id="ifsw-style-03" data-source="modules/ifsw-03.css"><link rel="stylesheet" href="kard-b/css/04-delta41.css" data-id="d41-style" data-source="assets/delta41.css">
+
+<link rel="stylesheet" href="kard-b/css/05-d45-session-controls.css" data-id="d45-session-controls">
+<link rel="stylesheet" href="kard-b/css/06-d46-day-override.css" data-id="d46-day-override">
+<style data-href="kard-b/css/07-d47-gallery-pill.css" data-id="d47-gallery-pill">
+/* ALMAS LÍBER Δ39 · Gallery / scoped to native tab switcher */
+#tabSwitcherOverlay.open{display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;inset:0!important;width:100%!important;height:100dvh!important;max-height:none!important;background:color-mix(in srgb,var(--panel-solid,#101524) 94%,transparent)!important;}
+#tabSwitcherPanel{width:100%!important;max-width:820px!important;max-height:100dvh!important;height:auto!important;overflow-y:auto!important;padding:12px 0 max(20px,env(safe-area-inset-bottom))!important;border-radius:0!important;background:transparent!important;color:var(--text,#e4ecff)!important;box-shadow:none!important;border:0!important;}
+#tabSwitcherPanel .tab-panel-toolbar{padding:0 12px;position:sticky;top:0;z-index:8;background:var(--panel-solid,#101524);}
+#tabSwitcherPanel .tab-panel-controls{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;justify-content:flex-start!important;scrollbar-width:none;}
+#tabSwitcherPanel .tab-panel-controls button{flex:0 0 auto;min-height:40px;}
+#tabSwitcherPanel .category-tabs{display:flex;overflow-x:auto;flex-wrap:nowrap!important;padding:12px 12px 8px!important;gap:6px;}
+#tabSwitcherPanel .category-tabs button{flex:0 0 auto;min-height:36px;}
+#tabSwitcherPanel .carrossel-titulo{padding:10px 14px;}
+#tabSwitcherPanel .g39-hero{position:relative;isolation:isolate;overflow:hidden;min-height:230px;margin:8px 0 2px;border-radius:32px;border:1px solid var(--border,rgba(255,255,255,.12));background:radial-gradient(ellipse at 86% 12%,color-mix(in srgb,var(--g39-color,#81d8d0) 32%,transparent),transparent 55%),linear-gradient(155deg,var(--panel-solid,#101524),color-mix(in srgb,var(--panel-solid,#101524) 80%,#6366f1));display:flex;align-items:flex-end;}
+#tabSwitcherPanel .g39-mirror{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;opacity:.76;}
+#tabSwitcherPanel .g39-mirror iframe{border:0;width:390px;height:740px;transform-origin:top left;display:block;pointer-events:none;background:#fff;}
+#tabSwitcherPanel .g39-hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 5%,color-mix(in srgb,var(--panel-solid,#101524) 40%,transparent) 35%,var(--panel-solid,#101524) 95%);pointer-events:none;}
+#tabSwitcherPanel .g39-hero-copy{padding:20px 18px;width:100%;min-width:0;}
+#tabSwitcherPanel .g39-kicker{font-size:10px;letter-spacing:.14em;font-weight:800;color:var(--g39-color,#81d8d0);}
+#tabSwitcherPanel .g39-hero h2{font-size:clamp(24px,7vw,42px);letter-spacing:-.045em;line-height:1.05;margin:8px 0;overflow-wrap:anywhere;}
+#tabSwitcherPanel .g39-hero p{font-size:12px;line-height:1.45;margin:0 0 12px;color:var(--text,#e4ecff);opacity:.8;}
+#tabSwitcherPanel .g39-open{min-height:44px;border:1px solid var(--border);border-radius:999px;padding:0 18px;background:var(--g39-color,#81d8d0);color:#071119;font-weight:800;cursor:pointer;}
+#tabSwitcherPanel .g39-open:disabled{opacity:.5;}
+#tabSwitcherPanel #tabGrid{display:flex!important;flex-wrap:nowrap!important;align-items:stretch!important;overflow-x:auto!important;scroll-snap-type:x mandatory!important;gap:14px!important;padding:12px max(12px,calc((100% - 180px)/2)) 18px!important;scroll-padding-inline:max(12px,calc((100% - 180px)/2));min-height:0!important;}
+#tabSwitcherPanel #tabGrid .tab-card{flex:0 0 180px!important;width:180px!important;max-width:180px!important;min-height:339px!important;scroll-snap-align:center!important;border-radius:92px!important;padding:8px!important;overflow:hidden!important;background:linear-gradient(150deg,color-mix(in srgb,var(--g39-color,#81d8d0) 18%,var(--panel-solid,#101524)),var(--panel-solid,#101524))!important;box-shadow:inset 0 -23px 25px rgba(0,0,0,.17),inset 0 -36px 30px rgba(0,0,0,.15),0 12px 28px rgba(0,0,0,.19)!important;border:1px solid var(--border,rgba(255,255,255,.12))!important;transition:transform .25s ease,border-color .25s ease!important;}
+#tabSwitcherPanel #tabGrid .tab-card.g39-picked{border-color:var(--g39-color,#81d8d0)!important;}
+#tabSwitcherPanel #tabGrid .tab-card .tab-card-inner{width:100%;height:100%;gap:4px!important;display:flex;flex-direction:column;}
+#tabSwitcherPanel #tabGrid .tab-card-main{display:block!important;flex:1 1 auto;width:100%;min-width:0;cursor:pointer;border:0;background:none;}
+#tabSwitcherPanel #tabGrid .tab-card-head{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important;}
+#tabSwitcherPanel #tabGrid .tab-pill-cover{height:210px!important;width:100%!important;border-radius:80px 80px 25px 25px!important;position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 30% 0%,color-mix(in srgb,var(--g39-color,#81d8d0) 45%,transparent),transparent 60%),linear-gradient(160deg,#17222f,#080b12)!important;display:grid!important;grid-template-rows:auto 1fr auto!important;justify-items:center;align-items:center;padding:16px 8px!important;}
+#tabSwitcherPanel #tabGrid .tab-pill-cover:after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 20px rgba(255,255,255,.2);background:linear-gradient(135deg,#ffffff25,transparent 45%,#ffffff0d);mix-blend-mode:screen;}
+#tabSwitcherPanel #tabGrid .tab-favicon{position:relative;z-index:1;font-size:28px!important;}
+#tabSwitcherPanel #tabGrid .tab-pill-kicker,#tabSwitcherPanel #tabGrid .tab-pill-index{position:relative;z-index:2;color:#fff!important;}
+#tabSwitcherPanel #tabGrid .tab-card-info{display:block!important;text-align:center;min-width:0;padding:0 6px;}
+#tabSwitcherPanel #tabGrid .tab-title{padding:0!important;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px!important;color:var(--text,#e4ecff)!important;}
+#tabSwitcherPanel #tabGrid .tab-url{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted,#9aa4c8)!important;}
+#tabSwitcherPanel #tabGrid .tab-card-footer{flex-direction:column!important;gap:3px;align-items:center!important;margin:auto 0 8px;padding:0!important;}
+#tabSwitcherPanel #tabGrid .tab-card-actions{justify-content:center!important;gap:3px!important;}
+#tabSwitcherPanel #tabGrid .tab-action{min-width:34px!important;min-height:34px!important;border-radius:999px!important;}
+#tabSwitcherPanel .g39-snippet{position:absolute;inset:46px 8px 35px;overflow:hidden;text-align:left;white-space:pre-wrap;font:10px/1.45 system-ui;color:#e4ecff;background:#101827d9;padding:9px;border-radius:14px;z-index:0;mask-image:linear-gradient(#000 65%,transparent);}
+#tabSwitcherPanel .g39-snippet~.tab-favicon{opacity:.2;}
+#tabSwitcherPanel .g39-signature{text-align:center;font-size:10px;letter-spacing:.08em;color:var(--muted,#9aa4c8);padding:6px 12px 12px;}
+#tabSwitcherPanel #tabGrid .tab-empty{flex:0 0 100%;min-width:180px;text-align:center;}
+@media(max-height:620px){#tabSwitcherPanel .g39-hero{min-height:174px}#tabSwitcherPanel .g39-hero-copy{padding:14px} }
+@media(prefers-reduced-motion:reduce){#tabSwitcherPanel *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+</style>
+<style data-href="kard-b/css/08-d47-override.css" data-id="d47-override">
+/* Δ47 · último CSS: tokens canônicos, Gallery e header flexível. */
+html[data-theme="day"], html[data-theme="light"],
+html:is([data-theme="day"],[data-theme="light"]) body {
+  color-scheme: light;
+  --panel: #f1f5fa;
+  --panel-solid: #f7f9fc;
+  --text: #172333;
+  --text-main: #172333;
+  --muted: #526175;
+  --text-muted: #526175;
+  --border: #233c5726;
+  --input-bg: #e3eaf2;
+  --button-bg: #e2e9f1;
+  --bg-blur: var(--panel);
+  --glass-surface: var(--panel);
+  --glass-border: var(--border);
+  --cyan: #08768b;
+  --d47-overlay: #dce6f0;
+  --d47-cover: #dfe8f2;
+  --d47-selected: #d8eef2;
+}
+html[data-theme="night"], html[data-theme="night"] body {
+  --d47-overlay: #101524;
+  --d47-cover: #192332;
+  --d47-selected: #203a45;
+}
+html[data-theme="sunset"], html[data-theme="sunset"] body {
+  --d47-overlay: #281c35;
+  --d47-cover: #38243d;
+  --d47-selected: #51334d;
+}
+#symbolBar.kob-symbol-bar {
+  background: var(--panel-solid) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+}
+#symbolBar.kob-symbol-bar :is(.symbol-wrap,.voice-controls,.kob-shortcuts) {
+  background: transparent !important;
+  color: inherit !important;
+  flex-shrink: 0;
+}
+#symbolBar.kob-symbol-bar .symbol-button {
+  background: var(--button-bg) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+#symbolBar :is(.hud-info,#tts-status) { color: var(--text) !important; }
+#symbolBar .symbol-button[aria-pressed="true"] { outline: 1px solid var(--cyan); }
+#tabSwitcherOverlay.open {
+  background: var(--d47-overlay, var(--panel-solid)) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+#tabSwitcherOverlay.open #tabSwitcherPanel {
+  background: var(--panel-solid) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+#tabSwitcherPanel :is(.tab-panel-toolbar,.panel-header,.tab-new-composer) {
+  background: var(--panel-solid) !important;
+  color: var(--text) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+#tabSwitcherPanel :is(.tab-panel-controls button,.mini-chip,.tab-action,.tab-quick-link,.d41-ship,#d41-fleet button,#closeTabSwitcher,#tabCreateConfirm) {
+  background: var(--button-bg) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+#tabSwitcherPanel :is(.tab-title,.tab-status,.tab-url,.tab-new-label,.carrossel-titulo,.tab-empty-text,.d41-caption,.d41-ship small) { color: var(--text) !important; }
+#tabSwitcherPanel :is(.mini-chip[aria-pressed="true"],.d41-ship[aria-pressed="true"]) {
+  background: var(--d47-selected) !important;
+  border-color: var(--cyan) !important;
+}
+#tabSwitcherPanel #tabGrid .tab-card .tab-pill-cover {
+  background: radial-gradient(ellipse at 30% 0%,color-mix(in srgb,var(--g39-color,#81d8d0) 28%,transparent),transparent 65%),var(--d47-cover,var(--panel)) !important;
+  color: var(--text) !important;
+}
+#tabSwitcherPanel #tabGrid .tab-card :is(.tab-pill-kicker,.tab-pill-index,.tab-favicon) { color: var(--text) !important; }
+#tabSwitcherPanel #tabGrid .tab-card.active { outline: 2px solid var(--cyan); outline-offset: -2px; }
+#tabSwitcherPanel #tabGrid .tab-card.g39-picked { border-color: var(--cyan) !important; }
+#tabSwitcherPanel .g39-snippet { color: var(--text); background: var(--panel); }
+#tabSwitcherPanel .g39-hero { margin-inline: 10px; }
+#tabSwitcherPanel .g39-hero .g39-kicker { color: var(--text); }
+#tabSwitcherPanel .g39-hero .g39-mirror { opacity: .95; }
+#tabSwitcherPanel .g39-hero[data-kind="document"] { display: grid; grid-template-columns: minmax(0,1fr); }
+#tabSwitcherPanel .g39-hero[data-kind="document"] .g39-mirror { position: relative; z-index: 0; height: 230px; }
+#tabSwitcherPanel .g39-hero[data-kind="document"]::after { display: none; }
+#tabSwitcherPanel .g39-hero[data-kind="document"] .g39-hero-copy { background: var(--panel); padding: 12px 18px; }
+#tabSwitcherPanel .g39-hero[data-kind="document"] h2 { font-size: clamp(18px,5vw,28px); }
+#tabSwitcherPanel .g39-hero iframe { background: transparent; }
+#tabSwitcherPanel .g39-open { background: var(--button-bg); color: var(--text); }
+/* Header único: largura compacta da URL, wraps reais, altura medida no JS. */
+#stackWrap > .session-window > .win-hdr {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  align-content: flex-start !important;
+  align-items: center !important;
+  gap: 5px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-width: 100% !important;
+  padding: 6px 8px !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+#stackWrap > .session-window > .win-hdr > .win-controls {
+  display: flex !important;
+  flex: 0 1 auto !important;
+  flex-wrap: wrap !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+  gap: 4px !important;
+}
+#stackWrap > .session-window > .win-hdr > .win-navrow {
+  display: flex !important;
+  flex: 0 1 150px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  gap: 4px !important;
+  align-items: center;
+}
+#stackWrap > .session-window > .win-hdr .win-urlbar,
+#urlInputNav, #inURLbar, .in-url-bar, .in-urlbar {
+  flex: 1 1 78px !important;
+  width: 78px !important;
+  max-width: 112px !important;
+  min-width: 0 !important;
+  height: 32px !important;
+  padding: 0 7px !important;
+  font-size: 16px !important;
+  text-overflow: ellipsis;
+}
+#stackWrap > .session-window .win-go-btn { flex: 0 0 auto !important; min-height: 32px; padding: 0 8px; }
+#stackWrap > .session-window > .win-hdr > .d45-pills { flex: 1 0 100% !important; min-width: 0; }
+#stackWrap > .session-window > .win-frame { inset: var(--d47-hdr, 90px) 0 0 !important; height: calc(100% - var(--d47-hdr, 90px)) !important; }
+#stackWrap > .session-window.d45-immersive:not(.collapsed):not(.minimized) > .win-frame { inset: 0 !important; height: 100% !important; }
+#stackWrap > .session-window.collapsed > .win-hdr { height: 52px !important; overflow: hidden !important; }
+#stackWrap > .session-window > .resize-corner::before { background: #cdcdcd42 !important; border-color: #b4b4b45c !important; box-shadow: none !important; }
+#stackWrap > .session-window > .d45-grip { display: block; top: 0; }
+#stackWrap > .session-window:not(.d45-immersive) > .d45-grip { top: var(--d47-hdr,90px); height: 18px; }
+#stackWrap > .session-window:is(.collapsed,.minimized,.tiny-x,.tiny-y) > .d45-grip { display: none !important; }
+#stackWrap > .session-window > .d45-grip::after { top: 5px; }
+#main-header .top-actions { min-width: 0; flex-wrap: wrap; }
+#d47-splash { position: fixed; inset: 0; z-index: 2147483646; display: grid; place-items: center; background: var(--bg); transition: opacity .25s ease; pointer-events: auto; }
+#d47-splash[hidden] { display: none !important; }
+#d47-splash.d47-reveal { opacity: 0; pointer-events: none; }
+#d47-splash .pillCard { width: 180px; height: 339px; max-height: 85dvh; background: rgb(223,225,235); border-radius: 350px; box-shadow: rgba(0,0,0,.17) 0 -23px 25px 0 inset, rgba(0,0,0,.15) 0 -36px 30px 0 inset, rgba(0,0,0,.1) 0 -79px 40px 0 inset, rgba(0,0,0,.06) 0 2px 1px, rgba(0,0,0,.09) 0 4px 2px, rgba(0,0,0,.09) 0 8px 4px, rgba(0,0,0,.09) 0 16px 8px, rgba(0,0,0,.09) 0 32px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: #283342; text-align: center; overflow: hidden; }
+#d47-splash .pillCard img { width: 96px; height: 96px; object-fit: contain; }
+#d47-splash .pillCard strong { max-width: 150px; overflow-wrap: anywhere; font: 600 17px system-ui; animation: d47-name .65s ease both; }
+@keyframes d47-name { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@media(prefers-reduced-motion:reduce) { #d47-splash,#d47-splash strong { transition:none!important; animation:none!important; } }
+
+</style>
+<style data-href="kard-b/css/09-d48-override.css" data-id="d48-override">
+/* Δ48 · compact header / Beauty Gallery / Symbol Pills */
+#stackWrap > .session-window > .win-hdr > .d45-pills { display: none !important; }
+#stackWrap > .session-window > .win-hdr > .win-navrow {
+  flex: 0 1 104px !important;
+  width: 104px !important;
+  max-width: 104px !important;
+  min-width: 0 !important;
+  height: 32px !important;
+}
+#stackWrap > .session-window > .win-hdr .win-urlbar {
+  flex: 1 1 0 !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 72px !important;
+}
+#stackWrap > .session-window > .win-hdr .win-go-btn { padding: 0 5px !important; }
+#stackWrap > .session-window > .win-hdr > .win-controls { gap: 3px !important; }
+#tabSwitcherPanel #g39-hero {
+  height: clamp(174px, 30dvh, 230px) !important;
+  min-height: 174px !important;
+  max-height: 230px !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  overflow: hidden !important;
+}
+#tabSwitcherPanel #g39-hero #g39-mirror {
+  position: absolute !important;
+  inset: 0 !important;
+  height: 100% !important;
+  z-index: -1 !important;
+  opacity: .84;
+}
+#tabSwitcherPanel #g39-hero::after { display: block !important; background: linear-gradient(180deg, transparent 0%, transparent 25%, var(--panel-solid) 95%) !important; }
+#tabSwitcherPanel #g39-hero .g39-hero-copy {
+  padding: 8px 14px !important;
+  background: linear-gradient(transparent,var(--panel-solid)) !important;
+  max-height: 64%;
+  overflow: hidden;
+}
+#tabSwitcherPanel #g39-hero h2 { font-size: 19px !important; margin: 3px 0 !important; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+#tabSwitcherPanel #g39-hero p { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; margin: 0 0 4px !important; }
+#tabSwitcherPanel #g39-hero .g39-open { min-height: 34px !important; }
+#tabSwitcherPanel #tabGrid .tab-pill-cover .d48-thumb {
+  position: absolute; inset: 30px 5px 20px; overflow: hidden;
+  border-radius: 42px 42px 12px 12px;
+  pointer-events: none; z-index: 0;
+  background: var(--panel-solid);
+}
+.d48-thumb iframe { display: block; border: 0; width: 390px; height: 540px; transform-origin: top left; pointer-events: none; }
+#tabSwitcherPanel #tabGrid .tab-pill-cover.d48-has-thumb .tab-favicon { opacity: .12; }
+#symbolBar #symbol-buttons-container { gap: 5px !important; align-items: center; flex-wrap: nowrap !important; }
+#symbolBar.kob-symbol-bar #symbol-buttons-container > .symbol-button[data-url] {
+  width: 42px !important; height: 68px !important; flex: 0 0 42px !important;
+  padding: 5px !important; border-radius: 999px !important;
+  background: linear-gradient(150deg,var(--panel),var(--button-bg)) !important;
+  box-shadow: inset 0 -8px 12px #0002, inset 0 2px 4px #fff2, 0 3px 6px #0001 !important;
+  border: 1px solid var(--border) !important;
+  display: grid !important; place-items: center !important;
+}
+#symbolBar #symbol-buttons-container > .symbol-button[data-url] :is(img,svg) { width: 27px !important; height: 27px !important; object-fit: contain; border-radius: 9px; }
+#symbolBar #symbol-buttons-container > .symbol-button[data-url] [hidden] { display: none !important; }
+#symbolBar.kob-symbol-bar { max-width: 100%; max-height: none !important; }
+#d47-splash { transition: opacity .72s cubic-bezier(.22,1,.36,1) !important; }
+#d47-splash .pillCard { animation: d48-pill-enter 1.25s cubic-bezier(.16,1,.3,1) both; transition: transform .72s cubic-bezier(.22,1,.36,1), opacity .72s cubic-bezier(.22,1,.36,1); }
+#d47-splash.d47-reveal .pillCard { transform: scale(.92) translateY(-12px); opacity: 0; }
+#d47-splash .pillCard img { animation: d48-logo 1.3s .22s cubic-bezier(.16,1,.3,1) both; }
+#d47-splash .pillCard strong { animation: d47-name 1s .65s cubic-bezier(.22,1,.36,1) both; }
+@keyframes d48-pill-enter { from { opacity:0; transform:translateY(28px) scale(.88); } to { opacity:1; transform:none; } }
+@keyframes d48-logo { from { opacity:0; transform:scale(.72); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { #d47-splash, #d47-splash * { animation:none!important; transition:none!important; } }
+/* Fusion: never share a CSS cascade or script context with the shell. */
+#d48-inject-tabs { display:flex; gap:8px; overflow-x:auto; padding:8px 0; }
+#d48-inject-tabs button { flex:0 0 110px; width:110px; min-height:100px; border-radius:28px; white-space:normal; overflow-wrap:anywhere; background:var(--button-bg); color:var(--text); border:1px solid var(--border); }
+.d48-fusion { width:100%; min-width:0; background:transparent; border:0; margin:8px 0; }
+.d48-fusion header { display:flex; align-items:center; gap:8px; color:var(--text); }
+.d48-fusion header strong { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.d48-fusion button { color:var(--text); background:var(--button-bg); border:1px solid var(--border); border-radius:12px; min-height:36px; }
+.d48-fusion iframe { display:block; width:100%; height:clamp(220px,64dvh,740px); border:0; background:transparent; }
+
+.d48-fusion iframe[hidden] { display: none !important; }
+
+</style>
+<link rel="stylesheet" href="kard-b/css/10-d49-final-override.css" data-id="d49-final-override">
+<link rel="stylesheet" href="kard-b/css/11-d51-override.css" data-id="d51-override">
+<link rel="stylesheet" href="kard-b/css/12-d52-override.css" data-id="d52-override">
+<link rel="stylesheet" href="kard-b/css/13-d53-override.css" data-id="d53-override">
+<link rel="stylesheet" href="kard-b/css/14-d54-override.css" data-id="d54-override">
+
+<link rel="stylesheet" href="kard-b/css/15-d55-header.css" data-id="d55-header">
+<link rel="stylesheet" href="kard-b/css/16-d56-actions.css" data-id="d56-actions">
+<link rel="stylesheet" href="kard-b/css/17-d56-import.css" data-id="d56-import">
+<link rel="stylesheet" href="kard-b/css/18-d57-gallery.css" data-id="d57-gallery">
+<link rel="stylesheet" href="kard-b/css/19-d58-rollout.css" data-id="d58-rollout">
+
+<style data-href="kard-b/css/20-d59-layout.css" data-id="d59-layout">
+/* Δ59 · native window controls / contextual rail / independent gallery */
+#stackWrap > .session-window > .win-hdr > .win-controls {
+  flex: 1 1 100% !important;
+  width: 100% !important;
+  flex-wrap: nowrap !important;
+  justify-content: space-between !important;
+  gap: 4px !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+#stackWrap > .session-window > .win-hdr > .win-controls > button {
+  flex: 0 0 auto !important;
+  width: 30px !important;
+  min-width: 30px !important;
+  height: 32px !important;
+  padding: 0 !important;
+}
+#stackWrap > .session-window > .win-hdr > .win-controls > .state-badge {
+  flex: 0 0 28px !important;
+  width: 28px !important;
+  min-width: 28px !important;
+  margin-left: 0 !important;
+  order: 9 !important;
+}
+#stackWrap > .session-window > .win-hdr .d59-extra {
+  display: flex !important;
+  flex: 1 1 48px !important;
+  min-width: 0 !important;
+  max-width: 100%;
+  align-items: center;
+  justify-content: safe center;
+  gap: 4px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  order: 8;
+}
+#stackWrap > .session-window > .win-hdr .d59-extra > button,
+#stackWrap > .session-window > .win-hdr .d59-extra .d55-view-actions > button {
+  flex: 0 0 30px !important;
+  display: inline-grid !important;
+  place-items: center;
+  width: 30px !important;
+  min-width: 30px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  border-radius: 999px !important;
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: var(--button-bg);
+  padding: 0 !important;
+  font-size: 13px;
+}
+#stackWrap > .session-window > .win-hdr .d59-extra .d55-view-actions {
+  display: contents !important;
+}
+#stackWrap > .session-window > .win-hdr .d59-extra .d55-view-actions[hidden],
+#stackWrap > .session-window > .win-hdr .d59-extra button[hidden],
+#stackWrap > .session-window > .win-hdr .d59-extra [data-d55-action="copyLink"],
+#stackWrap > .session-window > .win-hdr .d59-extra [data-d55-action="d41_copy"],
+#stackWrap > .session-window:not(.maximized):not(.mode-fullscreen) > .win-hdr .d53-arch,
+#stackWrap > .session-window:is(.d49-compact,.collapsed,.d45-immersive) > .win-hdr .d59-extra {
+  display: none !important;
+}
+#stackWrap > .session-window > .win-hdr .d59-extra svg { width: 15px; height: 15px; pointer-events: none; }
+#stackWrap > .session-window > .win-hdr > .d51-tabs > .d51-tab {
+  justify-content: center !important;
+  text-align: center !important;
+}
+#stackWrap > .session-window > .win-hdr .d55-tab-label {
+  flex: 0 1 auto !important;
+  text-align: center !important;
+}
+#stackWrap > .session-window > .win-hdr .d51-tabs { justify-content: safe center; }
+#stackWrap > .session-window > .win-hdr .d59-extra::-webkit-scrollbar,
+#d59-symbol-tabs::-webkit-scrollbar { display: none; }
+/* Keep the complete header usable in very narrow resized sessions. */
+#stackWrap > .session-window > .win-hdr { container-type: inline-size; }
+@container (max-width: 270px) {
+  #stackWrap > .session-window > .win-hdr > .win-controls { flex-wrap: wrap !important; }
+  #stackWrap > .session-window > .win-hdr .d59-extra { flex-basis: 80px !important; }
+}
+/* Gallery: original color accents and typography, without duplicate document titles. */
+#tabSwitcherPanel #tabGrid .tab-card .tab-title {
+  color: color-mix(in srgb, var(--g39-color,#81d8d0) 76%, var(--text)) !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: -.015em;
+}
+html:is([data-theme="day"],[data-theme="light"]) #tabSwitcherPanel #tabGrid .tab-card .tab-title {
+  color: color-mix(in srgb, var(--g39-color,#81d8d0) 36%, #20374e) !important;
+}
+#tabSwitcherPanel #g39-hero[data-document-preview="false"] #g39-title {
+  color: color-mix(in srgb, var(--g39-color,#81d8d0) 82%, var(--text)) !important;
+  font-weight: 800 !important;
+  font-size: 21px !important;
+}
+html:is([data-theme="day"],[data-theme="light"]) #tabSwitcherPanel #g39-hero[data-document-preview="false"] #g39-title {
+  color: color-mix(in srgb,var(--g39-color,#81d8d0) 32%,#20374e) !important;
+}
+#tabSwitcherPanel #g39-hero[data-document-preview="true"] #g39-title { display: none !important; }
+#tabSwitcherPanel #g39-hero[data-document-preview="true"] #g39-mirror { filter: blur(.6px) !important; }
+#tabSwitcherPanel #tabGrid .tab-card .tab-pill-index { display: none !important; }
+#tabSwitcherPanel #g39-hero .d59-listen[aria-pressed="true"] {
+  color: #e6b84d !important;
+  border-color: #d6a129 !important;
+}
+#tabSwitcherPanel .d59-preview-toggle svg, #tabSwitcherPanel .d59-listen svg { width: 16px; height: 16px; }
+#tabSwitcherPanel .d59-preview-toggle { flex: 0 0 auto; }
+#tabSwitcherPanel .d59-preview-toggle[aria-pressed="false"] { opacity: .65; }
+#tabSwitcherPanel #tabGrid .tab-card .tab-pill-cover:not(.d48-has-thumb) .tab-favicon { opacity: 1 !important; }
+/* Symbol Bar idle: dim its background before dimming the content. No live blur. */
+#symbolBar.kob-symbol-bar {
+  transition: background-color .45s cubic-bezier(.22,1,.36,1), opacity .45s ease !important;
+}
+#symbolBar.kob-symbol-bar.d59-idle-bg {
+  background: color-mix(in srgb, var(--panel-solid,#101524) 25%, transparent) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+#symbolBar.kob-symbol-bar.d59-idle { opacity: .32 !important; }
+#symbolBar.kob-symbol-bar:has(:focus-visible) { opacity: 1 !important; }
+#symbolBar .d59-mode { flex: 0 0 34px !important; }
+#symbolBar .d59-mode[aria-pressed="true"] { border-color: var(--kob-voice-primary,#81d8d0) !important; }
+#symbolBar[data-d59-mode="tabs"] #symbol-buttons-container { display: none !important; }
+#symbolBar #d59-symbol-tabs {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#symbolBar #d59-symbol-tabs[hidden], #symbolBar.is-compact #d59-symbol-tabs { display: none !important; }
+#d59-symbol-tabs > button {
+  flex: 0 0 68px;
+  width: 68px;
+  min-width: 68px;
+  height: 52px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 4px;
+  font-size: 10px;
+  color: var(--text);
+  background: var(--button-bg);
+  border: 1px solid var(--border);
+}
+#d59-symbol-tabs > button[aria-current="true"] { border-color: var(--kob-voice-primary,#81d8d0); }
+#d59-symbol-tabs > button > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#d59-symbol-tabs > button[data-speaking="true"]::after { content: ''; flex: 0 0 5px; height: 5px; border-radius: 50%; background: #d6a129; }
+html[data-d59-variant="symbol"][data-d59-symbol-view="tabs"] #stackWrap > .session-window > .win-hdr > .d51-tabs { display: none !important; }
+@media(prefers-reduced-motion:reduce) { #symbolBar.kob-symbol-bar { transition: none !important; } }
+
+#stackWrap > .session-window > .win-hdr > .win-controls > .d59-extra > :is(.d53-paste,.d53-arch,.d54-theme,.theme-dot) { margin: 0 !important; }
+#stackWrap > .session-window > .win-hdr > .win-controls > .d59-extra > .d53-arch { position: relative !important; }
+#tabSwitcherPanel #g39-hero .d52-hero-row { justify-content: center; align-items: center; }
+
+#symbolBar #d59-symbol-tabs {flex:0 0 auto;min-width:130px;max-width:min(260px,60vw);}
+
+</style>
+<link rel="stylesheet" href="kard-b/css/21-d61-idle-fleet.css" data-id="d61-idle-fleet">
+<link rel="stylesheet" href="kard-b/css/22-d62-layout.css" data-id="d62-layout">
+<link rel="stylesheet" href="kard-b/css/23-d63-layout.css" data-id="d63-layout">
+<link rel="stylesheet" href="kard-b/css/24-d64-layout.css" data-id="d64-layout">
+<link rel="stylesheet" href="kard-b/css/25-d68-header.css" data-id="d68-header">
+<link rel="stylesheet" href="kard-b/css/26-bloco-26.css"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600;900&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"><style data-href="kard-b/css/27-bloco-27.css" data-inlined-from="https://kodux78k.github.io/oi-Dual/css/main.css">
+:root{
+  --bg-deep: #030406;
+  --bg-gradient: linear-gradient(180deg,#000,#111);
+  --bg: var(--bg-gradient);
+  --text: #d7d7d7;
+  --neon-cyan: #00f2ff;
+  --neon-purple: #bd00ff;
+  --neon-gold: #ffd700;
+  --neon-danger: #ff2a6d;
+  --neon-success: #00ff9d;
+
+  --font-ui: 'Montserrat', sans-serif;
+  --font-code: 'JetBrains Mono', monospace;
+
+  --glass-surface: rgba(18,18,22,0.65);
+  --glass-border: rgba(255,255,255,0.06);
+  --ease-overshoot: cubic-bezier(0.34, 1.3, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.23, 1, 0.32, 1);
+
+  --orb-primary:#78e3ff;
+  --orb-secondary:#b978ff;
+  --orb-accent:#ffffff;
+
+  --orb-speed: 7.8s;
+}
+
+/* BASE */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;outline:none;user-select:none}
+body{
+  height:100vh; margin:0; overflow:auto;
+  font-family:var(--font-ui); background:var(--bg); color:var(--text);
+  
+}
+.cyber-input, input, textarea { user-select:text !important; -webkit-user-select:text !important; }
+
+/* AMBIENT */
+.ambient-light{position:fixed;inset:0;z-index:0;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(100px);opacity:0.14;animation:float 25s infinite alternate ease-in-out}
+.blob-1{width:60vw;height:60vw;background:var(--neon-cyan);top:-20%;left:-20%}
+.blob-2{width:50vw;height:50vw;background:var(--neon-purple);bottom:-20%;right:-20%;animation-delay:-5s}
+@keyframes float{0%{transform:translate(0,0)}100%{transform:translate(40px,60px)}}
+@keyframes gradientFlow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+/* SNAP ZONE */
+#snap-zone {
+  position: fixed; top: 0; left: 0; right: 0; height: 80px;
+  background: linear-gradient(to bottom, rgba(0, 242, 255, 0.25), transparent);
+  opacity: 0; pointer-events: none; transition: opacity 0.3s ease; z-index:9000;
+  box-shadow: 0 0 40px rgba(0, 242, 255, 0.1);
+}
+#snap-zone.active{opacity:1}
+
+/* FUSION CARD CONTAINER */
+.container{position:absolute;inset:0;pointer-events:none;display:flex;align-items:center;justify-content:center;perspective:1200px;z-index:10}
+
+/* FUSION CARD STYLES */
+.fusion-card{
+  pointer-events:auto;
+  width:100%; max-width:440px;
+  max-height:87vh; overflow-y:auto; overflow-x:hidden;
+  background:var(--glass-surface); backdrop-filter:blur(30px); -webkit-backdrop-filter:blur(30px);
+  border:1px solid var(--glass-border); border-radius:36px; padding:30px 25px;
+  box-shadow:0 40px 100px rgba(0,0,0,0.8);
+  position:relative; opacity:0; transform:translateY(50px) scale(0.96);
+  display:flex; flex-direction:column; gap:8px;
+  /* Mantendo transições exatas do original para a física funcionar */
+  transition: width 0.5s var(--ease-smooth), height 0.5s var(--ease-smooth), border-radius 0.5s var(--ease-smooth), opacity 0.4s, left 0.4s var(--ease-smooth), top 0.4s var(--ease-smooth), box-shadow 0.4s;
+  will-change: transform, width, height, border-radius, left, top;
+  touch-action: none; /* Importante para o Drag */
+}
+.fusion-card::-webkit-scrollbar{display:none}
+.fusion-card.active{opacity:1;transform:translateY(0) scale(1)}
+.fusion-card.closed{width:260px;padding:14px 16px;border-radius:22px}
+.fusion-card.closed .card-body{display:none}
+
+/* ORB MODE */
+.fusion-card.orb{
+  position:fixed !important;
+  width:68px !important;height:68px !important;
+  padding:0 !important;border-radius:50% !important;
+  align-items:center;justify-content:center;
+  box-shadow:0 15px 40px rgba(0,0,0,0.6), 0 0 20px rgba(0,242,255,0.2);
+  z-index:9999; cursor:grab; overflow:visible;
+}
+.fusion-card.orb:active{cursor:grabbing;transform:scale(0.95)}
+.fusion-card.orb .text-block, .fusion-card.orb .clock-widget, .fusion-card.orb .card-body, .fusion-card.orb .small-preview{display:none !important}
+.fusion-card.orb .card-header{margin:0;width:100%;height:100%;justify-content:center;padding:0}
+.fusion-card.orb .avatar-slot{width:54px;height:54px;border-radius:50%;margin:0;opacity:1;pointer-events:none}
+
+.orb-menu-trigger{
+  position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);
+  width:24px;height:24px;background:rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.2);
+  border-radius:50%;display:none;align-items:center;justify-content:center;cursor:pointer;
+  color:#fff;font-size:12px;pointer-events:auto;backdrop-filter:blur(4px);
+}
+.fusion-card.orb:hover .orb-menu-trigger{display:flex}
+
+/* HUD MODE */
+.fusion-card.hud{
+  position:fixed !important; top:0 !important; left:50% !important;
+  transform:translateX(-50%) !important;
+  width:96% !important; max-width:600px !important; height:64px !important;
+  padding:0 16px !important; border-radius:0 0 24px 24px !important;
+  flex-direction:row; align-items:center; justify-content:space-between;
+  box-shadow:0 10px 40px rgba(0,0,0,0.7); z-index:9999; overflow:visible;
+  border-top:none; opacity:0.78; touch-action:none;
+}
+.fusion-card.hud .card-body, .fusion-card.hud .small-preview{display:none !important}
+.fusion-card.hud .card-header{margin:0;width:100%;justify-content:space-between}
+.fusion-card.hud .avatar-slot{width:40px;height:40px}
+.fusion-card.hud .brand-dual{font-size:1.2rem;margin:0}
+.fusion-card.hud .greeting-row{display:none}
+.fusion-card.hud .text-block{flex:unset}
+
+.drag-handle{
+  width:60px;height:5px;background:rgba(255,255,255,0.15);border-radius:10px;
+  position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:none;cursor:grab;pointer-events:none;
+  transition:background 0.3s;
+}
+.fusion-card.hud:active .drag-handle{background:var(--neon-cyan);width:70px}
+.fusion-card.hud .drag-handle{display:block}
+.hud-menu-btn{display:none;background:transparent;border:none;color:rgba(255,255,255,0.6);cursor:pointer}
+.fusion-card.hud .hud-menu-btn{display:block}
+
+/* HEADER & ELEMENTS */
+.card-header{display:flex;align-items:center;gap:15px;margin-bottom:18px;width:100%;cursor:pointer;touch-action:none}
+.avatar-slot{width:64px;height:64px;border-radius:50%;overflow:hidden;opacity:0;transition:opacity 0.35s}
+.avatar-slot.shown{opacity:1}
+.text-block{flex:1;display:flex;flex-direction:column;justify-content:center}
+.greeting-row{font-size:1.5rem;line-height:1;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.txt-thin{font-weight:200;color:rgba(255,255,255,0.7)}
+.txt-heavy{font-weight:600;color:#fff}
+
+.brand-dual{
+  font-size:2.2rem;font-weight:900;line-height:0.95;text-transform:uppercase;letter-spacing:-2px;margin-top:4px;
+  background:linear-gradient(-45deg,#fff,var(--neon-cyan),var(--neon-purple),#fff);
+  background-size:300%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:gradientFlow 4s ease infinite;
+}
+
+.clock-widget{text-align:right}
+.time-display{font-family:var(--font-code);font-size:1rem;color:rgba(255,255,255,0.5);font-weight:700}
+.status-led{font-size:0.6rem;color:var(--neon-cyan);text-transform:uppercase;letter-spacing:1px;margin-top:4px;display:block}
+
+/* SMALL PREVIEW */
+.small-preview{display:none;align-items:center;gap:10px;margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);font-family:var(--font-code);font-size:0.86rem;color:rgba(255,255,255,0.9);cursor:pointer}
+.small-preview .mini-avatar{width:30px;height:30px;border-radius:6px;flex-shrink:0;overflow:hidden;display:inline-flex;align-items:center;justify-content:center}
+.small-preview .small-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 110px)}
+.small-preview .ident-badge{margin-left:auto;font-weight:700;font-size:0.78rem;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,0.03);color:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.02)}
+.fusion-card.closed:not(.orb):not(.hud) .small-preview{display:flex}
+
+/* CARD BODY */
+.card-body{display:flex;flex-direction:column;gap:12px}
+.stagger-item{opacity:0;transform:translateY(15px);transition:opacity 0.4s ease, transform 0.4s var(--ease-overshoot)}
+.content-visible .stagger-item{opacity:1;transform:translateY(0)}
+.content-visible .stagger-item:nth-child(1){transition-delay:0.1s}
+.content-visible .stagger-item:nth-child(2){transition-delay:0.18s}
+.content-visible .stagger-item:nth-child(3){transition-delay:0.25s}
+
+/* INPUTS & SECTIONS */
+.cyber-input{width:100%;background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:16px 50px 16px 18px;color:#fff;font-family:var(--font-code);font-size:0.9rem}
+
+.activation-wrap{display:flex;flex-direction:column;gap:8px}
+.activation-card{background:rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.04);padding:12px;border-radius:10px;overflow-y:auto;transition:all 320ms var(--ease-smooth)}
+.activation-pre{font-family:var(--font-code);white-space:pre-wrap;margin:0;padding:8px;background:rgba(0,0,0,0.12);border-radius:8px;border:1px dashed rgba(255,255,255,0.03);color:#fff;font-size:0.75rem}
+.activation-hidden{max-height:0;opacity:0;padding:0 12px;pointer-events:none;margin-top:0}
+.activation-open{max-height:567px;opacity:1;padding:12px;margin-top:4px}
+.activation-toggle{display:flex;align-items:center;justify-content:space-between;padding:8px 4px;cursor:pointer;opacity:0.9;transition:0.2s}
+.activation-toggle:hover{opacity:1}
+
+.trigger-btn{width:100%;padding:12px;border:1px dashed rgba(255,255,255,0.1);border-radius:12px;background:rgba(255,255,255,0.02);color:rgba(255,255,255,0.5);font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:8px;transition:0.2s}
+.trigger-btn:hover{background:rgba(255,255,255,0.04);color:#fff;border-color:rgba(255,255,255,0.3)}
+.mode-btn{background:rgba(0,242,255,0.05);border-color:rgba(0,242,255,0.2);color:var(--neon-cyan)}
+.mode-btn.active-mode{background:var(--neon-cyan);color:#000;box-shadow:0 0 20px rgba(0,242,255,0.4);border-color:transparent}
+
+/* FORM ELEMENTS */
+.section-title { font-size: 0.7rem; font-weight: 700; color: rgba(255,255,255,0.4); margin-bottom: 4px; text-transform: uppercase; }
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.form-row{display:flex;gap:8px}
+.form-row input, .form-grid input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:#030406;color:#fff;font-family:var(--font-code);font-size:0.85rem}
+.form-row input:focus, .form-grid input:focus{border-color:var(--neon-cyan)}
+select.btn{ width:100%; padding:8px; background:rgba(0,0,0,0.4); color:#fff; border:1px solid rgba(255,255,255,0.1); border-radius:6px; }
+
+/* MODALS & TOASTS */
+.toaster-wrap{position:fixed;right:20px;bottom:20px;z-index:99999;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.toaster{pointer-events:auto;background:linear-gradient(180deg,#0b1220,#071018);border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,0.6);font-family:var(--font-ui);font-size:0.95rem;opacity:0;transform:translateY(8px);transition:all 260ms var(--ease-smooth)}
+.toaster.show{opacity:1;transform:translateY(0)}
+.toaster.error{border-color:var(--neon-danger);color:var(--neon-danger)}
+.toaster.success{border-color:var(--neon-success);color:var(--neon-success)}
+
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.65);display:none;align-items:center;justify-content:center;z-index:99998;backdrop-filter:blur(8px)}
+.keys-card{width:90%;max-width:760px;background:linear-gradient(180deg,#071018,#0b1220);border:1px solid rgba(255,255,255,0.08);padding:20px;border-radius:16px;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,0.8);max-height:90vh;display:flex;flex-direction:column}
+.keys-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.05)}
+.key-list{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:6px;min-height:100px}
+.key-item{display:flex;align-items:center;gap:8px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02)}
+.key-item.active-item{background:rgba(0, 242, 255, 0.05);border-color:rgba(0, 242, 255, 0.2)}
+.small-btn{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);padding:6px 10px;border-radius:8px;color:#fff;cursor:pointer;font-size:0.75rem;text-transform:uppercase;font-weight:600;transition:0.2s}
+.small-btn:hover{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2)}
+.small-btn.active-btn{background:var(--neon-success);color:#000;border:none}
+.danger{color:var(--neon-danger);border-color:rgba(255,42,109,0.3)}
+
+.vault-icon{width:50px;height:50px;margin:0 auto 15px;color:var(--neon-purple);background:rgba(189,0,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center}
+#vaultModal .keys-card{max-width:400px;text-align:center}
+
+@media (max-width:600px){
+  .keys-card{padding:15px}
+  .form-grid{grid-template-columns:1fr}
+}
+
+
+
+
+
+
+/* OVERRIDE ASCII */
+  .activation-card{
+    background: linear-gradient(180deg, rgba(8,12,18,.92), rgba(6,8,12,.78));
+    border: 1px solid rgba(255,255,255,.06);
+    box-shadow: 0 18px 50px rgba(0,0,0,.35);
+  }
+
+  .activation-toggle{
+    background: rgba(255,255,255,.02);
+    border: 1px solid rgba(255,255,255,.05);
+    backdrop-filter: blur(10px);
+     border-radius: 12px;
+  }
+
+  .activation-pre{
+    margin: 0;
+    padding: 14px 14px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(0,242,255,.12);
+    background:
+      linear-gradient(180deg, rgba(0,242,255,.05), rgba(189,0,255,.03)),
+      rgba(0,0,0,.18);
+    color: #eafcff;
+    font-family: var(--font-code);
+    font-size: 0.82rem;
+    line-height: 1.35;
+    letter-spacing: .02em;
+    white-space: pre;
+    overflow-x: auto;
+    text-shadow: 0 0 10px rgba(0,242,255,.08);
+  }
+
+  .activation-badge{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width: 54px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-family: var(--font-code);
+    font-size: 0.72rem;
+    color: var(--neon-cyan);
+    background: rgba(0,242,255,.06);
+    border: 1px solid rgba(0,242,255,.14);
+  }
+
+  .activation-mini svg{
+    filter: none;
+  }
+
+.dual-orb-svg .orb-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: orbSpin var(--orb-spin-speed) linear infinite;
+}
+
+
+
+
+
+
+
+
+
+/* orb */
+.orb {
+  width: 40%;
+  height: 40%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* núcleo animado */
+.orb-core {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(circle at 30% 30%, var(--orb-accent), transparent 60%),
+    radial-gradient(circle at 70% 70%, var(--orb-primary), var(--orb-secondary));
+
+  box-shadow:
+    0 0 18px var(--orb-primary),
+    0 0 36px rgba(120,227,255,0.4);
+
+  animation: orbSpin var(--orb-speed) linear infinite;
+}
+
+/* animações */
+@keyframes orbSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes orbPulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+.blob {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.blob-1 {
+  background: var(--kob-voice-primary);
+}
+
+.blob-2 {
+  background: var(--kob-voice-secondary);
+}
+/* Authorize 1: preserva o card original; ajustes apenas de contrato e encaixe. */
+#kblx-form, #kblx-conta { display:grid; gap:7px; }
+#kblx-form label { display:grid; gap:4px; font-size:.72rem; color:#bbb; }
+#kblx-form input { width:100%; min-height:44px; color:var(--text); background:rgba(0,0,0,.25); border:1px solid rgba(255,255,255,.12); border-radius:10px; padding:10px 12px; font-size:16px; }
+#kblx-status, #kblx-conta-email, #kblx-ou { font-size:.72rem; color:#aaa; margin:0; overflow-wrap:anywhere; }
+#kblx-ou { text-align:center; }
+.auth-link { border:0; background:none; color:var(--kob-voice-primary); min-height:36px; cursor:pointer; }
+.auth-link:disabled { opacity:.5; }
+#kard-btn-arch { width:48px; height:48px; padding:0; justify-content:center; }
+.kard-dock { bottom:max(12px, env(safe-area-inset-bottom)); }
+#mainCard.hud { top:env(safe-area-inset-top, 0px) !important; }
+#mainCard.hud.kard-bottom { top:auto !important; bottom:calc(68px + env(safe-area-inset-bottom, 0px)) !important; border-radius:24px 24px 0 0 !important; }
+#snap-zone-bottom { position:fixed; bottom:0; left:0; right:0; height:64px; opacity:0; pointer-events:none; z-index:9000; background:linear-gradient(to top,rgba(189,0,255,.18),transparent); }
+#snap-zone-bottom.active { opacity:1; }
+#mainCard .mode-btn { min-width:0; padding:10px 3px; letter-spacing:0; min-height:44px; font-size:.68rem; }
+#mainCard .card-header { touch-action:none; }
+#mainCard:not(.orb):not(.hud) { max-height:min(78dvh, calc(100dvh - 100px)); }
+
+</style><link rel="stylesheet" href="kard-b/css/28-kard-v31-style.css" id="kard-v31-style"><link rel="stylesheet" href="kard-b/css/29-authorize-crystal-refinement.css" id="authorize-crystal-refinement"><style data-href="kard-b/css/30-authorize-identity-gate.css" id="authorize-identity-gate">
+/* 03 · Login primeiro. Os módulos permanecem no DOM, mas não na interface. */
+body[data-auth-gate="locked"] #cardBody > :not(.kard-auth),
+body[data-auth-gate="locked"] #smallPreview,
+body[data-auth-gate="locked"] #symbolBar,
+body[data-auth-gate="locked"] #kard-symbol-bar,
+body[data-auth-gate="locked"] #keysModal,
+body[data-auth-gate="locked"] #vaultModal { display:none !important; }
+body[data-auth-gate="locked"] #mainCard .card-body { display:flex !important; }
+body[data-auth-gate="locked"] #mainCard .kard-auth { opacity:1; transform:none; }
+body[data-auth-gate="locked"] #cardHeader { cursor:default; touch-action:pan-y; }
+body[data-auth-gate="locked"] #avatarTarget { pointer-events:none; }
+body[data-auth-gate="locked"] #inputUser { pointer-events:none; }
+#kardProfileName, #kardProfileHobby { width:100%; min-height:44px; border:1px solid var(--glass-border); border-radius:10px; background:rgba(0,0,0,.25); color:var(--text); padding:10px 12px; font-size:16px; }
+#kblx-conta label { font-size:.72rem; color:#bbb; }
+#kblx-vdr-senha, #kblx-vdr-nome { width:100%; min-height:44px; border:1px solid rgba(255,255,255,.12); border-radius:10px; background:rgba(0,0,0,.25); color:var(--text); padding:10px 12px; font-size:16px; }
+/* 06 · Sem pulso decorativo, inclusive no Orb observável. */
+#mainCard .dual-orb-wrap, #mainCard .dual-orb-wrap *, #kard-symbol-bar .dual-orb-wrap, #kard-symbol-bar .dual-orb-wrap *, .heartbeat-dot { animation:none !important; }
+#mainCard .dual-orb-wrap:hover, #kard-symbol-bar .dual-orb-wrap:hover { transform:none !important; }
+#mainCard .dual-orb-halo, #kard-symbol-bar .dual-orb-halo { opacity:.25; transform:none !important; }
+#mainCard .dual-orb-core, #kard-symbol-bar .dual-orb-core { transform:none !important; }
+</style><link rel="stylesheet" href="kard-b/css/31-kard-auth-collapse.css" id="kard-auth-collapse"><link rel="stylesheet" href="kard-b/css/32-nanai-fixed-header.css" id="nanai-fixed-header">  <!-- Login opcional: arquivos públicos da mesma pasta do Kard. -->
+  <script defer src="vendor/supabase.js"></script>
+  <script defer src="config.js"></script>
+  <link rel="stylesheet" href="kard-b/css/33-kard-b-header-feedback.css" id="kard-b-header-feedback">
+  <link rel="stylesheet" href="kard-b/css/34-kard-b-dock-polish.css" id="kard-b-dock-polish">
+  <link rel="stylesheet" href="kard-b/css/35-bloco-35.css">
+  <link rel="stylesheet" href="kard-b/css/36-kard-main-layer.css" id="kard-main-layer">
+</head>
+
+<body data-mode="night">
+<div id="d47-splash" data-tts-ignore="" aria-label="Abertura"><div class="pillCard"><div class="d50-orb" id="d50-splash-orb"><img alt="" width="192" height="192" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22192%22%20height%3D%22192%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23132034%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%228%22%20fill%3D%22%2381d8d0%22%2F%3E%3C%2Fsvg%3E"></div><strong>dual</strong></div></div>
+<script data-id="d49-splash-safe" data-src="kard-b/js/37-d49-splash-safe.js">
+(() => {
+  const splash = document.getElementById('d47-splash');
+  if (!splash) return;
+  const remove = () => splash.remove();
+  // Fail-open: no dependency on the core, gallery, fonts or network.
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setTimeout(remove, reduced ? 250 : 4200);
+  splash.addEventListener('animationend', e => {
+    if (e.target === splash && e.animationName === 'd49-splash-exit') remove();
+  });
+  try { splash.querySelector('strong').textContent = localStorage.getItem('di_userName')?.trim() || 'dual'; } catch {}
+})();
+
+</script>
+
+
+
+  <div class="almasliber" data-app="almasliber">
+    <div class="shell">
+      <div class="wrap">
+        <!-- HEADER GLOBAL -->
+        <header class="topbar header-visible" id="main-header">
+          <div class="brandX"><span class="d71-brand-pill" id="d50-avatar" aria-hidden="true"></span>
+            <span class="badgeX d71-active-arch" id="d71-active-arch" aria-label="Arquétipo ativo: KOBLLUX">KOBLLUX</span>
+          </div>
+
+          <!-- CONTROLES DO HEADER: TTS (Click-to-Speech) + TEMA -->
+          <div class="top-actions" data-tts-ignore="">
+<button class="header-dot-btn" type="button" id="d41-fleet-btn" title="Naves e abas" aria-label="Naves e abas"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M9 9v12"></path></svg></button>
+<button class="header-dot-btn" type="button" id="d41-inject-open" title="Fusion Injector" aria-label="Fusion Injector"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8m-4-4h8"></path></svg></button>
+            <button id="downloadGlobalBtn" class="header-dot-btn" type="button" data-action="download" aria-label="Baixar documento ativo" title="Baixar documento ativo" disabled=""><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg></button><button id="d58-import" class="header-dot-btn" type="button" title="Importar HTML, MD ou TXT" aria-label="Importar arquivos"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4"></path></svg><span>Importar</span></button>
+<button id="pasteGlobalBtn" class="header-dot-btn pill-paste-btn" type="button" data-action="paste" data-dual-action="mente:paste" aria-label="Colar e criar pílula" title="Colar · HTML / MD / TXT"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="16" rx="2"></rect><rect x="9" y="3" width="6" height="4" rx="1" fill="var(--panel-solid)"></rect><path d="M9 12h6m-6 4h6"></path></svg><span>Colar</span></button>
+           <button id="sfx-dot" class="header-dot-btn sfx-dot" type="button" data-sfx-active="true" aria-pressed="true" aria-label="Alternar efeitos sonoros" title="SFX Sonoro: ATIVO">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;">
+    <path d="M9 18V5l12-2v13"></path>
+    <circle cx="6" cy="18" r="3"></circle>
+    <circle cx="18" cy="16" r="3"></circle>
+  </svg>
+</button>
+ <button id="tts-dot" class="header-dot-btn tts-dot" type="button" data-tts-active="true" aria-pressed="true" aria-label="Alternar leitura ao clicar" title="Click-to-Speech: ATIVO">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+            </button>
+
+            <button id="theme-dot" class="header-dot-btn theme-dot" type="button" aria-label="Alternar tema" title="Alternar tema">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+          </div>
+        </header>
+
+<section id="symbolBar" class="symbol-bar kob-symbol-bar is-compact" data-kob-mode="embedded" data-tts-ignore="" aria-label="Symbol Bar KOB">
+<button type="button" id="toggleBtn" class="symbol-button main-toggle" aria-label="Mostrar atalhos e controles de leitura" aria-expanded="false" aria-controls="kobVoiceControls symbol-buttons-container" title="Mostrar atalhos e controles de leitura">≡</button>
+<button type="button" id="orbToggle" class="symbol-button" data-action="monolith" title="Monolith Vault" aria-label="Abrir Monolith Vault"><span class="orb-core"></span></button>
+<div id="kobVoiceControls" class="voice-controls"><button type="button" id="btn-prev" class="symbol-button" title="Bloco anterior" aria-label="Bloco anterior" hidden><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M13 2 3 8l10 6Z"/></svg></button><button type="button" id="btn-play" class="symbol-button" title="Ler ou parar">▶</button><button type="button" id="btn-next" class="symbol-button" title="Próximo bloco" aria-label="Próximo bloco" hidden><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="m3 2 10 6-10 6Z"/></svg></button><button type="button" id="tts-stop" class="symbol-button" title="Parar leitura" aria-label="Parar leitura" hidden>■</button><button aria-label="Trocar arquétipo" class="symbol-button" id="btn-arch" title="Trocar Arquétipo de Voz" type="button">
+<div class="orb-microphone-container">
+<div class="tts-orb-mini">
+<div class="ora" id="main-orb">
+<div class="orb-core"></div>
+</div>
+</div>
+</div>
+</button><span id="hudStatus" class="hud-info">KOBLLUX</span><span id="tts-status">0/0</span></div>
+<div class="symbol-wrap sb-extras"><button aria-pressed="false" class="symbol-button" id="toggleViewportBtn" title="Viewport · segure para editar atalhos">⊞</button></div><div class="symbol-wrap sb-extras"><button class="symbol-button" data-player-title="Player" data-player-url="https://youtu.be/Bt_rLbMjJDk?si=O71F98mdiFqKbYO0" id="sbxPlayerBtn" title="Player">📺</button></div><div id="symbol-buttons-container" class="kob-shortcuts"></div><button type="button" class="symbol-button" id="kobAddSymbol" title="Editar atalhos" aria-label="Editar atalhos">+</button><button type="button" class="symbol-button" data-action="tabs" id="kobTabs" title="Carrossel Tab Pills">[=]</button><button type="button" class="symbol-button" id="kobSolar" title="Cockpit Solar" aria-label="Cockpit Solar">☼</button>
+</section>
+        <!-- MAIN · hospeda o #kxtsk-shell -->
+        <main id="content" class="content">
+          <div id="main-content">
+            <div id="kxtsk-shell">
+              <div id="inject-here"></div>
+              <div id="dock"></div>
+                        <section id="d41-quick" data-tts-ignore="" aria-label="Resumo das naves"></section>
+<div id="stackWrap">
+            <!-- Sessão inicial (será gerenciada) -->
+            <div class="session-window" id="session-iframe">
+              <div class="win-hdr">
+                <div class="win-controls">
+                  <button type="button" data-action="collapse" title="Colapsar" aria-label="Colapsar">−</button>
+                  <button type="button" data-action="tab-switcher" class="tab-counter" id="tabCounterInit">1</button>
+                  <button type="button" data-action="maximize" title="Maximizar" aria-label="Maximizar">⛶</button>
+                  <button type="button" data-action="minimize" title="Minimizar" aria-label="Minimizar">۞</button>
+                  <button id="theme-dot2" class="theme-dot" type="button" aria-label="Alternar tema" title="Alternar tema">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:calc(var(--u-base) * 1.4);height:calc(var(--u-base) * 1.4);">
+                      <circle cx="12" cy="12" r="5"></circle>
+                      <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+                    </svg>
+                  </button>
+                  <button class="launcher-btn" id="openKobBtn" type="button" title="Nova sessão" aria-label="Nova sessão">+</button>
+                </div>
+              <div class="win-navrow"><input class="win-urlbar" inputmode="url" aria-label="URL da janela" placeholder="URL…" autocomplete="off"><button type="button" class="win-go-btn">Go</button></div>
+              </div>
+              <iframe class="win-frame" data-runtime="nav" id="frame" src="apps/workspace-home.html"></iframe>
+            </div>
+          </div><!-- /stackWrap -->
+
+            </div>
+          </div>
+        </main>
+
+        <!-- BOTTOM NAV -->
+        <nav style="display:none" class="symbol-bar bottom-nav" data-module="navigation" aria-label="Navegação principal">
+          <button class="nav-item active" data-tab="home"><span class="nav-icon">⌂</span><span>Início</span></button>
+          <button class="nav-item" id="navLibraryBtn"><span class="nav-icon">▣</span><span>Library</span></button>
+          <button class="nav-main" id="navCreateBtn">+</button>
+          <button class="nav-item" id="navResultsBtn"><span class="nav-icon">▥</span><span>Resultados</span></button>
+          <button class="nav-item" id="navProfileBtn"><span class="nav-icon">♙</span><span>Perfil</span></button>
+        </nav>
+      </div>
+    </div>
+  </div>
+<div class="session-window peeked tab-switcher-overlay" id="tabSwitcherOverlay">
+  <div class="tab-switcher-panel" id="tabSwitcherPanel">
+    <header class="tab-panel-toolbar">
+      <div class="tab-panel-heading">
+        <strong id="tabSwitcherTitle">Naves · Gallery</strong>
+        <button type="button" id="closeTabSwitcher" title="Fechar painel" aria-label="Fechar painel">×</button>
+      </div>
+      <div class="tab-panel-controls" role="group" aria-label="Ações da janela e abas">
+        <button type="button" id="fileTabButton" title="Importar arquivos em novas abas" aria-label="Importar arquivos em novas abas"><span aria-hidden="true" class="tab-ascii">[v]</span><span>Importar</span></button>
+        <button type="button" id="savedDocsBtn" title="Pílulas salvas" aria-label="Pílulas salvas">[=]</button>
+        <button type="button" id="pasteTabBtn" title="Colar em nova aba" aria-label="Colar em nova aba">[+] <span>Colar</span></button>
+        <button type="button" id="newTabBtn" title="Nova aba nesta sessão" aria-label="Nova aba">+ <span>Aba</span></button>
+        <button type="button" id="d41-kard" title="Home local Δ45">78Kard</button>
+<button type="button" id="d41-home" title="Voltar ao TudIN">TudIN</button>
+<button type="button" id="d41-tts-owner" title="Proprietário TTS">Voz · Auto</button>
+<span class="tab-panel-divider" aria-hidden="true"></span>
+        <button type="button" data-action="collapse" title="Colapsar" aria-label="Colapsar">−</button>
+        <button type="button" data-action="maximize" title="Maximizar" aria-label="Maximizar">⛶</button>
+        <button type="button" data-action="minimize" title="Minimizar" aria-label="Minimizar">۞</button>
+      </div>
+      <span class="tab-action-status" id="tabActionStatus" role="status" aria-live="polite"></span>
+    </header>
+    <section id="d41-fleet" data-tts-ignore="" aria-label="Naves abertas"></section>
+<section class="tab-new-composer" id="tabNewComposer" aria-label="Criar nova aba">
+      <div class="tab-new-label">Nova aba · endereço</div>
+      <div class="tab-new-row">
+        <input id="tabNewUrl" type="url" inputmode="url" autocomplete="url" spellcheck="false" placeholder="https://…">
+        <button type="button" id="tabCreateConfirm">Abrir</button>
+      </div>
+      <div class="tab-new-label" style="margin-top:12px">Atalhos disponíveis · abas e favoritos salvos</div>
+      <div class="tab-quick-links" id="tabQuickLinks"></div>
+    </section>
+    <section class="carrossel-linha ifsw-pill-carousel" data-tts-ignore="">
+      <div class="category-tabs" id="tabCategories" role="group" aria-label="Filtrar abas">
+        <button type="button" class="mini-chip" data-tab-filter="all" aria-pressed="true">Todas</button>
+        <button type="button" class="mini-chip" data-tab-filter="fav" aria-pressed="false">Favoritos</button>
+        <button type="button" class="mini-chip" data-tab-filter="doc" aria-pressed="false">Docs</button>
+        <button type="button" class="mini-chip" data-tab-filter="vault" aria-pressed="false">Pílulas</button>
+<button type="button" class="mini-chip" data-tab-filter="universe" aria-pressed="false">Universo</button>
+<button type="button" class="mini-chip" data-tab-filter="symbols" aria-pressed="false">Symbol Apps</button>
+      </div>
+      <section class="g39-hero" id="g39-hero"><div aria-hidden="true" class="g39-mirror" id="g39-mirror"></div><div class="g39-hero-copy"><span class="g39-kicker">ALMAS LÍBER · GALLERY Δ52</span><h2 id="g39-title">Almas Líber</h2><p id="g39-desc">Escolha uma pílula.</p><button class="g39-open" disabled="" id="g39-open" type="button">↗ Usar</button></div></section>
+<div class="carrossel-titulo"><span id="tabRailTitle">Abas abertas</span><span id="d54-selected-title"></span><span id="tabRailCount" aria-live="polite"></span></div>
+      <div class="tab-grid carrossel-trilhos" id="tabGrid" tabindex="0" role="region" aria-label="Carrossel Tab Pills"></div>
+    </section>
+  </div>
+</div>
+  <!-- TOASTER -->
+  <div class="toaster-wrap" id="toasterWrap"></div>
+  <input type="file" id="nebulaFileInput" multiple="" accept=".txt,.md,.markdown,.html,.htm" style="display:none">
+
+  <!-- SCRIPTS DO KXTSK-SHELL / STACKWRAP -->
+<dialog id="nebulaActions" data-tts-ignore="" aria-labelledby="pasteDialogTitle">
+    <header><strong id="pasteDialogTitle">Nébula · Gerar pílula</strong><button type="button" value="close" aria-label="Fechar">×</button></header>
+    <div class="paste-tools"><button type="button" value="paste">[+] Colar</button><button type="button" value="import">[v] Importar</button></div>
+    <div id="pasteComposer" hidden="">
+      <label for="d41-doc-name">Nome do documento (opcional)</label>
+<input id="d41-doc-name" placeholder="Nova pílula" autocomplete="off">
+<label for="pasteText">Conteúdo da pílula</label>
+      <textarea id="pasteText" aria-label="Conteúdo para colar" placeholder="Cole aqui o texto, Markdown ou HTML…" spellcheck="false"></textarea>
+      <div class="paste-format"><label for="pasteFormat">Formato</label><select id="pasteFormat"><option value="auto">Automático</option><option value="md">Markdown</option><option value="html">HTML</option><option value="txt">TXT</option></select><output id="pasteDetected"></output></div>
+      <p id="pasteWarning" hidden="">HTML executa scripts sem sandbox. Abra somente conteúdo confiável.</p>
+      <div class="d41-options">
+    <label><input type="checkbox" id="d41-tools" checked=""> Gerar pílula com botões</label>
+    <div hidden=""><label><input type="checkbox" id="d41-workspace"> Incluir Workspace</label></div>
+    <label><input type="checkbox" id="d41-new-window"> Gerar nova nave (stack)</label>
+</div>
+<button id="d41-preview-btn" type="button">Prévia</button>
+<iframe title="Prévia sem execução" id="d41-import-preview" sandbox="" hidden=""></iframe>
+<button type="button" value="open">Gerar e abrir</button>
+    </div>
+    <div id="pasteStatus" role="status" aria-live="polite"></div>
+  </dialog>
+<dialog id="cobVault" class="cob-dialog" data-tts-ignore=""><header class="cob-dialog-head"><strong>MONOLITH · VAULT</strong><button type="button" data-cob-close="cobVault" aria-label="Fechar Vault">×</button></header><div class="symbol-toolbar monolith-wrapper">
+<div class="monolith" style="z-index:0">
+<div class="mono-header">
+<div class="mono-brand">
+<div class="brand-icon"></div>
+<div class="brand-title">DUAL <span style="opacity:0.3; margin:0 4px;">//</span> MONOLITH</div>
+</div>
+<div class="status-badge" id="sysStatus">STANDBY</div>
+</div>
+<div class="mono-body">
+<div class="vault-view" id="viewVault">
+<div class="actions-grid">
+<button class="action-card btn-create" id="createBtn"><span>NOVO</span></button>
+<div class="action-card dashed" id="dropZone"><span style="font-family: var(--font-code)">UPLOAD</span></div>
+<button class="action-card" id="backupBtn"><span>BACKUP</span></button>
+<button class="action-card" id="safeBtn"><span id="safeLabel">SAFE</span></button>
+</div>
+<div class="top-bar">
+<div class="brand-text"></div>
+<div class="sep"></div>
+<button class="theme-btn" id="themeToggle" title="Toggle Theme"></button>
+</div>
+<div class="sidebar right">
+<button class="symbol-button icon-btni nav-btni" data-url="https://www.infodose.com.br/splash.html" title="Void">Φ</button>
+<div class="symbol-wrap"><button class="symbol-button" data-id="Home" data-url="https://kodux78k.github.io/oiDual--Y-/M0D/iFS/">Φ</button></div>
+<div class="symbol-wrap"><button class="symbol-button" data-id="78Frames" data-url="https://www.infodose.com.br/oiDual/KODUX/78K/APPS/78F.html">꩜</button></div>
+<div class="symbol-wrap"><button class="symbol-button" data-id="Feeling" data-url="https://www.infodose.com.br/oiDual/KODUX/78K/APPS/78EM.html">◌</button></div>
+<div class="symbol-wrap"><button class="symbol-button" data-id="Nebualayer" data-url="https://www.infodose.com.br/oiDual/KODUX/78K/APPS/78NP.html">◘</button></div>
+<div class="symbol-wrap"><button class="symbol-button" id="quickAddBtn" title="Adicionar atalho (usa a URL atual)">＋</button></div>
+<div class="symbol-wrap"><button class="symbol-button" id="sbxEditBtn" title="Editar atalhos">✎</button></div>
+</div>
+<div class="sidebar left">
+<button class="icon-btn" id="uploadBtn" title="Import File"><i class="fa-solid fa-upload"></i></button>
+<input accept=".html,.htm,.md,.markdown,.txt,.json" hidden="" id="uploadInput" type="file">
+<button class="icon-btn" id="remoteBtn" title="Fetch Remote"><i class="fa-solid fa-globe"></i></button>
+</div>
+<div class="list-header">
+<span class="list-label">VAULT STORAGE</span>
+<span class="list-label" id="vaultCount">0 ITEMS</span>
+</div>
+<div class="flex flex-col gap-3" id="stackList" style="padding-bottom: 3rem;"></div>
+</div>
+<div class="editor-view state-translated-x" id="viewEditor">
+<div class="editor-header">
+<div class="editor-title">:: MODULE CREATOR</div>
+<button class="btn-cancel" id="cancelEditor">CANCELAR</button>
+</div>
+<input class="input-title" id="modTitle" placeholder="NOME DO MÓDULO" type="text">
+<div class="code-area"><textarea id="modContent" placeholder=""></textarea></div>
+<div class="flex gap-3"><button class="btn-save" id="saveEditor">SALVAR NO VAULT</button></div>
+</div>
+</div>
+<div class="mono-footer"><div id="pulseBar"></div></div>
+<div class="runtime-layer" id="runtimeLayer">
+<div class="runtime-bar">
+<div class="runtime-indicator"><div class="dot"></div><span>a€Dual // ACTIVE</span></div>
+<div class="flex items-center gap-2">
+<button class="btn-cancel" data-action="export-to-nav" id="exportBtn" style="font-size:10px;min-height:44px;">Enviar pra Session Window</button>
+<button class="icon-btn" id="closeRuntime" style="width:24px; height:24px; border:none; background:transparent;"><i data-lucide="x" style="width:16px;"></i></button>
+</div>
+</div>
+<div class="runtime-frame-wrap">
+<iframe id="appFrame" sandbox="allow-scripts allow-forms allow-downloads" style="border:0;width:100%;height:100%;display:block;"></iframe>
+<div class="scanline"></div>
+</div>
+</div>
+</div></div></dialog>
+<dialog id="drawerProfile" class="cob-dialog" data-tts-ignore=""><header class="cob-dialog-head"><strong>Cockpit Solar</strong><button type="button" data-cob-close="drawerProfile" aria-label="Fechar Cockpit">×</button></header><div class="cob-settings"><p id="statusSolarMode"></p><div class="cob-row"><button id="btnCycleSolar" type="button">Manual · ciclo</button><button id="btnAutoSolar" type="button">Auto · horário</button></div><label>Identificação<input id="inputUserId" autocomplete="off" placeholder="Viajante"></label><label>Modelo IA<input id="inputModel" placeholder="Modelo"></label><button id="cobTTSMode" type="button">Click-to-Speech</button><button id="cobSFXMode" type="button">SFX</button><button id="cobArchSelectBtn" type="button">Arquétipos</button><select id="cobArchSelect" aria-label="Arquétipo"></select><p class="cob-note">Tema sincronizado com frames compatíveis. Galeria Nébula reservada para a próxima etapa.</p><details class="d71-build-meta"><summary>Sobre esta versão</summary><p>Fusion Safe Δ72 · motor Δ71</p></details></div></dialog>
+<dialog id="cobSymbolEdit" class="cob-dialog" data-tts-ignore=""><header class="cob-dialog-head"><strong>Symbol Bar · atalhos</strong><button type="button" data-cob-close="cobSymbolEdit">×</button></header><div class="cob-settings"><div id="cobSymbolList"></div><label>Nome<input id="cobSymbolName"></label><label>URL<input id="cobSymbolUrl" inputmode="url"></label><div class="cob-row"><button id="cobSymbolSave" type="button">Adicionar</button><button id="cobSymbolReset" type="button">Restaurar padrão</button></div></div></dialog>
+<div id="cobToast" role="status" aria-live="polite" data-tts-ignore=""></div>
+
+  <dialog id="d41-injector" data-tts-ignore="">
+    <header><strong>Fusion Injector · Δ48</strong><button id="d41-inject-close" type="button" aria-label="Fechar">×</button></header>
+    <p>Use apenas HTML confiável. CSS global pode alterar o sistema. Scripts não são totalmente reversíveis.</p>
+    <label>Arquivo HTML <input id="d41-inject-file" type="file" accept=".html,.htm"></label>
+    <label>HTML de origem <textarea id="d41-inject-source" spellcheck="false"></textarea></label>
+    <p>HTML das abas abertas · selecione uma pílula para carregar o original.</p><div id="d48-inject-tabs"></div>
+    <label><input id="d41-inject-styles" type="checkbox" checked=""> Style</label>
+    <label><input id="d41-inject-links" type="checkbox" checked=""> Link stylesheet</label>
+    <label hidden=""><input id="d41-inject-markup" type="checkbox" checked=""> HTML do body</label>
+    <label><input id="d41-inject-scripts" type="checkbox"> Executar scripts dentro do iframe isolado</label>
+    <p>Modo isolado · o tema principal nunca recebe CSS ou scripts do HTML injetado.</p>
+    <div class="d41-inline"><button id="d41-inject-inspect" type="button">Detectar</button><button id="d41-inject-run" type="button">Injetar</button><button id="d41-inject-undo" type="button" disabled="">Desfazer lote</button></div>
+    <output id="d41-inject-status" aria-live="polite"></output>
+</dialog>
+<script data-engine="00-core.js" data-id="ifsw-00-core.js" data-source="modules/00-core.js" src="kard-b/js/38-00-core.js"></script>
+  <script data-engine="01-audio.js" data-id="ifsw-01-audio.js" data-source="modules/01-audio.js" src="kard-b/js/39-01-audio.js"></script>
+  <script data-engine="02-lifecycle.js" data-id="ifsw-02-lifecycle.js" data-source="modules/02-lifecycle.js" src="kard-b/js/40-02-lifecycle.js"></script>
+  <script data-engine="03-shell.js" data-id="ifsw-03-shell.js" data-source="modules/03-shell.js" src="kard-b/js/41-03-shell.js"></script>
+  <script data-engine="04-tabs.js" data-id="ifsw-04-tabs.js" data-source="modules/04-tabs.js" data-src="kard-b/js/42-04-tabs.js">
+
+
+
+/* iFSw Δ7 · 04-tabs */
+(function(global){
+  'use strict';
+  const C=global.IFSWCore;
+  if(!C) throw new Error("IFSW: core ausente");
+  if(C["04-tabsReady"]) return;
+  C["04-tabsReady"]=true;
+  const {state, ROOT, stackWrap, dock, LS_SESSIONS, LS_TABS_PFX, LS_UBASE, SESSION_SEL, INITIAL_ID, MAX_SUSPENDED, IDLE_AFTER_MS, SUSPEND_AFTER_IDLE_MS, SAVE_DEBOUNCE, AUDIO_POLL_MS, AUDIO_STALE_MS, SessionState, Tier, TIER_LIMITS, tabDataMap, timers, sessionStore, suspendedQueue, sessionMeta, audioState, zStack, $, $$, getWin, isMaximized}=C;
+  const scheduleSave=(...args)=>C.scheduleSave(...args);
+  Object.assign(C,{getTabData,saveTabs,validURL,loadTabs,getActiveTab,renderTabCounter,syncGlobalHeader,mountTab,setActiveTab,addTab,addTabs,removeTab,updateTabUrl,toggleFav,copyTabUrl,renderTabSwitcher,openTabSwitcher,closeTabSwitcher});
+  function getTabData(win) {
+    if (!tabDataMap.has(win)) {
+      const initialUrl = win.querySelector('.win-frame')?.getAttribute('src') || 'https://www.infodose.com.br/splash';
+      const tabs = [{ id: 'tab-' + Date.now(), url: initialUrl, title: initialUrl.includes('KardHomee2.html') ? 'Workspace · Home' : initialUrl==='about:blank' ? 'Nova nave' : 'Infodose Splash', fav: true, ...(initialUrl.includes('KardHomee2.html') ? {ttsOwner:'document'} : {}) }];
+      tabDataMap.set(win, { tabs, activeId: tabs[0].id });
+    }
+    return tabDataMap.get(win);
+  }
+
+  function saveTabs(win) {
+    const data = tabDataMap.get(win);
+    if (!data || !win?.id) return;
+    // O snapshot completo é gravado pelo motor de persistência.
+    try {
+      window.dispatchEvent(new CustomEvent('ifsw:tabs-change', {
+        detail: { sessionId: win.id, activeId: data.activeId, tabs: data.tabs.map(t => ({ ...t })) }
+      }));
+    } catch (_) {}
+    scheduleSave();
+  }
+
+  function validURL(value) {
+    if (typeof value === 'string' && value.startsWith('data:text/html;charset=utf-8,')) return true;
+    if (typeof value !== 'string' || !value.trim()) return false;
+    try {
+      const url = new URL(value, location.href);
+      return ['http:', 'https:', 'blob:'].includes(url.protocol) || url.href === 'about:blank' ||
+        (url.protocol === 'file:' && location.protocol === 'file:');
+    } catch { return false; }
+  }
+
+  function loadTabs(win) {
+    try {
+      const raw = localStorage.getItem(LS_TABS_PFX + win.id);
+      if (raw) {
+        const data = JSON.parse(raw);
+        if (data && Array.isArray(data.tabs)) {
+          data.tabs = data.tabs.filter(t => t && typeof t.id === 'string' && validURL(t.url));
+          if (!data.tabs.length) return false;
+          if (!data.tabs.some(t => t.id === data.activeId)) data.activeId = data.tabs[0].id;
+          tabDataMap.set(win, data);
+          return true;
+        }
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  function getActiveTab(win) {
+    const data = getTabData(win);
+    return data.tabs.find(t => t.id === data.activeId) || data.tabs[0] || null;
+  }
+
+  function renderTabCounter(win) {
+    const data = tabDataMap.get(win);
+    const btn = win?.querySelector('.tab-counter');
+    if (data && btn) btn.textContent = String(data.tabs.length);
+  }
+
+  function syncGlobalHeader() {
+    const urlInput = document.getElementById('urlInputNav');
+    const count = document.getElementById('globalTabCount');
+    if (!state.activeWindow) {
+      if (urlInput && document.activeElement !== urlInput) urlInput.value = '';
+      if (count) count.textContent = '0';
+      return;
+    }
+    const data = getTabData(state.activeWindow);
+    const activeTab = getActiveTab(state.activeWindow);
+    const frame = state.activeWindow.querySelector('.win-frame');
+    let currentUrl = activeTab?.url || frame?.getAttribute('src') || '';
+    try {
+      if (C.frameBridge.source(frame)==null && frame?.contentWindow?.location?.href && frame.contentWindow.location.href !== 'about:blank') {
+        currentUrl = frame.contentWindow.location.href;
+      }
+    } catch (_) {}
+
+    if (urlInput && document.activeElement !== urlInput) {
+      urlInput.value = activeTab?.kind === 'document' || currentUrl.startsWith('data:') ? '' : currentUrl;
+      urlInput.placeholder = activeTab?.kind === 'document' ? activeTab.title || 'Documento' : 'URL…';
+    }
+    if (count) count.textContent = String(data.tabs.length);
+    renderTabCounter(state.activeWindow);
+  }
+
+  function mountTab(frame, tab) {
+    if (!frame || !tab) return;
+    const url = tab.url || 'about:blank';
+    frame.dataset.ttsOwner = tab.ttsOwner || 'auto';
+    if (url.startsWith('data:text/html;charset=utf-8,')) {
+      try { C.frameBridge.mount(frame,decodeURIComponent(url.slice('data:text/html;charset=utf-8,'.length))); return; } catch(e){console.warn(e);}
+    }
+    C.frameBridge.clear(frame);
+    frame.removeAttribute('sandbox');
+    frame.src = url;
+    frame.removeAttribute('srcdoc');
+
+  }
+
+  function setActiveTab(win, tabId) {
+    const data = getTabData(win);
+    const tab = data.tabs.find(t => t.id === tabId);
+    if (!tab) return;
+    if (win.classList.contains("minimized")) C.restoreWindow(win.id);
+    win.classList.remove("collapsed","peeked");
+    data.activeId = tabId;
+    C.bringToFront(win);
+    C.syncShell();
+    const input = win.querySelector('.win-urlbar');
+    if(input) { input.value = tab.kind === 'document' || tab.url.startsWith('data:') ? '' : tab.url; input.placeholder = tab.title || 'URL…'; }
+    saveTabs(win);
+    renderTabCounter(win);
+    const frame = win.querySelector('.win-frame');
+    if (frame) mountTab(frame, tab);
+    else if(win.dataset.suspended==='true') {sessionStore.set(win.id,{url:tab.url,snapshot:null});if(!win.classList.contains('minimized')) C.restoreSession(win.id);}
+    syncGlobalHeader();
+  }
+
+  // Abas pertencem à janela informada, nunca à janela focada posteriormente.
+  function addTabs(win, entries) {
+    if (!win?.isConnected || !stackWrap.contains(win)) return [];
+    const data = getTabData(win);
+    const added = entries.filter(entry => entry && validURL(entry.url)).map(entry => ({
+      id: 'tab-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10),
+      url: entry.url,
+      title: entry.title || entry.url.replace(/^https?:\/\//, '').split('/')[0] || 'Nova Aba',
+      fav: false,
+      ...(entry.ttsOwner ? {ttsOwner:entry.ttsOwner} : {}),
+      ...(entry.kind === 'document' ? {kind:'document', filename:entry.title, ...(entry.format ? {format:entry.format} : {}), ...(entry.docId ? {docId:entry.docId} : {}), ...(typeof entry.originalText==='string'?{originalText:entry.originalText}:{})} : {})
+    }));
+    if (!added.length) return [];
+    data.tabs.push(...added);
+    // Ativa somente a última importada, sem carregar todos os documentos no iframe.
+    setActiveTab(win, added[added.length - 1].id);
+    if (win.dataset.suspended === 'true' && !win.classList.contains('minimized')) C.restoreSession(win.id);
+    closeTabSwitcher();
+    return added;
+  }
+
+  function addTab(win, url = '', options = {}) {
+    const targetUrl = url || 'https://www.infodose.com.br/splash';
+    return addTabs(win, [{url:targetUrl, title:options.title, kind:options.kind}])[0] || null;
+  }
+
+  function removeTab(win, tabId) {
+    const data = getTabData(win);
+    if (data.tabs.length <= 1) return;
+    const idx = data.tabs.findIndex(t => t.id === tabId);
+    if (idx === -1) return;
+    const previousId = data.activeId;
+    data.tabs.splice(idx, 1);
+    if (data.activeId === tabId) {
+      data.activeId = data.tabs[Math.min(idx, data.tabs.length - 1)].id;
+    }
+    saveTabs(win);
+    renderTabCounter(win);
+    const frame = win.querySelector('.win-frame');
+    const active = getActiveTab(win);
+    if (active && active.id !== previousId) {if(frame){mountTab(frame,active);}else if(win.dataset.suspended==='true')sessionStore.set(win.id,{url:active.url,snapshot:null});}
+    syncGlobalHeader();
+    if (state.currentSwitcherWin === win && document.getElementById('tabSwitcherOverlay')?.classList.contains('open')) {
+      renderTabSwitcher(win);
+    }
+  }
+
+  function updateTabUrl(win, tabId, newUrl) {
+    const data = getTabData(win);
+    const tab = data.tabs.find(t => t.id === tabId);
+    if (!tab) return;
+    if (!validURL(newUrl)) return;
+    tab.url = newUrl;
+    delete tab.kind; delete tab.filename; delete tab.docId; delete tab.format; delete tab.originalText;
+    tab.title = newUrl.replace(/^https?:\/\//, '').split('/')[0] || 'Nova Aba';
+    saveTabs(win);
+    if (data.activeId === tabId) {
+      const frame = win.querySelector('.win-frame');
+      if (frame) mountTab(frame, tab);
+      else if(win.dataset.suspended==='true') sessionStore.set(win.id,{url:newUrl,snapshot:null});
+    }
+    syncGlobalHeader();
+    if (state.currentSwitcherWin === win && document.getElementById('tabSwitcherOverlay')?.classList.contains('open')) {
+      renderTabSwitcher(win);
+    }
+  }
+
+  function toggleFav(win, tabId) {
+    const data = getTabData(win);
+    const tab = data.tabs.find(t => t.id === tabId);
+    if (!tab) return;
+    tab.fav = !tab.fav;
+    saveTabs(win);
+    if (state.currentSwitcherWin === win && document.getElementById('tabSwitcherOverlay')?.classList.contains('open')) {
+      renderTabSwitcher(win);
+    }
+  }
+
+  async function copyTabUrl(url) {
+    if (!url) return false;
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(url); return true; } catch (_) {}
+    }
+    const area = document.createElement('textarea');
+    area.value = url;
+    area.style.cssText = 'position:fixed;left:0;top:0;opacity:0;pointer-events:none;';
+    document.body.appendChild(area);
+    try { area.focus(); area.select(); area.setSelectionRange(0, area.value.length); return document.execCommand('copy'); }
+    catch (_) { return false; }
+    finally { area.remove(); }
+  }
+
+  // Apresentação apenas; o snapshot e os contratos de abas permanecem intactos.
+  let tabFilter = 'all', renderEpoch=0;
+  const isDocument = tab => tab.kind === 'document' || String(tab.url || '').startsWith('data:text/html');
+  function renderTabSwitcher(win, revealActive = false) {
+    const grid = document.getElementById('tabGrid');
+    const data = tabDataMap.get(win);
+    if (!grid) return;
+    const title = document.getElementById('tabSwitcherTitle');
+    if(title) title.textContent = 'Almas Líber · ' + (data?.tabs?.length || 0);
+    const epoch=++renderEpoch;
+    const previousScroll = grid.scrollLeft;
+    grid.replaceChildren();
+    const filters = document.getElementById('tabCategories');
+    if (filters) {
+      filters.querySelectorAll('[data-tab-filter]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.tabFilter === tabFilter));
+        button.onclick = () => { tabFilter = button.dataset.tabFilter; grid.scrollLeft = 0; renderTabSwitcher(win); };
+      });
+    }
+    if(tabFilter==='symbols'){renderSymbolApps(win,grid);return;}
+    if(tabFilter==='vault'){renderVault(win,grid,epoch);return;}
+    if(tabFilter==='universe'){window.Delta41Universe?.render(win);return;}
+    const shown = (data?.tabs || []).filter(tab => tabFilter === 'all' || (tabFilter === 'fav' && tab.fav) || (tabFilter === 'doc' && isDocument(tab)));
+    const railTitle = document.getElementById('tabRailTitle');
+    const railCount = document.getElementById('tabRailCount');
+    if (railTitle) railTitle.textContent = ({all:'Abas abertas',fav:'Favoritos',doc:'Documentos'})[tabFilter];
+    if (railCount) railCount.textContent = `${shown.length} / ${data?.tabs?.length || 0}`;
+    if (!shown.length) {
+      grid.innerHTML = `<div class="tab-empty"><div class="tab-empty-icon">◌</div><div class="tab-empty-title">Nenhuma aba nesta categoria</div><div class="tab-empty-text">Selecione Todas ou abra uma nova aba.</div></div>`;
+      return;
+    }
+    shown.forEach(tab => {
+      const card = document.createElement('div');
+      card.className = 'tab-card carrossel-cartao' + (tab.id === data.activeId ? ' active ativo' : '');
+      card.dataset.kind = isDocument(tab) ? 'document' : 'url';
+      card.dataset.tabId = tab.id;
+      card.innerHTML = `
+        <div class="tab-card-inner">
+          <button type="button" class="tab-card-main" aria-label="Abrir aba">
+            <span class="tab-card-head">
+              <span class="tab-pill-cover" aria-hidden="true">
+                <span class="tab-pill-kicker"></span>
+                <span class="tab-favicon"></span>
+                
+              </span>
+              <span class="tab-card-info">
+                <span class="tab-title"></span>
+                <span class="tab-url"></span>
+              </span>
+            </span>
+          </button>
+          <div class="tab-card-footer">
+            <span class="tab-status">${tab.id === data.activeId ? '<span class="tab-active-dot"></span> Ativa' : 'Em espera'}</span>
+            <div class="tab-card-actions" role="group" aria-label="Ações da aba">
+              <button type="button" class="tab-action tab-fav ${tab.fav ? 'active' : ''}" aria-pressed="${!!tab.fav}" title="${tab.fav ? 'Remover favorito' : 'Favoritar aba'}" aria-label="${tab.fav ? 'Remover favorito' : 'Favoritar aba'}">${tab.fav ? '★' : '☆'}</button>
+              <button type="button" class="tab-action tab-copy" title="Copiar ${tab.url?.startsWith('data:') ? 'link do documento local' : 'link'}" aria-label="Copiar link">⧉</button>
+              <button type="button" class="tab-action tab-download" data-action="download" title="Baixar original" aria-label="Baixar original" ${isDocument(tab)?'':'hidden'}><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></button>
+              <button type="button" class="tab-action tab-close" title="${data.tabs.length <= 1 ? 'A última aba não pode ser fechada' : 'Fechar aba'}" aria-label="Fechar aba" ${data.tabs.length <= 1 ? 'disabled' : ''}>×</button>
+            </div>
+          </div>
+        </div>
+      `;
+      card.querySelector('.tab-title').textContent = tab.title || 'Nova Aba';
+      card.querySelector('.tab-url').textContent = tab.url?.startsWith('data:') ? (tab.docId?'Pílula salva · '+(tab.format||'doc').toUpperCase():'Documento local') : tab.url || '';
+      const documentTab = isDocument(tab);
+      const ext = tab.format?.toUpperCase() || String(tab.filename || tab.title || '').match(/\.([a-z0-9]+)$/i)?.[1]?.toUpperCase();
+      card.querySelector('.tab-favicon').textContent = documentTab ? '[=]' : '◉';
+      if(!documentTab&&/^https?:\/\//i.test(tab.url||'')){const icon=card.querySelector('.tab-favicon');window.DI_ICON_LOADER?.resolveIcon(tab.url).then(url=>{if(!url||!icon.isConnected||!/^https?:\/\//i.test(url))return;const img=document.createElement('img');img.alt='';img.loading='lazy';img.style.cssText='width:100%;height:100%;object-fit:contain;border-radius:inherit';img.onerror=()=>{icon.textContent='◉';};img.src=url;icon.replaceChildren(img);}).catch(()=>{});}
+      card.querySelector('.tab-pill-kicker').textContent = documentTab ? (ext || 'DOC') : 'WEB';
+      
+      card.querySelector('.tab-card-main').setAttribute('aria-current', String(tab.id === data.activeId));
+      card.querySelector('.tab-card-main').setAttribute('aria-label', 'Abrir ' + (tab.title || 'Nova Aba'));
+      card.querySelector('.tab-title').title = tab.title || 'Nova Aba';
+      card.querySelector('.tab-card-main').addEventListener('click', e => {
+        setActiveTab(win, tab.id);
+        closeTabSwitcher();
+      });
+      card.querySelector('.tab-fav')?.addEventListener('click', e => {
+        e.preventDefault(); e.stopPropagation();
+        toggleFav(win, tab.id);
+      });
+      card.querySelector('.tab-copy')?.addEventListener('click', async function (e) {
+        e.preventDefault(); e.stopPropagation();
+        const original=!!tab.docId||typeof tab.originalText==='string';
+        const ok = original?await C.nebula.copyOriginal(tab):await copyTabUrl(tab.url || '');
+        this.textContent = ok ? '✓' : '!';
+        this.setAttribute('aria-label', ok ? (original?'Original copiado':'Link copiado') : 'Não foi possível copiar');
+        const status = document.getElementById('tabActionStatus');
+        if(status) status.textContent = ok ? (original?'Original copiado':'Link copiado') : 'Não foi possível copiar';
+        setTimeout(() => { if (this.isConnected) { this.textContent = '⧉'; this.setAttribute('aria-label','Copiar link'); } }, 1200);
+      });
+      if(tab.docId||typeof tab.originalText==='string'){const copy=card.querySelector('.tab-copy');copy.title='Copiar conteúdo original';copy.setAttribute('aria-label','Copiar conteúdo original');}
+      card.querySelector('.tab-download')?.addEventListener('click', e=>{e.stopPropagation();window.CobOS?.downloadTab(tab);});
+      card.querySelector('.tab-close')?.addEventListener('click', e => {
+        e.preventDefault(); e.stopPropagation();
+        removeTab(win, tab.id);
+      });
+      grid.appendChild(card);
+    });
+    grid.scrollLeft = previousScroll;
+    if (revealActive) requestAnimationFrame(() => {
+      const active = grid.querySelector('.tab-card.active');
+      if (active && grid.clientWidth) grid.scrollLeft = Math.max(0, active.offsetLeft - grid.offsetLeft);
+    });
+  }
+
+  function renderSymbolApps(win, grid) {
+    const buttons = [...document.querySelectorAll('#symbol-buttons-container > button[data-url]')];
+    const rail = document.getElementById('tabRailTitle');
+    const count = document.getElementById('tabRailCount');
+    if (rail) rail.textContent = 'Symbol Apps';
+    if (count) count.textContent = String(buttons.length);
+    if (!buttons.length) {
+      const empty = document.createElement('div');
+      empty.className = 'tab-empty';
+      empty.textContent = 'Adicione atalhos pelo + do Symbol Bar.';
+      grid.append(empty);
+    }
+    buttons.forEach((shortcut, index) => {
+      if (!validURL(shortcut.dataset.url)) return;
+      const card = document.createElement('div');
+      card.className = 'tab-card carrossel-cartao d49-symbol-app';
+      card.dataset.kind = 'url';
+      card.dataset.symbolUrl = shortcut.dataset.url;
+      card.innerHTML = `<div class="tab-card-inner"><button type="button" class="tab-card-main"><span class="tab-card-head"><span class="tab-pill-cover"><span class="tab-pill-kicker">APP</span><span class="tab-favicon"></span></span><span class="tab-card-info"><span class="tab-title"></span></span></span></button><div class="tab-card-footer"><span class="tab-status">Symbol App</span></div></div>`;
+      const title = shortcut.title || shortcut.getAttribute('aria-label') || 'App';
+      card.querySelector('.tab-title').textContent = title;
+      
+      const main = card.querySelector('.tab-card-main');
+      main.setAttribute('aria-label', 'Abrir ' + title);
+      main.onclick = () => window.CobOS?.openURL(shortcut.dataset.url, title, win);
+      const icon = card.querySelector('.tab-favicon');
+      const loaded = shortcut.querySelector('img:not([hidden])');
+      const fallback = shortcut.querySelector('svg');
+      if (loaded) {
+        const img = loaded.cloneNode(true);
+        img.onerror = () => icon.replaceChildren(fallback?.cloneNode(true) || document.createTextNode('◉'));
+        icon.append(img);
+      } else if (fallback) icon.append(fallback.cloneNode(true));
+      else icon.textContent = '◉';
+      grid.append(card);
+    });
+  }
+
+  async function renderVault(win,grid,epoch){
+    const title=document.getElementById('tabRailTitle'),count=document.getElementById('tabRailCount');
+    title.textContent='Pílulas salvas · Cofre';count.textContent='…';
+    const placeholder=document.createElement('div');placeholder.className='tab-empty';placeholder.textContent='Carregando pílulas…';grid.append(placeholder);
+    const current=()=>epoch===renderEpoch&&tabFilter==='vault'&&state.currentSwitcherWin===win;
+    const report=t=>{const el=document.getElementById('tabActionStatus');if(el)el.textContent=t;};
+    let docs;try{docs=await C.vault.list();}catch(_){if(current()){placeholder.textContent='Cofre indisponível neste navegador.';count.textContent='—';}return;}
+    if(!current())return;docs.sort((a,b)=>b.createdAt-a.createdAt);count.textContent=String(docs.length);
+    if(!docs.length){placeholder.textContent='Nenhuma pílula salva. Use [+] Colar ou [v] Importar.';return;}
+    grid.replaceChildren();
+    const data=getTabData(win);
+    docs.forEach((doc,i)=>{
+      const existing=data.tabs.find(t=>t.docId===doc.id),active=existing?.id===data.activeId;
+      const card=document.createElement('div');card.className='tab-card carrossel-cartao doc-pill'+(active?' active ativo':'');card.dataset.kind='document';card.dataset.docId=doc.id;
+      const type=(doc.name.match(/\.([^.]+)$/)?.[1]||'txt').toUpperCase();
+      card.innerHTML=`<div class="tab-card-inner"><button type="button" class="tab-card-main"><span class="tab-card-head"><span class="tab-pill-cover"><span class="tab-pill-kicker"></span><span class="tab-favicon">[=]</span></span><span class="tab-card-info"><span class="tab-title"></span><span class="tab-url"></span></span></span></button><div class="tab-card-footer"><span class="tab-status"></span><div class="tab-card-actions dp-acts"><button type="button" class="tab-action" data-pill-action="copy" title="Copiar original" aria-label="Copiar original">⧉</button><button type="button" class="tab-action" data-pill-action="download" data-action="download" title="Baixar original" aria-label="Baixar original"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></button><button type="button" class="tab-action" data-pill-action="delete" title="Excluir do cofre" aria-label="Excluir do cofre">×</button></div></div></div>`;
+      card.querySelector('.tab-pill-kicker').textContent=type;card.querySelector('.tab-title').textContent=doc.name;card.querySelector('.tab-title').title=doc.name;card.querySelector('.tab-url').textContent= Math.ceil(new Blob([doc.text]).size/1024)+' KB · original';card.querySelector('.tab-status').textContent=active?'Aba ativa':existing?'Já aberta':'Salva no cofre';
+      const main=card.querySelector('.tab-card-main');main.setAttribute('aria-label','Abrir '+doc.name);main.onclick=async()=>{main.disabled=true;try{await C.nebula.openSaved(doc,win);}catch(_){report('Não foi possível abrir.');}finally{main.disabled=false;}};
+      card.querySelector('[data-pill-action=copy]').onclick=async()=>report(await copyTabUrl(doc.text)?'Original copiado':'Não foi possível copiar');
+      card.querySelector('[data-pill-action=download]').onclick=()=>C.vault.download(doc);
+      card.querySelector('[data-pill-action=delete]').onclick=async()=>{if(!confirm('Excluir a pílula do cofre? Abas abertas serão preservadas.'))return;try{await C.vault.remove(doc.id);if(current())renderTabSwitcher(win);}catch(_){report('Não foi possível excluir.');}};
+      grid.append(card);
+    });
+  }
+
+  function openTabSwitcher(win) {
+    state.currentSwitcherWin = win || state.activeWindow;
+    if (!state.currentSwitcherWin) return;
+    document.getElementById('tabNewComposer')?.classList.remove('open');
+    tabFilter = 'all';
+    renderTabSwitcher(state.currentSwitcherWin, true);
+    const overlay = document.getElementById('tabSwitcherOverlay');
+    if (!overlay) return;
+    overlay.classList.add('open');
+    overlay.onclick = e => { if (e.target === overlay) closeTabSwitcher(); };
+  }
+
+  function closeTabSwitcher() {
+    ++renderEpoch;
+    document.getElementById('tabSwitcherOverlay')?.classList.remove('open');
+    state.currentSwitcherWin = null;
+  }
+
+})(window);
+
+
+
+
+</script>
+  <script data-engine="05-window-state.js" data-id="ifsw-05-window-state.js" data-source="modules/05-window-state.js" src="kard-b/js/43-05-window-state.js"></script>
+  <script data-engine="06-resize.js" data-id="ifsw-06-resize.js" data-source="modules/06-resize.js" src="kard-b/js/44-06-resize.js"></script>
+  <script data-engine="07-window-controls.js" data-id="ifsw-07-window-controls.js" data-source="modules/07-window-controls.js" src="kard-b/js/45-07-window-controls.js"></script>
+  <script data-engine="08-persistence.js" data-id="ifsw-08-persistence.js" data-source="modules/08-persistence.js" src="kard-b/js/46-08-persistence.js"></script>
+  <script data-engine="16-document-vault.js" data-id="ifsw-16-document-vault.js" data-source="modules/16-document-vault.js" data-src="kard-b/js/47-16-document-vault.js">
+
+/* Δ7.2 · armazenamento IndexedDB: arquivos originais e snapshots de sessões */
+(function(global){
+'use strict';
+const C=global.IFSWCore;
+let opening;
+function db(){
+  if(!opening) opening=new Promise((resolve,reject)=>{
+    try {
+      const req=indexedDB.open('IFSWDelta7Vault',1);
+      req.onupgradeneeded=()=>{const d=req.result; d.createObjectStore('documents',{keyPath:'id'});d.createObjectStore('sessions');};
+      req.onsuccess=()=>{const d=req.result;d.onversionchange=()=>{d.close();opening=null;};resolve(d);};
+      req.onerror=()=>reject(req.error);req.onblocked=()=>reject(new Error('Banco bloqueado por outra aba'));
+    } catch(e){reject(e);}
+  }).catch(e=>{opening=null;throw e;});
+  return opening;
+}
+async function op(store,mode,action){
+  const d=await db();
+  return new Promise((resolve,reject)=>{
+    const tx=d.transaction(store,mode),req=action(tx.objectStore(store));
+    tx.oncomplete=()=>resolve(req.result);tx.onabort=()=>reject(tx.error||req.error||new Error('Transação cancelada'));tx.onerror=()=>{};
+  });
+}
+const api={
+  async save(text,name){const id=global.crypto?.randomUUID?.()||'doc-'+Date.now()+'-'+Math.random().toString(36).slice(2);const doc={id,name,text,createdAt:Date.now()};await op('documents','readwrite',s=>s.put(doc));return doc;},
+  async update(doc){await op('documents','readwrite',s=>s.put(doc));return doc;},
+  get:id=>op('documents','readonly',s=>s.get(id)),
+  list:()=>op('documents','readonly',s=>s.getAll()),
+  remove:id=>op('documents','readwrite',s=>s.delete(id)),
+  readLegacySessions:()=>op('sessions','readonly',s=>s.get('delta45'+C.legacyNamespace)),
+  readSessions:()=>op('sessions','readonly',s=>s.get('delta45'+C.namespace)),
+  writeSessions:snapshot=>op('sessions','readwrite',s=>s.put(snapshot,'delta45'+C.namespace)),
+  download(doc){const url=URL.createObjectURL(new Blob([doc.text],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=url;a.download=doc.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+};
+C.vault=global.IFSWDocs=api;
+})(window);
+
+
+</script>
+  <script data-engine="37-tts-blocks.js" data-id="ifsw-37-tts-blocks.js" data-source="modules/37-tts-blocks.js" src="kard-b/js/48-37-tts-blocks.js"></script>
+  <script data-engine="43-book-beauty.js" data-id="ifsw-43-book-beauty.js" data-source="modules/43-book-beauty.js" src="kard-b/js/49-43-book-beauty.js"></script>
+  <script data-id="d41-tts-guard" data-source="assets/tts-guard.js" src="kard-b/js/50-tts-guard.js"></script>
+<script data-id="d41-document-render" data-source="assets/document-render.js" src="kard-b/js/51-document-render.js"></script>
+<script data-engine="17-frame-bridge.js" data-id="ifsw-17-frame-bridge.js" data-source="modules/17-frame-bridge.js" data-src="kard-b/js/52-17-frame-bridge.js">
+
+
+
+/* Direct SRC · trusted local apps only · Blob lifetime + opaque-origin fallback */
+(function(){'use strict';const C=window.IFSWCore,entries=new Map();
+function clear(f){const old=entries.get(f);if(old){URL.revokeObjectURL(old.url);entries.delete(f);}}
+function child(token,makeTools,beauty){const tools=makeTools();let nodes=[],marked=null;
+ const norm=v=>({dark:'night',night:'night',light:'day',day:'day',sunset:'sunset'})[String(v||'').toLowerCase()]||null;
+ const fromMeta=v=>({'#000':'night','#000000':'night','#0b1020':'night','#fff':'day','#ffffff':'day','#f4f4f4':'day','#d0e9ff':'day','#fb923c':'sunset'})[String(v||'').toLowerCase()]||null;
+ const snap=()=>[document.documentElement?.dataset.theme||'',document.body?.dataset.theme||'',document.querySelector('meta[name="theme-color"]')?.content||'',document.body?.dataset.mode||''];let prev=[],themeReady=false;
+ function applyTheme(mode){const m=norm(mode);if(!m)return;const d=document.documentElement,b=document.body;const mapped=v=>['dark','light'].includes(v)?(m==='day'?'light':'dark'):m;if(window.DualTheme?.set&&window.DualTheme.get?.()!==m)window.DualTheme.set(m);else{if(d.dataset.theme||beauty)d.dataset.theme=mapped(d.dataset.theme);if(b?.dataset.theme)b.dataset.theme=mapped(b.dataset.theme);if(b?.dataset.mode)b.dataset.mode=mapped(b.dataset.mode);const meta=document.querySelector('meta[name="theme-color"]');if(meta&&fromMeta(meta.content))meta.content=({night:'#0b1020',day:'#d0e9ff',sunset:'#fb923c'})[m];}prev=snap();themeReady=true;}
+ function watchTheme(){prev=snap();new MutationObserver(()=>{const next=snap();if(themeReady){for(let i=0;i<next.length;i++){if(next[i]===prev[i])continue;const mode=i===2?fromMeta(next[i]):norm(next[i]);if(mode){parent.postMessage({type:'IFSW_THEME_REQUEST',token,theme:mode},'*');break;}}}prev=next;}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['data-theme','data-mode','content']});parent.postMessage({type:'IFSW_THEME_READY',token},'*');}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watchTheme,{once:true});else watchTheme();
+
+ function mark(i,color){
+   if(marked){const {node,outline,offset,radius}=marked;node.style.outline=outline;node.style.outlineOffset=offset;node.style.borderRadius=radius;marked=null;}
+   const node=nodes[i];if(!node)return;
+   marked={node,outline:node.style.outline,offset:node.style.outlineOffset,radius:node.style.borderRadius};
+   node.style.outline='2px solid '+color;node.style.outlineOffset='2px';node.style.borderRadius='8px';
+ }
+ addEventListener('message',e=>{const d=e.data;if(e.source!==parent)return;if(beauty&&d?.type==='IFSW_D62_SONETO'&&d.token===token){document.querySelectorAll('[data-action=soneto]').forEach(b=>{b.classList.toggle('soneto-playing',!!d.playing);b.setAttribute('aria-pressed',String(!!d.playing));});return;}if(d?.type==='IFSW_THEME_SYNC'&&d.token===token){applyTheme(d.theme);return;}if(d?.type==='IFSW_BLOCK_MARK'&&d.token===token)mark(d.index,d.color);
+ if (beauty && d?.type === 'IFSW_D55_ACTION' && d.token === token) {
+   if (d.action === 'd41_workspace') {
+     const panel = document.querySelector('.doc-workspace-acc') || document.querySelector('.d41-workspace');
+     if (panel) {
+       if (panel.tagName === 'DETAILS') panel.open = !panel.open;
+       else panel.hidden = !panel.hidden;
+       if (panel.open || !panel.hidden) panel.scrollIntoView({block:'nearest'});
+     }
+     return;
+   }
+   if (d.action === 'meta') {
+     const root=document.getElementById('root');if(!root)return;
+     const meta=root.querySelector('[data-layer="meta"]');if(!meta)return;
+     const on=root.dataset.d59Meta!=='on';root.dataset.d59Meta=on?'on':'off';
+     root.classList.toggle('filter-active',on);
+     root.querySelectorAll('[data-layer]').forEach(n=>n.classList.toggle('layer-hidden',on&&n.dataset.layer!=='meta'));
+     return;
+   }
+   if (d.action === 'd41_read' || d.action === 'soneto') {
+     nodes = tools.scan(document);
+     const blocks = nodes.map(tools.text).filter(Boolean);
+     parent.postMessage({type:'IFSW_BEAUTY_ACTION',token,action:d.action,blocks,text:blocks.join('\n\n')},'*');
+   }
+   return;
+ }
+if(beauty&&d?.type==='IFSW_BOOK_THEME'&&d.token===token){document.documentElement.dataset.theme=d.theme;for(const [k,v] of [['--grad-a',d.primary],['--grad-b',d.secondary]])if(v)document.documentElement.style.setProperty(k,v);}if(beauty&&d?.type==='IFSW_BOOK_NAV'){if(d.action==='top')scrollTo({top:0,behavior:'smooth'});else if(d.action==='next')Array.from(document.querySelectorAll('h1,h2,h3,h4')).find(x=>x.getBoundingClientRect().top>100)?.scrollIntoView({behavior:'smooth'});}});
+ document.addEventListener('click',e=>{if(!e.isTrusted)return;const el=e.target;if(!el?.closest)return;const tabTog=beauty&&el.closest('[data-tabelista-toggle]');
+if(tabTog){e.preventDefault();const card=tabTog.closest('.tabelista-card');const isList=card.dataset.tabelistaMode!=='table';card.dataset.tabelistaMode=isList?'table':'list';card.querySelector('.tabelista-list').hidden=isList;card.querySelector('.tabelista-table').hidden=!isList;tabTog.classList.toggle('active',!isList);tabTog.textContent=isList?'▦ Modo Tabela':'🧬 Tabelista · Lista';return;}
+const hPrev=beauty&&el.closest('[data-html-preview]');
+if(hPrev){e.preventDefault();const pre=hPrev.closest('pre');const box=pre.querySelector('.html-sandbox-box');box.hidden=!box.hidden;hPrev.classList.toggle('active',!box.hidden);if(!box.hidden){const ta=pre.querySelector('.html-editor-ta');const codeEl=pre.querySelector('code');box.querySelector('iframe').srcdoc=(ta&&ta.value)?ta.value:codeEl.textContent;}return;}
+const hEdit=beauty&&el.closest('[data-html-editor]');
+if(hEdit){e.preventDefault();const pre=hEdit.closest('pre');const ebox=pre.querySelector('.html-editor-box');const ta=ebox.querySelector('textarea');const codeEl=pre.querySelector('code');ebox.hidden=!ebox.hidden;hEdit.classList.toggle('active',!ebox.hidden);if(!ebox.hidden&&!ta.dataset.wired){ta.value=codeEl.textContent;ta.dataset.wired='1';ta.addEventListener('input',()=>{codeEl.textContent=ta.value;const sbox=pre.querySelector('.html-sandbox-box');if(!sbox.hidden)sbox.querySelector('iframe').srcdoc=ta.value;});}return;}
+const layBtn=beauty&&el.closest('[data-layer-filter]');
+if(layBtn){e.preventDefault();const f=layBtn.dataset.layerFilter;const root=document.getElementById('root');const all=!f||f==='all';root.classList.toggle('filter-active',!all);root.querySelectorAll('[data-layer]').forEach(n=>n.classList.toggle('layer-hidden',!all&&n.dataset.layer!==f));document.querySelectorAll('[data-layer-filter]').forEach(b=>b.classList.toggle('active-filter',b.dataset.layerFilter===(f||'all')));return;}
+const stBtn=beauty&&el.closest('[data-style]');
+if(stBtn){e.preventDefault();const st=stBtn.dataset.style;document.documentElement.classList.remove('theme-gold','theme-thermal');if(st==='gold')document.documentElement.classList.add('theme-gold');if(st==='thermal')document.documentElement.classList.add('theme-thermal');return;}
+const action=beauty&&el.closest('[data-beauty-copy],[data-sfx],button[data-action]');if(action){e.preventDefault();if(action.dataset.action==='d41_workspace'){const p=document.querySelector('.d41-workspace');if(p){p.hidden=!p.hidden;if(!p.hidden)p.scrollIntoView({block:'nearest'});}return;}if(action.dataset.action==='abrir-tudo'){document.querySelectorAll('details.acc').forEach(d=>d.open=true);return;}if(action.dataset.action==='fechar-tudo'){document.querySelectorAll('details.acc').forEach(d=>d.open=false);return;}if(action.dataset.action==='pdf'){window.print();return;}if(action.dataset.action==='copiar-tudo'){const root=document.getElementById('root');const raw=root?.innerText||'';const chrome=root?.querySelector(':scope > .d68-sticky-tools')?.innerText||'';const t=chrome&&raw.startsWith(chrome)?raw.slice(chrome.length).trimStart():raw;parent.postMessage({type:'IFSW_BEAUTY_ACTION',token,action:'copy',copied:false,text:t},'*');return;}if(action.dataset.action==='soneto'){nodes=tools.scan(document);const blocks=nodes.map(tools.text).filter(Boolean);parent.postMessage({type:'IFSW_BEAUTY_ACTION',token,action:'soneto',blocks,text:blocks.join('\n\n')},'*');return;}const copy=action.hasAttribute('data-beauty-copy');const host=action.parentElement.cloneNode(true);host.querySelectorAll('.copy-hint').forEach(n=>n.remove());const text=copy?(action.parentElement.matches('.list-card')?[...host.querySelectorAll('li')].map(n=>n.textContent.trim()).join('\n'):host.textContent.trim()):'';const msg={type:'IFSW_BEAUTY_ACTION',token,action:copy?'copy':action.hasAttribute('data-sfx')?'sfx':action.dataset.action,desc:action.dataset.sfx||'',label:action.textContent.trim(),text:action.dataset.action==='d41_transform'?document.querySelector('.d41-workspace textarea')?.value||'':action.dataset.action==='md'?tools.scan(document).map(tools.text).join('\n\n'):text,...(action.dataset.action==='d41_read'?{blocks:(nodes=tools.scan(document)).map(tools.text)}:{})};if(copy&&navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>parent.postMessage({...msg,copied:true},'*'),()=>parent.postMessage(msg,'*'));}else parent.postMessage(msg,'*');return;}if(el.closest(tools.ignore))return;const owner=document.documentElement.dataset.ttsOwner||document.body?.dataset.ttsOwner;if(owner==='document'||(owner!=='session'&&(window.IFSWCore||window.KOBBus||window.DualTTS||window.TrinityTTS)))return;try{if(parent.document)return;}catch(_){}const c=el.closest(tools.controls);if(c){const text=c.hasAttribute('data-speak')?c.getAttribute('data-speak')||c.getAttribute('aria-label')||c.textContent:c.hasAttribute('data-kob-tts')?c.innerText:'';if(text)parent.postMessage({type:'IFSW_DIRECT_CLICK',token,text:String(text)},'*');return;}
+ nodes=tools.scan(document);const n=tools.pick(el,nodes);if(!n)return;parent.postMessage({type:'IFSW_DIRECT_BLOCKS',token,blocks:nodes.map(tools.text),index:nodes.indexOf(n)},'*');},true);
+}
+function syncBeauty(f){const v=entries.get(f);if(!v?.beauty||f.getAttribute('src')!==v.url)return;const l=window.KOBLayers?.current,arch=window.KOBArchRuntime?.config?.();f.contentWindow?.postMessage({type:'IFSW_BOOK_THEME',token:v.token,theme:document.documentElement.dataset.theme||'night',primary:l?.primary||arch?.theme?.primary,secondary:l?.secondary||arch?.theme?.secondary},'*');}
+function mount(f,html){clear(f);const doc=new DOMParser().parseFromString(html,'text/html');doc.querySelectorAll('script[data-ifsw-doc-bridge]').forEach(n=>n.remove());if(!doc.querySelector('base[href]')&&/^(https?:|file:)/.test(document.baseURI)){const base=doc.createElement('base');base.href=document.baseURI;doc.head.prepend(base);}const beauty=doc.documentElement.hasAttribute('data-ifsw-beauty');
+if (beauty && doc.documentElement.dataset.kobDocumentWorkspace !== 'on') doc.querySelectorAll('.doc-workspace-acc,.d41-workspace,[data-action="d41_workspace"]').forEach(n=>n.remove());if(beauty&&window.KOBBeauty&&!doc.querySelector('[data-ifsw-beauty-css]')){const st=doc.createElement('style');st.dataset.ifswBeautyCss='';st.textContent=window.KOBBeauty.css;doc.head.append(st);}if(beauty&&!doc.querySelector('style[data-d52-day-fix]')){
+  const style=doc.createElement('style');
+  style.dataset.d52DayFix='';
+  style.textContent="/* Δ52 — Day only. Applies inside Beauty documents, including restored ones. */\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) {\n  --d52-doc-action-bg: rgba(249, 251, 253, .92);\n  --d52-doc-action-ink: #26374a;\n  --d52-doc-action-border: rgba(40, 60, 82, .18);\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(details.doc-workspace-acc,.d41-workspace,.d41-book-tools) {\n  background: var(--d52-doc-action-bg) !important;\n  color: var(--d52-doc-action-ink) !important;\n  border-color: var(--d52-doc-action-border) !important;\n  box-shadow: none !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.doc-workspace-acc > summary,.ws-body,.ws-sum-hint,.ws-title) {\n  color: var(--d52-doc-action-ink) !important;\n  border-color: var(--d52-doc-action-border) !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.copy-hint,.d41-book-tools button,.d41-workspace button,.doc-workspace-acc .btn,.root-mini-dots .mini-dot,.soneto-dot-root,.tabelista-bar .dopamine-pill,.html-pill-bar .dopamine-pill) {\n  background: var(--d52-doc-action-bg) !important;\n  color: var(--d52-doc-action-ink) !important;\n  border: 1px solid var(--d52-doc-action-border) !important;\n  box-shadow: none !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.doc-workspace-acc .btn.active-filter,.doc-workspace-acc .btn.primary,.root-mini-dots .mini-dot.active-filter,.dopamine-pill.active,.soneto-dot-root.soneto-playing) {\n  background: #d9eaf5 !important;\n  color: #124d72 !important;\n  border-color: #7ba9c3 !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) .d41-workspace textarea {\n  background: #fff9 !important;\n  color: #26374a !important;\n  border-color: var(--d52-doc-action-border) !important;\n}\n";
+  doc.head.append(style);
+}
+if (beauty) {
+  doc.querySelectorAll('style[data-d54-actions]').forEach(node => node.remove());
+  const style = doc.createElement('style');
+  style.dataset.d54Actions = '';
+  style.textContent = "/* \u039454 \u2014 global Beauty action language, scoped to document controls. */\nhtml { --d54-action-bg: rgba(255,255,255,.07); --d54-action-ink: var(--ink,#e4ecff); --d54-action-line: rgba(255,255,255,.15); }\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) { --d54-action-bg: rgba(120,140,160,.10); --d54-action-ink:#26374a; --d54-action-line:rgba(60,80,100,.18); }\n.d41-book-tools { display:flex!important; flex-wrap:nowrap!important; gap:6px!important; overflow-x:auto!important; background:transparent!important; backdrop-filter:none!important; padding:6px 2px!important; }\nhtml .d41-book-tools button,html .d41-workspace button,html .doc-workspace-acc .btn,html .copy-hint { flex:0 0 auto; border-radius:999px!important; background:var(--d54-action-bg)!important; color:var(--d54-action-ink)!important; border:1px solid var(--d54-action-line)!important; box-shadow:none!important; }\nhtml .d41-book-tools button { min-height:36px!important; padding:6px 11px!important; font-size:11px!important; }\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.d41-book-tools button,.d41-workspace button,.doc-workspace-acc .btn,.copy-hint) { background:var(--d54-action-bg)!important; color:var(--d54-action-ink)!important; border-color:var(--d54-action-line)!important; }\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.doc-workspace-acc .btn.active-filter,.doc-workspace-acc .btn.primary) { background:#d9eaf5!important; color:#124d72!important; }\n";
+  doc.head.append(style);
+}
+if (beauty) {
+  const style = doc.createElement('style');
+  style.dataset.d55Contrast = '';
+  style.textContent = "/* \u039455 \u00b7 contrast only, preserve component surfaces and action boundaries. */\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.d41-workspace,.doc-workspace-acc) {\n  background: rgba(120,140,160,.06) !important;\n  color: #26374a !important;\n  border: 1px solid rgba(60,80,100,.18) !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.d41-workspace summary,.doc-workspace-acc summary,.ws-title,.ws-sum-hint,.copy-hint,.d41-book-tools button,.doc-workspace-acc .btn) {\n  color: #26374a !important;\n}\nhtml:is([data-theme=\"day\"],[data-theme=\"light\"]) :is(.copy-hint,.d41-workspace button,.doc-workspace-acc .btn,.d41-book-tools button) {\n  border-color: rgba(60,80,100,.22) !important;\n}\n";
+  doc.head.append(style);
+}
+if (beauty) {
+    delete doc.documentElement.dataset.d55HeaderTools;
+    if (doc.documentElement.dataset.kobDocumentTools === 'off') {
+        doc.querySelectorAll('.d68-sticky-tools,.d41-book-tools,.root-mini-dots,.soneto-dot-root').forEach(n=>n.remove());
+    }
+}
+/* Δ62 · copy restored in the original mini-dots row. */
+if (beauty) {
+  const row=doc.querySelector('.root-mini-dots');
+  if(row){let copy=row.querySelector('[data-action="copiar-tudo"]');if(!copy){copy=doc.createElement('button');copy.type='button';copy.className='mini-dot';copy.dataset.action='copiar-tudo';row.append(copy);}copy.title='Copiar tudo';copy.setAttribute('aria-label',copy.title);copy.innerHTML='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>';}
+  const style=doc.createElement('style');style.textContent='html[data-d55-header-tools] #root .root-mini-dots [data-action="copiar-tudo"],html #root .root-mini-dots [data-action="copiar-tudo"]{display:inline-grid!important;place-items:center;visibility:visible!important}';doc.head.append(style);
+}
+/* Δ68 · Reorganiza os nós existentes, inclusive HTML Beauty salvo no Vault. */
+if (beauty) {
+    const root = doc.querySelector('#root.md');
+    const row = root?.querySelector('.root-mini-dots');
+    const soneto = root?.querySelector('.soneto-dot-root');
+    if (root && row) {
+        let sticky = root.querySelector(':scope > .d68-sticky-tools');
+        if (!sticky) {
+            sticky = doc.createElement('div');
+            sticky.className = 'd68-sticky-tools';
+            sticky.setAttribute('data-tts-ignore', '');
+            root.prepend(sticky);
+        }
+        if (row.parentElement !== sticky) sticky.prepend(row);
+        if (soneto && soneto.parentElement !== sticky) sticky.append(soneto);
+        // No Classic, mantém a barra de leitura original no mesmo sticky.
+        const tools = doc.querySelector('.d41-book-tools');
+        if (tools && tools.parentElement !== sticky) sticky.append(tools);
+        window.Delta41Document.placeSpeechIcons(sticky, row);
+    }
+    doc.querySelectorAll('style[data-d68-sticky],style[data-kob-doc-layout]').forEach(n=>n.remove());
+    const layout=doc.createElement('style');
+    layout.dataset.kobDocLayout='';
+    layout.textContent=window.Delta41Document.layoutCSS;
+    doc.head.append(layout);
+}
+const source='<!DOCTYPE html>\n'+doc.documentElement.outerHTML;let runtime=source,token=null;if(true){token=Array.from(crypto.getRandomValues(new Uint32Array(4)),n=>n.toString(16).padStart(8,'0')).join('');const script=doc.createElement('script');script.dataset.ifswDocBridge='';script.textContent='('+child.toString()+')('+JSON.stringify(token)+','+blockTools.toString()+','+JSON.stringify(beauty)+');';doc.head.prepend(script);runtime='<!DOCTYPE html>\n'+doc.documentElement.outerHTML;}const url=URL.createObjectURL(new Blob([runtime],{type:'text/html;charset=utf-8'}));entries.set(f,{url,source,token,beauty});if(beauty)f.addEventListener('load',()=>syncBeauty(f),{once:true});f.setAttribute('sandbox','allow-scripts allow-forms allow-downloads allow-popups');f.src=url;f.removeAttribute('srcdoc');}
+C.frameBridge={mount,clear,sonetoState(f,tabId,playing){const v=entries.get(f);if(v?.beauty&&C.getActiveTab(f.closest('.session-window'))?.id===tabId)f.contentWindow?.postMessage({type:'IFSW_D62_SONETO',token:v.token,playing},'*');},headerAction(f,action){const v=entries.get(f);if(!v?.beauty||f.getAttribute('src')!==v.url||!['d41_read','soneto','meta'].includes(action))return false;if(action==='soneto'&&window.Delta62Soneto){window.Delta62Soneto.toggle(f);return true;}f.contentWindow?.postMessage({type:'IFSW_D55_ACTION',token:v.token,action},'*');return true;},theme(f,theme){const v=entries.get(f);if(v?.token&&f.getAttribute('src')===v.url)f.contentWindow?.postMessage({type:'IFSW_THEME_SYNC',token:v.token,theme},'*');},mark(f,index,color){const v=entries.get(f);if(v?.token)f.contentWindow?.postMessage({type:'IFSW_BLOCK_MARK',token:v.token,index,color},'*');},source:f=>entries.get(f)?.url===f?.getAttribute('src')?entries.get(f)?.source??null:null};
+window.addEventListener('message',e=>{const d=e.data;if(!['IFSW_DIRECT_CLICK','IFSW_DIRECT_BLOCKS','IFSW_BEAUTY_ACTION','IFSW_THEME_REQUEST','IFSW_THEME_READY'].includes(d?.type))return;if(e.origin!=='null'&&e.origin!==location.origin)return;const pair=[...entries].find(([f,v])=>f.isConnected&&f.contentWindow===e.source&&v.token&&v.token===d.token&&f.getAttribute('src')===v.url);if(!pair)return;const f=pair[0];if(d.type==='IFSW_THEME_READY'){C.frameBridge.theme(f,window.DualTheme?.get()||'night');return;}if(d.type==='IFSW_THEME_REQUEST'){if(window.CobTheme?.normalize(d.theme)&&window.CobTheme.get()!==window.CobTheme.normalize(d.theme))window.CobTheme.set(d.theme);return;}if(d.type==='IFSW_BEAUTY_ACTION'){window.KOBBookActions?.handle(f,d);return;}if(!window.Delta41TTS.allow(f,e))return;try{if(f.contentDocument)return;}catch(_){}const win=f.closest('.session-window');if(!win||win.dataset.suspended==='true'||win.classList.contains('minimized'))return;C.bringToFront(win);C.touchSession(win.id);if(window.DualTTS?.get()&&window.KOBBus?.clickMode!=='off'){if(d.type==='IFSW_DIRECT_BLOCKS'&&Array.isArray(d.blocks)&&d.blocks.every(x=>typeof x==='string')&&Number.isInteger(d.index))window.KOBLLUX?.readRemoteBlocks(f,d.blocks,d.index);else if(typeof d.text==='string')window.KOBBus?.speak(d.text);}});
+for(const evt of ['dual:theme-change','kob:arch','kob:profile-layers'])window.addEventListener(evt,()=>queueMicrotask(()=>{for(const f of entries.keys())syncBeauty(f);}));
+new MutationObserver(()=>{for(const f of entries.keys())if(!f.isConnected)clear(f);}).observe(document.documentElement,{childList:true,subtree:true});
+})();
+
+
+
+
+</script>
+  <script type="application/json" id="g39-payloads"></script>
+<script src="kard-b/payloads/53-g39-payloads.json.load.js" data-d45-payload-loader></script>
+<script id="d50-source-assets" type="application/json"></script>
+<script src="kard-b/payloads/54-d50-source-assets.json.load.js" data-d45-payload-loader></script>
+<script data-id="d50-assets" src="kard-b/js/55-d50-assets.js"></script>
+<script data-engine="09-bootstrap.js" data-id="ifsw-09-bootstrap.js" data-source="modules/09-bootstrap.js" src="kard-b/js/56-09-bootstrap.js"></script>
+  <script data-engine="10-ubase.js" data-id="ifsw-10-ubase.js" data-source="modules/10-ubase.js" src="kard-b/js/57-10-ubase.js"></script>
+  <script data-id="d41-nebula41" data-source="assets/nebula41.js" src="kard-b/js/58-nebula41.js"></script>
+  <script data-engine="12-tts.js" data-id="ifsw-12-tts.js" data-source="modules/12-tts.js" src="kard-b/js/59-12-tts.js"></script>
+  <script data-engine="13-sfx.js" data-id="ifsw-13-sfx.js" data-source="modules/13-sfx.js" src="kard-b/js/60-13-sfx.js"></script>
+  <script data-engine="14-theme.js" data-id="ifsw-14-theme.js" data-source="modules/14-theme.js" src="kard-b/js/61-14-theme.js"></script>
+  <script data-engine="15-header.js" data-id="ifsw-15-header.js" data-source="modules/15-header.js" src="kard-b/js/62-15-header.js"></script>
+  <script data-engine="38-tts-chunker.js" data-id="ifsw-38-tts-chunker.js" data-source="modules/38-tts-chunker.js" src="kard-b/js/63-38-tts-chunker.js"></script>
+  <script data-engine="39-kob-bus.js" data-id="ifsw-39-kob-bus.js" data-source="modules/39-kob-bus.js" src="kard-b/js/64-39-kob-bus.js"></script>
+  <script data-engine="40-archetypes-data.js" data-id="ifsw-40-archetypes-data.js" data-source="modules/40-archetypes-data.js" src="kard-b/js/65-40-archetypes-data.js"></script>
+  <script data-engine="41-arch-loader-bridge.js" data-id="ifsw-41-arch-loader-bridge.js" data-source="modules/41-arch-loader-bridge.js" data-src="kard-b/js/66-41-arch-loader-bridge.js">
+
+/* 041 · loader ⇄ tema ⇄ voz ⇄ música */
+(()=>{if(window.KOB_ARCH_BRIDGE)return;let busy=false;
+function apply(a){if(!a?.id||busy)return;busy=true;try{const id=a.id.toUpperCase();document.body.dataset.arch=id;document.body.dataset.voiceArch=a.id.toLowerCase();window.KOBArchRuntime?.apply(a);window.KOB_ARCHSWITCH?.(id);window.KOBArch?.setVoice?.(id);window.dispatchEvent(new CustomEvent('kob:arch',{detail:{arch:id}}));}finally{busy=false;}}
+window.addEventListener('KXAT_ARCH_CHANGED',e=>apply(e.detail));window.addEventListener('KXAT_ARCH_LOADED',e=>apply(window.KOBLLUX_ARCH_LOADER?.getActive?.()||e.detail?.archetypes?.[0]));window.KOB_ARCH_BRIDGE={apply,version:'87-Delta74',reloadHook(){return !!window.KOBLLUX},get arch(){return document.body.dataset.arch},get loaderActive(){return !!window.KOBLLUX_ARCH_LOADER?.getArchetypes?.()?.length}};})();
+
+
+</script>
+  <script data-engine="42-kob.js" data-id="ifsw-42-kob.js" data-source="modules/42-kob.js" src="kard-b/js/67-42-kob.js"></script>
+  <script data-engine="44-book-actions.js" data-id="ifsw-44-book-actions.js" data-source="modules/44-book-actions.js" src="kard-b/js/68-44-book-actions.js"></script>
+  <script data-engine="45-profile-voice.js" data-id="ifsw-45-profile-voice.js" data-source="modules/45-profile-voice.js" src="kard-b/js/69-45-profile-voice.js"></script>
+  <script data-engine="46-di-icon.js" data-id="ifsw-46-di-icon.js" data-source="modules/46-di-icon.js" src="kard-b/js/70-46-di-icon.js"></script>
+  <script data-engine="70-transition-melody.js" data-id="ifsw-70-transition-melody.js" data-source="modules/70-transition-melody.js" src="kard-b/js/71-70-transition-melody.js"></script>
+  <script data-engine="47-cob-theme-sync.js" data-id="ifsw-47-cob-theme-sync.js" data-source="modules/47-cob-theme-sync.js" src="kard-b/js/72-47-cob-theme-sync.js"></script>
+  <script data-engine="48-cobos.js" data-id="ifsw-48-cobos.js" data-source="modules/48-cobos.js" src="kard-b/js/73-48-cobos.js"></script>
+
+<script data-kob-patch="beauty-v5" data-id="ifsw-patch-31.js" data-source="modules/patch-31.js" src="kard-b/js/74-patch-31.js"></script>
+<script data-native81="" data-id="ifsw-patch-32.js" data-source="modules/patch-32.js" src="kard-b/js/75-patch-32.js"></script>
+<script data-id="d41-fleet" data-source="assets/fleet.js" src="kard-b/js/76-fleet.js"></script>
+<script data-id="d41-universe41" data-source="assets/universe41.js" src="kard-b/js/77-universe41.js"></script>
+<script data-id="d41-book-actions41" data-source="assets/book-actions41.js" src="kard-b/js/78-book-actions41.js"></script>
+<script data-id="d41-injector" data-source="assets/injector.js" src="kard-b/js/79-injector.js"></script>
+<script data-id="d41-home-bridge" data-source="assets/home-bridge.js" src="kard-b/js/80-home-bridge.js"></script>
+
+<script data-id="d45-controls" src="kard-b/js/81-d45-controls.js"></script>
+
+<script data-id="d47-gallery" src="kard-b/js/82-d47-gallery.js"></script>
+<script data-id="d50-orb" src="kard-b/js/83-d50-orb.js"></script>
+
+<script data-id="d55-view-actions" src="kard-b/js/84-d55-view-actions.js"></script>
+<script data-id="d58-rollout" src="kard-b/js/85-d58-rollout.js"></script>
+
+<script data-id="d59-symbol" src="kard-b/js/86-d59-symbol.js"></script>
+
+<script data-id="d59-main" src="kard-b/js/87-d59-main.js"></script>
+
+
+<script data-id="d61-idle" src="kard-b/js/88-d61-idle.js"></script>
+<script type="text/plain" id="d65-tone-inline"></script>
+<script src="kard-b/payloads/89-d65-tone-inline.js.txt.load.js" data-d45-payload-loader></script>
+<link rel="stylesheet" href="kard-b/css/90-d65-sonoro-style.css" data-id="d65-sonoro-style">
+<script data-id="d65-sonoro" src="kard-b/js/91-d65-sonoro.js"></script>
+
+<script data-id="d71-intro" src="kard-b/js/92-d71-intro.js"></script>
+
+<link rel="stylesheet" href="kard-b/css/93-d72-kob-original-skin.css" data-id="d72-kob-original-skin">
+<script data-id="d72-kob-symbol-adapter" src="kard-b/js/94-d72-kob-symbol-adapter.js"></script>
+
+
+
+  <!-- Ambient Blobs -->
+ <!-- <div class="ambient-light"><div class="blob blob-1"></div><div class="blob blob-2"></div></div> -->
+  <div id="snap-zone"></div>
+  <div id="snap-zone-bottom"></div>
+  <div class="toaster-wrap" id="kard-toaster-wrap"></div>
+
+  <!-- CONTAINER PARA CENTRALIZAR INICIALMENTE -->
+  <div class="container" id="kard-stage">
+    <div class="fusion-card closed" id="mainCard">
+<div class="blob blob-1"></div><div class="blob blob-2"></div>
+      <div class="card-header" id="cardHeader">
+        <div class="avatar-slot" id="avatarTarget" title="Orbe de identidade"></div>
+        <div class="text-block">
+          <div class="greeting-row">
+            <span class="txt-thin" id="lblHello">Oi,</span>
+            <span id="lblName" hidden="">Convidado</span>
+            <input id="inputUser" class="txt-heavy kard-name-input" type="text" value="Convidado" maxlength="70" autocomplete="nickname" aria-label="Nome do usuário" data-guest="true">
+          </div>
+          <div class="brand-dual">DUAL</div>
+        </div>
+        <div class="clock-widget">
+          <div class="time-display" id="clockTime">00:00</div>
+          <span class="status-led" id="heartbeatStatus"><span class="heartbeat-dot" aria-hidden="true"></span><span id="heartbeatText">LOCAL</span></span>
+        </div>
+        <button class="hud-menu-btn" id="hudMenuBtn" aria-label="Menu rápido" title="Menu Rápido"><i data-lucide="menu"></i></button>
+      </div>
+      
+      <button type="button" class="orb-menu-trigger" id="orbMenuTrigger" aria-label="Menu rápido"><i data-icon="more-horizontal"></i></button>
+      <div class="drag-handle"></div>
+
+      <div class="small-preview" id="smallPreview" title="Prévia do Kard">
+        <div class="mini-avatar" id="smallMiniAvatar"></div>
+        <div class="small-text" id="smallText">Aguardando ativação...</div>
+        <button type="button" id="fusionGoPreview" class="small-btn kard-go" aria-label="Iniciar agora">INICIAR</button>
+        <div class="ident-badge" id="smallIdent">--</div>
+      </div>
+
+      <div class="card-body" id="cardBody">
+        <!-- Crystal · input independente da identidade -->
+        <div class="input-wrapper stagger-item">
+          <form id="crystalForm" class="crystal-form">
+            <textarea id="kardMessageInput" rows="1" maxlength="12000" placeholder="Cristalize sua mensagem..." aria-label="Mensagem para cristalizar"></textarea>
+            <button type="submit" id="crystalSend" class="crystal-send" aria-label="Cristalizar mensagem" title="Cristalizar mensagem" disabled="">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 10-10 10L2 12Z"></path><path d="M7 12h10m-4-4 4 4-4 4"></path></svg>
+            </button>
+          </form>
+          <details id="crystalLast" hidden="">
+            <summary>Última mensagem cristalizada</summary>
+            <pre id="crystalText"></pre>
+            <button type="button" id="crystalCopy" class="small-btn">COPIAR</button>
+            <button type="button" id="crystalEdit" class="small-btn">EDITAR</button>
+          </details>
+        </div>
+        <!-- 03 · CONTA / SUPABASE AUTH -->
+        <details class="kard-auth stagger-item" aria-label="Conta Dual" open="">
+          <summary class="auth-top">
+            <div><span class="section-title">IDENTIDADE DUAL</span><h2>Minha conta</h2></div>
+            <span id="authBadge" class="auth-badge">LOCAL</span>
+          </summary>
+          <form id="kblx-form" class="kblx-vdr-form">
+              <label id="kblx-rotulo-nome" hidden="">Nome de exibição
+                <input id="kblx-vdr-nome" autocomplete="nickname" maxlength="70" placeholder="Como quer ser chamado?">
+              </label>
+              <label id="kblx-rotulo-email">E-mail
+                <input id="kb-fin" type="email" autocomplete="username" maxlength="254" required="" placeholder="seu@email.com">
+              </label>
+              <label id="kblx-rotulo-senha">Senha
+                <input id="kblx-vdr-senha" type="password" autocomplete="current-password" maxlength="128" required="" placeholder="Digite sua senha">
+              </label>
+              <button id="kblx-submit" class="auth-button primary" type="submit" disabled="">Entrar</button>
+              <button id="kblx-recuperar" class="auth-link" type="button" disabled="">Esqueci minha senha</button>
+              <p id="kblx-ou">ou</p>
+              <div id="kblx-google-wrap"><button id="kblx-google" class="auth-button google" type="button" disabled=""><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.6 4.6 0 0 1-2 3v2.6h3.3c1.9-1.8 2.9-4.4 2.9-7.5Z"></path><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.7-2.3l-3.3-2.6c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.2H3v2.7A10 10 0 0 0 12 22Z"></path><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.4H3a10 10 0 0 0 0 9.2l3.4-2.7Z"></path><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A9.6 9.6 0 0 0 12 2a10 10 0 0 0-9 5.4l3.4 2.7C7.2 7.7 9.4 5.9 12 5.9Z"></path></svg> Continuar com Google</button></div>
+              <button id="kblx-cadastrar" class="auth-link" type="button" disabled="">Criar conta grátis</button>
+              <button id="kblx-voltar" class="auth-link" type="button" hidden="">Voltar à entrada</button>
+              <p id="kblx-provedores" hidden=""></p>
+            </form>
+            <div id="kblx-conta" hidden="">
+              <p id="kblx-conta-nome"></p>
+              <p id="kblx-conta-email"></p>
+              <button id="kblx-sair" type="button" class="auth-button">Sair da conta</button>
+            </div>
+            <p id="kblx-status" role="status" aria-live="polite">Carregando conexão de login…</p>
+        <!-- Section 2: System & Neural (Config) -->
+        <div class="activation-wrap">
+            <button type="button" class="activation-toggle" aria-controls="systemCard" aria-expanded="false" onclick="toggleSection('systemCard')">
+                <span style="display:flex;align-items:center;gap:8px">
+                  <span style="width:10px;height:10px;border-radius:99px;background:var(--neon-purple)"></span>
+                  <strong style="letter-spacing:1px;font-size:0.9rem">SYSTEM &amp; NEURAL</strong>
+                </span>
+                <span class="kard-caption" style="margin-left:auto;font-size:0.82rem;color:var(--kard-muted,rgba(255,255,255,0.6))">CONFIG</span>
+            </button>
+            <div id="systemCard" class="activation-card activation-hidden" inert="">
+                <div class="col">
+                   <div class="section-title">IDENTIDADE DA INFODOSE</div>
+                   <input type="text" id="infodoseNameInput" placeholder="Nome: World System..." style="width:100%;margin-bottom:8px;padding:8px;border-radius:6px;background:var(--kard-field,rgba(0,0,0,0.3));border:1px solid var(--kard-line,rgba(255,255,255,0.1));color:var(--kard-ink,#fff)">
+                   
+                   <div class="section-title" style="margin-top:8px">CONEXÃO NEURAL (SK)</div>
+                   <input type="password" id="apiKeyInput" placeholder="sk-or-..." autocomplete="off" style="width:100%;margin-bottom:6px;padding:8px;border-radius:6px;background:var(--kard-field,rgba(0,0,0,0.3));border:1px solid var(--kard-line,rgba(255,255,255,0.1));color:var(--kard-ink,#fff)">
+                   
+                   <div class="model-toggle">
+                      <select id="modelSelect" class="btn">
+                        <option value="" disabled="">Selecione Modelo</option>
+                        <option value="nvidia/nemotron-3-nano-30b-a3b:free">NemoTron (Free)</option>
+                        <option value="allenai/molmo-2-8b:free">MolMo (Free)</option>
+                        <option value="mistralai/devstral-2512:free">DevStral</option>
+                        <option value="openai/gpt-oss-120b:free">OSS120b</option>
+                      </select>
+                   </div>
+                   
+                   <div class="panel-divider" style="margin:10px 0; border-top:1px solid rgba(255,255,255,0.05)"></div>
+                   <button id="saveSystemBtn" class="trigger-btn" style="margin-top:12px;background:var(--neon-cyan);color:#000;border:none;font-weight:700">SALVAR CONFIGURAÇÃO</button>
+                   <button type="button" id="openNeuralVaultBtn" class="trigger-btn" aria-haspopup="dialog" aria-controls="keysModal vaultModal" style="margin-top:8px;min-height:44px">
+                       <i data-icon="lock" style="width:16px;height:16px" aria-hidden="true"></i> ABRIR VAULT
+                   </button>
+                </div>
+            </div>
+        </div>
+
+
+        </details>
+
+
+        <div class="kard-quick stagger-item">
+          <button type="button" id="fusionGoBtn" class="small-btn kard-go" aria-label="Iniciar agora"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"></path></svg> Iniciar agora</button>
+          <button type="button" id="kardResetBtn" class="small-btn" aria-label="Resetar interface e abrir perfil"><i data-icon="refresh-cw"></i> Abrir perfil</button>
+        </div>
+        <!-- Section 1: ASCII Activation -->
+        <div class="activation-wrap stagger-item">
+          <button type="button" class="activation-toggle" aria-controls="activationCard" aria-expanded="false" onclick="toggleSection('activationCard')">
+            <span style="display:flex;align-items:center;gap:8px">
+              <span style="width:10px;height:10px;border-radius:99px;background:var(--neon-cyan)"></span>
+              <strong style="letter-spacing:1px;font-size:0.9rem">Ativação ASCII</strong>
+            </span>
+            <span class="kard-caption" style="margin-left:auto;font-size:0.82rem;color:var(--kard-muted,rgba(255,255,255,0.6))">BASE v1</span>
+          </button>
+          <div id="activationCard" class="activation-card activation-hidden" inert="">
+            <div style="display:flex;align-items:flex-start;gap:10px">
+              <div style="display:flex;align-items:center;gap:8px">
+                <div class="mini-avatar" id="actMiniAvatar"></div>
+                <div><div style="font-weight:700">CÉREBRO</div><div style="font-size:0.78rem;opacity:0.6"><span id="actName">User</span></div></div>
+              </div>
+              <div class="activation-badge" id="actBadge" style="margin-left:auto; color:var(--kard-accent,var(--neon-cyan)); font-size:0.8em">v:--</div>
+            </div>
+            <pre id="actPre" class="activation-pre">Carregando...</pre>
+            <div class="activation-controls" style="display:flex;gap:8px;margin-top:8px">
+              <button class="trigger-btn" id="copyActBtn">COPIAR</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stagger-item interface-modes" style="margin-top:4px">
+            <div class="kard-caption stat-lbl" style="margin-bottom:6px; font-size:0.6rem; color:var(--kard-muted,rgba(255,255,255,0.6))">INTERFACE MODE</div>
+            <div style="display:flex; gap:8px;">
+                <button class="trigger-btn mode-btn active-mode" id="btnModeCard" onclick="setMode('card')" style="flex:1" title="Modo Padrão">CARD</button>
+                <button class="trigger-btn mode-btn" id="btnModeOrb" onclick="setMode('orb')" style="flex:1" title="Flutuante">ORB</button>
+                <button class="trigger-btn mode-btn" id="btnModeHud" onclick="setMode('hud')" style="flex:1" title="Barra de Topo">HUD</button>
+                <button type="button" class="trigger-btn mode-btn" id="btnModeDock" onclick="setMode('bottom')" style="flex:1">BOTTOM</button>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer id="kard-page-end" aria-label="Kard no rodapé" hidden></footer>
+  <!-- KEYS MANAGER MODAL -->
+  <div id="keysModal" class="modal-overlay" aria-hidden="true">
+    <div class="keys-card" role="dialog">
+      <div class="keys-header">
+        <div>
+          <div id="keysTitle" style="font-weight:800;font-size:1.1rem;color:var(--neon-cyan)">USER KEYS MANAGER</div>
+          <div style="color:rgba(255,255,255,0.6);font-size:0.85rem">Gerencie suas chaves API com segurança local (Cofre).</div>
+        </div>
+        <button id="closeKeysBtn" class="small-btn">X</button>
+      </div>
+      <div class="key-list" id="keyList"></div>
+      <div class="form-section" style="margin-top:15px;padding-top:15px;border-top:1px solid rgba(255,255,255,0.05)">
+        <div class="form-grid">
+          <input id="keyNameInput" placeholder="Nome da chave (ex: Principal)">
+          <input id="keyTokenInput" type="password" placeholder="Token / ESK (Opcional)">
+        </div>
+        <button id="addKeyBtn" class="small-btn" style="width:100%;margin-top:8px;background:rgba(255,255,255,0.1)">ADICIONAR CHAVE</button>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:space-between;margin-top:15px;border-top:1px solid rgba(255,255,255,0.05);padding-top:12px">
+        <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);display:flex;align-items:center;gap:5px">
+          <i data-lucide="shield-check" style="width:14px"></i> <span id="vaultStatusText">Cofre Aberto</span>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button id="lockVaultBtn" class="small-btn danger">BLOQUEAR</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VAULT UNLOCK MODAL -->
+  <div id="vaultModal" class="modal-overlay" aria-hidden="true">
+    <div class="keys-card">
+      <div class="vault-icon"><i data-lucide="lock" style="width:24px;height:24px"></i></div>
+      <h3 style="margin:0 0 10px 0;font-weight:800">ACESSO AO COFRE</h3>
+      <p style="margin:0 0 15px 0;font-size:0.9rem;color:rgba(255,255,255,0.6)">Seus dados estão criptografados. Digite a senha para desbloquear.</p>
+      <input type="password" id="vaultPassInput" class="cyber-input" style="text-align:center;margin-bottom:12px" placeholder="Senha...">
+      <div style="display:flex;gap:8px;justify-content:center">
+         <button id="vaultCancelBtn" class="small-btn">Cancelar</button>
+         <button id="vaultUnlockBtn" class="small-btn active-btn">DESBLOQUEAR</button>
+      </div>
+    </div>
+  </div>
+
+
+
+<script src="kard-b/js/95-bloco-95.js"></script>
+
+<script src="kard-b/js/96-bloco-96.js"></script>
+
+
+<script src="kard-b/js/97-bloco-97.js"></script>
+
+<script data-id="kard-header-active-arch" src="kard-b/js/98-kard-header-active-arch.js"></script>
+<link rel="stylesheet" href="kard-b/css/99-d72-kard-final-polish.css" id="d72-kard-final-polish">
+<link rel="stylesheet" href="kard-b/css/100-d72-kard-light-contrast.css" id="d72-kard-light-contrast">
+</body></html>
