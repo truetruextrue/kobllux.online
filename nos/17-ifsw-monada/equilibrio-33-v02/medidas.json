@@ -1,0 +1,96 @@
+{
+  "V01": [
+    52062,
+    209406,
+    1127985
+  ],
+  "V02": [
+    52117,
+    203651,
+    1125946
+  ],
+  "reducao_bytes": 7739,
+  "reducao_percentual": 0.5569817762817454,
+  "camadas": [
+    "HTML",
+    "CSS",
+    "JS"
+  ],
+  "mudancas_html": [
+    [
+      "link",
+      "href",
+      "kard-b/css/01-ifsw-01.css",
+      "equilibrio-33-v02/css/01-ifsw-01.css"
+    ],
+    [
+      "link",
+      "href",
+      "kard-b/css/06-d46-day-override.css",
+      "equilibrio-33-v02/css/06-d46-day-override.css"
+    ],
+    [
+      "link",
+      "href",
+      "kard-b/css/27-bloco-27.css",
+      "equilibrio-33-v02/css/27-bloco-27.css"
+    ],
+    [
+      "body",
+      "data-kblx-versao",
+      "equilibrio-33-v01",
+      "equilibrio-33-v02"
+    ],
+    [
+      "script",
+      "src",
+      "kard-b/js/42-04-tabs.js",
+      "equilibrio-33-v02/js/42-04-tabs.js"
+    ],
+    [
+      "script",
+      "src",
+      "kard-b/js/52-17-frame-bridge.js",
+      "equilibrio-33-v02/js/52-17-frame-bridge.js"
+    ]
+  ],
+  "css": [
+    {
+      "path": "kard-b/css/01-ifsw-01.css",
+      "status": "TOKENS_EQUIVALENTES",
+      "antes": 76516,
+      "depois": 71388,
+      "saida": "equilibrio-33-v02/css/01-ifsw-01.css"
+    },
+    {
+      "path": "kard-b/css/06-d46-day-override.css",
+      "status": "TOKENS_EQUIVALENTES",
+      "antes": 6056,
+      "depois": 5840,
+      "saida": "equilibrio-33-v02/css/06-d46-day-override.css"
+    },
+    {
+      "path": "kard-b/css/27-bloco-27.css",
+      "status": "TOKENS_EQUIVALENTES",
+      "antes": 16748,
+      "depois": 16337,
+      "saida": "equilibrio-33-v02/css/27-bloco-27.css"
+    }
+  ],
+  "js": [
+    {
+      "name": "42-04-tabs.js",
+      "state": "AST_EQUIVALENTE",
+      "antes": 23881,
+      "depois": 22195,
+      "saida": "equilibrio-33-v02/js/42-04-tabs.js"
+    },
+    {
+      "name": "52-17-frame-bridge.js",
+      "state": "AST_EQUIVALENTE",
+      "antes": 21622,
+      "depois": 21269,
+      "saida": "equilibrio-33-v02/js/52-17-frame-bridge.js"
+    }
+  ]
+}
