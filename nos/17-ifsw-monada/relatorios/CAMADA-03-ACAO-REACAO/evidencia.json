@@ -1,0 +1,24 @@
+{
+  "escopo": "node:vm; módulo original; DOM, Storage, Vault e montagem simulados",
+  "source_sha256": "eba2b65390f9e56f2fd0f4529d83fbf15ceb7b63949220a108ddec06bca8444b",
+  "fixture_sha256": "f55af19bea304932ab2b46803d69d7575720dd7f405fe6ee427f03ef8e25834b",
+  "testes": [
+    {
+      "id": "C03-01",
+      "resultado": "PASS",
+      "prova": "alterar classe de tema de teste não muda o conteúdo serializado"
+    },
+    {
+      "id": "C03-02",
+      "resultado": "PASS",
+      "prova": "gravação e releitura recuperam aba ativa original e ID da janela"
+    },
+    {
+      "id": "C03-03",
+      "resultado": "PASS",
+      "prova": "reconstrução recupera largura e encaminha à montagem conteúdo com hash igual"
+    }
+  ],
+  "navegador": "NOT_RUN",
+  "android": "NOT_RUN"
+}

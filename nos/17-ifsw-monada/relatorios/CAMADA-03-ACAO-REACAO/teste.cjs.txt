@@ -1,0 +1,25 @@
+const vm=require('node:vm'), fs=require('node:fs'), assert=require('node:assert/strict'),{createHash}=require('node:crypto');
+const raw=fs.readFileSync('original.js');
+const hash=x=>createHash('sha256').update(x).digest('hex');
+const doc='<article>Fixture Mônada 03, sem scripts</article>';
+const url='data:text/html;charset=utf-8,'+encodeURIComponent(doc);
+const tabs={activeId:'tab-fixture',tabs:[{id:'tab-fixture',url},{id:'tab-outra',url:'about:blank'}]};
+const win={id:'session-fixture',dataset:{state:'active'},classList:['maximized','tema-teste'],style:{width:'600px',height:'300px'},querySelector:()=>({})};
+const frame={dataset:{}},local=new Map(),mounted=[];let stored;
+const C={state:{booted:true},stackWrap:{children:[win],querySelectorAll:()=>[win]},LS_SESSIONS:'test-only',getTabData:()=>tabs,sessionStore:new Map(),audioState:new Map(),tabDataMap:new Map(),validURL:x=>!!x,mountTab:(f,t)=>mounted.push(t.url),vault:{readSessions:async()=>stored,writeSessions:async s=>{stored=JSON.parse(JSON.stringify(s))}}};
+const stub={dataset:{},style:{},querySelector:()=>frame};
+vm.runInNewContext(raw.toString(),{window:{IFSWCore:C},localStorage:{getItem:k=>local.get(k)??null,setItem:(k,v)=>local.set(k,v)},document:{createElement:()=>stub}});
+(async()=>{
+ const before=C.serializeSession(win); win.classList[1]='tema-alternativo'; const after=C.serializeSession(win);
+ assert.equal(before.tabs.tabs[0].url,after.tabs.tabs[0].url);
+ assert.equal(after.cls.join(','),'maximized'); assert.equal(after.url,null);
+ assert.equal(await C.saveSessions(),true);
+ tabs.activeId='tab-outra';
+ const records=await C.readSavedSessions();
+ assert.equal(records[0].tabs.activeId,'tab-fixture');
+ assert.equal(records[0].id,win.id);
+ const restored=C.buildRestoredSession(records[0]);
+ assert.equal(restored.id,win.id); assert.equal(restored.style.width,'600px');
+ assert.equal(mounted.length,1); assert.equal(hash(decodeURIComponent(mounted[0].slice(url.indexOf(',')+1))),hash(doc));
+ console.log(JSON.stringify({escopo:'node:vm; módulo original; DOM, Storage, Vault e montagem simulados',source_sha256:hash(raw),fixture_sha256:hash(doc),testes:[{id:'C03-01',resultado:'PASS',prova:'alterar classe de tema de teste não muda o conteúdo serializado'},{id:'C03-02',resultado:'PASS',prova:'gravação e releitura recuperam aba ativa original e ID da janela'},{id:'C03-03',resultado:'PASS',prova:'reconstrução recupera largura e encaminha à montagem conteúdo com hash igual'}],navegador:'NOT_RUN',android:'NOT_RUN'},null,2));
+})().catch(e=>{console.error(e);process.exitCode=1});
