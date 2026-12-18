@@ -1,0 +1,28 @@
+{
+  "observed_at_brt": "2026-12-18T00:21:34-03:00",
+  "surface": "GitHub Pages / Chrome desktop remoto",
+  "network": {
+    "captured": "navegação real das duas páginas e do iframe Workspace; sem HAR",
+    "per_request_and_timings": "NOT_CAPTURED"
+  },
+  "observations": [
+    {
+      "edition": "index-monada",
+      "checkpoint": "após retomar sessão",
+      "workspace_iframe": "rendered",
+      "console_warning_error_categories": {
+        "error:extension": 1
+      }
+    },
+    {
+      "edition": "trindade-33-preservada",
+      "checkpoint": "após trocar de aba",
+      "workspace_iframe": "rendered",
+      "intro_document": "rendered",
+      "console_warning_error_categories_cumulative": {
+        "error:extension": 4
+      }
+    }
+  ],
+  "physical_android": "NOT_RUN"
+}
