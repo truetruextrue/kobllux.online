@@ -1,0 +1,16 @@
+{
+  "base_abertura": [
+    52172,
+    209406,
+    2502009
+  ],
+  "versao_tags_iniciais": [
+    52062,
+    209406,
+    1127985
+  ],
+  "dados_sob_demanda_bytes": 1290478,
+  "scripts_ref": 62,
+  "hash_html": "51aec425884ec003694b82ff1d0ee051a052a007ed271593c8c13a7deb12e61d",
+  "limite": "contagem física das referências declaradas, sem compressão ou medição de rede; CSS remoto excluído"
+}

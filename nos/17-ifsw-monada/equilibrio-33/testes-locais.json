@@ -1,0 +1,9 @@
+{
+  "ambiente": "Node VM, rede e DOM simulados",
+  "payloads_v1_versus_json": "2/2 iguais byte a byte",
+  "requests_iniciais": 0,
+  "requisicao_compartilhada": "PASS",
+  "erro_e_nova_tentativa": "PASS",
+  "ids_desconhecidos": "rejeitados",
+  "chrome": "verificação separada"
+}
