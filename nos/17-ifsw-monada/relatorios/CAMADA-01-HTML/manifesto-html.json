@@ -1,0 +1,132 @@
+{
+  "origem": "https://github.com/truetruextrue/kobllux.online/blob/a46f0e379ec0c9884510801a8f15cd34a7e0251a87c21de29ae4868f5a276a77/nos/17-ifsw-monada/index-monada.html",
+  "tipo": "text/html",
+  "bytes": 52172,
+  "sha256": "66e038eb693e200253601e2c46c8f69aa0be65199c5896730f182a4571991fd4",
+  "git_blob_sha256": "ee429278c1961c05dc3c2d53badf8e4aa79bec61526a48b57500c08dc7efb221",
+  "linhas": 641,
+  "aberturas_html": 610,
+  "ids_unicos": 241,
+  "ligacoes": {
+    "PRESENTE": 10
+  },
+  "zonas": [
+    {
+      "zona": "01-head",
+      "linhas": [
+        1,
+        84
+      ],
+      "intervalo_bytes": [
+        0,
+        6408
+      ],
+      "bytes": 6408,
+      "sha256": "05403ba5c8de7e8bbdc33d8f8af997825176c0252da910ecd8f045d3bc70cae3",
+      "elementos_inicio": 51,
+      "ids": 9
+    },
+    {
+      "zona": "02-shell-e-barras",
+      "linhas": [
+        85,
+        142
+      ],
+      "intervalo_bytes": [
+        6408,
+        13673
+      ],
+      "bytes": 7265,
+      "sha256": "6bb54b1a12241825dee644abc98f17f582bb593bbf13bf1de247c87fc23a9b54",
+      "elementos_inicio": 77,
+      "ids": 31
+    },
+    {
+      "zona": "03-janelas-e-navegacao",
+      "linhas": [
+        143,
+        234
+      ],
+      "intervalo_bytes": [
+        13673,
+        20629
+      ],
+      "bytes": 6956,
+      "sha256": "fbf218685673cfb80b9f4b269f562d38777b95edf0164030dff9a8ffab11f88b",
+      "elementos_inicio": 88,
+      "ids": 43
+    },
+    {
+      "zona": "04-composicao-vault-e-dialogos",
+      "linhas": [
+        235,
+        346
+      ],
+      "intervalo_bytes": [
+        20629,
+        29943
+      ],
+      "bytes": 9314,
+      "sha256": "333c93a8d206bc03975175761fefce5761e2f9d91acde32c4d9dbe1ba9577024",
+      "elementos_inicio": 170,
+      "ids": 72
+    },
+    {
+      "zona": "05-declaracoes-de-motores",
+      "linhas": [
+        347,
+        418
+      ],
+      "intervalo_bytes": [
+        29943,
+        37159
+      ],
+      "bytes": 7216,
+      "sha256": "68c3c985e3ebb08384872e230742f82fcb739b77e55ca0a0445073b2a4957f8f",
+      "elementos_inicio": 59,
+      "ids": 3
+    },
+    {
+      "zona": "06-kard-identidade-e-config",
+      "linhas": [
+        419,
+        584
+      ],
+      "intervalo_bytes": [
+        37159,
+        49176
+      ],
+      "bytes": 12017,
+      "sha256": "f8b9ff6e46056780c16876691b0f030a8bfecb54dfe636248c0b10a5da3957fa",
+      "elementos_inicio": 129,
+      "ids": 68
+    },
+    {
+      "zona": "07-modais-e-fechamento",
+      "linhas": [
+        585,
+        641
+      ],
+      "intervalo_bytes": [
+        49176,
+        52172
+      ],
+      "bytes": 2996,
+      "sha256": "3a968334826389440754a97094fd696cf5f51bb6f186b8f61839d77112851357",
+      "elementos_inicio": 36,
+      "ids": 15
+    }
+  ],
+  "top3_landmarks": {
+    "main-header": 95,
+    "content": 144,
+    "kxtsk-shell": 146,
+    "frame": 169,
+    "pasteText": 247,
+    "d41-import-preview": 256,
+    "pasteStatus": 259,
+    "cobVault": 261,
+    "appFrame": 323,
+    "mainCard": 427
+  }
+}

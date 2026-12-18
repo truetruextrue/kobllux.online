@@ -1,0 +1,11 @@
+zona,linha,id,tag,atributo,destino,estado_estatico
+02-shell-e-barras,130,toggleBtn,button,aria-controls,kobVoiceControls,PRESENTE
+02-shell-e-barras,130,toggleBtn,button,aria-controls,symbol-buttons-container,PRESENTE
+04-composicao-vault-e-dialogos,240,nebulaActions,dialog,aria-labelledby,pasteDialogTitle,PRESENTE
+04-composicao-vault-e-dialogos,244,,label,for,d41-doc-name,PRESENTE
+04-composicao-vault-e-dialogos,246,,label,for,pasteText,PRESENTE
+04-composicao-vault-e-dialogos,248,,label,for,pasteFormat,PRESENTE
+06-kard-identidade-e-config,504,,button,aria-controls,systemCard,PRESENTE
+06-kard-identidade-e-config,531,openNeuralVaultBtn,button,aria-controls,keysModal,PRESENTE
+06-kard-identidade-e-config,531,openNeuralVaultBtn,button,aria-controls,vaultModal,PRESENTE
+06-kard-identidade-e-config,548,,button,aria-controls,activationCard,PRESENTE

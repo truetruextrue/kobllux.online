@@ -1,0 +1,242 @@
+zona,linha,coluna,tag,id,classes,role,data_atributos,hidden
+01-head,4,3,meta,metaThemeColor,,,,False
+01-head,76,342,link,kard-v31-style,,,,False
+01-head,76,425,link,authorize-crystal-refinement,,,,False
+01-head,76,536,link,authorize-identity-gate,,,,False
+01-head,76,637,link,kard-auth-collapse,,,,False
+01-head,76,728,link,nanai-fixed-header,,,,False
+01-head,79,3,link,kard-b-header-feedback,,,,False
+01-head,80,3,link,kard-b-dock-polish,,,,False
+01-head,82,3,link,kard-main-layer,,,,False
+02-shell-e-barras,86,1,div,d47-splash,,,data-tts-ignore,False
+02-shell-e-barras,86,85,div,d50-splash-orb,d50-orb,,,False
+02-shell-e-barras,95,9,header,main-header,topbar header-visible,,,False
+02-shell-e-barras,96,31,span,d50-avatar,d71-brand-pill,,,False
+02-shell-e-barras,97,13,span,d71-active-arch,badgeX d71-active-arch,,,False
+02-shell-e-barras,102,1,button,d41-fleet-btn,header-dot-btn,,,False
+02-shell-e-barras,103,1,button,d41-inject-open,header-dot-btn,,,False
+02-shell-e-barras,104,13,button,downloadGlobalBtn,header-dot-btn,,data-action,False
+02-shell-e-barras,104,394,button,d58-import,header-dot-btn,,,False
+02-shell-e-barras,105,1,button,pasteGlobalBtn,header-dot-btn pill-paste-btn,,data-action data-dual-action,False
+02-shell-e-barras,106,12,button,sfx-dot,header-dot-btn sfx-dot,,data-sfx-active,False
+02-shell-e-barras,113,2,button,tts-dot,header-dot-btn tts-dot,,data-tts-active,False
+02-shell-e-barras,121,13,button,theme-dot,header-dot-btn theme-dot,,,False
+02-shell-e-barras,129,1,section,symbolBar,symbol-bar kob-symbol-bar is-compact,,data-kob-mode data-tts-ignore,False
+02-shell-e-barras,130,1,button,toggleBtn,symbol-button main-toggle,,,False
+02-shell-e-barras,131,1,button,orbToggle,symbol-button,,data-action,False
+02-shell-e-barras,132,1,div,kobVoiceControls,voice-controls,,,False
+02-shell-e-barras,132,51,button,btn-prev,symbol-button,,,True
+02-shell-e-barras,132,296,button,btn-play,symbol-button,,,False
+02-shell-e-barras,132,385,button,btn-next,symbol-button,,,True
+02-shell-e-barras,132,628,button,tts-stop,symbol-button,,,True
+02-shell-e-barras,132,752,button,btn-arch,symbol-button,,,False
+02-shell-e-barras,135,1,div,main-orb,ora,,,False
+02-shell-e-barras,140,10,span,hudStatus,hud-info,,,False
+02-shell-e-barras,140,62,span,tts-status,,,,False
+02-shell-e-barras,141,36,button,toggleViewportBtn,symbol-button,,,False
+02-shell-e-barras,141,207,button,sbxPlayerBtn,symbol-button,,data-player-title data-player-url,False
+02-shell-e-barras,141,380,div,symbol-buttons-container,kob-shortcuts,,,False
+02-shell-e-barras,141,443,button,kobAddSymbol,symbol-button,,,False
+02-shell-e-barras,141,566,button,kobTabs,symbol-button,,data-action,False
+02-shell-e-barras,141,682,button,kobSolar,symbol-button,,,False
+03-janelas-e-navegacao,144,9,main,content,content,,,False
+03-janelas-e-navegacao,145,11,div,main-content,,,,False
+03-janelas-e-navegacao,146,13,div,kxtsk-shell,,,,False
+03-janelas-e-navegacao,147,15,div,inject-here,,,,False
+03-janelas-e-navegacao,148,15,div,dock,,,,False
+03-janelas-e-navegacao,149,25,section,d41-quick,,,data-tts-ignore,False
+03-janelas-e-navegacao,150,1,div,stackWrap,,,,False
+03-janelas-e-navegacao,152,13,div,session-iframe,session-window,,,False
+03-janelas-e-navegacao,156,19,button,tabCounterInit,tab-counter,,data-action,False
+03-janelas-e-navegacao,159,19,button,theme-dot2,theme-dot,,,False
+03-janelas-e-navegacao,165,19,button,openKobBtn,launcher-btn,,,False
+03-janelas-e-navegacao,169,15,iframe,frame,win-frame,,data-runtime,False
+03-janelas-e-navegacao,180,11,button,navLibraryBtn,nav-item,,,False
+03-janelas-e-navegacao,181,11,button,navCreateBtn,nav-main,,,False
+03-janelas-e-navegacao,182,11,button,navResultsBtn,nav-item,,,False
+03-janelas-e-navegacao,183,11,button,navProfileBtn,nav-item,,,False
+03-janelas-e-navegacao,188,1,div,tabSwitcherOverlay,session-window peeked tab-switcher-overlay,,,False
+03-janelas-e-navegacao,189,3,div,tabSwitcherPanel,tab-switcher-panel,,,False
+03-janelas-e-navegacao,192,9,strong,tabSwitcherTitle,,,,False
+03-janelas-e-navegacao,193,9,button,closeTabSwitcher,,,,False
+03-janelas-e-navegacao,196,9,button,fileTabButton,,,,False
+03-janelas-e-navegacao,197,9,button,savedDocsBtn,,,,False
+03-janelas-e-navegacao,198,9,button,pasteTabBtn,,,,False
+03-janelas-e-navegacao,199,9,button,newTabBtn,,,,False
+03-janelas-e-navegacao,200,9,button,d41-kard,,,,False
+03-janelas-e-navegacao,201,1,button,d41-home,,,,False
+03-janelas-e-navegacao,202,1,button,d41-tts-owner,,,,False
+03-janelas-e-navegacao,208,7,span,tabActionStatus,tab-action-status,status,,False
+03-janelas-e-navegacao,210,5,section,d41-fleet,,,data-tts-ignore,False
+03-janelas-e-navegacao,211,1,section,tabNewComposer,tab-new-composer,,,False
+03-janelas-e-navegacao,214,9,input,tabNewUrl,,,,False
+03-janelas-e-navegacao,215,9,button,tabCreateConfirm,,,,False
+03-janelas-e-navegacao,218,7,div,tabQuickLinks,tab-quick-links,,,False
+03-janelas-e-navegacao,221,7,div,tabCategories,category-tabs,group,,False
+03-janelas-e-navegacao,229,7,section,g39-hero,g39-hero,,,False
+03-janelas-e-navegacao,229,47,div,g39-mirror,g39-mirror,,,False
+03-janelas-e-navegacao,229,196,h2,g39-title,,,,False
+03-janelas-e-navegacao,229,231,p,g39-desc,,,,False
+03-janelas-e-navegacao,229,271,button,g39-open,g39-open,,,False
+03-janelas-e-navegacao,230,31,span,tabRailTitle,,,,False
+03-janelas-e-navegacao,230,74,span,d54-selected-title,,,,False
+03-janelas-e-navegacao,230,111,span,tabRailCount,,,,False
+03-janelas-e-navegacao,231,7,div,tabGrid,tab-grid carrossel-trilhos,region,,False
+04-composicao-vault-e-dialogos,236,3,div,toasterWrap,toaster-wrap,,,False
+04-composicao-vault-e-dialogos,237,3,input,nebulaFileInput,,,,False
+04-composicao-vault-e-dialogos,240,1,dialog,nebulaActions,,,data-tts-ignore,False
+04-composicao-vault-e-dialogos,241,13,strong,pasteDialogTitle,,,,False
+04-composicao-vault-e-dialogos,243,5,div,pasteComposer,,,,True
+04-composicao-vault-e-dialogos,245,1,input,d41-doc-name,,,,False
+04-composicao-vault-e-dialogos,247,7,textarea,pasteText,,,,False
+04-composicao-vault-e-dialogos,248,73,select,pasteFormat,,,,False
+04-composicao-vault-e-dialogos,248,249,output,pasteDetected,,,,False
+04-composicao-vault-e-dialogos,249,7,p,pasteWarning,,,,True
+04-composicao-vault-e-dialogos,251,12,input,d41-tools,,,,False
+04-composicao-vault-e-dialogos,252,27,input,d41-workspace,,,,False
+04-composicao-vault-e-dialogos,253,12,input,d41-new-window,,,,False
+04-composicao-vault-e-dialogos,255,1,button,d41-preview-btn,,,,False
+04-composicao-vault-e-dialogos,256,1,iframe,d41-import-preview,,,,True
+04-composicao-vault-e-dialogos,259,5,div,pasteStatus,,status,,False
+04-composicao-vault-e-dialogos,261,1,dialog,cobVault,cob-dialog,,data-tts-ignore,False
+04-composicao-vault-e-dialogos,268,1,div,sysStatus,status-badge,,,False
+04-composicao-vault-e-dialogos,271,1,div,viewVault,vault-view,,,False
+04-composicao-vault-e-dialogos,273,1,button,createBtn,action-card btn-create,,,False
+04-composicao-vault-e-dialogos,274,1,div,dropZone,action-card dashed,,,False
+04-composicao-vault-e-dialogos,275,1,button,backupBtn,action-card,,,False
+04-composicao-vault-e-dialogos,276,1,button,safeBtn,action-card,,,False
+04-composicao-vault-e-dialogos,276,42,span,safeLabel,,,,False
+04-composicao-vault-e-dialogos,281,1,button,themeToggle,theme-btn,,,False
+04-composicao-vault-e-dialogos,289,26,button,quickAddBtn,symbol-button,,,False
+04-composicao-vault-e-dialogos,290,26,button,sbxEditBtn,symbol-button,,,False
+04-composicao-vault-e-dialogos,293,1,button,uploadBtn,icon-btn,,,False
+04-composicao-vault-e-dialogos,294,1,input,uploadInput,,,,True
+04-composicao-vault-e-dialogos,295,1,button,remoteBtn,icon-btn,,,False
+04-composicao-vault-e-dialogos,299,1,span,vaultCount,list-label,,,False
+04-composicao-vault-e-dialogos,301,1,div,stackList,flex flex-col gap-3,,,False
+04-composicao-vault-e-dialogos,303,1,div,viewEditor,editor-view state-translated-x,,,False
+04-composicao-vault-e-dialogos,306,1,button,cancelEditor,btn-cancel,,,False
+04-composicao-vault-e-dialogos,308,1,input,modTitle,input-title,,,False
+04-composicao-vault-e-dialogos,309,24,textarea,modContent,,,,False
+04-composicao-vault-e-dialogos,310,25,button,saveEditor,btn-save,,,False
+04-composicao-vault-e-dialogos,313,26,div,pulseBar,,,,False
+04-composicao-vault-e-dialogos,314,1,div,runtimeLayer,runtime-layer,,,False
+04-composicao-vault-e-dialogos,318,1,button,exportBtn,btn-cancel,,data-action,False
+04-composicao-vault-e-dialogos,319,1,button,closeRuntime,icon-btn,,,False
+04-composicao-vault-e-dialogos,323,1,iframe,appFrame,,,,False
+04-composicao-vault-e-dialogos,328,1,dialog,drawerProfile,cob-dialog,,data-tts-ignore,False
+04-composicao-vault-e-dialogos,328,254,p,statusSolarMode,,,,False
+04-composicao-vault-e-dialogos,328,303,button,btnCycleSolar,,,,False
+04-composicao-vault-e-dialogos,328,367,button,btnAutoSolar,,,,False
+04-composicao-vault-e-dialogos,328,456,input,inputUserId,,,,False
+04-composicao-vault-e-dialogos,328,546,input,inputModel,,,,False
+04-composicao-vault-e-dialogos,328,598,button,cobTTSMode,,,,False
+04-composicao-vault-e-dialogos,328,660,button,cobSFXMode,,,,False
+04-composicao-vault-e-dialogos,328,710,button,cobArchSelectBtn,,,,False
+04-composicao-vault-e-dialogos,328,773,select,cobArchSelect,,,,False
+04-composicao-vault-e-dialogos,329,1,dialog,cobSymbolEdit,cob-dialog,,data-tts-ignore,False
+04-composicao-vault-e-dialogos,329,233,div,cobSymbolList,,,,False
+04-composicao-vault-e-dialogos,329,274,input,cobSymbolName,,,,False
+04-composicao-vault-e-dialogos,329,318,input,cobSymbolUrl,,,,False
+04-composicao-vault-e-dialogos,329,388,button,cobSymbolSave,,,,False
+04-composicao-vault-e-dialogos,329,447,button,cobSymbolReset,,,,False
+04-composicao-vault-e-dialogos,330,1,div,cobToast,,status,data-tts-ignore,False
+04-composicao-vault-e-dialogos,332,3,dialog,d41-injector,,,data-tts-ignore,False
+04-composicao-vault-e-dialogos,333,51,button,d41-inject-close,,,,False
+04-composicao-vault-e-dialogos,335,25,input,d41-inject-file,,,,False
+04-composicao-vault-e-dialogos,336,27,textarea,d41-inject-source,,,,False
+04-composicao-vault-e-dialogos,337,82,div,d48-inject-tabs,,,,False
+04-composicao-vault-e-dialogos,338,12,input,d41-inject-styles,,,,False
+04-composicao-vault-e-dialogos,339,12,input,d41-inject-links,,,,False
+04-composicao-vault-e-dialogos,340,22,input,d41-inject-markup,,,,False
+04-composicao-vault-e-dialogos,341,12,input,d41-inject-scripts,,,,False
+04-composicao-vault-e-dialogos,343,29,button,d41-inject-inspect,,,,False
+04-composicao-vault-e-dialogos,343,92,button,d41-inject-run,,,,False
+04-composicao-vault-e-dialogos,343,150,button,d41-inject-undo,,,,False
+04-composicao-vault-e-dialogos,344,5,output,d41-inject-status,,,,False
+05-declaracoes-de-motores,361,3,script,g39-payloads,,,,False
+05-declaracoes-de-motores,363,1,script,d50-source-assets,,,,False
+05-declaracoes-de-motores,407,1,script,d65-tone-inline,,,,False
+06-kard-identidade-e-config,421,3,div,snap-zone,,,,False
+06-kard-identidade-e-config,422,3,div,snap-zone-bottom,,,,False
+06-kard-identidade-e-config,423,3,div,kard-toaster-wrap,toaster-wrap,,,False
+06-kard-identidade-e-config,426,3,div,kard-stage,container,,,False
+06-kard-identidade-e-config,427,5,div,mainCard,fusion-card closed,,,False
+06-kard-identidade-e-config,429,7,div,cardHeader,card-header,,,False
+06-kard-identidade-e-config,430,9,div,avatarTarget,avatar-slot,,,False
+06-kard-identidade-e-config,433,13,span,lblHello,txt-thin,,,False
+06-kard-identidade-e-config,434,13,span,lblName,,,,True
+06-kard-identidade-e-config,435,13,input,inputUser,txt-heavy kard-name-input,,data-guest,False
+06-kard-identidade-e-config,440,11,div,clockTime,time-display,,,False
+06-kard-identidade-e-config,441,11,span,heartbeatStatus,status-led,,,False
+06-kard-identidade-e-config,441,111,span,heartbeatText,,,,False
+06-kard-identidade-e-config,443,9,button,hudMenuBtn,hud-menu-btn,,,False
+06-kard-identidade-e-config,446,7,button,orbMenuTrigger,orb-menu-trigger,,,False
+06-kard-identidade-e-config,449,7,div,smallPreview,small-preview,,,False
+06-kard-identidade-e-config,450,9,div,smallMiniAvatar,mini-avatar,,,False
+06-kard-identidade-e-config,451,9,div,smallText,small-text,,,False
+06-kard-identidade-e-config,452,9,button,fusionGoPreview,small-btn kard-go,,,False
+06-kard-identidade-e-config,453,9,div,smallIdent,ident-badge,,,False
+06-kard-identidade-e-config,456,7,div,cardBody,card-body,,,False
+06-kard-identidade-e-config,459,11,form,crystalForm,crystal-form,,,False
+06-kard-identidade-e-config,460,13,textarea,kardMessageInput,,,,False
+06-kard-identidade-e-config,461,13,button,crystalSend,crystal-send,,,False
+06-kard-identidade-e-config,465,11,details,crystalLast,,,,True
+06-kard-identidade-e-config,467,13,pre,crystalText,,,,False
+06-kard-identidade-e-config,468,13,button,crystalCopy,small-btn,,,False
+06-kard-identidade-e-config,469,13,button,crystalEdit,small-btn,,,False
+06-kard-identidade-e-config,476,13,span,authBadge,auth-badge,,,False
+06-kard-identidade-e-config,478,11,form,kblx-form,kblx-vdr-form,,,False
+06-kard-identidade-e-config,479,15,label,kblx-rotulo-nome,,,,True
+06-kard-identidade-e-config,480,17,input,kblx-vdr-nome,,,,False
+06-kard-identidade-e-config,482,15,label,kblx-rotulo-email,,,,False
+06-kard-identidade-e-config,483,17,input,kb-fin,,,,False
+06-kard-identidade-e-config,485,15,label,kblx-rotulo-senha,,,,False
+06-kard-identidade-e-config,486,17,input,kblx-vdr-senha,,,,False
+06-kard-identidade-e-config,488,15,button,kblx-submit,auth-button primary,,,False
+06-kard-identidade-e-config,489,15,button,kblx-recuperar,auth-link,,,False
+06-kard-identidade-e-config,490,15,p,kblx-ou,,,,False
+06-kard-identidade-e-config,491,15,div,kblx-google-wrap,,,,False
+06-kard-identidade-e-config,491,42,button,kblx-google,auth-button google,,,False
+06-kard-identidade-e-config,492,15,button,kblx-cadastrar,auth-link,,,False
+06-kard-identidade-e-config,493,15,button,kblx-voltar,auth-link,,,True
+06-kard-identidade-e-config,494,15,p,kblx-provedores,,,,True
+06-kard-identidade-e-config,496,13,div,kblx-conta,,,,True
+06-kard-identidade-e-config,497,15,p,kblx-conta-nome,,,,False
+06-kard-identidade-e-config,498,15,p,kblx-conta-email,,,,False
+06-kard-identidade-e-config,499,15,button,kblx-sair,auth-button,,,False
+06-kard-identidade-e-config,501,13,p,kblx-status,,status,,False
+06-kard-identidade-e-config,511,13,div,systemCard,activation-card activation-hidden,,,False
+06-kard-identidade-e-config,514,20,input,infodoseNameInput,,,,False
+06-kard-identidade-e-config,517,20,input,apiKeyInput,,,,False
+06-kard-identidade-e-config,520,23,select,modelSelect,btn,,,False
+06-kard-identidade-e-config,530,20,button,saveSystemBtn,trigger-btn,,,False
+06-kard-identidade-e-config,531,20,button,openNeuralVaultBtn,trigger-btn,,,False
+06-kard-identidade-e-config,543,11,button,fusionGoBtn,small-btn kard-go,,,False
+06-kard-identidade-e-config,544,11,button,kardResetBtn,small-btn,,,False
+06-kard-identidade-e-config,555,11,div,activationCard,activation-card activation-hidden,,,False
+06-kard-identidade-e-config,558,17,div,actMiniAvatar,mini-avatar,,,False
+06-kard-identidade-e-config,559,107,span,actName,,,,False
+06-kard-identidade-e-config,561,15,div,actBadge,activation-badge,,,False
+06-kard-identidade-e-config,563,13,pre,actPre,activation-pre,,,False
+06-kard-identidade-e-config,565,15,button,copyActBtn,trigger-btn,,,False
+06-kard-identidade-e-config,573,17,button,btnModeCard,trigger-btn mode-btn active-mode,,,False
+06-kard-identidade-e-config,574,17,button,btnModeOrb,trigger-btn mode-btn,,,False
+06-kard-identidade-e-config,575,17,button,btnModeHud,trigger-btn mode-btn,,,False
+06-kard-identidade-e-config,576,17,button,btnModeDock,trigger-btn mode-btn,,,False
+06-kard-identidade-e-config,584,3,footer,kard-page-end,,,,True
+07-modais-e-fechamento,586,3,div,keysModal,modal-overlay,,,False
+07-modais-e-fechamento,590,11,div,keysTitle,,,,False
+07-modais-e-fechamento,593,9,button,closeKeysBtn,small-btn,,,False
+07-modais-e-fechamento,595,7,div,keyList,key-list,,,False
+07-modais-e-fechamento,598,11,input,keyNameInput,,,,False
+07-modais-e-fechamento,599,11,input,keyTokenInput,,,,False
+07-modais-e-fechamento,601,9,button,addKeyBtn,small-btn,,,False
+07-modais-e-fechamento,605,65,span,vaultStatusText,,,,False
+07-modais-e-fechamento,608,11,button,lockVaultBtn,small-btn danger,,,False
+07-modais-e-fechamento,615,3,div,vaultModal,modal-overlay,,,False
+07-modais-e-fechamento,620,7,input,vaultPassInput,cyber-input,,,False
+07-modais-e-fechamento,622,10,button,vaultCancelBtn,small-btn,,,False
+07-modais-e-fechamento,623,10,button,vaultUnlockBtn,small-btn active-btn,,,False
+07-modais-e-fechamento,638,1,link,d72-kard-final-polish,,,,False
+07-modais-e-fechamento,639,1,link,d72-kard-light-contrast,,,,False
