@@ -1,0 +1,14 @@
+{
+  "ambiente": "Chrome desktop remoto, GitHub Pages, sessão de visitante",
+  "data_brt": "2026-12-18",
+  "janela_dom_id": "session-iframe",
+  "iframe_dom_id": "frame",
+  "destino": "apps/workspace-home.html",
+  "antes": "night",
+  "apos_clique": "day",
+  "apos_recarga": "day",
+  "workspace_apos_recarga": "Seu workspace",
+  "scripts_declarados": 63,
+  "css_declarados": 41,
+  "limite": "Tags declaradas não comprovam execução de todos os módulos; DOM reteve IDs e endereço, não foi comparado o hash do documento exibido nesta visita."
+}
