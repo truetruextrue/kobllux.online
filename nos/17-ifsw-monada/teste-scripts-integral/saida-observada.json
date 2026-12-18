@@ -1,0 +1,29 @@
+{
+  "ambiente": "Chrome desktop, Mônada original no GitHub Pages",
+  "passos": [
+    {
+      "acao": "abrir",
+      "observado": "sessão suspensa e iframe ausente"
+    },
+    {
+      "acao": "Retomar sessão suspensa",
+      "observado": "checkpoint imediato ainda suspenso"
+    },
+    {
+      "acao": "selecionar Introdução.md",
+      "observado": "iframe #frame presente, título Bem-vindo ao iFSw visível"
+    },
+    {
+      "acao": "recarregar",
+      "observado": "Introdução.md e Bem-vindo ao iFSw ainda visíveis, mesmo iframe #frame"
+    }
+  ],
+  "tags_src_observadas": 63,
+  "nao_validado": [
+    "execução individual dos módulos",
+    "backend específico de persistência",
+    "Android",
+    "login",
+    "áudio"
+  ]
+}
