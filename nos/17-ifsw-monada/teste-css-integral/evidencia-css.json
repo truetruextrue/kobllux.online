@@ -1,0 +1,20 @@
+{
+  "commit": "13e0997f45fd1ed78056b9c80e7267bb7bcccf193dd2736476e99db12924aa86",
+  "html_sha256": "66e038eb693e200253601e2c46c8f69aa0be65199c5896730f182a4571991fd4",
+  "folhas_locais": 40,
+  "bytes_locais": 209406,
+  "css_remoto": [
+    "https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600;900&family=JetBrains+Mono:wght@400;700&display=swap"
+  ],
+  "blocos_style_inline": 1,
+  "atributos_style": 56,
+  "seletores_win_frame": 16,
+  "totais": {
+    "regras": 1310,
+    "declaracoes": 5283,
+    "important": 1028,
+    "media": 29,
+    "imports": 0,
+    "diagnosticos_parser": 0
+  }
+}

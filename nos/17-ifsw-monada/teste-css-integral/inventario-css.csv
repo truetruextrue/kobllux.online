@@ -1,0 +1,41 @@
+ordem,linha_html,caminho,bytes,sha256,faixas,regras,declaracoes,important,variaveis_definidas,media,imports,diagnosticos_parser,percentual_bytes
+1,38,kard-b/css/01-ifsw-01.css,76516,e14cd3f6e95cf1fe7795aa2f0dd05f5a58d88fc846d7c0922f45b228c396c54a,Base / Janela / Estado / Contexto,412,1997,127,61,8,0,0,36.5395
+2,51,kard-b/css/02-ifsw-02.css,189,90731be70ef326fb26fbd2b2663a9eb7cfbdcb34dda1d847e8225e444f5ed00b,Componente específico,3,7,0,0,0,0,0,0.0903
+3,51,kard-b/css/03-ifsw-03.css,1702,2236b0159a245a1145c70fb8198936dfa02f2c29c11db2449546353691058e6a,Componente específico,16,44,11,0,0,0,0,0.8128
+4,51,kard-b/css/04-delta41.css,4456,362c4ac68e6d410e090c8fdf5552fce18b56786984d42f4b861b6dd90286a426,Estado / Contexto,38,142,2,0,1,0,0,2.1279
+5,53,kard-b/css/05-d45-session-controls.css,2659,44a2875a6a3642d587058640f9b8516df5348fa6d7aa3613f5ab3664c1cc09f0,Base / Janela / Estado,17,80,10,1,0,0,0,1.2698
+6,54,kard-b/css/06-d46-day-override.css,6056,6d79bb18be67641c00b0c1bc74a0ba4d47918e96d9afeeb5b170a46a8be21edd,Base / Janela / Estado / Contexto,29,106,12,17,0,0,0,2.892
+7,55,kard-b/css/07-d47-gallery-pill.css,7138,c93ed0441d32bc9d095405a77eb60f703d96f4d8ce34be240340e21bd075a8b2,Estado / Contexto,41,211,77,0,2,0,0,3.4087
+8,56,kard-b/css/08-d47-override.css,8272,2ce45d3e2982b3b87e8264445e17ae66ae7316d373676cbd08379529b446f450,Base / Janela / Estado / Contexto,53,176,85,16,1,0,0,3.9502
+9,57,kard-b/css/09-d48-override.css,5069,605c609a92290b2f4bded410579b3c22256f4cbfdcf29a0d050dd58e042ae574,Janela / Contexto,38,128,50,0,1,0,0,2.4207
+10,58,kard-b/css/10-d49-final-override.css,5732,e0e530ebfdbcb96c3faa2b7ffdd43560b6cececce132f2a755dc410e6eb9ebf8,Janela / Estado / Contexto,36,119,46,0,1,0,0,2.7373
+11,59,kard-b/css/11-d51-override.css,6007,fa3f5c91ef4e996d1edd6751be314eb5daaa17e38ab3c846b1b9633053000914,Janela / Estado / Contexto,37,152,79,0,2,0,0,2.8686
+12,60,kard-b/css/12-d52-override.css,6243,88178351f7259d58921d58c78fd9a183a01b7a1a8d5c683607c6fb0a89e3f3d5,Janela / Estado / Contexto,31,129,70,0,0,0,0,2.9813
+13,61,kard-b/css/13-d53-override.css,3986,d8412a296c266ddcd8782b17bac873dcca547a1c0fc8e9ba0436d59e40e0a010,Janela / Estado / Contexto,22,82,73,0,1,0,0,1.9035
+14,62,kard-b/css/14-d54-override.css,4247,488ead524e6ab74ac8882e0434173e48c877be26f9a21e6939b8b3cde9357dc6,Janela / Estado / Contexto,26,62,42,0,0,0,0,2.0281
+15,64,kard-b/css/15-d55-header.css,2251,21b6242bd653552b54078da47b687849f1e423c8856e527304d3c5dc0429cf7b,Janela / Estado,13,66,25,0,0,0,0,1.0749
+16,65,kard-b/css/16-d56-actions.css,423,c5fb6f8d9be36de87f56f039b15761b851c82df4fd3de9646b7b6ca71e12385c,Janela,3,11,0,0,0,0,0,0.202
+17,66,kard-b/css/17-d56-import.css,49,94f5fd9b7aea899b8d72fe1e9e17336e2309ace6e3ea0a05dc514cab308968f0,Componente específico,1,1,1,0,0,0,0,0.0234
+18,67,kard-b/css/18-d57-gallery.css,777,5d24932d55b3ef264a7118b1cd72465f4f2f745d42d49663f6205cc9750ace7a,Componente específico,5,11,7,0,0,0,0,0.371
+19,68,kard-b/css/19-d58-rollout.css,2212,381117e0e77a8a993fbae4eb5159340964285cb5806d139952d8b0926fd8809d,Janela / Estado / Contexto,11,56,33,0,0,0,0,1.0563
+20,70,kard-b/css/20-d59-layout.css,7309,e815cdf42fe286120430c066788377b24aceda4d657df13a4e6cfe0be3bf36e2,Janela / Estado / Contexto,46,125,64,0,1,0,0,3.4903
+21,71,kard-b/css/21-d61-idle-fleet.css,3714,27591a0cac1b4b5ac067eb6400d43479ecb141b1f22d2616cadcb1f2aee9967f,Janela / Estado / Contexto,22,88,18,0,1,0,0,1.7736
+22,72,kard-b/css/22-d62-layout.css,3554,28bfc66d8151c141ccb80541ab2cb747a863b3acde1a84453ff8976407e124b2,Janela / Contexto,26,100,38,0,1,0,0,1.6972
+23,73,kard-b/css/23-d63-layout.css,2802,48830bb52889b25cbfa701be25155416571bd7581abfe8e81fb508c796113148,Janela / Estado / Contexto,18,70,26,0,1,0,0,1.3381
+24,74,kard-b/css/24-d64-layout.css,2100,76e4ff5ffb64755c0319bf52ee7c013056a8080e579cb91e8bef143e1a23eead,Janela,13,33,27,0,0,0,0,1.0028
+25,75,kard-b/css/25-d68-header.css,1222,23fd63aaa3f095daf38d9bebee13bc1a6c91ad10e7474ec527ef4c506e9e303f,Janela / Estado,5,24,11,0,0,0,0,0.5836
+26,76,kard-b/css/26-bloco-26.css,94,9d722be6bb30afc3de1784a4800e2190a72ea74ebf910606399fab6a04c2b559,Base,1,5,0,5,0,0,0,0.0449
+27,76,kard-b/css/27-bloco-27.css,16748,9c5a8c49a8875c6b262b6acd217eafae5a221824a621475ec94ff6638028faf9,Base / Estado / Contexto,129,590,22,19,1,0,0,7.9979
+28,76,kard-b/css/28-kard-v31-style.css,7141,aa4b4f09929ebbf63ef581a5c489387a1d2bcea5c62c050621ba5596eb47e478,Base / Estado / Contexto,77,222,8,2,2,0,0,3.4101
+29,76,kard-b/css/29-authorize-crystal-refinement.css,3453,56242b6c80c971fdfa52a326996433f0363d40b9dc7ec8de8204b26f8a7be91d,Estado,26,119,0,0,0,0,0,1.6489
+30,76,kard-b/css/30-authorize-identity-gate.css,1762,72adf43836b829533b204d35a1c74c5684a7c069e4adc13455c4eaace70ecd25,Estado,13,31,6,0,0,0,0,0.8414
+31,76,kard-b/css/31-kard-auth-collapse.css,869,a79b9cc0dee9fef378fc5fe6bbf805c3c9698a95ffb5ba02ed3fe0f5e3edf178,Componente específico,8,20,1,0,0,0,0,0.415
+32,76,kard-b/css/32-nanai-fixed-header.css,2765,f82046221025f604afc3ca0dc19578833ac9d851dea80e7b33eef80d696782fe,Base / Estado / Contexto,28,64,2,2,1,0,0,1.3204
+33,79,kard-b/css/33-kard-b-header-feedback.css,2000,91ec3fe195757cdd2414b3f50582992027a470dc08ca0216f71ba0497429bdee,Estado / Contexto,15,38,11,0,2,0,0,0.9551
+34,80,kard-b/css/34-kard-b-dock-polish.css,1285,1a25fc8ffc9653fe166d5ae2a6abdb3d492bdbb90353789b3675cdef9a2bf204,Componente específico,9,36,5,0,0,0,0,0.6136
+35,81,kard-b/css/35-bloco-35.css,301,ffe1363781187a86ab55d883698c3e4846d2b62783a59b80c975305578895c30,Estado,3,7,0,0,0,0,0,0.1437
+36,82,kard-b/css/36-kard-main-layer.css,248,2eb19fbe6714851ca3af163994fa265fa4391780805a06180dde2a33e6a39309,Estado,1,2,0,0,0,0,0,0.1184
+37,409,kard-b/css/90-d65-sonoro-style.css,834,deb01aa4bda1bedbc8ee4d35f0ae6ca5e5010b62d6ae699a68d9e7f8d7fe4285,Componente específico,8,29,0,0,0,0,0,0.3983
+38,414,kard-b/css/93-d72-kob-original-skin.css,3175,a55e9713ad00af68327cdb02c8149789ed60012c015ebd89acc63eba4fb6fb98,Estado / Contexto,12,54,27,0,2,0,0,1.5162
+39,638,kard-b/css/99-d72-kard-final-polish.css,1398,25c2301fb3930a2c36d765dbed70f893674bd85fc3f94935a8c6d23c4b7d3dfe,Estado,6,19,12,0,0,0,0,0.6676
+40,639,kard-b/css/100-d72-kard-light-contrast.css,2648,333c58e512ded7c3ccabd4af672fb4f8ba5272c7f2aa951b82399ec5514eb558,Base / Estado / Contexto,12,27,0,5,0,0,0,1.2645
