@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T11:08:23.650574",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-06",
+  "m1_report": null,
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 113,
+      "es": 56,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dedezembro",
+        "count": 5
+      },
+      {
+        "ngram": "afísica",
+        "count": 4
+      },
+      {
+        "ngram": "deia",
+        "count": 4
+      },
+      {
+        "ngram": "daia",
+        "count": 3
+      },
+      {
+        "ngram": "iana",
+        "count": 3
+      },
+      {
+        "ngram": "20de",
+        "count": 3
+      },
+      {
+        "ngram": "de2026",
+        "count": 3
+      },
+      {
+        "ngram": "problemasdo",
+        "count": 3
+      },
+      {
+        "ngram": "domilênio",
+        "count": 3
+      },
+      {
+        "ngram": "acompreensão",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 101,
+      "es": 52,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "orbmezeded",
+        "count": 5
+      },
+      {
+        "ngram": "acisífa",
+        "count": 4
+      },
+      {
+        "ngram": "aied",
+        "count": 4
+      },
+      {
+        "ngram": "anai",
+        "count": 3
+      },
+      {
+        "ngram": "aiad",
+        "count": 3
+      },
+      {
+        "ngram": "6202ed",
+        "count": 3
+      },
+      {
+        "ngram": "ed02",
+        "count": 3
+      },
+      {
+        "ngram": "sekotsreivan",
+        "count": 3
+      },
+      {
+        "ngram": "nnameired",
+        "count": 3
+      },
+      {
+        "ngram": "aciróetacisíf",
+        "count": 3
+      }
+    ]
+  },
+  "seal": "∆7"
+}

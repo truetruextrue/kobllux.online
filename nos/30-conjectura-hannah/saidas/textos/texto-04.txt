@@ -1,0 +1,26 @@
+Prova de IA da OpenAI para famoso problema matemático passa nas primeiras verificações
+Publicado
+28 de dez. de 2026
+cnmdnews.com
+
+Relatório
+A OpenAI diz que um modelo de IA interno provou a fórmula completa de Birch e Swinnerton-Dyer. Na tarde de domingo, 27 de dezembro, a empresa publicou no GitHub oito manuscritos, com provas escritas para verificação por computador. Os artigos vão além de uma versão divulgada em 19 de dezembro, que deixava parte da fórmula indeterminada no caso geral.
+
+A alegação agora enfrenta dois testes. Um software pode verificar a lógica das provas formais, mas os matemáticos precisam julgar se os argumentos e as definições realmente representam a famosa conjectura.
+
+O que os novos artigos afirmam
+A conjectura trata de curvas elípticas, equações cujas soluções racionais podem ser finitas ou infinitas. Ela diz que o posto de uma curva, que conta suas famílias independentes de soluções racionais, corresponde ao comportamento de uma função L associada no ponto 1.
+
+Os artigos de 19 de dezembro da OpenAI afirmavam provar essa relação de posto para toda curva elíptica sobre os números racionais. O novo conjunto afirma que o coeficiente líder da função L também é igual ao valor previsto e estende o resultado para variedades abelianas sobre todos os corpos de números. Variedades abelianas são parentes de dimensão mais alta das curvas elípticas.
+
+As verificações continuam inconclusas
+O matemático Andrew Sutherland, do MIT, informou que 70 de 88 verificações de software haviam sido concluídas com sucesso às 17h27 UTC de 27 de dezembro, e que a verificação do teorema principal ainda estava em andamento. Se os enunciados formais dizem o que os artigos afirmam "é outra questão, que essas verificações não respondem", escreveu ele.
+
+Na Universidade de Waterloo, Michael Rubinstein informou, às 22h00 UTC de 28 de dezembro, que todos os 18.108 módulos da prova haviam sido compilados sem erros. Nenhuma verificação havia rejeitado a prova, embora várias ainda não tivessem terminado e pudessem levar mais um dia ou mais.
+
+Abhishek Saha, professor de matemática em Londres, chamou o ritmo dos avanços de "verdadeiramente impressionante". A OpenAI descreve seus manuscritos como "uma forma de dados brutos de pesquisa, e não artigos acadêmicos refinados". Em outubro, a empresa retirou três artigos não relacionados por causa de um erro de sinal.
+
+Um longo caminho até o prêmio
+A conjectura é um dos sete Problemas do Milênio, cada um com um prêmio de US$ 1 milhão. O problema do prêmio gira em torno da relação entre os postos, então a alegação mais recente vai além do que ele exige.
+
+O Instituto Clay de Matemática só vai analisar uma solução depois que ela for publicada em um veículo qualificado, após um período de espera de pelo menos dois anos e com a aceitação geral dos matemáticos. Em 23 de dezembro, antes de os novos artigos aparecerem, o instituto afirmou que o caminho entre anúncios desse tipo e a "compreensão humana rigorosa será, sem dúvida, árduo".

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T11:08:23.439418",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-05",
+  "m1_report": null,
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 101,
+      "es": 36,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "terçafeira",
+        "count": 3
+      },
+      {
+        "ngram": "daopenai",
+        "count": 3
+      },
+      {
+        "ngram": "yangmills",
+        "count": 3
+      },
+      {
+        "ngram": "deia",
+        "count": 2
+      },
+      {
+        "ngram": "teoriaunificada",
+        "count": 2
+      },
+      {
+        "ngram": "unificadada",
+        "count": 2
+      },
+      {
+        "ngram": "damatemática",
+        "count": 2
+      },
+      {
+        "ngram": "delanglands",
+        "count": 2
+      },
+      {
+        "ngram": "scientificamerican",
+        "count": 2
+      },
+      {
+        "ngram": "naterça",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 90,
+      "es": 32,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ariefaçret",
+        "count": 3
+      },
+      {
+        "ngram": "ianepoad",
+        "count": 3
+      },
+      {
+        "ngram": "sllimgnay",
+        "count": 3
+      },
+      {
+        "ngram": "acitámetamad",
+        "count": 2
+      },
+      {
+        "ngram": "adadacifinu",
+        "count": 2
+      },
+      {
+        "ngram": "adacifinuairoet",
+        "count": 2
+      },
+      {
+        "ngram": "aied",
+        "count": 2
+      },
+      {
+        "ngram": "otnemadname",
+        "count": 2
+      },
+      {
+        "ngram": "meavatse",
+        "count": 2
+      },
+      {
+        "ngram": "avatseadnia",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

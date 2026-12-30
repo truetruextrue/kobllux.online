@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T11:08:23.013832",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-03",
+  "m1_report": null,
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 69,
+      "es": 28,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aopenai",
+        "count": 8
+      },
+      {
+        "ngram": "gptada",
+        "count": 5
+      },
+      {
+        "ngram": "ogpt",
+        "count": 4
+      },
+      {
+        "ngram": "queo",
+        "count": 4
+      },
+      {
+        "ngram": "aempresa",
+        "count": 4
+      },
+      {
+        "ngram": "disseque",
+        "count": 3
+      },
+      {
+        "ngram": "aempresas",
+        "count": 2
+      },
+      {
+        "ngram": "ummodelo",
+        "count": 2
+      },
+      {
+        "ngram": "modelode",
+        "count": 2
+      },
+      {
+        "ngram": "deia",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 57,
+      "es": 25,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ianepoa",
+        "count": 8
+      },
+      {
+        "ngram": "adatpg",
+        "count": 5
+      },
+      {
+        "ngram": "tpgo",
+        "count": 4
+      },
+      {
+        "ngram": "oeuq",
+        "count": 4
+      },
+      {
+        "ngram": "aserpmea",
+        "count": 4
+      },
+      {
+        "ngram": "euqessid",
+        "count": 3
+      },
+      {
+        "ngram": "orbmezeded",
+        "count": 2
+      },
+      {
+        "ngram": "regayovod",
+        "count": 2
+      },
+      {
+        "ngram": "oãnadnia",
+        "count": 2
+      },
+      {
+        "ngram": "aied",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

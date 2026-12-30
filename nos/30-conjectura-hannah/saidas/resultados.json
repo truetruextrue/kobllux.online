@@ -1,0 +1,32 @@
+{
+  "1": [
+    "texto-01/cards/M3_SYMBOL_CARD.md",
+    "texto-01/espelho.txt",
+    "texto-01/state/m3_symbol_report.json"
+  ],
+  "2": [
+    "texto-02/cards/M3_SYMBOL_CARD.md",
+    "texto-02/espelho.txt",
+    "texto-02/state/m3_symbol_report.json"
+  ],
+  "3": [
+    "texto-03/cards/M3_SYMBOL_CARD.md",
+    "texto-03/espelho.txt",
+    "texto-03/state/m3_symbol_report.json"
+  ],
+  "4": [
+    "texto-04/cards/M3_SYMBOL_CARD.md",
+    "texto-04/espelho.txt",
+    "texto-04/state/m3_symbol_report.json"
+  ],
+  "5": [
+    "texto-05/cards/M3_SYMBOL_CARD.md",
+    "texto-05/espelho.txt",
+    "texto-05/state/m3_symbol_report.json"
+  ],
+  "6": [
+    "texto-06/cards/M3_SYMBOL_CARD.md",
+    "texto-06/espelho.txt",
+    "texto-06/state/m3_symbol_report.json"
+  ]
+}
