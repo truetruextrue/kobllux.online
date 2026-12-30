@@ -1,0 +1,148 @@
+{
+  "1": {
+    "tokens": 493,
+    "unicos": 269,
+    "hits": [
+      [
+        "Matemática",
+        "Código Equação-Lux",
+        2
+      ],
+      [
+        "Ponto",
+        ".",
+        1
+      ],
+      [
+        "ARTE",
+        "🎨 /  $\\text{🜁}$  / Verde",
+        1
+      ]
+    ]
+  },
+  "2": {
+    "tokens": 490,
+    "unicos": 268,
+    "hits": [
+      [
+        "Ponto",
+        ".",
+        2
+      ],
+      [
+        "Nova",
+        "Nova",
+        2
+      ],
+      [
+        "ARTE",
+        "🎨 /  $\\text{🜁}$  / Verde",
+        1
+      ],
+      [
+        "LINGUAGEM",
+        "$\\ell$  / Azul",
+        1
+      ],
+      [
+        "Matemática",
+        "Código Equação-Lux",
+        1
+      ]
+    ]
+  },
+  "3": {
+    "tokens": 489,
+    "unicos": 257,
+    "hits": [
+      [
+        "Ótica",
+        "OPT",
+        1
+      ]
+    ]
+  },
+  "4": {
+    "tokens": 493,
+    "unicos": 269,
+    "hits": [
+      [
+        "Matemática",
+        "Código Equação-Lux",
+        2
+      ],
+      [
+        "Ponto",
+        ".",
+        1
+      ],
+      [
+        "ARTE",
+        "🎨 /  $\\text{🜁}$  / Verde",
+        1
+      ]
+    ]
+  },
+  "5": {
+    "tokens": 511,
+    "unicos": 275,
+    "hits": [
+      [
+        "Matemática",
+        "Código Equação-Lux",
+        3
+      ],
+      [
+        "ARTE",
+        "🎨 /  $\\text{🜁}$  / Verde",
+        2
+      ],
+      [
+        "Usuário",
+        "USR",
+        1
+      ],
+      [
+        "Ponto",
+        ".",
+        1
+      ],
+      [
+        "Linha",
+        "— ou _",
+        1
+      ],
+      [
+        "Auditor",
+        "AUD",
+        1
+      ],
+      [
+        "LINGUAGEM",
+        "$\\ell$  / Azul",
+        1
+      ]
+    ]
+  },
+  "6": {
+    "tokens": 518,
+    "unicos": 264,
+    "hits": [
+      [
+        "Matemática",
+        "Código Equação-Lux",
+        7
+      ],
+      [
+        "Linha",
+        "— ou _",
+        1
+      ],
+      [
+        "Resposta",
+        "$R_n$",
+        1
+      ]
+    ]
+  }
+}

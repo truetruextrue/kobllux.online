@@ -1,0 +1,18 @@
+Especialistas dizem que avanços da IA na matemática não substituem experimentos de física
+Publicado
+20 de dez. de 2026
+phys.org
+
+Relatório
+Uma onda de comentários publicados nesta semana analisa o que os supostos avanços da inteligência artificial em famosos Problemas do Milênio significam para a compreensão humana e se a física teórica enfrenta uma mudança semelhante. Embora a Science tenha eleito o impacto da IA na matemática como o Avanço do Ano de 2026 em 17 de dezembro, os pesquisadores ressaltam que as alegações feitas com auxílio de IA sobre a hipótese de Riemann e as equações de Navier-Stokes ainda não são resoluções comprovadas, e que a física continua exigindo dados experimentais.
+
+Alegações em aberto sobre os Problemas do Milênio
+O debate gira em torno de duas alegações que miram os sete Problemas do Prêmio do Milênio, de US$ 1 milhão cada, definidos pelo Instituto Clay de Matemática em 2000. Até hoje, só a conjectura de Poincaré foi resolvida. Em setembro de 2026, a OpenAI informou ter obtido, com ajuda de IA, um contraexemplo para uma das formas do problema de Navier-Stokes, que trata do movimento de fluidos. Em 20 de novembro, Levent Alpöge, matemático da Anthropic, anunciou uma prova formal da hipótese de Riemann feita com auxílio de IA, com cerca de 17 milhões de linhas de código de verificação em Lean.
+
+Em artigo publicado no The Conversation em 16 de dezembro, Garrett Mitchener, matemático do College of Charleston, observou que os especialistas ainda debatem se o trabalho da OpenAI sobre Navier-Stokes resolve o problema por completo ou se é totalmente original. Já a compreensão humana da prova de Riemann verificada em Lean pode levar muito mais tempo. Em 4 de dezembro, o Instituto Clay de Matemática classificou o anúncio sobre Riemann como "um momento de enorme significado histórico". O instituto reiterou, porém, que sua avaliação é deliberadamente sem pressa e exige um entendimento humano rigoroso.
+
+Os limites da IA na física teórica
+Comentaristas já se perguntam se a física teórica será a próxima, dada a sua base matemática. Em uma coluna publicada em 20 de dezembro no La Repubblica, em resposta a uma reportagem do The New York Times, a escritora e matemática Chiara Valerio observou que, diferentemente da matemática pura, a física não consegue avançar apenas com cálculos. Os físicos ainda dependem de observações astronômicas, de colisões em aceleradores de partículas e de outros dados experimentais para testar se teorias concorrentes descrevem com precisão o mundo físico.
+
+Preocupações com a formação e a compreensão
+Mesmo com os limites dos experimentos, Mano Singham, físico teórico aposentado da Case Western Reserve University, escreveu em 19 de dezembro que agentes de IA já estão acelerando cálculos de física. Ele citou um benchmark com 50 problemas inéditos de nível de pesquisa, no qual o GPT-6 Astra, da OpenAI, chegou a uma precisão quase perfeita. Singham alertou que delegar cálculos à IA pode prejudicar a forma como estudantes de pós-graduação aprendem a conceber novos problemas. Já Valerio argumentou que o momento obriga a sociedade a repensar a educação e o que significa ser humano.
