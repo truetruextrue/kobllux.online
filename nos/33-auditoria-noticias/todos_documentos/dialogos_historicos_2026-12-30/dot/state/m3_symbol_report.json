@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-30T12:25:28.725183",
+  "root": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/dot",
+  "m1_report": null,
+  "m2_report": null,
+  "symbols": {
+    "direct": {
+      "math": 5897,
+      "seal": 54,
+      "arrows": 159,
+      "stars": 5,
+      "box": 1600
+    },
+    "mirror": {
+      "math": 5897,
+      "seal": 54,
+      "arrows": 159,
+      "stars": 5,
+      "box": 1600
+    }
+  },
+  "patterns": {
+    "direct": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": true
+    },
+    "mirror": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false
+    }
+  },
+  "seal": "∆7",
+  "synthesis": {
+    "law": "VERDADE × INTEGRAR ÷ Δ = ♾️",
+    "interdependence": [
+      "M1→M2→M3 selam ∆⁷"
+    ]
+  }
+}

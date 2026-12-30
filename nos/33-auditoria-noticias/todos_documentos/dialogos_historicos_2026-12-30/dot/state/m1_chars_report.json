@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-30T12:25:28.472386",
+  "root": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/dot",
+  "direct_file": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/dot/direct.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/dot/espelho.txt",
+  "direct": {
+    "lines": 3133,
+    "chars": 154880,
+    "letters": 104600,
+    "digits": 7460,
+    "spaces": 22811,
+    "punct": 19008,
+    "words": 23138,
+    "avg_chars_per_line": 49.435,
+    "avg_words_per_line": 7.385,
+    "avg_chars_per_word": 4.886
+  },
+  "mirror": {
+    "lines": 3132,
+    "chars": 154879,
+    "letters": 104600,
+    "digits": 7460,
+    "spaces": 22810,
+    "punct": 19008,
+    "words": 23138,
+    "avg_chars_per_line": 49.451,
+    "avg_words_per_line": 7.388,
+    "avg_chars_per_word": 4.886
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T12:25:35.834065",
+  "root": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/arquetipos_memoria",
+  "m1_report": null,
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 4286,
+      "es": 1993,
+      "en": 11
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éo",
+        "count": 117
+      },
+      {
+        "ngram": "textoextraído",
+        "count": 114
+      },
+      {
+        "ngram": "generatedby",
+        "count": 113
+      },
+      {
+        "ngram": "bykimi",
+        "count": 113
+      },
+      {
+        "ngram": "ee",
+        "count": 111
+      },
+      {
+        "ngram": "demateus",
+        "count": 105
+      },
+      {
+        "ngram": "11",
+        "count": 96
+      },
+      {
+        "ngram": "oque",
+        "count": 82
+      },
+      {
+        "ngram": "eo",
+        "count": 68
+      },
+      {
+        "ngram": "fragmentotexto",
+        "count": 66
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 4276,
+      "es": 1988,
+      "en": 5
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oé",
+        "count": 115
+      },
+      {
+        "ngram": "odíartxeotxet",
+        "count": 114
+      },
+      {
+        "ngram": "imikyb",
+        "count": 113
+      },
+      {
+        "ngram": "ybdetareneg",
+        "count": 113
+      },
+      {
+        "ngram": "ee",
+        "count": 109
+      },
+      {
+        "ngram": "suetamed",
+        "count": 101
+      },
+      {
+        "ngram": "11",
+        "count": 96
+      },
+      {
+        "ngram": "anigápodíartxe",
+        "count": 91
+      },
+      {
+        "ngram": "euqo",
+        "count": 82
+      },
+      {
+        "ngram": "oe",
+        "count": 66
+      }
+    ]
+  },
+  "seal": "∆7"
+}
