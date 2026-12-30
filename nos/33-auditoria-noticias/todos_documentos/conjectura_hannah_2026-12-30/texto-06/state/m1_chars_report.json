@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-30T11:08:23.601748",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-06",
+  "direct_file": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/textos/texto-06.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-06/espelho.txt",
+  "direct": {
+    "lines": 18,
+    "chars": 3167,
+    "letters": 2558,
+    "digits": 35,
+    "spaces": 516,
+    "punct": 58,
+    "words": 518,
+    "avg_chars_per_line": 175.944,
+    "avg_words_per_line": 28.778,
+    "avg_chars_per_word": 5.006
+  },
+  "mirror": {
+    "lines": 18,
+    "chars": 3167,
+    "letters": 2558,
+    "digits": 35,
+    "spaces": 516,
+    "punct": 58,
+    "words": 518,
+    "avg_chars_per_line": 175.944,
+    "avg_words_per_line": 28.778,
+    "avg_chars_per_word": 5.006
+  },
+  "seal": "∆7"
+}

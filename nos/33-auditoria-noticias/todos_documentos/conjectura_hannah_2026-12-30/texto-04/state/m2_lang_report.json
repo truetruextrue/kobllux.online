@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T11:08:23.224999",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-04",
+  "m1_report": null,
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 107,
+      "es": 39,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dedezembro",
+        "count": 6
+      },
+      {
+        "ngram": "osartigos",
+        "count": 3
+      },
+      {
+        "ngram": "deuma",
+        "count": 3
+      },
+      {
+        "ngram": "queo",
+        "count": 3
+      },
+      {
+        "ngram": "deia",
+        "count": 2
+      },
+      {
+        "ngram": "daopenai",
+        "count": 2
+      },
+      {
+        "ngram": "28de",
+        "count": 2
+      },
+      {
+        "ngram": "aopenai",
+        "count": 2
+      },
+      {
+        "ngram": "dizque",
+        "count": 2
+      },
+      {
+        "ngram": "27de",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 95,
+      "es": 36,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "orbmezeded",
+        "count": 6
+      },
+      {
+        "ngram": "amued",
+        "count": 3
+      },
+      {
+        "ngram": "sogitraso",
+        "count": 3
+      },
+      {
+        "ngram": "oeuq",
+        "count": 3
+      },
+      {
+        "ngram": "ianepoad",
+        "count": 2
+      },
+      {
+        "ngram": "aied",
+        "count": 2
+      },
+      {
+        "ngram": "ed82",
+        "count": 2
+      },
+      {
+        "ngram": "euqorbmezed",
+        "count": 2
+      },
+      {
+        "ngram": "ed91",
+        "count": 2
+      },
+      {
+        "ngram": "aserpmea",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

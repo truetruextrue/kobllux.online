@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-30T11:08:23.064922",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-03",
+  "m1_report": null,
+  "m2_report": null,
+  "symbols": {
+    "direct": {
+      "math": 9
+    },
+    "mirror": {
+      "math": 9
+    }
+  },
+  "patterns": {
+    "direct": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false
+    },
+    "mirror": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false
+    }
+  },
+  "seal": "∆7",
+  "synthesis": {
+    "law": "VERDADE × INTEGRAR ÷ Δ = ♾️",
+    "interdependence": [
+      "M1→M2→M3 selam ∆⁷"
+    ]
+  }
+}

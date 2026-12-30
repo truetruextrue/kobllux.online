@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T11:08:22.800947",
+  "root": "/home/hatch/workspace/your_files/conjectura_hannah_2026-12-30/texto-02",
+  "m1_report": null,
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 105,
+      "es": 43,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dedezembro",
+        "count": 10
+      },
+      {
+        "ngram": "19de",
+        "count": 5
+      },
+      {
+        "ngram": "de19",
+        "count": 4
+      },
+      {
+        "ngram": "aconjectura",
+        "count": 3
+      },
+      {
+        "ngram": "dizque",
+        "count": 2
+      },
+      {
+        "ngram": "iaprovou",
+        "count": 2
+      },
+      {
+        "ngram": "provoua",
+        "count": 2
+      },
+      {
+        "ngram": "conjecturade",
+        "count": 2
+      },
+      {
+        "ngram": "debirch",
+        "count": 2
+      },
+      {
+        "ngram": "birche",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 94,
+      "es": 40,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "orbmezeded",
+        "count": 10
+      },
+      {
+        "ngram": "ed91",
+        "count": 5
+      },
+      {
+        "ngram": "91ed",
+        "count": 4
+      },
+      {
+        "ngram": "arutcejnoca",
+        "count": 3
+      },
+      {
+        "ngram": "atelpmocreyd",
+        "count": 2
+      },
+      {
+        "ngram": "reydnotrenniws",
+        "count": 2
+      },
+      {
+        "ngram": "notrenniwse",
+        "count": 2
+      },
+      {
+        "ngram": "ehcrib",
+        "count": 2
+      },
+      {
+        "ngram": "hcribed",
+        "count": 2
+      },
+      {
+        "ngram": "edarutcejnoc",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

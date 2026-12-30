@@ -1,0 +1,26 @@
+Prova de IA da "teoria unificada" da matemática passa nas primeiras verificações
+Publicado
+há 17 h
+en.wikipedia.org
+
+Relatório
+Um usuário anônimo do GitHub publicou cerca de 18 milhões de linhas de código de computador que afirmam provar uma parte sem precedentes do programa de Langlands, a rede de conjecturas muitas vezes chamada de "grande teoria unificada" da matemática. A Scientific American, que descreveu o autor da publicação como um pesquisador que usa IA, informou na terça-feira que uma auditoria independente não havia encontrado erros, mas ainda estava em andamento.
+
+A divulgação se soma a uma série de alegações feitas com auxílio de IA sobre problemas famosos, incluindo uma construção da OpenAI na física quântica que os especialistas só validaram em parte. Nos dois casos, os revisores precisam estabelecer se o teorema verificado pelo computador é aquele que interessa aos matemáticos.
+
+As verificações continuam incompletas
+A breve descrição do repositório afirma ter provado a reciprocidade de Langlands para grupos lineares gerais sobre corpos de números, além da hipótese de Riemann grande e de outros resultados. Segundo o matemático Hector Pasten, em declaração à Scientific American, essas conexões entre a teoria dos números e as formas automórficas seriam "uma ferramenta realmente valiosa, com a qual antes só podíamos sonhar".
+
+O matemático Andrew Sutherland, do MIT, informou às 15h31 (UTC) de terça-feira que cinco das oito verificações tinham sido aprovadas e uma ainda estava em andamento. Duas não chegaram a um veredicto porque o arquivo era grande demais para um dos verificadores, e nenhuma prova havia sido rejeitada.
+
+Esses testes comparam as provas com os enunciados formais do próprio autor, escritos na linguagem de programação Lean. Se os enunciados "dizem o que seus nomes sugerem é outra questão, que essas verificações não respondem", escreveu Sutherland.
+
+Yang-Mills está meio resolvido
+Uma questão semelhante pautou a avaliação do trabalho da OpenAI sobre Yang-Mills por um comitê de cinco membros presidido pelo Nobel David Gross. Em novembro, o grupo concluiu que o trabalho apresentado constrói uma teoria quântica de campos que satisfaz os axiomas padrão, mas afirmou que ele não prova a existência de um gap de massa. O problema do Prêmio do Milênio exige as duas coisas.
+
+Depois, o comitê disse que o teorema formal original da OpenAI era "um pouco fraco demais" para estabelecer que a teoria era de fato Yang-Mills. O trabalho passou em testes mais rigorosos criados pelo grupo, embora o comitê tenha dito que pesquisas anteriores em que ele se baseia não receberam o devido crédito.
+
+Entendendo a verificação de provas
+O Clay Mathematics Institute, que oferece US$ 1 milhão por cada problema do Milênio, espera pelo menos dois anos após a publicação e a aceitação geral antes de conceder um prêmio, segundo um comunicado do Instituto Indiano de Tecnologia de Gandhinagar divulgado na terça-feira.
+
+"Chegamos a um ponto em que um computador já pode nos dizer que uma prova está correta", disse Indranath Sengupta, chefe do departamento de matemática do instituto. "Mas ele ainda não consegue nos dizer o que a prova significa".
