@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-30T12:25:28.599951",
+  "root": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/dot",
+  "m1_report": null,
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 2300,
+      "es": 1092,
+      "en": 8
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dualhub",
+        "count": 107
+      },
+      {
+        "ngram": "dualapp",
+        "count": 75
+      },
+      {
+        "ngram": "122026",
+        "count": 69
+      },
+      {
+        "ngram": "workoraculo",
+        "count": 66
+      },
+      {
+        "ngram": "eo",
+        "count": 62
+      },
+      {
+        "ngram": "workkobllux",
+        "count": 54
+      },
+      {
+        "ngram": "koblluxdeploy",
+        "count": 52
+      },
+      {
+        "ngram": "deployweb",
+        "count": 52
+      },
+      {
+        "ngram": "webjs",
+        "count": 52
+      },
+      {
+        "ngram": "jsopcodes",
+        "count": 52
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 2290,
+      "es": 1086,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "buhlaud",
+        "count": 107
+      },
+      {
+        "ngram": "ppalaud",
+        "count": 75
+      },
+      {
+        "ngram": "620221",
+        "count": 69
+      },
+      {
+        "ngram": "olucarokrow",
+        "count": 66
+      },
+      {
+        "ngram": "oe",
+        "count": 62
+      },
+      {
+        "ngram": "xullbokkrow",
+        "count": 54
+      },
+      {
+        "ngram": "laudbuh",
+        "count": 52
+      },
+      {
+        "ngram": "laudsedocpo",
+        "count": 52
+      },
+      {
+        "ngram": "sedocposj",
+        "count": 52
+      },
+      {
+        "ngram": "sjbew",
+        "count": 52
+      }
+    ]
+  },
+  "seal": "∆7"
+}

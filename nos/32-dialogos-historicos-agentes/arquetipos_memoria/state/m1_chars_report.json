@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-30T12:25:35.639307",
+  "root": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/arquetipos_memoria",
+  "direct_file": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/arquetipos_memoria/direct.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/dialogos_historicos_2026-12-30/arquetipos_memoria/espelho.txt",
+  "direct": {
+    "lines": 4399,
+    "chars": 165636,
+    "letters": 108739,
+    "digits": 5060,
+    "spaces": 37525,
+    "punct": 14051,
+    "words": 25227,
+    "avg_chars_per_line": 37.653,
+    "avg_words_per_line": 5.735,
+    "avg_chars_per_word": 4.521
+  },
+  "mirror": {
+    "lines": 4398,
+    "chars": 165635,
+    "letters": 108739,
+    "digits": 5060,
+    "spaces": 37524,
+    "punct": 14051,
+    "words": 25227,
+    "avg_chars_per_line": 37.661,
+    "avg_words_per_line": 5.736,
+    "avg_chars_per_word": 4.521
+  },
+  "seal": "∆7"
+}
