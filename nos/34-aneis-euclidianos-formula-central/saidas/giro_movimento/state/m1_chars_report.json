@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T00:28:07.350817",
+  "root": "/home/hatch/workspace/your_files/giro_movimento_2026-12-31",
+  "direct_file": "/home/hatch/workspace/your_files/giro_movimento_2026-12-31/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/giro_movimento_2026-12-31/state/espelho_input.mirror.txt",
+  "direct": {
+    "lines": 9,
+    "chars": 1300,
+    "letters": 911,
+    "digits": 110,
+    "spaces": 213,
+    "punct": 66,
+    "words": 231,
+    "avg_chars_per_line": 144.444,
+    "avg_words_per_line": 25.667,
+    "avg_chars_per_word": 4.42
+  },
+  "mirror": {
+    "lines": 9,
+    "chars": 1299,
+    "letters": 911,
+    "digits": 110,
+    "spaces": 212,
+    "punct": 66,
+    "words": 231,
+    "avg_chars_per_line": 144.333,
+    "avg_words_per_line": 25.667,
+    "avg_chars_per_word": 4.42
+  },
+  "seal": "∆7"
+}

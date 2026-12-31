@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T00:28:07.398617",
+  "root": "/home/hatch/workspace/your_files/giro_movimento_2026-12-31",
+  "m1_report": "/home/hatch/workspace/your_files/giro_movimento_2026-12-31/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 26,
+      "es": 16,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "36e",
+        "count": 3
+      },
+      {
+        "ngram": "202612",
+        "count": 2
+      },
+      {
+        "ngram": "girodo",
+        "count": 1
+      },
+      {
+        "ngram": "domovimento",
+        "count": 1
+      },
+      {
+        "ngram": "movimentoconversa",
+        "count": 1
+      },
+      {
+        "ngram": "conversa2026",
+        "count": 1
+      },
+      {
+        "ngram": "1230",
+        "count": 1
+      },
+      {
+        "ngram": "3023",
+        "count": 1
+      },
+      {
+        "ngram": "2358",
+        "count": 1
+      },
+      {
+        "ngram": "58a",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 20,
+      "es": 14,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "e63",
+        "count": 3
+      },
+      {
+        "ngram": "216202",
+        "count": 2
+      },
+      {
+        "ngram": "3072",
+        "count": 1
+      },
+      {
+        "ngram": "7200",
+        "count": 1
+      },
+      {
+        "ngram": "0013",
+        "count": 1
+      },
+      {
+        "ngram": "1321",
+        "count": 1
+      },
+      {
+        "ngram": "6202a",
+        "count": 1
+      },
+      {
+        "ngram": "a85",
+        "count": 1
+      },
+      {
+        "ngram": "8532",
+        "count": 1
+      },
+      {
+        "ngram": "3203",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}
