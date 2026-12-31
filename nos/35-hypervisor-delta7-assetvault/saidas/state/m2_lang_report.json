@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T00:49:56.597526",
+  "root": "/home/hatch/workspace/your_files/hypervisor_delta7_tags_2026-12-31",
+  "m1_report": "/home/hatch/workspace/your_files/hypervisor_delta7_tags_2026-12-31/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "es",
+    "scores": {
+      "pt": 0,
+      "es": 9,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "infochips",
+        "count": 6
+      },
+      {
+        "ngram": "archchip",
+        "count": 6
+      },
+      {
+        "ngram": "classinfo",
+        "count": 6
+      },
+      {
+        "ngram": "divclass",
+        "count": 6
+      },
+      {
+        "ngram": "joindiv",
+        "count": 5
+      },
+      {
+        "ngram": "jshttps",
+        "count": 4
+      },
+      {
+        "ngram": "chipsel",
+        "count": 4
+      },
+      {
+        "ngram": "divdiv",
+        "count": 4
+      },
+      {
+        "ngram": "httpstruetruextrue",
+        "count": 3
+      },
+      {
+        "ngram": "truetruextruegithub",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "es",
+    "scores": {
+      "pt": 0,
+      "es": 9,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "spihcofni",
+        "count": 6
+      },
+      {
+        "ngram": "pihchcra",
+        "count": 6
+      },
+      {
+        "ngram": "ofnissalc",
+        "count": 6
+      },
+      {
+        "ngram": "ssalcvid",
+        "count": 6
+      },
+      {
+        "ngram": "vidnioj",
+        "count": 5
+      },
+      {
+        "ngram": "sptthsj",
+        "count": 4
+      },
+      {
+        "ngram": "lespihc",
+        "count": 4
+      },
+      {
+        "ngram": "vidvid",
+        "count": 4
+      },
+      {
+        "ngram": "brev_susejoi",
+        "count": 3
+      },
+      {
+        "ngram": "oibuhtig",
+        "count": 3
+      }
+    ]
+  },
+  "seal": "∆7"
+}

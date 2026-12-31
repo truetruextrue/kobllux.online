@@ -1,0 +1,218 @@
+{
+  "arquivo": "Hypervisor-Delta7-AssetVault_0_ldfe.html",
+  "bytes": 684779,
+  "linhas": 2890,
+  "sha256": "365e1dbbc39515f33862b0039d0225b9ff61b6e8a4211e80361bc727307d45b5",
+  "titulo": [
+    "HYPERVISOR Δ7 · HORUS SÜMBÜS · SÜMBÜS FUSION · ΔUAL 3.0 · KOBLLUX_VIVO ∆³",
+    "SÜMBÜS FUSION · ∆³"
+  ],
+  "externos": [
+    "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Montserrat:wght@400;600;800&display=swap",
+    "https://fonts.gstatic.com",
+    "https://truetruextrue.github.io/JESUS_VERB-/KOBLLUX_VEEB/kobllux_metalux_bridge.js",
+    "https://truetruextrue.github.io/JESUS_VERB-/SÜMBÜS_METAHUMAN_ARCHITECT/core/github-bridge.js",
+    "https://truetruextrue.github.io/JESUS_VERB-/SÜMBÜS_METAHUMAN_ARCHITECT/core/kobllux-archetypes.js",
+    "https://unpkg.com/lucide@latest",
+    "icon-192.png",
+    "manifest.webmanifest"
+  ],
+  "funcoes": 72,
+  "funcoes_nomes": [
+    "esc",
+    "toast",
+    "updateGutter",
+    "logToUI",
+    "fusionLog",
+    "saveHistory",
+    "updateHistoryBtns",
+    "changeEditorPath",
+    "renderCDNs",
+    "runCode",
+    "switchTab",
+    "saveRepoToken",
+    "loadRepo",
+    "setRepoFilter",
+    "renderRepoGrid",
+    "toggleSelect",
+    "updateSelectionUI",
+    "clearSelection",
+    "goToFusion",
+    "renderSelectedList",
+    "showFileInfo",
+    "parseFileInfo",
+    "renderInfoStats",
+    "closeInfoSheet",
+    "preSelectFile",
+    "showFilePreview",
+    "closeFilePreview",
+    "simpleMarkdown",
+    "getLineBg",
+    "getLineNumColor",
+    "colorLine",
+    "applyTokenColors",
+    "updateHighlight",
+    "updateVeebOrb",
+    "setMode",
+    "buildArchSelector",
+    "setArch",
+    "executeFusion",
+    "d7Exit",
+    "d7Apply",
+    "d7Inspect",
+    "button",
+    "commit",
+    "d7Open",
+    "d7RepoAction",
+    "avTx",
+    "avMsg",
+    "avSafe",
+    "avDownload",
+    "avKind",
+    "avStore",
+    "avButton",
+    "avRender",
+    "avInject",
+    "runHorusEye",
+    "renderCompatTable",
+    "renderPibTable",
+    "quickBridge",
+    "generateBridgeSeed",
+    "generateUniversalSeed",
+    "injectSeedToEditor",
+    "initMetaluxPanel",
+    "getCfg",
+    "setCfg",
+    "openHVChat",
+    "_updateBadge",
+    "_loadCfgToUI",
+    "_autoGrow",
+    "_callAPI",
+    "_appendMsg",
+    "_appendThinking",
+    "_esc"
+  ],
+  "ids": 120,
+  "classes": 172,
+  "tags_html_top": [
+    [
+      "div",
+      186
+    ],
+    [
+      "span",
+      75
+    ],
+    [
+      "button",
+      72
+    ],
+    [
+      "option",
+      30
+    ],
+    [
+      "i",
+      24
+    ],
+    [
+      "input",
+      15
+    ],
+    [
+      "script",
+      12
+    ],
+    [
+      "meta",
+      10
+    ],
+    [
+      "section",
+      9
+    ],
+    [
+      "head",
+      6
+    ],
+    [
+      "style",
+      6
+    ],
+    [
+      "link",
+      5
+    ],
+    [
+      "label",
+      5
+    ],
+    [
+      "select",
+      5
+    ],
+    [
+      "html",
+      3
+    ],
+    [
+      "body",
+      3
+    ],
+    [
+      "textarea",
+      3
+    ],
+    [
+      "h1",
+      3
+    ],
+    [
+      "iframe",
+      3
+    ],
+    [
+      "h3",
+      3
+    ]
+  ],
+  "linguagens_mencionadas": {
+    "python": 10,
+    "typescript": 5,
+    "rust": 4,
+    "sql": 4,
+    "html": 72,
+    "css": 45,
+    "json": 32
+  },
+  "mencoes": {
+    "chip": 23,
+    "tag": 107,
+    "M1": 14,
+    "M2": 60,
+    "M3": 20,
+    "M4": 10,
+    "localStorage": 4
+  },
+  "chip_linhas": [
+    ".info-chips { display:flex; flex-wrap:wrap; gap:4px; }",
+    ".info-chip {",
+    ".arch-chip-sel {",
+    ".arch-chip-sel.active { opacity:1; transform:scale(1.08); }",
+    ".hv-arch-chip {",
+    "const chip = (label, color) =>",
+    "`<span class=\"info-chip\" style=\"color:${color};border-color:${color}44\">${esc(label)}</span>`;",
+    "<div class=\"info-chips\">${classes.map(c => chip('.'+c,'#264de4')).join('')}</div>",
+    "<div class=\"info-chips\">${ids.map(i => chip('#'+i,'#e34c26')).join('')}</div>",
+    "<div class=\"info-chips\">${vars.map(v => chip(v,'#94a3b8')).join('')}</div>",
+    "<div class=\"info-chips\">${fns.map(f => chip(f+'()','#f7df1e')).join('')}</div>",
+    "<div class=\"info-chips\">${keys.map(k => chip(k,'#10b981')).join('')}</div>",
+    "<span class=\"arch-chip-sel ${a.id==='GENUS'?'active':''}\"",
+    "document.querySelectorAll('.arch-chip-sel').forEach(c => c.classList.remove('active'));",
+    "d7Tools.sumbus=\"PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9InB0LUJSIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04IiAvPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEsIG1heGltdW0tc2NhbGU9MSwg",
+    "const chips = found.slice(0, 5).map(a =>",
+    "`<span class=\"hv-arch-chip\" style=\"color:${ARCH_COLORS[a]};border-color:${ARCH_COLORS[a]}55\">${a}</span>`",
+    "meta = `<div class=\"hv-msg-ai-meta\">${chips}<span style=\"font-size:8px;color:var(--text-muted);font-family:var(--font-code)\">0x07·Γη§·741Hz</span></div>`;"
+  ]
+}

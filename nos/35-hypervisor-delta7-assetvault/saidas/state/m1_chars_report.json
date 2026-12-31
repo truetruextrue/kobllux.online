@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T00:49:56.545647",
+  "root": "/home/hatch/workspace/your_files/hypervisor_delta7_tags_2026-12-31",
+  "direct_file": "/home/hatch/workspace/your_files/hypervisor_delta7_tags_2026-12-31/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/hypervisor_delta7_tags_2026-12-31/state/espelho_input.mirror.txt",
+  "direct": {
+    "lines": 23,
+    "chars": 3079,
+    "letters": 2256,
+    "digits": 139,
+    "spaces": 219,
+    "punct": 445,
+    "words": 396,
+    "avg_chars_per_line": 133.87,
+    "avg_words_per_line": 17.217,
+    "avg_chars_per_word": 6.098
+  },
+  "mirror": {
+    "lines": 23,
+    "chars": 3079,
+    "letters": 2256,
+    "digits": 139,
+    "spaces": 219,
+    "punct": 445,
+    "words": 396,
+    "avg_chars_per_line": 133.87,
+    "avg_words_per_line": 17.217,
+    "avg_chars_per_word": 6.098
+  },
+  "seal": "∆7"
+}
