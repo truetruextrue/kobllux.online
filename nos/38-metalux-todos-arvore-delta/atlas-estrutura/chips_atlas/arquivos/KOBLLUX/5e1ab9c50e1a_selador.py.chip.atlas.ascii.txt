@@ -1,0 +1,6 @@
+⬡ ATLAS · selador.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 5e1ab9c50e1abc05…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

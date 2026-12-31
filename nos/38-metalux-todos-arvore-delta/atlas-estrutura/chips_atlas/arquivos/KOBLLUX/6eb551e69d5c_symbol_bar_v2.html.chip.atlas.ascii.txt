@@ -1,0 +1,6 @@
+⬡ ATLAS · symbol_bar_v2.html
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 6eb551e69d5c1580…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

@@ -1,0 +1,6 @@
+⬡ ATLAS · [008]-ESTRUTURA DE ANÁLISE GEOMÉTRICA.txt
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 61a1fe6810235b78…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

@@ -1,0 +1,6 @@
+⬡ ATLAS · hypervisor-d7.003.json
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 4204f24b438d122c…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
