@@ -1,0 +1,6 @@
+⬡ ATLAS · RODA_VIVA_20260518_0501.md
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 785dd6bae5e2666b…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

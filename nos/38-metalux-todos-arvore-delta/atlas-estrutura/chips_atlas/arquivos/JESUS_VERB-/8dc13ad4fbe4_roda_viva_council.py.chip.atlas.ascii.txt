@@ -1,0 +1,6 @@
+⬡ ATLAS · roda_viva_council.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 8dc13ad4fbe4b9ee…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

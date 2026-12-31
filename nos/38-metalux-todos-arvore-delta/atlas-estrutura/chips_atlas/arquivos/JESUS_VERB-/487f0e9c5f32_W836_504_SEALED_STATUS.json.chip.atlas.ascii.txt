@@ -1,0 +1,6 @@
+⬡ ATLAS · W836_504_SEALED_STATUS.json
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 487f0e9c5f32112d…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

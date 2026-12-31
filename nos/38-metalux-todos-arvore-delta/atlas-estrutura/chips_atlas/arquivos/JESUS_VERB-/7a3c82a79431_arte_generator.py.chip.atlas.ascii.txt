@@ -1,0 +1,6 @@
+⬡ ATLAS · arte_generator.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 7a3c82a794318655…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

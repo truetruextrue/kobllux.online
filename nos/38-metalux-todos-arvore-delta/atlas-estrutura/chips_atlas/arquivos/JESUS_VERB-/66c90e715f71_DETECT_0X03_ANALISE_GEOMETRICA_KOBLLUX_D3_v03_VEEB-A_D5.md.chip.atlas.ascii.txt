@@ -1,0 +1,6 @@
+⬡ ATLAS · DETECT_0X03_ANALISE_GEOMETRICA_KOBLLUX_D3_v03_VEEB-A_D5.md
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 66c90e715f711d1a…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
