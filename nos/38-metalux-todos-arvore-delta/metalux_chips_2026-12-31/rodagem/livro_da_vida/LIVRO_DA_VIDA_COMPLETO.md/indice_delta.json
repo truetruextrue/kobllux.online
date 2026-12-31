@@ -1,0 +1,52 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/livro_da_vida_2026-12-31/LIVRO_DA_VIDA_COMPLETO.md",
+  "nome": "LIVRO_DA_VIDA_COMPLETO.md",
+  "bytes": 32339,
+  "sha256": "8e3c0c3184eaaa5d309ea88e72f8eb076feb6a59df915a557101f10084ab1c86",
+  "data": "2026-12-31T06:00:51.931770+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "space/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "rkspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "space/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   3
+  ],
+  "sinonimos": {
+   "livro": [
+    "códice"
+   ],
+   "delta": [
+    "estado"
+   ],
+   "verdade": [
+    "integrar"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md"
+ }
+]

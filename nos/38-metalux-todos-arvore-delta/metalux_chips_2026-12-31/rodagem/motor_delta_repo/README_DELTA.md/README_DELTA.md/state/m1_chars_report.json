@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:52.954506",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 10,
+    "chars": 487,
+    "letters": 347,
+    "digits": 15,
+    "spaces": 70,
+    "punct": 54,
+    "words": 72,
+    "avg_chars_per_line": 48.7,
+    "avg_words_per_line": 7.2,
+    "avg_chars_per_word": 5.042
+  },
+  "mirror": {
+    "lines": 10,
+    "chars": 486,
+    "letters": 347,
+    "digits": 15,
+    "spaces": 69,
+    "punct": 54,
+    "words": 72,
+    "avg_chars_per_line": 48.6,
+    "avg_words_per_line": 7.2,
+    "avg_chars_per_word": 5.042
+  },
+  "seal": "∆7"
+}

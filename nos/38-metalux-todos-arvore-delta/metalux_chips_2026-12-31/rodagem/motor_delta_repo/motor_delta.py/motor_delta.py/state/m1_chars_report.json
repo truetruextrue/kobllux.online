@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:53.214305",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 83,
+    "chars": 5344,
+    "letters": 3136,
+    "digits": 119,
+    "spaces": 818,
+    "punct": 1232,
+    "words": 778,
+    "avg_chars_per_line": 64.386,
+    "avg_words_per_line": 9.373,
+    "avg_chars_per_word": 4.234
+  },
+  "mirror": {
+    "lines": 83,
+    "chars": 5343,
+    "letters": 3136,
+    "digits": 119,
+    "spaces": 817,
+    "punct": 1232,
+    "words": 778,
+    "avg_chars_per_line": 64.373,
+    "avg_words_per_line": 9.373,
+    "avg_chars_per_word": 4.234
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:00:51.797505",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md",
+  "m1_report": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1168,
+      "es": 709,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éa",
+        "count": 322
+      },
+      {
+        "ngram": "ativaconsolidada",
+        "count": 105
+      },
+      {
+        "ngram": "éo",
+        "count": 91
+      },
+      {
+        "ngram": "sãoos",
+        "count": 65
+      },
+      {
+        "ngram": "ossegundos",
+        "count": 64
+      },
+      {
+        "ngram": "segundosde",
+        "count": 62
+      },
+      {
+        "ngram": "manifestaconsolidada",
+        "count": 42
+      },
+      {
+        "ngram": "maisde",
+        "count": 30
+      },
+      {
+        "ngram": "ativoconsolidado",
+        "count": 28
+      },
+      {
+        "ngram": "consolidadasuperior",
+        "count": 27
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1156,
+      "es": 706,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aé",
+        "count": 322
+      },
+      {
+        "ngram": "adadilosnocavita",
+        "count": 105
+      },
+      {
+        "ngram": "oé",
+        "count": 91
+      },
+      {
+        "ngram": "sooãs",
+        "count": 65
+      },
+      {
+        "ngram": "sodnugesso",
+        "count": 64
+      },
+      {
+        "ngram": "edsodnuges",
+        "count": 62
+      },
+      {
+        "ngram": "adadilosnocatsefinam",
+        "count": 42
+      },
+      {
+        "ngram": "edsiam",
+        "count": 30
+      },
+      {
+        "ngram": "odadilosnocovita",
+        "count": 28
+      },
+      {
+        "ngram": "roirepusadadilosnoc",
+        "count": 27
+      }
+    ]
+  },
+  "seal": "∆7"
+}

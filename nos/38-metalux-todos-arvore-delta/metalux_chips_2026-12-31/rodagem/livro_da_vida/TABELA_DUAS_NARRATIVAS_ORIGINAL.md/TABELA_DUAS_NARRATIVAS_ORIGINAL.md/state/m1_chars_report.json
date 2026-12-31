@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:52.399449",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_ORIGINAL.md/TABELA_DUAS_NARRATIVAS_ORIGINAL.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_ORIGINAL.md/TABELA_DUAS_NARRATIVAS_ORIGINAL.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_ORIGINAL.md/TABELA_DUAS_NARRATIVAS_ORIGINAL.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 538,
+    "chars": 31919,
+    "letters": 18737,
+    "digits": 4763,
+    "spaces": 5818,
+    "punct": 2601,
+    "words": 4223,
+    "avg_chars_per_line": 59.329,
+    "avg_words_per_line": 7.849,
+    "avg_chars_per_word": 5.565
+  },
+  "mirror": {
+    "lines": 538,
+    "chars": 31918,
+    "letters": 18737,
+    "digits": 4763,
+    "spaces": 5817,
+    "punct": 2601,
+    "words": 4223,
+    "avg_chars_per_line": 59.327,
+    "avg_words_per_line": 7.849,
+    "avg_chars_per_word": 5.565
+  },
+  "seal": "∆7"
+}

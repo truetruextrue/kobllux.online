@@ -1,0 +1,75 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/motor_delta_v1_preservado.py",
+  "nome": "motor_delta_v1_preservado.py",
+  "bytes": 5206,
+  "sha256": "03d50c51663ae5b4a57d9d1cbc72458dafbe1b045302a8d7362856e58f93dad0",
+  "data": "2026-12-31T06:00:53.659595+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "etalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "alux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "etalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [
+    "códice",
+    "obra",
+    "tomo"
+   ],
+   "pulso": [
+    "pulse",
+    "batimento",
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição",
+    "carimbo"
+   ],
+   "motor": [
+    "chip",
+    "giro",
+    "palíndromo"
+   ],
+   "verdade": [
+    "integrar",
+    "selo",
+    "hash"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz",
+    "agente",
+    "personagem"
+   ],
+   "repositório": [
+    "nó",
+    "malha",
+    "árvore"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta_v1_preservado.py/motor_delta_v1_preservado.py"
+ }
+]

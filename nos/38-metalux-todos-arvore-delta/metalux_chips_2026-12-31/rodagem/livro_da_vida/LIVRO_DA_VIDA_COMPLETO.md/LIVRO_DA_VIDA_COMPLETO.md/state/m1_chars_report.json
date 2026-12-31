@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:51.734047",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/LIVRO_DA_VIDA_COMPLETO.md/LIVRO_DA_VIDA_COMPLETO.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 650,
+    "chars": 31115,
+    "letters": 20292,
+    "digits": 4832,
+    "spaces": 4641,
+    "punct": 1340,
+    "words": 4560,
+    "avg_chars_per_line": 47.869,
+    "avg_words_per_line": 7.015,
+    "avg_chars_per_word": 5.512
+  },
+  "mirror": {
+    "lines": 650,
+    "chars": 31115,
+    "letters": 20292,
+    "digits": 4832,
+    "spaces": 4641,
+    "punct": 1340,
+    "words": 4560,
+    "avg_chars_per_line": 47.869,
+    "avg_words_per_line": 7.015,
+    "avg_chars_per_word": 5.512
+  },
+  "seal": "∆7"
+}

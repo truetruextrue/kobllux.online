@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:52.056681",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_DELTA.md/TABELA_DUAS_NARRATIVAS_DELTA.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_DELTA.md/TABELA_DUAS_NARRATIVAS_DELTA.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/TABELA_DUAS_NARRATIVAS_DELTA.md/TABELA_DUAS_NARRATIVAS_DELTA.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 548,
+    "chars": 39105,
+    "letters": 24133,
+    "digits": 4780,
+    "spaces": 6969,
+    "punct": 3223,
+    "words": 4849,
+    "avg_chars_per_line": 71.359,
+    "avg_words_per_line": 8.849,
+    "avg_chars_per_word": 5.963
+  },
+  "mirror": {
+    "lines": 548,
+    "chars": 39104,
+    "letters": 24133,
+    "digits": 4780,
+    "spaces": 6968,
+    "punct": 3223,
+    "words": 4849,
+    "avg_chars_per_line": 71.358,
+    "avg_words_per_line": 8.849,
+    "avg_chars_per_word": 5.963
+  },
+  "seal": "∆7"
+}

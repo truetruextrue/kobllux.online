@@ -1,0 +1,75 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/motor_delta.py",
+  "nome": "motor_delta.py",
+  "bytes": 5462,
+  "sha256": "8c5e239f736b271bcd0c2e90249481046a9bb0dddc0eda3501c4ce070d94d107",
+  "data": "2026-12-31T06:00:53.374829+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M1 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M2 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M3 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "tate/m4_sci_art.pbm | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [
+    "códice",
+    "obra",
+    "tomo"
+   ],
+   "pulso": [
+    "pulse",
+    "batimento",
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição",
+    "carimbo"
+   ],
+   "motor": [
+    "chip",
+    "giro",
+    "palíndromo"
+   ],
+   "verdade": [
+    "integrar",
+    "selo",
+    "hash"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz",
+    "agente",
+    "personagem"
+   ],
+   "repositório": [
+    "nó",
+    "malha",
+    "árvore"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py"
+ }
+]

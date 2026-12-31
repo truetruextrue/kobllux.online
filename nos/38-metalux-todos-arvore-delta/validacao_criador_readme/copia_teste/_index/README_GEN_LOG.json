@@ -1,0 +1,13 @@
+{
+  "gerados": 1,
+  "pulados": 2,
+  "erros": 0,
+  "log": [
+    {
+      "dir": "_index",
+      "arch": "Aion",
+      "ok": true
+    }
+  ],
+  "ts": "2026-12-31T06:18:10.018943+00:00"
+}

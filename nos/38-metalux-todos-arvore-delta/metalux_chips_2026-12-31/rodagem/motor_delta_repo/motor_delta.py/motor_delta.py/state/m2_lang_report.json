@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:00:53.262761",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py",
+  "m1_report": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/motor_delta.py/motor_delta.py/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 32,
+      "es": 20,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ospath",
+        "count": 16
+      },
+      {
+        "ngram": "pathjoin",
+        "count": 10
+      },
+      {
+        "ngram": "thth",
+        "count": 6
+      },
+      {
+        "ngram": "forx",
+        "count": 5
+      },
+      {
+        "ngram": "xin",
+        "count": 5
+      },
+      {
+        "ngram": "aout",
+        "count": 5
+      },
+      {
+        "ngram": "vin",
+        "count": 4
+      },
+      {
+        "ngram": "intx",
+        "count": 4
+      },
+      {
+        "ngram": "xfor",
+        "count": 4
+      },
+      {
+        "ngram": "inre",
+        "count": 4
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 29,
+      "es": 20,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "htapso",
+        "count": 16
+      },
+      {
+        "ngram": "niojhtap",
+        "count": 10
+      },
+      {
+        "ngram": "htht",
+        "count": 6
+      },
+      {
+        "ngram": "nix",
+        "count": 5
+      },
+      {
+        "ngram": "xrof",
+        "count": 5
+      },
+      {
+        "ngram": "tuoa",
+        "count": 5
+      },
+      {
+        "ngram": "niv",
+        "count": 4
+      },
+      {
+        "ngram": "rlladnif",
+        "count": 4
+      },
+      {
+        "ngram": "lladnifer",
+        "count": 4
+      },
+      {
+        "ngram": "erni",
+        "count": 4
+      }
+    ]
+  },
+  "seal": "∆7"
+}

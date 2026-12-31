@@ -1,0 +1,46 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/README_DELTA.md",
+  "nome": "README_DELTA.md",
+  "bytes": 512,
+  "sha256": "99561d5450f130304a41083bbba0973a1d1427a2f7da54912fc3e8c28b7db49d",
+  "data": "2026-12-31T06:00:53.110874+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M1 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M2 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "OBLLUX] M3 OK → /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/m4_sci_art.pbm | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "repositório": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/README_DELTA.md/README_DELTA.md"
+ }
+]

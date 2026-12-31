@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:00:52.741113",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md",
+  "m1_report": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 33,
+      "es": 15,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "verdadeintegrar",
+        "count": 2
+      },
+      {
+        "ngram": "appendonly",
+        "count": 2
+      },
+      {
+        "ngram": "índicedelta",
+        "count": 2
+      },
+      {
+        "ngram": "mapaintegração",
+        "count": 1
+      },
+      {
+        "ngram": "integraçãorepositório",
+        "count": 1
+      },
+      {
+        "ngram": "repositóriorepositório",
+        "count": 1
+      },
+      {
+        "ngram": "repositóriopreparado",
+        "count": 1
+      },
+      {
+        "ngram": "preparado2026",
+        "count": 1
+      },
+      {
+        "ngram": "202612",
+        "count": 1
+      },
+      {
+        "ngram": "1231",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 29,
+      "es": 14,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ylnodneppa",
+        "count": 2
+      },
+      {
+        "ngram": "rargetniedadrev",
+        "count": 2
+      },
+      {
+        "ngram": "atledecidní",
+        "count": 2
+      },
+      {
+        "ngram": "odatucexeoãn",
+        "count": 1
+      },
+      {
+        "ngram": "oãn13",
+        "count": 1
+      },
+      {
+        "ngram": "1321",
+        "count": 1
+      },
+      {
+        "ngram": "216202",
+        "count": 1
+      },
+      {
+        "ngram": "6202odaraperp",
+        "count": 1
+      },
+      {
+        "ngram": "odaraperpoirótisoper",
+        "count": 1
+      },
+      {
+        "ngram": "oirótisoperoirótisoper",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

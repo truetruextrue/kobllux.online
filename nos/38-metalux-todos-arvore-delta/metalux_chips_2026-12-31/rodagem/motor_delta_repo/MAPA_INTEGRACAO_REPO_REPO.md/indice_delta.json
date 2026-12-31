@@ -1,0 +1,47 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/MAPA_INTEGRACAO_REPO_REPO.md",
+  "nome": "MAPA_INTEGRACAO_REPO_REPO.md",
+  "bytes": 882,
+  "sha256": "5324358044cbf59f1d09cb00244dd31b50f5d3a295d56734c1dd4f7ac6495c49",
+  "data": "2026-12-31T06:00:52.850982+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "etalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "alux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "etalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [],
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "hash"
+   ],
+   "repositório": [
+    "nó"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/motor_delta_repo/MAPA_INTEGRACAO_REPO_REPO.md/MAPA_INTEGRACAO_REPO_REPO.md"
+ }
+]
