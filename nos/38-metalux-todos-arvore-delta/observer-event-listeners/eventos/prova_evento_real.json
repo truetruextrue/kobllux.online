@@ -1,0 +1,816 @@
+{
+  "checkpoint_total": 5846,
+  "arquivo": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+  "pulso_tempo_k": {
+    "pulso": 16755,
+    "tempo_k": 540.816,
+    "fractal": 1782.0,
+    "pai": "935544ff56aab55e7a88b561172b13d6452c756a456f0c8e446e8deefa76780a",
+    "selo": "63aa069af00c0dfaeeca6035681f1fa048ec01255964fcc15886a67e526da9d9"
+  },
+  "eventos": [
+    {
+      "evento": "arquivo_novo",
+      "data": "2026-12-31T06:20:56.013655+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "hash",
+          "ok": true,
+          "detalhe": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0"
+        },
+        {
+          "validador": "nomenclatura_repositorio",
+          "ok": true,
+          "detalhe": "repo=oiDual--Y-"
+        }
+      ],
+      "valido": true,
+      "selo": "fcc995c80b4f514d944757fc802d39b8fda8bead0f01c17e1450bc44b8f1e918"
+    },
+    {
+      "evento": "giro_m1_m4",
+      "data": "2026-12-31T06:20:56.013907+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "hash",
+          "ok": true,
+          "detalhe": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0"
+        },
+        {
+          "validador": "nomenclatura_repositorio",
+          "ok": true,
+          "detalhe": "repo=oiDual--Y-"
+        },
+        {
+          "validador": "motores_m1_m4",
+          "ok": true,
+          "detalhe": "{'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}"
+        }
+      ],
+      "valido": true,
+      "selo": "a867a4236ddaa3308308c6be6490f935214a2f3fb7a165e470218e7f7487012a"
+    },
+    {
+      "evento": "card_state",
+      "data": "2026-12-31T06:20:56.014550+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "hash",
+          "ok": true,
+          "detalhe": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0"
+        },
+        {
+          "validador": "nomenclatura_repositorio",
+          "ok": true,
+          "detalhe": "repo=oiDual--Y-"
+        },
+        {
+          "validador": "cards_states",
+          "ok": true,
+          "detalhe": "cards=4 states=9"
+        }
+      ],
+      "valido": true,
+      "selo": "5826d82b2cccf219a30dd83a3fd28b3360992cfda5f6fdf23d86f61d5e417afd"
+    },
+    {
+      "evento": "chip",
+      "data": "2026-12-31T06:20:56.014798+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "hash",
+          "ok": true,
+          "detalhe": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0"
+        },
+        {
+          "validador": "nomenclatura_repositorio",
+          "ok": true,
+          "detalhe": "repo=oiDual--Y-"
+        },
+        {
+          "validador": "chip",
+          "ok": true,
+          "detalhe": "e338becad0c3d6f1"
+        }
+      ],
+      "valido": true,
+      "selo": "b5fe9a52f226b7dc7f8b4436545a4ef800d4c6d12054fea7b0eaab40960afb6c"
+    },
+    {
+      "evento": "readme_atualizado",
+      "data": "2026-12-31T06:20:56.096932+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "hash",
+          "ok": true,
+          "detalhe": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0"
+        },
+        {
+          "validador": "nomenclatura_repositorio",
+          "ok": true,
+          "detalhe": "repo=oiDual--Y-"
+        },
+        {
+          "validador": "span_delta",
+          "ok": true,
+          "detalhe": "span delta-citacao delta-estado no README árvore"
+        }
+      ],
+      "valido": true,
+      "selo": "60a9a6aef29b49aba64152603a9adda7eb56a37a9da22b240d149f382cb369f6"
+    },
+    {
+      "evento": "fase_detectar",
+      "data": "2026-12-31T06:20:56.097115+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase": "detectar",
+        "motores_no_meio": "antes/depois M1-M4"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        }
+      ],
+      "valido": true,
+      "selo": "b291964fec9c683662eac378cdf6d860dbdf21d58a7514778660b7f8efdc54b5"
+    },
+    {
+      "evento": "correlacionar",
+      "data": "2026-12-31T06:20:56.097183+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase_anterior": "detectar",
+        "fase": "integrar"
+      },
+      "validacoes": [
+        {
+          "validador": "correlacionar_entre_fases",
+          "ok": true,
+          "detalhe": "detectar → correlacionar → integrar"
+        },
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        }
+      ],
+      "valido": true,
+      "selo": "eb75ba45c78d4e81b5024507b0089dc1935c22d9b8a5290922c6678c251a3342"
+    },
+    {
+      "evento": "fase_integrar",
+      "data": "2026-12-31T06:20:56.097222+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase": "integrar",
+        "motores_no_meio": "M1-M4"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        }
+      ],
+      "valido": true,
+      "selo": "c37f8fa635a29d0d0e3a1f7e691340b49487a6af02a5707934440b00127c2bca"
+    },
+    {
+      "evento": "correlacionar",
+      "data": "2026-12-31T06:20:56.097257+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase_anterior": "integrar",
+        "fase": "expandir"
+      },
+      "validacoes": [
+        {
+          "validador": "correlacionar_entre_fases",
+          "ok": true,
+          "detalhe": "integrar → correlacionar → expandir"
+        },
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        }
+      ],
+      "valido": true,
+      "selo": "ceeafb441e001cae73071240dd4bf1d004f19fba0fe92c130db9de5310c805ec"
+    },
+    {
+      "evento": "fase_expandir",
+      "data": "2026-12-31T06:20:56.097288+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase": "expandir",
+        "motores_no_meio": "M1-M4"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        }
+      ],
+      "valido": true,
+      "selo": "14c1406fedbe12c9a0fa33a8f7198450cd13398f43e98d53ece5cfe90434d00e"
+    },
+    {
+      "evento": "correlacionar",
+      "data": "2026-12-31T06:20:56.097321+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase_anterior": "expandir",
+        "fase": "selar"
+      },
+      "validacoes": [
+        {
+          "validador": "correlacionar_entre_fases",
+          "ok": true,
+          "detalhe": "expandir → correlacionar → selar"
+        },
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        }
+      ],
+      "valido": true,
+      "selo": "e8485017abd2215fbdd9d6c6fb0eb057a7c7340cd9bff63460d7d1e90c474222"
+    },
+    {
+      "evento": "fase_selar",
+      "data": "2026-12-31T06:20:56.097350+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "fase": "selar",
+        "motores_no_meio": "antes/depois M1-M4"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        }
+      ],
+      "valido": true,
+      "selo": "05800f5f2adaf568d0688b21fa691ae9444d346ece6f890d9c449afd2ffb2c45"
+    },
+    {
+      "evento": "pulso_tempo_k",
+      "data": "2026-12-31T06:20:56.106518+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "pulso": 16755,
+        "tempo_k": 540.816,
+        "fractal": 1782.0,
+        "pai": "935544ff56aab55e7a88b561172b13d6452c756a456f0c8e446e8deefa76780a",
+        "selo": "63aa069af00c0dfaeeca6035681f1fa048ec01255964fcc15886a67e526da9d9",
+        "guarda": "15min inalterada"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "pulso_tempo_k",
+          "ok": true,
+          "detalhe": "pulso=16755 tempo_k=540.816"
+        }
+      ],
+      "valido": true,
+      "selo": "cdb31d1852d792f9816515171f876b7b53f38e7c8c839a0e5551494becafadb7"
+    },
+    {
+      "evento": "commit_novo",
+      "data": "2026-12-31T06:20:56.106871+00:00",
+      "payload": {
+        "nome": "dbzp-full.js",
+        "caminho": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "repo": "oiDual--Y-",
+        "sha256": "332ebd3ac016c4c131f81c20a4d3593628342840f05044ccc2eba6ca16629ed0",
+        "arquivo_original": "/home/hatch/workspace/github/oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "pasta_rodagem_abs": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js",
+        "readme_arvore": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/README_ARVORE_DELTA.md",
+        "motores": {
+          "m1": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m2": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m3": {
+            "exit": 0,
+            "stderr_tail": ""
+          },
+          "m4": {
+            "exit": 0,
+            "stderr_tail": ""
+          }
+        },
+        "chip_sha256": "e338becad0c3d6f12adc9162638e5e4efc2a61ca0de1a0071920e8d3ad76c6a6",
+        "removidos": 0,
+        "sobrescritos": 0,
+        "publicar_todos_interinos": true,
+        "somente_resumo": false,
+        "commit": "2ee5c7160d28f54db741aab4b2308b5cb82f360cf929eceb4516d61fdadc385c",
+        "mensagem": "Nó 37 motor delta repo validacao append only",
+        "repo_publico": "truetruextrue/kobllux.online"
+      },
+      "validacoes": [
+        {
+          "validador": "append_only",
+          "ok": true,
+          "detalhe": "removidos=0 sobrescritos=0"
+        },
+        {
+          "validador": "publicacao_interina_completa",
+          "ok": true,
+          "detalhe": "todos os resultados interinos, nunca só resumo (regra 2026-12-31 03:18 -03)"
+        },
+        {
+          "validador": "commit_novo",
+          "ok": true,
+          "detalhe": "2ee5c7160d28 Nó 37 motor delta repo validacao append only"
+        }
+      ],
+      "valido": true,
+      "selo": "718c699dab156713b311733d6dd92b1a5de965d85c43364a2de3360222f2eb8d"
+    }
+  ]
+}

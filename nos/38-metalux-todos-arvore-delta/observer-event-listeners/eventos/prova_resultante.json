@@ -1,0 +1,294 @@
+{
+  "precisao": "meta-comando sobre a resultante, nao dentro (2026-12-31 03:21 -03)",
+  "arquivo": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+  "grupo_repo": "oiDual--Y-",
+  "grupo_arquivos_checkpoint": 548,
+  "camadas": [
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M1/cards/M1_CHARS_CARD.md",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/cards/M1_CHARS_CARD.md",
+        "existe": true,
+        "sha256_resultante": "3d9d64f0b3cb3dcf2d1ffe700082be6d7f8165741881096a2a11b2e6525d4bce",
+        "bytes": 431,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M1/state/m1_chars_report.json",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m1_chars_report.json",
+        "existe": true,
+        "sha256_resultante": "a744556d7613996e97fa6d296ac9481248627d82d33b1d3fd0fc148885c37eb3",
+        "bytes": 978,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M2/cards/M2_LANG_CARD.md",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/cards/M2_LANG_CARD.md",
+        "existe": true,
+        "sha256_resultante": "1cfd96146cff8bc1a14d41cdddf97001734cd227bbea1612882b9dcd48ed7684",
+        "bytes": 257,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M2/state/m2_lang_report.json",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m2_lang_report.json",
+        "existe": true,
+        "sha256_resultante": "62ac8892af4c19f0f9eceff5ad19d67a7fac0c17d3b1703d59889371414572bd",
+        "bytes": 2033,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M3/cards/M3_SYMBOL_CARD.md",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/cards/M3_SYMBOL_CARD.md",
+        "existe": true,
+        "sha256_resultante": "893bb963b39e8daa26c2370f2f752e18a9974fadf0201cfe08539cfd76e3282c",
+        "bytes": 321,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M3/state/m3_symbol_report.json",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m3_symbol_report.json",
+        "existe": true,
+        "sha256_resultante": "68632810fca9aa1ee3a55a3d2e327c535896ac6f907e31d517ff3e058fa99eb9",
+        "bytes": 957,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M4/cards/M4_FRACTAL_CARD.md",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/cards/M4_FRACTAL_CARD.md",
+        "existe": true,
+        "sha256_resultante": "2d92f22ab39fd7b9d71bcf0ae2789a2636f8315dac33a24fc5c0425f55f4b9d3",
+        "bytes": 1272,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M4/state/m4_fractal_report.json",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m4_fractal_report.json",
+        "existe": true,
+        "sha256_resultante": "cbad135cc011eba4a6ba534ce7b600bf1be5da4c4d4db6402370f83cbd59074d",
+        "bytes": 3040,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M4/state/m4_sci_art.pbm",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m4_sci_art.pbm",
+        "existe": true,
+        "sha256_resultante": "5dcdb56306c15ed8c19b1b7db7a3dfbdeb90e96a4be1d87c7834dc2742549993",
+        "bytes": 2187,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M4/state/m4_sci_art.tri.txt",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m4_sci_art.tri.txt",
+        "existe": true,
+        "sha256_resultante": "09a2d410936761e1dd7acebdfd19006985d2638eac010259a73343f7382e0dc6",
+        "bytes": 1122,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "motor",
+        "resultante": "M4/state/m4_sci_art.txt",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/state/m4_sci_art.txt",
+        "existe": true,
+        "sha256_resultante": "c5f8c76929b7f51274f565c8cb4b2a3e892ad2cd2f78df0ef2b529f4c08df406",
+        "bytes": 3062,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "arquivo",
+        "resultante": "oiDual--Y-/M0D/DBZP/js/dbzp-full.js",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/rodagem/oiDual--Y-/332ebd3ac016_dbzp-full.js/cards",
+        "existe": true,
+        "sha256_resultante": null,
+        "bytes": null,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    },
+    {
+      "leitura": {
+        "nivel": "grupo",
+        "resultante": "grupo oiDual--Y- (548 arquivos no checkpoint)",
+        "caminho": "/home/hatch/workspace/your_files/metalux_todos_2026-12-31/checkpoint.jsonl",
+        "existe": true,
+        "sha256_resultante": "4abb14d3a23963748daf7b110c3d6ae16689ef8266f06bb910efac240b108f14",
+        "bytes": 4433419,
+        "camada": "sobre_a_resultante",
+        "dentro_do_motor": false
+      },
+      "valido": true,
+      "eventos": [
+        "fase_detectar",
+        "correlacionar",
+        "fase_integrar",
+        "correlacionar",
+        "fase_expandir",
+        "correlacionar",
+        "fase_selar"
+      ]
+    }
+  ]
+}
