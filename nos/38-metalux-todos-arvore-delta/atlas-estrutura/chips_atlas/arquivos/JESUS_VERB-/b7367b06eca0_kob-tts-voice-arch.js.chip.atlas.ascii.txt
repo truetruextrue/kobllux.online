@@ -1,0 +1,6 @@
+⬡ ATLAS · kob-tts-voice-arch.js
+  Pulse ≋ opcode CADIAL 0x0B · PULSE · LAPIDAR
+  essência: Ritmo · voz · ressonância
+  firmware: 0x02 · 639Hz (régua separada)
+  ∆ profundidade 3 · sha256 b7367b06eca09ac3…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

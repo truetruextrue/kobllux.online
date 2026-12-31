@@ -1,0 +1,6 @@
+⬡ ATLAS · RELATORIO_UNIFICACAO_KOBLLUX_20261028T1026.json
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 9f6e59c91dddbab7…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

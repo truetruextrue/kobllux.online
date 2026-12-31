@@ -1,0 +1,6 @@
+⬡ ATLAS · kobllux_media_processor_v4.py
+  Kaos ⚡ opcode CADIAL 0x07 · LIMPAR · SELAR
+  essência: Ruptura · transformação · limpeza
+  firmware: 0x06 · 741Hz (régua separada)
+  ∆ profundidade 3 · sha256 c650326a6169ec1b…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

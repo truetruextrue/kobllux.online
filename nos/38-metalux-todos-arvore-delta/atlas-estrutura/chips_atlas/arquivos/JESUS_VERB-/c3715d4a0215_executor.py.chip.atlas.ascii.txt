@@ -1,0 +1,6 @@
+⬡ ATLAS · executor.py
+  Vitalis ◉ opcode CADIAL 0x01 · DELTA · PULSAR
+  essência: Energia · momentum · ativação
+  firmware: 0x03 · 528Hz (régua separada)
+  ∆ profundidade 3 · sha256 c3715d4a0215e3a5…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

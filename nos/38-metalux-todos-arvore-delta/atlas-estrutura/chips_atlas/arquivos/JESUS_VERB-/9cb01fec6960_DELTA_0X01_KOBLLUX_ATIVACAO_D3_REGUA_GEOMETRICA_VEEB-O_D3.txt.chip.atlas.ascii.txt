@@ -1,0 +1,6 @@
+⬡ ATLAS · DELTA_0X01_KOBLLUX_ATIVACAO_D3_REGUA_GEOMETRICA_VEEB-O_D3.txt
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 9cb01fec69602b45…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

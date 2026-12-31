@@ -1,0 +1,6 @@
+⬡ ATLAS · kobllux_auto_session.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 a33e1f8d35528ac8…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

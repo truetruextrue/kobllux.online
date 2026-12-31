@@ -1,0 +1,6 @@
+⬡ ATLAS · RELATORIO_AION_ACTIONS_N8N_SCANNER_20261028T105618Z.json
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 d228f2faa51fb2d1…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
