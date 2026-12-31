@@ -1,0 +1,6 @@
+⬡ ATLAS · L1_0x02_resposta_E_D4.js
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 b73d6f8534845bec…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

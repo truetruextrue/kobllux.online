@@ -1,0 +1,6 @@
+⬡ ATLAS · 01_ATIVAR_DELTA
+  Vitalis ◉ opcode CADIAL 0x01 · DELTA · PULSAR
+  essência: Energia · momentum · ativação
+  firmware: 0x03 · 528Hz (régua separada)
+  ∆ profundidade 2 · sha256 60ed7d5469016484…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

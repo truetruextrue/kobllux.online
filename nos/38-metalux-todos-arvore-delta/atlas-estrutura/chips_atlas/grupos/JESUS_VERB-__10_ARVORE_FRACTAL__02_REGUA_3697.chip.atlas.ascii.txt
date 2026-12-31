@@ -1,0 +1,6 @@
+⬡ ATLAS · 02_REGUA_3697
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 fa6edd6ba6944656…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

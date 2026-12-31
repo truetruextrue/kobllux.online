@@ -1,0 +1,6 @@
+⬡ ATLAS · 01_OPCODE_03_DETECTAR
+  Artemis ◎ opcode CADIAL 0x03 · DETECT · CONVERGIR
+  essência: Análise · varredura · descoberta
+  firmware: 0x04 · 672Hz (régua separada)
+  ∆ profundidade 2 · sha256 c32b3fee2f5d27e5…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

@@ -1,0 +1,6 @@
+⬡ ATLAS · 12_VEEB
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 d4b133d1efaed5b7…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
