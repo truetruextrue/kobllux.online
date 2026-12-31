@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>KChat Modular ∆ · só deltas</title>
+<style>body{font-family:monospace;margin:16px;background:#07181a;color:#e8f6f7}button{background:#28868b;color:#fff;border:0;border-radius:10px;padding:10px 14px;margin:4px;font-weight:700}button:disabled{opacity:.4}iframe{width:100%;height:70vh;border:1px solid #49acb6;background:#fff}li.ok{color:#5eead4}</style>
+<h3>◉ KChat Modular ∆ — só os deltas do índice</h3>
+<button id=go>Remontar</button><button id=dl disabled>Baixar</button><button id=op disabled>Abrir</button>
+<pre id=s>99 deltas · sem código dentro</pre><ol id=l></ol><div id=v></div>
+<script>
+// Só os deltas: token = tipo (h/c/j) + nome; token só-tipo = nome padrão do tipo;
+// j/c sem o prefixo repetido script_/style_; nº do módulo = contagem do tipo na ordem.
+const D="h hmeta_meta hmeta_meta hmeta_meta htitle_title hlink_link c c ccustom-styles jmarked_min_js jpurify_min_js jhighlight_min_js jhtml2pdf_bundle_min_js hlink_link hmeta_meta hmeta_meta chudVoiceMonitorCSS c hlink_link jkatex_min_js c h hdiv_rubiuno-backdrop haside_orb-component-controls h hdiv_snap-zone h hdiv_snap-zone-bottom h hdiv_kard-toaster-wrap h hdiv_kard-stage h hfooter_kard-page-end h hdiv_hudPanelScrim h hsection_hudControlPanel h haside_hudSidePanel h jorb-perfis h j j jparticles_min_js j j j j j j j j j j hsvg_svg hdiv_kchatHooks hsection_kchatNative hdiv_kchatControlsStaging j j hsection_aionDashCard h c j j j c j j h j h j h j h j c jnebulaMindCatalog j j c j j h j j j c j j j h j h j h";
+const T={h:"html",c:"css",j:"js"},P={h:"trecho_entre_regioes",c:"style_style",j:"script_script"};
+const RAW="https://raw.githubusercontent.com/truetruextrue/kobllux.online/main/nos/39-extracao-componentes-no24/";
+const c={},M=D.split(" ").map((t,i)=>{const L=t[0],r=t.slice(1);c[L]=(c[L]||0)+1;
+ const n=r?(L=="j"?"script_"+r:L=="c"?"style_"+r:r):P[L];
+ return{d:"∆"+String(i+1).padStart(2,"0")+"·"+T[L]+"·"+n,p:T[L]+"/"+String(c[L]).padStart(3,"0")+"_"+n+".html"}});
+l.innerHTML=M.map((m,i)=>`<li id=d${i}>${m.d}</li>`).join("");
+let blob;
+async function busca(p){for(const u of[p,RAW+p]){try{const r=await fetch(u);if(r.ok)return new Uint8Array(await r.arrayBuffer())}catch(e){}}throw Error("fetch falhou: "+p)}
+go.onclick=async()=>{go.disabled=true;const partes=[];let total=0;
+ try{for(let i=0;i<99;i++){const b=await busca(M[i].p);partes.push(b);total+=b.length;
+   document.getElementById("d"+i).className="ok";s.textContent=(i+1)+"/99 "+M[i].d+" · "+total+"/640254 bytes"}
+  const buf=new Uint8Array(total);let o=0;for(const b of partes){buf.set(b,o);o+=b.length}
+  const h=[...new Uint8Array(await crypto.subtle.digest("SHA-256",buf))].map(x=>x.toString(16).padStart(2,"0")).join("");
+  const E="5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a",ok=total==640254&&h==E;
+  s.textContent=(ok?"✓ IDÊNTICO":"✗ DIFERENTE")+"\nbytes "+total+" / 640254\nsha256 "+h+"\nesperado "+E;
+  blob=new Blob([buf],{type:"text/html"});dl.disabled=op.disabled=false;
+ }catch(e){s.textContent="✗ "+e.message}go.disabled=false};
+dl.onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="no24_remontado_delta.html";a.click()};
+op.onclick=()=>{v.innerHTML="";const f=document.createElement("iframe");f.setAttribute("sandbox","allow-scripts");f.src=URL.createObjectURL(blob);v.append(f)};
+</script>
