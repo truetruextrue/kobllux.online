@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T00:00:28.790319",
+  "root": ".",
+  "m1_report": "state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 52,
+      "es": 15,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oque",
+        "count": 3
+      },
+      {
+        "ngram": "33",
+        "count": 3
+      },
+      {
+        "ngram": "verdadeintegrar",
+        "count": 2
+      },
+      {
+        "ngram": "integrarδ",
+        "count": 2
+      },
+      {
+        "ngram": "δε",
+        "count": 2
+      },
+      {
+        "ngram": "36",
+        "count": 2
+      },
+      {
+        "ngram": "69",
+        "count": 2
+      },
+      {
+        "ngram": "97",
+        "count": 2
+      },
+      {
+        "ngram": "71134",
+        "count": 2
+      },
+      {
+        "ngram": "geraçãoe",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 47,
+      "es": 13,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "euqo",
+        "count": 3
+      },
+      {
+        "ngram": "33",
+        "count": 3
+      },
+      {
+        "ngram": "δrargetni",
+        "count": 2
+      },
+      {
+        "ngram": "rargetniedadrev",
+        "count": 2
+      },
+      {
+        "ngram": "εδ",
+        "count": 2
+      },
+      {
+        "ngram": "43117",
+        "count": 2
+      },
+      {
+        "ngram": "79",
+        "count": 2
+      },
+      {
+        "ngram": "96",
+        "count": 2
+      },
+      {
+        "ngram": "63",
+        "count": 2
+      },
+      {
+        "ngram": "eoãçareg",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

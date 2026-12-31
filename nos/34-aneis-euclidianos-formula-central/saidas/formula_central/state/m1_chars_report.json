@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T00:00:27.627964",
+  "root": ".",
+  "direct_file": "state/espelho_input.txt",
+  "mirror_file": "state/espelho_input.mirror.txt",
+  "direct": {
+    "lines": 31,
+    "chars": 1643,
+    "letters": 1087,
+    "digits": 101,
+    "spaces": 315,
+    "punct": 140,
+    "words": 247,
+    "avg_chars_per_line": 53.0,
+    "avg_words_per_line": 7.968,
+    "avg_chars_per_word": 4.81
+  },
+  "mirror": {
+    "lines": 31,
+    "chars": 1642,
+    "letters": 1087,
+    "digits": 101,
+    "spaces": 314,
+    "punct": 140,
+    "words": 247,
+    "avg_chars_per_line": 52.968,
+    "avg_words_per_line": 7.968,
+    "avg_chars_per_word": 4.81
+  },
+  "seal": "∆7"
+}
