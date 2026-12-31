@@ -1,0 +1,24 @@
+<section id="aionDashCard" class="kchat-native-scope kchat-hud-control">
+<h3>∆ AION · O QUE A IA VÊ</h3>
+<dl class="hud-data-list">
+<dt>FASE / PERFIL</dt><dd id="aionPhaseShow">—</dd><dt>VOZ</dt><dd id="aionSpeakShow">—</dd>
+<dt>TRAINING · contexto</dt><dd id="aionTrainShow">—</dd><dt>LOCALS</dt><dd id="localsCountBadge">—</dd>
+<dt>API</dt><dd id="aionApiType">—</dd><dt>H₂O</dt><dd id="aionH2oShow">—</dd>
+<dt>ESTADO</dt><dd id="aionEqCount">NÃO ENVIADO</dd>
+</dl><p>UNO: fontes disponíveis · DUAL: seleção · TRINITY: payload preparado · ∆⁷: recibo após requisição.</p>
+<p>Contexto de referência, não treinamento de pesos. Selecionar uma fonte não a envia até você enviar uma mensagem. A API externa recebe somente o contexto selecionado e a conversa recente. As credenciais ficam fora do espelho.</p>
+<button id="aionOpenChat" class="hud-panel-action">Abrir chat</button>
+<button id="aionScan" class="hud-panel-action">Atualizar inventário</button>
+<button id="aionClearSelection" class="hud-panel-action">Limpar seleção</button>
+<label for="trainingFile">Arquivo de referência local (até 1 MiB, 12 KB incorporáveis por fonte)</label>
+<input id="trainingFile" type="file" accept=".json,.txt,.dxt,.md,.csv" multiple>
+<label for="aionStoryQuery">Histórias do Databook público</label>
+<input id="aionStoryQuery" class="glass-input" placeholder="Buscar por nome ou arquétipo"><button id="aionRetrieve" class="hud-panel-action">Buscar referências verificadas</button>
+<details><summary>Recibos de busca</summary><pre id="aionStoryReceipts"></pre></details>
+<label for="aionSourceSearch">Filtrar fontes encontradas</label><input id="aionSourceSearch" class="glass-input" placeholder="Busca local">
+<output id="aionSourceCount"></output><div id="aionSourceList"></div>
+<button id="aionPreview" class="hud-panel-action">SISTEMA LOG · Preparar o que a IA vê</button>
+<p id="aionBrainStatus" role="status">Nenhum envio realizado.</p>
+<details open><summary>Payload preparado (sem chave)</summary><pre id="sysLogPrev">Aguardando prévia.</pre></details>
+<details><summary>Último recibo de transmissão</summary><pre id="aionLastReceipt">Nenhum pedido externo confirmado.</pre></details>
+</section>

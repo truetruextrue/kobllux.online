@@ -1,0 +1,1 @@
+function close(){chat.hidden=true;btn.textContent='KChat · Abrir conversa';}

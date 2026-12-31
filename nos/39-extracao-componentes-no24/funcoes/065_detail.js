@@ -1,0 +1,1 @@
+function detail(d,rows){d.replaceChildren(...rows.flatMap(([k,v])=>[el('dt',k),el('dd',String(v))]))}

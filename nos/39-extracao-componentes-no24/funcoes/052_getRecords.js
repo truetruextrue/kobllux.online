@@ -1,0 +1,1 @@
+const getRecords=()=>{const m=new Map(volatile);try{for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(key?.startsWith(prefix)){const r=JSON.parse(localStorage.getItem(key));if(r?.schema==='kobllux.orb.workflow.v1')m.set(r.id,r)}}}catch{storageOK=false}return [...m.values()].sort((a,b)=>a.inicio.localeCompare(b.inicio)||a.id.localeCompare(b.id))}

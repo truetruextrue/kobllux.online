@@ -1,0 +1,1 @@
+function readable(raw){if(!fullHTML(raw))return raw;const d=new DOMParser().parseFromString(raw,'text/html');d.querySelectorAll('script,style,button,form,template,noscript').forEach(n=>n.remove());return [...(d.querySelector('main')||d.body).children].map(n=>n.textContent).join('\n')}

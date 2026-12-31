@@ -1,0 +1,1 @@
+function finish(s,state,label){if(session!==s)return;freeze(s);stopTicker();renderVoice(s,state,label);s.state=state;window.KOB_VOICE_ORB_RUNTIME?.finish(state);document.dispatchEvent(new CustomEvent('kobllux:voice:state',{detail:{state,elapsed_ms:Math.round(s.elapsed),segments_completed:s.completed}}))}

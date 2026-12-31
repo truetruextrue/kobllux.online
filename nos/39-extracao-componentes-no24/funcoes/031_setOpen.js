@@ -1,0 +1,1 @@
+function setOpen(panel,open){panel.setAttribute('aria-hidden',String(!open));panel.inert=!open}

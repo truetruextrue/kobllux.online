@@ -1,0 +1,1 @@
+const get=s=>{try{return JSON.parse(localStorage.getItem('kobllux:orb-card-d7:'+s)||'null')}catch{return null}}

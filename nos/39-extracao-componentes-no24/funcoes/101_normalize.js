@@ -1,0 +1,1 @@
+function normalize(s){return s.normalize('NFKC').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().trim()}

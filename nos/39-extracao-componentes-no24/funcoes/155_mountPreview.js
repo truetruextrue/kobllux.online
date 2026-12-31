@@ -1,0 +1,3 @@
+function mountPreview(host,raw,x){if(root.hidden||!previewPane.hidden||!host.isConnected)return;const badge=host.querySelector('.mind-badge');if(!/html/i.test(x.language||x.path)||x.local&&x.language==='markdown'){const pre=el('pre',raw.slice(0,420));host.append(pre);badge.textContent='TRECHO VERIFICADO';return}
+ while(live.length>=3){const old=live.shift(),p=old.parentElement;old.remove();if(p)p.querySelector('.mind-badge').textContent='FILA · TOQUE P/ VER'}
+ const f=el('iframe');f.title='Preview isolado da fonte';f.setAttribute('sandbox','');f.setAttribute('aria-hidden','true');f.tabIndex=-1;f.srcdoc=safe(raw);host.append(f);live.push(f);badge.textContent='PREVIEW VERIFICADO'}

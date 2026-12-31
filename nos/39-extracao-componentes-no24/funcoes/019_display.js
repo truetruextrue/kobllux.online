@@ -1,0 +1,1 @@
+function display(record){if(!record)return;$('crystalText').textContent=record.text;$('crystalLast').hidden=false}

@@ -1,0 +1,15 @@
+(()=>{
+'use strict';
+const host=document.querySelector('#hudPage3Card2'),prefix='kobllux:malha:d7:fruto:',receiptPrefix='kobllux:malha:d7:recibo:';
+const get=id=>document.getElementById(id),el=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e};
+const box=el('section');box.className='orb-workflow';box.id='koblluxMalhaInterna';
+const input=el('input');input.type='file';input.accept='.json,.md,.txt,.css,.js,.py,.html,.csv';input.setAttribute('aria-label','Importar arquivo como nó');const deps=el('select');deps.setAttribute('aria-label','Dependência do arquivo');const status=el('p','Aguardando arquivo'),out=el('pre'),graph=el('ol'),run=el('button','Rodar 3·6·9·7'),exp=el('button','Exportar malha JSON');
+box.append(el('h3','KODUX · MICROMOTOR INTERNO'),el('p','Ponto → linha → plano. Arquivo selecionado é dado, nunca código executado.'),input,deps,run,status,out,graph,exp);host.prepend(box);
+const store={has:k=>localStorage.getItem(prefix+k)!==null,get:k=>localStorage.getItem(prefix+k),put:(k,v)=>{if(store.has(k)){if(store.get(k)!==v)throw Error('colisão');return}localStorage.setItem(prefix+k,v)}};
+const engine=KOBLLUX_FILE_ENGINE.create(store,()=>KOBLLUX_PROFILE_SKELETON.current());
+function receipts(){const rows=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k?.startsWith(receiptPrefix)){const v=JSON.parse(localStorage.getItem(k));if(v?.id)rows.push(v)}}}catch{}return rows.sort((a,b)=>a.inicio.localeCompare(b.inicio))}
+function refresh(){const list=receipts(),selected=deps.value;deps.replaceChildren(el('option','Sem dependência'));deps.firstChild.value='';for(const r of list.filter(x=>x.estado==='PASS')){const o=el('option',r.origem.nome+' · '+r.fruto.sha256.slice(0,10));o.value=r.fruto.sha256;deps.append(o)}deps.value=selected;graph.replaceChildren(...list.slice(-20).reverse().map(r=>el('li',r.estado+' · '+(r.origem?.nome||'entrada inválida')+' → '+(r.fruto?.sha256.slice(0,12)||r.erro))))}
+run.onclick=async()=>{const file=input.files[0];if(!file){status.textContent='Selecione um arquivo.';return}run.disabled=true;try{if(file.size>1048576)throw Error('Limite de 1 MiB por arquivo');const r=await engine.receive({name:file.name,mime:file.type,bytes:new Uint8Array(await file.arrayBuffer()),dep:deps.value||null});let saved=false;try{localStorage.setItem(receiptPrefix+r.id,JSON.stringify(r));saved=localStorage.getItem(receiptPrefix+r.id)!==null}catch{}status.textContent=r.estado+' · '+(saved?'recibo persistido':'recibo não persistido');out.textContent=JSON.stringify(r,null,2);refresh()}catch(e){status.textContent='ERRO: '+e.message}finally{run.disabled=false}};
+exp.onclick=()=>{const list=receipts(),frutos=list.filter(r=>r.estado==='PASS').map(r=>({sha256:r.fruto.sha256,json:store.get(r.fruto.sha256)}));const blob=new Blob([JSON.stringify({schema:'kobllux.malha.v1',recibos:list,frutos},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='MALHA-INTERNA-D7.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),500)};
+refresh();
+})();

@@ -1,0 +1,1 @@
+function choose(x){if(x.portal){status.textContent='Este é um portal, não um código verificável.';return}selecting=true;if(selected.has(id(x)))selected.delete(id(x));else if(selected.size<8)selected.set(id(x),x);else status.textContent='Máximo de oito referências.';selectionUI()}

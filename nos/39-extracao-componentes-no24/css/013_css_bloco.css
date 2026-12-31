@@ -1,0 +1,51 @@
+/* KChat is a view on the existing Rubiuno backdrop, not a second page. */
+.kchat-native-scope{--primary:var(--hud-orb-primary,var(--kb-c2,#28868b));--secondary:var(--hud-orb-secondary,var(--kb-c3,#49acb6));--text-main:var(--hud-orb-ink,#e4ecff);--text-muted:var(--hud-orb-muted,#9aa4c8);--danger:#ff6b87;--bg-panel:var(--hud-orb-surface,#0a1424);color:var(--text-main);font-family:inherit}
+#kchatNative{position:fixed;inset:calc(env(safe-area-inset-top,0px) + 76px) 0 0;z-index:11000;display:flex;flex-direction:column;background:transparent;pointer-events:none}
+#kchatNative[hidden],#kchatHooks,#kchatControlsStaging{display:none!important}
+#kchatNative #chat-container{flex:1;min-height:0;overflow:auto;padding:16px max(12px,calc((100vw - 840px)/2));display:flex;flex-direction:column;gap:14px;pointer-events:auto;overscroll-behavior:contain;background:transparent}
+#kchatNative .msg-block{max-width:min(94%,760px);padding:13px 16px;border-radius:var(--hud-orb-radius,16px);background:color-mix(in srgb,var(--hud-orb-neutral,#101724) 70%,transparent);border:1px solid var(--hud-orb-edge,#ffffff25);color:var(--text-main);line-height:1.55;overflow-wrap:anywhere;min-width:0;backdrop-filter:blur(14px)}
+#kchatNative .msg-block.user{align-self:flex-end;border-right:2px solid var(--primary)}
+#kchatNative .msg-block.ai{align-self:flex-start;border-left:2px solid var(--secondary)}
+#kchatNative .msg-block.system{align-self:center;font-size:11px;color:var(--text-muted);text-align:center}
+#kchatNative .msg-block :is(h1,h2,h3,h4){color:var(--hud-orb-highlight,var(--secondary));margin:0 0 8px}
+#kchatNative .msg-block ul,#kchatNative .msg-block ol{padding-left:22px}
+.kchat-native-scope .btn-icon,.kchat-native-scope .tool-btn,.kchat-native-scope .btn-block,.kchat-native-scope .html-viewer-btn,.kchat-native-scope .btn-preview{color:inherit;background:var(--hud-orb-fill,#ffffff0d);border:1px solid var(--hud-orb-edge,#ffffff25);border-radius:12px;padding:8px;cursor:pointer}
+.kchat-native-scope .btn-icon{width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px}
+.kchat-native-scope .btn-icon svg,.kchat-native-scope .tool-btn svg,.kchat-native-scope .svg-icon{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none}
+.kchat-native-scope .tool-btn svg{width:15px;height:15px}
+.kchat-native-scope button:focus-visible,.kchat-native-scope input:focus-visible,.kchat-native-scope textarea:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
+#kchatNative .input-dock{pointer-events:auto;padding:8px 12px calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;background:linear-gradient(0deg,var(--hud-orb-neutral,#101724),transparent)}
+#kchatNative .input-row{width:min(100%,840px);display:flex;gap:6px;align-items:center}
+.kchat-native-scope :is(.glass-input,.cockpit-input,.glass-textarea){min-width:0;width:100%;background:var(--hud-orb-fill,#ffffff0d);color:var(--text-main);border:1px solid var(--hud-orb-edge,#ffffff25);border-radius:12px;padding:10px;font:inherit}
+#kchatNative .input-row .glass-input{flex:1;border-radius:99px}
+#kchatNative .btn-primary{background:var(--primary);color:#071014}
+#kchatNative #field-toggle-handle{display:none!important}
+#kchatNative #filePreview{display:none;width:min(100%,840px);background:var(--hud-orb-surface);border:1px solid var(--hud-orb-edge);padding:10px;border-radius:12px}
+#kchatNative #filePreview.active{display:flex;justify-content:space-between;gap:8px}
+#kchatNative .file-info{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#kchatNative .file-actions,.kchat-native-scope .control-row{display:flex;gap:8px;flex-wrap:wrap}
+#kchatNative .msg-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#kchatNative pre{background:#07090c;color:#dbe7ff;overflow:auto;padding:12px;border-radius:8px;max-width:100%}
+#kchatNative .preview-html iframe,#kchatNative .html-viewer-content iframe{width:100%;min-height:260px;border:0;background:white}
+#kchatNative .html-viewer-code,#kchatNative .show-code iframe{display:none}
+#kchatNative .show-code .html-viewer-code{display:block}
+#kchatNative .html-viewer.mobile .html-viewer-content{max-width:390px;margin:auto}
+#kchatNative .html-viewer.fullscreen{position:fixed;inset:76px 8px 8px;z-index:11001;background:var(--hud-orb-neutral);padding:10px}
+#kchatNative .html-viewer.fullscreen iframe{height:calc(100dvh - 160px)}
+#kchatNative #nv-toast{position:absolute;bottom:88px;left:50%;transform:translateX(-50%);z-index:2;opacity:0;pointer-events:none;padding:8px 14px;background:var(--hud-orb-neutral,#101724);border:1px solid var(--hud-orb-edge);border-radius:18px;max-width:90%}
+#kchatNative #nv-toast.show{opacity:1}
+.kchat-hud-control{margin-top:10px;border:1px solid var(--hud-orb-edge);border-radius:var(--hud-orb-radius,12px);padding:10px;background:var(--hud-orb-fill);min-width:0}
+.kchat-hud-control .drawer-header h3{color:var(--hud-orb-highlight);font:600 12px var(--font-code);margin:0 0 10px}
+.kchat-hud-control .drawer-header svg{vertical-align:middle;fill:none}
+.kchat-hud-control .drawer-content,.kchat-hud-control .drawer-body{width:100%;min-width:0;display:block;position:static;max-width:none;max-height:none;overflow:visible;background:transparent}
+.kchat-hud-control .cockpit-grid{display:grid;gap:8px}
+.kchat-hud-control .cockpit-item,.kchat-hud-control .deck-item{padding:8px;border:1px solid var(--hud-orb-edge);border-radius:10px;margin:6px 0}
+.kchat-hud-control .cockpit-item[hidden]{display:none!important}
+.kchat-hud-control .cockpit-label,.kchat-hud-control .form-group label{font:11px var(--font-code);color:var(--text-muted);display:block;margin-bottom:5px}
+.kchat-hud-control .form-group{margin:9px 0}
+.kchat-hud-control .deck-item{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.kchat-hud-control .deck-info{min-width:0;overflow-wrap:anywhere}
+.kchat-hud-control .deck-info h4{margin:0}
+.kchat-hud-control .deck-info span{font-size:11px;color:var(--text-muted)}
+.kchat-hud-control .glass-textarea{min-height:90px;resize:vertical}
+.kchat-hud-control input[type=file]{max-width:100%}

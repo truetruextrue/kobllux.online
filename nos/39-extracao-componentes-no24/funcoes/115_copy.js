@@ -1,0 +1,1 @@
+async function copy(s){try{await navigator.clipboard.writeText(s);toast('Copiado')}catch{toast('Falha ao copiar')}}

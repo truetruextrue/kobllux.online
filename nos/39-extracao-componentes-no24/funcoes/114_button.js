@@ -1,0 +1,1 @@
+function button(t,fn){const b=el('button',t,'d7-book-pill');b.type='button';b.setAttribute('data-book-tools','');b.onclick=fn;return b}

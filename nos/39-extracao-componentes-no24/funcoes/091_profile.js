@@ -1,0 +1,1 @@
+function profile(){const p=KOBLLUX_PROFILE_SKELETON.current();return {perfil:p.selected||'IDENTIDADE',geometria:p.geometria,frequencia:p.frequencia_registro,zpr:p.zpr,tema:document.documentElement.dataset.theme}}

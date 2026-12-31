@@ -1,0 +1,20 @@
+async function measure(why,force=false){
+ const s=prior.current(), sig=JSON.stringify(s);if(!force&&sig===lastSig)return;lastSig=sig;const epoch=++serial;
+ const run={schema:'kobllux.orb.workflow.v1',id:uuid(),inicio:now(),t0:performance.now(),evento:why,perfil:s.perfil,seed:s.seed,nos:[],origem:'KARD B · Memória Orb ∆7',lei:'VERDADE × INTEGRAR ÷ ∆ = ∞',centro:'JESUS'};
+ node(run,'01','ENTRADA',{evento:why},()=>({estado:'OBSERVADO',saida:{perfil_selecionado:get('orbArch').value||null,modo:s.ui.modo,tema:s.ui.tema}}));
+ const profile=catalog.find(p=>p.nome===s.perfil);
+ node(run,'02','RESOLVER PERFIL',{perfil:s.perfil},()=>({estado:profile?'REGISTRO_LOCAL':'SEM_PERFIL_NO_CATALOGO',saida:{familia:profile?.familia||null,seed:s.seed,geometria:s.geometria,frequencia_catalogo:s.frequencia_catalogo,zpr:s.zpr,opcode_status:s.opcode_status}}));
+ node(run,'03','COMPOSIÇÃO CSS',{cores:s.cores},()=>{const r=getComputedStyle(root);const a=r.getPropertyValue('--kob-voice-primary').trim(),b=r.getPropertyValue('--kob-voice-secondary').trim();return{estado:a===s.cores[2]&&b===s.cores[3]?'COERENTE':'DIVERGENTE',saida:{primaria:a,secundaria:b,variaveis:{n:r.getPropertyValue('--orb-n').trim(),fase:r.getPropertyValue('--orb-phase').trim()},card:getComputedStyle(card).backgroundImage,painel_superior:getComputedStyle(get('hudControlPanel')).backgroundImage,aside:getComputedStyle(get('hudSidePanel')).backgroundImage}}});
+ node(run,'04','GEOMETRIA SVG',{n:s.geometria.n,fase:s.geometria.phase},()=>{const p=get('orb-geo-path').getAttribute('d'),match=[...document.querySelectorAll('.hud-orb-geometry path,#avatarTarget .hud-profile-trace path')].map(x=>x.getAttribute('d')===p);return{estado:p&&match.length===3&&match.every(Boolean)?'COERENTE':'DIVERGENTE',saida:{caracteres:p?.length??0,curva:p,espelhos:match,camadas:orb()?.querySelectorAll('.kbu-layer').length||0}}});
+ const before=samples(),t=performance.now(),started=now();
+ await new Promise(resolve=>setTimeout(resolve,160));
+ const after=samples(),current=prior.current(),unchanged=epoch===serial&&JSON.stringify(current)===sig;
+ let state='NAO_CONFIRMADO';
+ if(!unchanged)state='INTERROMPIDO_POR_NOVO_ESTADO';else if(s.orb.movimento_reduzido)state='REDUZIDO_POR_PREFERENCIA';else if(before.length===3&&after.length===3&&after.every(x=>x.path_valido)&&after.every((x,i)=>x.offset!==before[i].offset))state='MOVIMENTO_OBSERVADO';else if(document.hidden)state='ABA_OCULTA';
+ run.nos.push({id:'05',nome:'ANIMAÇÃO · 3 ESFERAS',entrada:{esferas:before.length},saida:{antes:before,depois:after,aba_visivel:!document.hidden,estado_manteve:unchanged},estado:state,inicio:started,duracao_observacao_ms:+(performance.now()-t).toFixed(3),tipo:'amostragem_local'});
+ node(run,'06','BACKDROP NOVA',{identidade:s.perfil},()=>{const l=get('nova_particulas'),canvas=l?.querySelector('canvas');return{estado:!unchanged?'ESTADO_ALTERADO':canvas&&l.dataset.state==='active'?'CANVAS_ATIVO':s.orb.movimento_reduzido?'REDUZIDO_POR_PREFERENCIA':'SEM_CANVAS_ATIVO',saida:{motor:l?.dataset.state||null,canvas:!!canvas,dimensoes:canvas?[canvas.width,canvas.height]:null,background:getComputedStyle(get('rubiuno-backdrop')).backgroundImage}}});
+ node(run,'07','HUD E PAINÉIS',{modo:s.ui},()=>({estado:unchanged?'OBSERVADO':'ESTADO_ALTERADO',saida:{modo_atual:prior.current().ui,cabeçalho:get('hudProfileRecord').textContent,topo:get('hudControlPanel').getAttribute('aria-hidden'),aside:get('hudSidePanel').getAttribute('aria-hidden')}}));
+ node(run,'08','RECIBO DO ESTADO',{seed:s.seed,perfil:s.perfil},()=>{const receipts=prior.records().filter(x=>x.seed===s.seed&&x.perfil===s.perfil),r=receipts.at(-1);return{estado:r?'RECIBO_LOCAL_ENCONTRADO':'NAO_CONFIRMADO',saida:{recibo:r?.id||null,at:r?.at||null,total_perfil:receipts.length}}});
+ if(globalThis.crypto?.subtle){try{const raw=new TextEncoder().encode(JSON.stringify(run.nos));run.sha256_nos=[...new Uint8Array(await crypto.subtle.digest('SHA-256',raw))].map(x=>x.toString(16).padStart(2,'0')).join('')}catch{run.sha256_nos=null}}else run.sha256_nos=null;
+ persist(run);
+}

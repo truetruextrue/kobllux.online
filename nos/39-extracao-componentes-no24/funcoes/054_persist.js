@@ -1,0 +1,2 @@
+function persist(run){run.fim=now();run.duracao_ms=+(performance.now()-run.t0).toFixed(3);delete run.t0;volatile.set(run.id,run);
+try{localStorage.setItem(prefix+run.id,JSON.stringify(run));volatile.delete(run.id)}catch{storageOK=false}records=getRecords();render(run.id)}

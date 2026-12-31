@@ -1,0 +1,1 @@
+function close(){open();card.classList.add('closed');card.classList.remove('content-visible')}

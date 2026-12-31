@@ -1,0 +1,1 @@
+const el=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e}

@@ -1,0 +1,1 @@
+function pulse(t){ return Math.cos(t); }

@@ -1,0 +1,1 @@
+function score(x,terms){const h=n(x);return terms.reduce((v,t)=>v+(h.includes(t)?1:0),0)}

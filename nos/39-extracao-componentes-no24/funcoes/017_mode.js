@@ -1,0 +1,1 @@
+function mode(m){open();if(m==='orb'){card.classList.add('orb','closed');card.style.left=(innerWidth/2-34)+'px';card.style.top=(innerHeight/2-34)+'px'}else if(m==='hud'||m==='bottom'){card.classList.add('hud','closed');if(m==='bottom')card.classList.add('kard-bottom')}set('mode',m)}

@@ -1,0 +1,1 @@
+function stopVoice(){generation++;if(session){finish(session,'stopped','Narração interrompida')}window.speechSynthesis?.cancel();if(window.speechSynthesis?.paused)window.speechSynthesis.resume()}

@@ -1,0 +1,1 @@
+function classify(name,mime){const e=name.split('.').pop().toLowerCase();return ({json:'application/json',md:'text/markdown',txt:'text/plain',css:'text/css',js:'text/javascript',py:'text/x-python',html:'text/html',csv:'text/plain'})[e]||mime||'text/plain'}

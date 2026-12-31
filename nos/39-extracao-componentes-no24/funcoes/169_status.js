@@ -1,0 +1,1 @@
+function status(){return [...draft.values()].reduce((n,r)=>n+enc.encode(r.code).length,0)}

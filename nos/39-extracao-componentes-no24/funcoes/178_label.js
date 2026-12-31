@@ -1,0 +1,1 @@
+function label(b){return (b.getAttribute('aria-label')||b.title||b.textContent||b.id||'Controle').replace(/\s+/g,' ').trim().slice(0,75)}

@@ -1,0 +1,1 @@
+function settings(v,m){selected=v||'';mode=m==='bllue'?'bllue':'monada'}

@@ -1,0 +1,5 @@
+async function retrieve(query){const terms=tokens(query);if(!terms.length)return {titles:[],text:'',receipts:[]};let candidates;try{candidates=(await records()).map(x=>({x,s:score([x.path,...(x.tags_perfil||[])].join(' '),terms)})).filter(y=>y.s>0).sort((a,b)=>b.s-a.s)}catch{return {titles:[],text:'',receipts:[]}}const seen=new Set(),selected=[];for(const {x} of candidates){if(seen.has(x.blob))continue;seen.add(x.blob);selected.push(x);if(selected.length===3)break}
+const received=await Promise.all(selected.map(async x=>{try{const b=await fetchBody(x);return {ok:true,repo:x.repo,path:x.path,blob:x.blob,url:x.url,source:b.source,excerpt:excerpt(b.text,terms),tags:x.tags_perfil||[]}}catch(e){return {ok:false,repo:x.repo,path:x.path,blob:x.blob,error:String(e.message).slice(0,150)}}}));
+const checked=received.filter(x=>x.ok);
+write(lastKey,{at:new Date().toISOString(),query:String(query).slice(0,250),receipts:received.map(({excerpt,...r})=>r)});
+return {titles:checked.map(x=>x.path),text:checked.map(x=>'[FONTE PÚBLICA VERIFICADA: '+x.repo+'/'+x.path+' · Git '+x.blob+']\n'+x.excerpt).join('\n\n').slice(0,4200),receipts:received.map(({excerpt,...r})=>r)}}

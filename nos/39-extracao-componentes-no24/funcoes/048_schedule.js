@@ -1,0 +1,1 @@
+function schedule(why){reason=why;if(queued)return;queued=true;queueMicrotask(()=>{queued=false;capture(reason)})}

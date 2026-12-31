@@ -1,0 +1,1 @@
+async function sha(s){return hex(await globalThis.crypto.subtle.digest('SHA-256',typeof s==='string'?enc.encode(s):s))}

@@ -1,0 +1,1 @@
+function reset(){if(timer!==null)clearTimer(timer);timer=null;count=0;last=null;pressed=null}

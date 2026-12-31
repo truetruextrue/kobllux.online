@@ -1,0 +1,1 @@
+function list(){const out=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(prefix)){const r=JSON.parse(localStorage.getItem(k));if(r?.sha256&&typeof r.raw==='string')out.push(r)}}}catch{}return out.sort((a,b)=>b.at.localeCompare(a.at))}

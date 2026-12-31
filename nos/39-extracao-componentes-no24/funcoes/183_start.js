@@ -1,0 +1,1 @@
+function start(total){if(active)finish('interrompido');active={id:id(),total,started:now(),completed:0,events:[],current:null};return active.id}

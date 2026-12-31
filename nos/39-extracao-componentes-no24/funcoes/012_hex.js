@@ -1,0 +1,1 @@
+function hex(c){ctx.fillStyle='#000000';ctx.fillStyle=c;return ctx.fillStyle}

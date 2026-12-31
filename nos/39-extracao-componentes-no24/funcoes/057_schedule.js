@@ -1,0 +1,1 @@
+function schedule(why){clearTimeout(pending);pending=setTimeout(()=>measure(why),80)}

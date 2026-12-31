@@ -1,0 +1,11 @@
+(()=>{'use strict';
+const get=id=>document.getElementById(id),host=get('hudPage6Card2'),n=document.createElement('section');n.id='narracaoNucleoD7';n.className='kchat-native-scope kchat-hud-control';
+n.innerHTML='<h3>∆NÚCLEO · Narração do Códice Vivo</h3><p>Importe o TXT original do Drive ou selecione uma resposta do chat. BLLUE, CHAT GPT e VOZ KOBLLUX são identificados pelas marcas da fonte. O timbre real depende do aparelho.</p><input type="file" id="nucleoFile" accept=".txt,.md,text/plain,text/markdown"><output id="nucleoInfo" aria-live="polite">Nenhum documento importado</output><div><button type="button" id="nucleoSpeak" disabled>Ouvir documento</button><button type="button" id="nucleoPreview" disabled>Prévia de vozes</button><button type="button" id="nucleoSave" disabled>+Π Guardar na Nébula</button></div><pre id="nucleoSegments" hidden></pre>';
+host.append(n);let raw='',segments=[];
+get('nucleoFile').onchange=async e=>{const file=e.target.files[0];if(!file)return;raw='';segments=[];for(const id of ['nucleoSpeak','nucleoPreview','nucleoSave'])get(id).disabled=true;get('nucleoSegments').hidden=true;
+if(file.size>1048576){get('nucleoInfo').textContent='Limite: 1 MiB';return}
+try{let bytes=await file.arrayBuffer();raw=new TextDecoder('utf-8',{ignoreBOM:true}).decode(bytes);segments=window.KOBLLUX_NARRACAO_NUCLEO.parse(raw);const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');get('nucleoInfo').textContent=file.name+' · '+file.size+' B · '+segments.length+' trechos · SHA-256 '+hash;for(const id of ['nucleoSpeak','nucleoPreview','nucleoSave'])get(id).disabled=!segments.length}catch(err){get('nucleoInfo').textContent='Falha de leitura: '+err.message}};
+get('nucleoSpeak').onclick=()=>window.KOBLLUX_NEBULA_LIBRARIAN.speak(raw);
+get('nucleoPreview').onclick=()=>{const el=get('nucleoSegments');el.hidden=!el.hidden;el.textContent=segments.map(s=>s.speaker+' · linhas '+s.startLine+'–'+s.endLine+' · '+s.text.slice(0,180)).join('\n\n')};
+get('nucleoSave').onclick=()=>window.KOBLLUX_NEBULA_LIBRARIAN.save(raw,'documento ∆NÚCLEO','texto');
+})();

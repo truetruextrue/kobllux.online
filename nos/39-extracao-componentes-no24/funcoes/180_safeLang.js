@@ -1,0 +1,1 @@
+const safeLang=s=>{const p=String(s||'pt-BR').replace(/_/g,'-');try{return Intl.getCanonicalLocales(p)[0]}catch{return 'pt-BR'}}

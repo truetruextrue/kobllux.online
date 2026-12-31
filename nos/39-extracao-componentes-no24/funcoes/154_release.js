@@ -1,0 +1,1 @@
+function release(){for(const e of live)e.remove();live=[];pending.clear()}

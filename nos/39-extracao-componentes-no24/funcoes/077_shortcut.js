@@ -1,0 +1,1 @@
+const shortcut=(text,id)=>{const b=document.createElement('button');b.type='button';b.textContent=text;b.onclick=()=>window.KOBLLUX_KCHAT_NAV(id);side.querySelector('.hud-quick-nav').append(b)}

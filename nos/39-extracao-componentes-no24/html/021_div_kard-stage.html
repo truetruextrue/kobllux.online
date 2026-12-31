@@ -1,0 +1,157 @@
+<div class="container" id="kard-stage">
+    <div class="fusion-card closed" id="mainCard">
+<div class="blob blob-1"></div><div class="blob blob-2"></div>
+      <div class="card-header" id="cardHeader">
+        <div class="avatar-slot" id="avatarTarget" title="Orbe de identidade"></div>
+        <div class="text-block">
+          <div class="greeting-row">
+            <span class="txt-thin" id="lblHello">Oi,</span>
+            <span id="lblName" hidden="">Convidado</span>
+            <input id="inputUser" class="txt-heavy kard-name-input" type="text" value="Convidado" maxlength="70" autocomplete="nickname" aria-label="Nome do usuário" data-guest="true">
+          </div>
+          <div class="brand-dual">DUAL</div><output id="hudProfileRecord" class="hud-profile-record" aria-live="polite"><strong></strong><span></span></output>
+        </div>
+        <div class="clock-widget">
+          <div class="time-display" id="clockTime">00:00</div>
+          <span class="status-led" id="heartbeatStatus"><span class="heartbeat-dot" aria-hidden="true"></span><span id="heartbeatText">LOCAL</span></span>
+        </div>
+        <button class="hud-menu-btn" id="hudMenuBtn" aria-label="Menu rápido" title="Menu Rápido"><i data-lucide="menu"></i></button>
+      </div>
+      
+      <button type="button" class="orb-menu-trigger" id="orbMenuTrigger" aria-label="Menu rápido"><i data-icon="more-horizontal"></i></button>
+      <div class="drag-handle" id="hudPullHandle" role="button" tabindex="0" aria-label="Abrir painel de configurações. Arraste para baixo." aria-controls="hudControlPanel" aria-expanded="false"></div>
+
+      <div class="small-preview" id="smallPreview" title="Prévia do Kard">
+        <div class="mini-avatar" id="smallMiniAvatar"></div>
+        <div class="small-text" id="smallText">Aguardando ativação...</div>
+        <button type="button" id="fusionGoPreview" class="small-btn kard-go" aria-label="Iniciar agora">INICIAR</button>
+        <div class="ident-badge" id="smallIdent">--</div>
+      </div>
+
+      <div class="card-body" id="cardBody">
+        <!-- Crystal · input independente da identidade -->
+        <div class="input-wrapper stagger-item">
+          <form id="crystalForm" class="crystal-form">
+            <textarea id="kardMessageInput" rows="1" maxlength="12000" placeholder="Cristalize sua mensagem..." aria-label="Mensagem para cristalizar"></textarea>
+            <button type="submit" id="crystalSend" class="crystal-send" aria-label="Cristalizar mensagem" title="Cristalizar mensagem" disabled="">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 10-10 10L2 12Z"></path><path d="M7 12h10m-4-4 4 4-4 4"></path></svg>
+            </button>
+          </form>
+          <details id="crystalLast" hidden="">
+            <summary>Última mensagem cristalizada</summary>
+            <pre id="crystalText"></pre>
+            <button type="button" id="crystalCopy" class="small-btn">COPIAR</button>
+            <button type="button" id="crystalEdit" class="small-btn">EDITAR</button>
+          </details>
+        </div>
+        <!-- 03 · CONTA / SUPABASE AUTH -->
+        <details class="kard-auth stagger-item" aria-label="Conta Dual" open="">
+          <summary class="auth-top">
+            <div><span class="section-title">IDENTIDADE DUAL</span><h2>Minha conta</h2></div>
+            <span id="authBadge" class="auth-badge">LOCAL</span>
+          </summary>
+          <form id="kblx-form" class="kblx-vdr-form">
+              <label id="kblx-rotulo-nome" hidden="">Nome de exibição
+                <input id="kblx-vdr-nome" autocomplete="nickname" maxlength="70" placeholder="Como quer ser chamado?">
+              </label>
+              <label id="kblx-rotulo-email">E-mail
+                <input id="kb-fin" type="email" autocomplete="username" maxlength="254" required="" placeholder="seu@email.com">
+              </label>
+              <label id="kblx-rotulo-senha">Senha
+                <input id="kblx-vdr-senha" type="password" autocomplete="current-password" maxlength="128" required="" placeholder="Digite sua senha">
+              </label>
+              <button id="kblx-submit" class="auth-button primary" type="submit" disabled="">Entrar</button>
+              <button id="kblx-recuperar" class="auth-link" type="button" disabled="">Esqueci minha senha</button>
+              <p id="kblx-ou">ou</p>
+              <div id="kblx-google-wrap"><button id="kblx-google" class="auth-button google" type="button" disabled=""><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.6 4.6 0 0 1-2 3v2.6h3.3c1.9-1.8 2.9-4.4 2.9-7.5Z"></path><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.7-2.3l-3.3-2.6c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.2H3v2.7A10 10 0 0 0 12 22Z"></path><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.4H3a10 10 0 0 0 0 9.2l3.4-2.7Z"></path><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A9.6 9.6 0 0 0 12 2a10 10 0 0 0-9 5.4l3.4 2.7C7.2 7.7 9.4 5.9 12 5.9Z"></path></svg> Continuar com Google</button></div>
+              <button id="kblx-cadastrar" class="auth-link" type="button" disabled="">Criar conta grátis</button>
+              <button id="kblx-voltar" class="auth-link" type="button" hidden="">Voltar à entrada</button>
+              <p id="kblx-provedores" hidden=""></p>
+            </form>
+            <div id="kblx-conta" hidden="">
+              <p id="kblx-conta-nome"></p>
+              <p id="kblx-conta-email"></p>
+              <button id="kblx-sair" type="button" class="auth-button">Sair da conta</button>
+            </div>
+            <p id="kblx-status" role="status" aria-live="polite">Carregando conexão de login…</p>
+        <!-- Section 2: System & Neural (Config) -->
+        <div class="activation-wrap">
+            <button type="button" class="activation-toggle" aria-controls="systemCard" aria-expanded="false" onclick="toggleSection('systemCard')">
+                <span style="display:flex;align-items:center;gap:8px">
+                  <span style="width:10px;height:10px;border-radius:99px;background:var(--neon-purple)"></span>
+                  <strong style="letter-spacing:1px;font-size:0.9rem">SYSTEM &amp; NEURAL</strong>
+                </span>
+                <span class="kard-caption" style="margin-left:auto;font-size:0.82rem;color:var(--kard-muted,rgba(255,255,255,0.6))">CONFIG</span>
+            </button>
+            <div id="systemCard" class="activation-card activation-hidden" inert="">
+                <div class="col">
+                   <div class="section-title">IDENTIDADE DA INFODOSE</div>
+                   <input type="text" id="infodoseNameInput" placeholder="Nome: World System..." style="width:100%;margin-bottom:8px;padding:8px;border-radius:6px;background:var(--kard-field,rgba(0,0,0,0.3));border:1px solid var(--kard-line,rgba(255,255,255,0.1));color:var(--kard-ink,#fff)">
+                   
+                   <div class="section-title" style="margin-top:8px">CONEXÃO NEURAL (SK)</div>
+                   <input type="password" id="apiKeyInput" placeholder="sk-or-..." autocomplete="off" style="width:100%;margin-bottom:6px;padding:8px;border-radius:6px;background:var(--kard-field,rgba(0,0,0,0.3));border:1px solid var(--kard-line,rgba(255,255,255,0.1));color:var(--kard-ink,#fff)">
+                   
+                   <div class="model-toggle">
+                      <select id="modelSelect" class="btn">
+                        <option value="" disabled="">Selecione Modelo</option>
+                        <option value="nvidia/nemotron-3-nano-30b-a3b:free">NemoTron (Free)</option>
+                        <option value="allenai/molmo-2-8b:free">MolMo (Free)</option>
+                        <option value="mistralai/devstral-2512:free">DevStral</option>
+                        <option value="openai/gpt-oss-120b:free">OSS120b</option>
+                      </select>
+                   </div>
+                   
+                   <div class="panel-divider" style="margin:10px 0; border-top:1px solid rgba(255,255,255,0.05)"></div>
+                   <button id="saveSystemBtn" class="trigger-btn" style="margin-top:12px;background:var(--neon-cyan);color:#000;border:none;font-weight:700">SALVAR CONFIGURAÇÃO</button>
+                   <button type="button" id="openNeuralVaultBtn" class="trigger-btn" aria-haspopup="dialog" aria-controls="keysModal vaultModal" style="margin-top:8px;min-height:44px">
+                       <i data-icon="lock" style="width:16px;height:16px" aria-hidden="true"></i> ABRIR VAULT
+                   </button>
+                </div>
+            </div>
+        </div>
+
+
+        </details>
+
+
+        <div class="kard-quick stagger-item">
+          <button type="button" id="fusionGoBtn" class="small-btn kard-go" aria-label="Iniciar agora"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"></path></svg> Iniciar agora</button>
+          <button type="button" id="kardResetBtn" class="small-btn" aria-label="Resetar interface e abrir perfil"><i data-icon="refresh-cw"></i> Abrir perfil</button>
+        </div>
+        <!-- Section 1: ASCII Activation -->
+        <div class="activation-wrap stagger-item">
+          <button type="button" class="activation-toggle" aria-controls="activationCard" aria-expanded="false" onclick="toggleSection('activationCard')">
+            <span style="display:flex;align-items:center;gap:8px">
+              <span style="width:10px;height:10px;border-radius:99px;background:var(--neon-cyan)"></span>
+              <strong style="letter-spacing:1px;font-size:0.9rem">Ativação ASCII</strong>
+            </span>
+            <span class="kard-caption" style="margin-left:auto;font-size:0.82rem;color:var(--kard-muted,rgba(255,255,255,0.6))">BASE v1</span>
+          </button>
+          <div id="activationCard" class="activation-card activation-hidden" inert="">
+            <div style="display:flex;align-items:flex-start;gap:10px">
+              <div style="display:flex;align-items:center;gap:8px">
+                <div class="mini-avatar" id="actMiniAvatar"></div>
+                <div><div style="font-weight:700">CÉREBRO</div><div style="font-size:0.78rem;opacity:0.6"><span id="actName">User</span></div></div>
+              </div>
+              <div class="activation-badge" id="actBadge" style="margin-left:auto; color:var(--kard-accent,var(--neon-cyan)); font-size:0.8em">v:--</div>
+            </div>
+            <pre id="actPre" class="activation-pre">Carregando...</pre>
+            <div class="activation-controls" style="display:flex;gap:8px;margin-top:8px">
+              <button class="trigger-btn" id="copyActBtn">COPIAR</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stagger-item interface-modes" style="margin-top:4px">
+            <div class="kard-caption stat-lbl" style="margin-bottom:6px; font-size:0.6rem; color:var(--kard-muted,rgba(255,255,255,0.6))">INTERFACE MODE</div>
+            <div style="display:flex; gap:8px;">
+                <button class="trigger-btn mode-btn active-mode" id="btnModeCard" onclick="setMode('card')" style="flex:1" title="Modo Padrão">CARD</button>
+                <button class="trigger-btn mode-btn" id="btnModeOrb" onclick="setMode('orb')" style="flex:1" title="Flutuante">ORB</button>
+                <button class="trigger-btn mode-btn" id="btnModeHud" onclick="setMode('hud')" style="flex:1" title="Barra de Topo">HUD</button>
+                <button type="button" class="trigger-btn mode-btn" id="btnModeDock" onclick="setMode('bottom')" style="flex:1">BOTTOM</button>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </div>

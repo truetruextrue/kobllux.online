@@ -1,0 +1,1 @@
+function seal(run){const r={...run,at:new Date(now()).toISOString()};r.persisted=false;try{r.persisted=persist(r)===true}catch{};last=r;observe(r);return r}

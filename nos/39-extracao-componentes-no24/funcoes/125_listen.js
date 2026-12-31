@@ -1,0 +1,1 @@
+function listen(fn){subscribers.add(fn);fn(voices);return()=>subscribers.delete(fn)}

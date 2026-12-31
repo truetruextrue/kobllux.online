@@ -1,0 +1,1 @@
+function transform(text,mime){if(mime==='application/json'){const v=JSON.parse(text);return {tipo:'json',dados:v}}return {tipo:'texto',dados:text}}

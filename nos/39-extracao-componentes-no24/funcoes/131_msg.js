@@ -1,0 +1,1 @@
+const msg=(s)=>{const t=get('nv-toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}

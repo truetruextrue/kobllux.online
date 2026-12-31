@@ -1,0 +1,1 @@
+async function open(x){current=x;currentRaw=null;const token=++ticket;release();previewPane.hidden=false;title.textContent=label(x);pane('meta');try{const raw=await load(x);if(token!==ticket)return;currentRaw=raw;pane('preview')}catch(e){if(token===ticket){pane('preview');content.append(el('p',e.message))}}}

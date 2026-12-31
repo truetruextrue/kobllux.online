@@ -1,0 +1,1 @@
+function config(arch){return has(arch)?map[norm(arch)]:map.kobllux}

@@ -1,0 +1,1 @@
+function selectionUI(){selectBar.hidden=!selecting;selectCount.textContent=selected.size+' selecionados';send.disabled=busy||!selected.size;for(const c of root.querySelectorAll('.mind-card')){const checked=selected.has(c.dataset.refId);c.classList.toggle('mind-selected',checked);c.setAttribute('aria-pressed',String(checked))}}

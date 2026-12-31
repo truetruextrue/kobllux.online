@@ -1,0 +1,1 @@
+function envelope(){return [...draft.values()].map(r=>({id:r.id,titulo:r.title,origem:r.origin,bytes:r.bytes,sha256:r.sha256,linguagem:r.language,categorias:r.cats,preferencia_usuario:r.note,estrutura:r.metadata,codigo:r.code}))}

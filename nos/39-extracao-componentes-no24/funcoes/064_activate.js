@@ -1,0 +1,1 @@
+function activate(i){selected=i;top.querySelector('header small').textContent='∆'+'¹²³⁴⁵⁶⁷'[i]+' · '+plans[i][0].toUpperCase();pages.forEach((p,j)=>p.section.hidden=i!==j);tabs.forEach((b,j)=>{b.setAttribute('aria-selected',String(i===j));b.tabIndex=i===j?0:-1});requestAnimationFrame(()=>goSlide(i,indices[i],true));}

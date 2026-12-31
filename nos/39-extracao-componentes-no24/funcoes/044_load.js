@@ -1,0 +1,1 @@
+function load(){const map=new Map(volatile);try{for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(!key?.startsWith(prefix))continue;const r=JSON.parse(localStorage.getItem(key));if(r?.id&&r?.schema==='kobllux.orb.state.v1')map.set(r.id,r)}}catch{storageOK=false}records=[...map.values()].sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id))}

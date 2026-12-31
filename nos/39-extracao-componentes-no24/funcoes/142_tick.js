@@ -1,0 +1,1 @@
+function tick(s){stopTicker();interval=setInterval(()=>{if(session!==s||s.startedAt===null){stopTicker();return}timer.textContent=fmt(s.elapsed+performance.now()-s.startedAt)},250)}

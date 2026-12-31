@@ -1,0 +1,1 @@
+function show(){window.KOBLLUX_MIND_LIBRARY?.hide();panel.close(false);chat.hidden=false;btn.textContent='KChat · Fechar conversa';}

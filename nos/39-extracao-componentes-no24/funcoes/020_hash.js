@@ -1,0 +1,1 @@
+const hash=(s)=>{let x=0x9e3779b9;for(let i=0;i<s.length;i++)x=Math.imul(x^s.charCodeAt(i),2654435761);return(x^(x>>>16))>>>0;}

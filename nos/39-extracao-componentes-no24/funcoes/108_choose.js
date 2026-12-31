@@ -1,0 +1,3 @@
+function choose(arch,attempt=0){const a=config(arch),vs=window.speechSynthesis?.getVoices()||[],n=norm(a.voice),l=norm(a.lang).split('-')[0];
+const exact=vs.find(v=>norm(v.name)===n)||vs.find(v=>n&&norm(v.name).includes(n)),lang=vs.find(v=>norm(v.lang).startsWith(l)),pt=vs.find(v=>/^pt/i.test(v.lang)&&v.localService)||vs.find(v=>/^pt/i.test(v.lang));
+const order=[exact||lang||pt||null,pt||null,null];return {config:a,voice:order[attempt]||null,known:has(arch),requested:a.voice}}

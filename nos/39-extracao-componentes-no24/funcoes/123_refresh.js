@@ -1,0 +1,1 @@
+const refresh=()=>{try{voices=Array.from(S?.getVoices()||[])}catch{voices=[]}for(const fn of subscribers)fn(voices);return voices}

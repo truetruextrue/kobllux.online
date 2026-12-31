@@ -1,0 +1,1 @@
+function close(restore=true){const previous=active;active=null;setOpen(top,false);setOpen(side,false);pull.setAttribute('aria-expanded','false');menu.setAttribute('aria-expanded','false');scrim.hidden=true;top.style.removeProperty('transform');top.classList.remove('dragging');if(restore)(previous==='top'?pull:menu)?.focus()}

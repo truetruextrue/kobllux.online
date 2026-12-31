@@ -1,0 +1,34 @@
+<div id="kchatControlsStaging" hidden><div id="drawerSettings" class="kchat-native-scope kchat-hud-control">
+    <div class="drawer-content">
+      <div class="drawer-header"><h3>Configuração Neural</h3></div>
+      <div class="drawer-body">
+        <div class="form-group"><label>Chave Dual (API Key · apenas nesta sessão)</label><input type="password" id="kchatApiKeyInput" class="glass-input" style="border-radius:8px;width:100%" placeholder="sk-..." /></div>
+        <div class="form-group"><label>Dual (Prompt)</label><textarea id="systemRoleInput" class="glass-textarea" placeholder="Você é o Oráculo..."></textarea></div>
+        <hr style="border-color:rgba(255,255,255,0.1);margin:15px 0;">
+        <div class="form-group"><label>Seu (Style)</label><input type="file" id="cssUploadInput" accept=".css,text/plain" style="margin-bottom:5px;font-size:0.8rem;"/><textarea id="customCssInput" class="glass-textarea" placeholder="Cole CSS aqui..."></textarea><button class="btn-block" id="btnClearCss" style="margin-top:5px;color:var(--danger)">Remover CSS</button></div>
+        <button class="btn-block active" id="btnSaveConfig" style="margin-top:15px;">Salvar Tudo</button>
+        <button class="btn-block" style="margin-top:10px;color:var(--danger);border-color:var(--danger)" onclick="if(confirm('Recarregar o KChat sem apagar o armazenamento?')){location.reload();}">Recarregar KChat</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="drawerProfile" class="kchat-native-scope kchat-hud-control">
+    <div class="drawer-content">
+      <div class="drawer-header"><h3><svg style="width:20px;height:20px;margin-right:8px;stroke:var(--secondary)"><use href="#icon-orb"></use></svg> Cockpit Solar</h3></div>
+      <div class="drawer-body">
+        <div class="cockpit-item" style="text-align:center;margin-bottom:15px;"><div class="cockpit-label">Ciclo Solar</div><div id="statusSolarMode" style="font-size:1.2rem;font-weight:bold;margin:5px 0;">AUTO</div><div class="control-row"><button class="btn-block" id="btnCycleSolar">Manual ☀️/🌙</button><button class="btn-block" id="btnAutoSolar">Auto 🕒</button></div></div>
+        <div class="cockpit-grid">
+            <div class="cockpit-item"><div class="cockpit-label">Identificação</div><input type="text" id="inputUserId" class="cockpit-input" placeholder="Anônimo"></div>
+            <div class="cockpit-item"><div class="cockpit-label">Modelo IA</div><input type="text" id="inputModel" class="cockpit-input" placeholder="google/gemini-2.0-flash-exp"></div>
+            <div class="cockpit-item" hidden><div class="cockpit-label">Background (preservado em arquivo, portal usa Rubiuno)</div><div style="display:flex;justify-content:space-between;align-items:center;"><span id="bgStatusText" style="font-size:0.8rem;color:var(--text-muted)">Nenhum</span><label class="btn-icon" style="width:30px;height:30px;border-radius:5px;"><input type="file" id="bgUploadInput" accept="image/*" style="display:none"><svg><use href="#icon-cards"></use></svg></label></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="drawerDeck" class="kchat-native-scope kchat-hud-control">
+    <div class="drawer-content">
+      <div class="drawer-header"><h3>Memórias Cristalizadas</h3></div>
+      <div class="drawer-body" id="deckList"><div style="text-align:center;color:var(--text-muted);margin-top:20px">O vazio reina aqui.<br>Use o botão 💎 para salvar.</div></div>
+    </div>
+  </div><button id="btnCrystallize" type="button" class="hud-panel-action">Cristalizar conversa atual</button></div>

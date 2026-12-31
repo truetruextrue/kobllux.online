@@ -1,0 +1,1 @@
+function flush(end){let text=buffer.join('\n').trim();if(text)out.push({speaker,arch,origin,startLine:start,endLine:end,text});buffer=[]}
