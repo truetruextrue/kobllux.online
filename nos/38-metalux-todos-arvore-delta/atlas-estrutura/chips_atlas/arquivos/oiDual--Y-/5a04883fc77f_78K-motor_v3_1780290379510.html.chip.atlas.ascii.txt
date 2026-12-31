@@ -1,0 +1,6 @@
+⬡ ATLAS · 78K-motor_v3_1780290379510.html
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 5a04883fc77f2a04…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
