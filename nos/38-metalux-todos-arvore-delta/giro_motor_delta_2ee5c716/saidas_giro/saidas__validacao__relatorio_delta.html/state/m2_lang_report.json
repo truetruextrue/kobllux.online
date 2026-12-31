@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:15:14.609391",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 9,
+      "es": 6,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "deltacitacao",
+        "count": 492
+      },
+      {
+        "ngram": "spanclass",
+        "count": 491
+      },
+      {
+        "ngram": "classdelta",
+        "count": 491
+      },
+      {
+        "ngram": "citacaodelta",
+        "count": 491
+      },
+      {
+        "ngram": "deltaestado",
+        "count": 491
+      },
+      {
+        "ngram": "estadoid",
+        "count": 491
+      },
+      {
+        "ngram": "iddelta",
+        "count": 491
+      },
+      {
+        "ngram": "datadelta",
+        "count": 491
+      },
+      {
+        "ngram": "spanspan",
+        "count": 490
+      },
+      {
+        "ngram": "quotquot",
+        "count": 8
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 8,
+      "es": 6,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oacaticatled",
+        "count": 492
+      },
+      {
+        "ngram": "atledatad",
+        "count": 491
+      },
+      {
+        "ngram": "atleddi",
+        "count": 491
+      },
+      {
+        "ngram": "diodatse",
+        "count": 491
+      },
+      {
+        "ngram": "odatseatled",
+        "count": 491
+      },
+      {
+        "ngram": "atledoacatic",
+        "count": 491
+      },
+      {
+        "ngram": "atledssalc",
+        "count": 491
+      },
+      {
+        "ngram": "ssalcnaps",
+        "count": 491
+      },
+      {
+        "ngram": "napsnaps",
+        "count": 490
+      },
+      {
+        "ngram": "touqtouq",
+        "count": 8
+      }
+    ]
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:15:14.318782",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 8,
+    "chars": 54263,
+    "letters": 30119,
+    "digits": 11511,
+    "spaces": 2511,
+    "punct": 10119,
+    "words": 7566,
+    "avg_chars_per_line": 6782.875,
+    "avg_words_per_line": 945.75,
+    "avg_chars_per_word": 5.503
+  },
+  "mirror": {
+    "lines": 8,
+    "chars": 54263,
+    "letters": 30119,
+    "digits": 11511,
+    "spaces": 2511,
+    "punct": 10119,
+    "words": 7566,
+    "avg_chars_per_line": 6782.875,
+    "avg_words_per_line": 945.75,
+    "avg_chars_per_word": 5.503
+  },
+  "seal": "∆7"
+}
