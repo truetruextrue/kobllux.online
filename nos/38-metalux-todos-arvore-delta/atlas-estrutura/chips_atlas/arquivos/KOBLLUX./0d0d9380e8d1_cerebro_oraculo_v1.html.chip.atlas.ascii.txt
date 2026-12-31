@@ -1,0 +1,6 @@
+⬡ ATLAS · cerebro_oraculo_v1.html
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 0d0d9380e8d15d09…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

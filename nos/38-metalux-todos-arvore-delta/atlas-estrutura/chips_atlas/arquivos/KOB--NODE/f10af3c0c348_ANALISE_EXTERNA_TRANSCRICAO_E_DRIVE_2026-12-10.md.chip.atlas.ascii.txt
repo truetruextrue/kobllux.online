@@ -1,0 +1,6 @@
+⬡ ATLAS · ANALISE_EXTERNA_TRANSCRICAO_E_DRIVE_2026-12-10.md
+  Artemis ◎ opcode CADIAL 0x03 · DETECT · CONVERGIR
+  essência: Análise · varredura · descoberta
+  firmware: 0x04 · 672Hz (régua separada)
+  ∆ profundidade 3 · sha256 f10af3c0c348a620…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

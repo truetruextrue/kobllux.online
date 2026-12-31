@@ -1,0 +1,6 @@
+⬡ ATLAS · intencao_pura.py
+  Artemis ◎ opcode CADIAL 0x03 · DETECT · CONVERGIR
+  essência: Análise · varredura · descoberta
+  firmware: 0x04 · 672Hz (régua separada)
+  ∆ profundidade 3 · sha256 0d6adbb48e073bc6…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

@@ -1,0 +1,6 @@
+⬡ ATLAS · BOOT_0X00_M1_CHARS_CARD_VEEB-A_D1.md
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 f63112c3f90616d1…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

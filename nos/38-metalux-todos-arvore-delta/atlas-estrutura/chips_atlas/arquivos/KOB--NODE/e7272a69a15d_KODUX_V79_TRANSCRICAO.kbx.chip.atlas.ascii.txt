@@ -1,0 +1,6 @@
+⬡ ATLAS · KODUX_V79_TRANSCRICAO.kbx
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 e7272a69a15d221b…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
