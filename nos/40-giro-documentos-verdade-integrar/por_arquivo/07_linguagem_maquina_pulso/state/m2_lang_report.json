@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:09:25.885827",
+  "root": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/07_52dc7ef8",
+  "m1_report": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/07_52dc7ef8/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 566,
+      "es": 223,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ve",
+        "count": 13
+      },
+      {
+        "ngram": "ee",
+        "count": 13
+      },
+      {
+        "ngram": "eb",
+        "count": 13
+      },
+      {
+        "ngram": "resultadoacao",
+        "count": 13
+      },
+      {
+        "ngram": "elifopcode",
+        "count": 12
+      },
+      {
+        "ngram": "7linguagens",
+        "count": 11
+      },
+      {
+        "ngram": "13opcodes",
+        "count": 11
+      },
+      {
+        "ngram": "éo",
+        "count": 11
+      },
+      {
+        "ngram": "36",
+        "count": 11
+      },
+      {
+        "ngram": "69",
+        "count": 11
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 555,
+      "es": 220,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "be",
+        "count": 13
+      },
+      {
+        "ngram": "ee",
+        "count": 13
+      },
+      {
+        "ngram": "ev",
+        "count": 13
+      },
+      {
+        "ngram": "oacaodatluser",
+        "count": 13
+      },
+      {
+        "ngram": "edocpofile",
+        "count": 12
+      },
+      {
+        "ngram": "sedocpo31",
+        "count": 11
+      },
+      {
+        "ngram": "snegaugnil7",
+        "count": 11
+      },
+      {
+        "ngram": "oé",
+        "count": 11
+      },
+      {
+        "ngram": "96",
+        "count": 11
+      },
+      {
+        "ngram": "63",
+        "count": 11
+      }
+    ]
+  },
+  "seal": "∆7"
+}

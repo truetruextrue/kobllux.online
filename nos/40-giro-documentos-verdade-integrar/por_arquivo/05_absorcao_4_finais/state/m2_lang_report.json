@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:09:25.392726",
+  "root": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/05_6bddae70",
+  "m1_report": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/05_6bddae70/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 1165,
+      "es": 397,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "sãoa",
+        "count": 25
+      },
+      {
+        "ngram": "ativarδ",
+        "count": 24
+      },
+      {
+        "ngram": "éo",
+        "count": 24
+      },
+      {
+        "ngram": "36",
+        "count": 22
+      },
+      {
+        "ngram": "69",
+        "count": 22
+      },
+      {
+        "ngram": "63facetas",
+        "count": 22
+      },
+      {
+        "ngram": "facetassagradas",
+        "count": 17
+      },
+      {
+        "ngram": "ciclo3",
+        "count": 16
+      },
+      {
+        "ngram": "acoroa",
+        "count": 16
+      },
+      {
+        "ngram": "linhado",
+        "count": 15
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 1153,
+      "es": 394,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aoãs",
+        "count": 25
+      },
+      {
+        "ngram": "δravita",
+        "count": 24
+      },
+      {
+        "ngram": "oé",
+        "count": 24
+      },
+      {
+        "ngram": "96",
+        "count": 22
+      },
+      {
+        "ngram": "63",
+        "count": 22
+      },
+      {
+        "ngram": "satecaf36",
+        "count": 22
+      },
+      {
+        "ngram": "sadargassatecaf",
+        "count": 17
+      },
+      {
+        "ngram": "3olcic",
+        "count": 16
+      },
+      {
+        "ngram": "aoroca",
+        "count": 16
+      },
+      {
+        "ngram": "opmetod",
+        "count": 15
+      }
+    ]
+  },
+  "seal": "∆7"
+}

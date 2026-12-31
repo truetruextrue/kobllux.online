@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:09:24.483369",
+  "root": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/02_9ebd5a00",
+  "m1_report": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/02_9ebd5a00/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 811,
+      "es": 262,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "selfdados",
+        "count": 33
+      },
+      {
+        "ngram": "dadosreturn",
+        "count": 24
+      },
+      {
+        "ngram": "36",
+        "count": 21
+      },
+      {
+        "ngram": "69",
+        "count": 21
+      },
+      {
+        "ngram": "returnself",
+        "count": 14
+      },
+      {
+        "ngram": "ciclo3",
+        "count": 13
+      },
+      {
+        "ngram": "linhado",
+        "count": 13
+      },
+      {
+        "ngram": "pyfase",
+        "count": 13
+      },
+      {
+        "ngram": "def__init__",
+        "count": 13
+      },
+      {
+        "ngram": "__init__self",
+        "count": 13
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 799,
+      "es": 259,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "sodadfles",
+        "count": 33
+      },
+      {
+        "ngram": "nrutersodad",
+        "count": 24
+      },
+      {
+        "ngram": "96",
+        "count": 21
+      },
+      {
+        "ngram": "63",
+        "count": 21
+      },
+      {
+        "ngram": "flesnruter",
+        "count": 15
+      },
+      {
+        "ngram": "odahnil",
+        "count": 13
+      },
+      {
+        "ngram": "esafiicsa",
+        "count": 13
+      },
+      {
+        "ngram": "nohtypyp",
+        "count": 13
+      },
+      {
+        "ngram": "fles__tini__",
+        "count": 13
+      },
+      {
+        "ngram": "__tini__fed",
+        "count": 13
+      }
+    ]
+  },
+  "seal": "∆7"
+}

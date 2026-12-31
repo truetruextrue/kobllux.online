@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:09:25.642524",
+  "root": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/06_ba1dead3",
+  "m1_report": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/06_ba1dead3/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 380,
+      "es": 206,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "33",
+        "count": 35
+      },
+      {
+        "ngram": "documentosde",
+        "count": 19
+      },
+      {
+        "ngram": "69",
+        "count": 13
+      },
+      {
+        "ngram": "27documentos",
+        "count": 12
+      },
+      {
+        "ngram": "36",
+        "count": 12
+      },
+      {
+        "ngram": "273",
+        "count": 10
+      },
+      {
+        "ngram": "99",
+        "count": 9
+      },
+      {
+        "ngram": "atrindade",
+        "count": 9
+      },
+      {
+        "ngram": "deentrada",
+        "count": 9
+      },
+      {
+        "ngram": "os9",
+        "count": 9
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 369,
+      "es": 203,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "33",
+        "count": 33
+      },
+      {
+        "ngram": "edsotnemucod",
+        "count": 19
+      },
+      {
+        "ngram": "96",
+        "count": 13
+      },
+      {
+        "ngram": "372",
+        "count": 12
+      },
+      {
+        "ngram": "sotnemucod72",
+        "count": 12
+      },
+      {
+        "ngram": "63",
+        "count": 12
+      },
+      {
+        "ngram": "edadnirta",
+        "count": 9
+      },
+      {
+        "ngram": "adartneed",
+        "count": 9
+      },
+      {
+        "ngram": "9so",
+        "count": 9
+      },
+      {
+        "ngram": "odargasogoláid",
+        "count": 8
+      }
+    ]
+  },
+  "seal": "∆7"
+}

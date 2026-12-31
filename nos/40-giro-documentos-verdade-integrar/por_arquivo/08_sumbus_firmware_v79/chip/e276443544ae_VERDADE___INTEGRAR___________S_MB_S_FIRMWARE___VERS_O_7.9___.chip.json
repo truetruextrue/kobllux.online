@@ -1,0 +1,35 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "e276443544ae_VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___",
+ "data": "2026-12-31T23:09:26.340457+00:00",
+ "sha256_chip": "c9b35508a964408171737e0d8a7a3b8dd7cf87b7e14027b32add4bf5f9247859",
+ "membros": [
+  "VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___0x012123456789ABC___63_FACETAS___8_ksx2.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 97519,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___0x012123456789ABC___63_FACETAS___8_ksx2.md",
+ "titulo": "🧿 **SÜMBÜS FIRMWARE COMPLETO — ARTE ASCII + CÓDIGO VIVO",
+ "bytes": 97519,
+ "linhas": 1409,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}
