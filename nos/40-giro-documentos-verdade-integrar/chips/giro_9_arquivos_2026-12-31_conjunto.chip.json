@@ -1,0 +1,34 @@
+{
+ "chip": "metalux",
+ "nivel": "conjunto",
+ "nome": "giro_9_arquivos_2026-12-31_conjunto",
+ "data": "2026-12-31T23:09:26.342588+00:00",
+ "sha256_chip": "7abaf24ee68dc23bc2db0a4e48f6c1663da50e22fffd96ae668d8f9b4fbb7bfd",
+ "membros": [
+  "_0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md",
+  "VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.md",
+  "_0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_6_DOCUMENTOS_ATIVADO_3_lhqr.md",
+  "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FINAIS_ATIVADO_5_mp46.md",
+  "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FINAIS_ATIVADO_4_f25h.md",
+  "VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md",
+  "VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_ATIVADO_6_7mcm.md",
+  "VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___0x012123456789ABC___63_FACETAS___8_ksx2.md"
+ ],
+ "n_membros": 8,
+ "bytes_total": 427570,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "n_arquivos": 8,
+ "nota": "pedidos 09, chegaram 8; nono nao inventado",
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

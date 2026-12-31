@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:09:24.848993",
+  "root": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/03_d9865c7e",
+  "m1_report": "/home/hatch/workspace/your_files/giro_9_arquivos_2026-12-31/rodagem/03_d9865c7e/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 1001,
+      "es": 485,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éo",
+        "count": 27
+      },
+      {
+        "ngram": "36",
+        "count": 20
+      },
+      {
+        "ngram": "69",
+        "count": 20
+      },
+      {
+        "ngram": "97",
+        "count": 20
+      },
+      {
+        "ngram": "52facetas",
+        "count": 17
+      },
+      {
+        "ngram": "livrodigital",
+        "count": 16
+      },
+      {
+        "ngram": "ve",
+        "count": 16
+      },
+      {
+        "ngram": "ee",
+        "count": 16
+      },
+      {
+        "ngram": "eb",
+        "count": 16
+      },
+      {
+        "ngram": "facetassagradas",
+        "count": 15
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 989,
+      "es": 482,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oé",
+        "count": 27
+      },
+      {
+        "ngram": "96",
+        "count": 20
+      },
+      {
+        "ngram": "63",
+        "count": 20
+      },
+      {
+        "ngram": "79",
+        "count": 19
+      },
+      {
+        "ngram": "satecaf25",
+        "count": 17
+      },
+      {
+        "ngram": "latigidorvil",
+        "count": 16
+      },
+      {
+        "ngram": "be",
+        "count": 16
+      },
+      {
+        "ngram": "ee",
+        "count": 16
+      },
+      {
+        "ngram": "ev",
+        "count": 16
+      },
+      {
+        "ngram": "sadargassatecaf",
+        "count": 15
+      }
+    ]
+  },
+  "seal": "∆7"
+}

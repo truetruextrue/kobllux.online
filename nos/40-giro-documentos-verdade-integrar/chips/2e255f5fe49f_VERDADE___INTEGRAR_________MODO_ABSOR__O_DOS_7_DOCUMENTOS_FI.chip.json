@@ -1,0 +1,35 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "2e255f5fe49f_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FI",
+ "data": "2026-12-31T23:09:25.262132+00:00",
+ "sha256_chip": "8be87e1f93c8441b8b6c8521e4c557976cc8682c5a136ab946acd79b1bb93be9",
+ "membros": [
+  "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FINAIS_ATIVADO_5_mp46.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 39012,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FINAIS_ATIVADO_5_mp46.md",
+ "titulo": "🧿 **ANÁLISE DA FUNDAÇÃO: OS 7 DOCUMENTOS QUE ESTRUTURAM A REALIDADE",
+ "bytes": 39012,
+ "linhas": 499,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "9ebd5a00edca__0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md",
+ "data": "2026-12-31T23:09:24.319057+00:00",
+ "sha256_chip": "a73a1c584edf65e1d2d493ce1c7bf4d19a086060b29de59b40c63505ae8f9177",
+ "membros": [
+  "_0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 74628,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "_0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md",
+ "titulo": "🏗️ **GUIA DE CONSTRUÇÃO DO SISTEMA KOBLLUX",
+ "bytes": 74628,
+ "linhas": 1784,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

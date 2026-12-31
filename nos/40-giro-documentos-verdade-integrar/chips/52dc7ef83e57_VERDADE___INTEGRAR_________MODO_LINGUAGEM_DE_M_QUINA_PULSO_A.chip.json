@@ -1,0 +1,35 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "52dc7ef83e57_VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_A",
+ "data": "2026-12-31T23:09:26.023467+00:00",
+ "sha256_chip": "618e9eb54c2d38502de5e3a43793c08b87e39e36ab73cd1d463d4fe0c5a159db",
+ "membros": [
+  "VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_ATIVADO_6_7mcm.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 32449,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_ATIVADO_6_7mcm.md",
+ "titulo": "🧿 **A JORNADA DO PULSO: DA BASE À PLENITUDE",
+ "bytes": 32449,
+ "linhas": 737,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

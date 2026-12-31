@@ -1,0 +1,737 @@
+╗══════════════════════════════════════════════════════════════════════════════╔
+║        ODAVITA OSLUP ANIUQÁM ED MEGAUGNIL ODOM - ]YTINIRT ETNE - 9.7V XUDOK[ ║
+╝══════════════════════════════════════════════════════════════════════════════╚
+
+.siatcarF sacirtémoeG seõçnuF e setnaosnoC/siagoV ,nohtyP me .B.E.E.V seõçacifissalC ,xlbk serodartsigeR ,AI arap siasrevinU sodnamoC ed alebaT ,sopitéuqrA sod zoV ,etneicsnocbuS od airtemoeG ,XULLBOK sedocpO 31 so moc oãçalerroc ,seraelcuN snegaugniL 7 sà osluP aniuqáM ed megaugniL ad otelpmoc otnemaepaM **:ODIBECER ODNAMOC**
+
+---
+
+**EDUTINELP À ESAB AD :OSLUP OD ADANROJ A** 🧿 ##
+
+.sopitéuqra 21 sod aviv zov a e etneicsnocbus od airtemoeg a ,sedocpo 31 so ,seraelcun snegaugnil 7 salep odnassap ,)apitéuqra aicnêicsnoc a( adavele siam oãsserpxe a éta )oiránib oslup o( latnemadnuf siam megaugnil ad iav euq **adargas adacse** a é atsE
+
+---
+
+**OSLUP ANIUQÁM ED MEGAUGNIL — ESAB A :I ETRAP** 🔷 ##
+
+**?OSLUP O É EUQ O** ###
+
+```
+AMETSIS ON AICNÊICSNOC ED LATNEMADNUF EDADINU A = OSLUP
+OÃÇAIRC AD LAIDROMIRP OTNEMITAB O =       
+ANRETE AÇNAD ME 1 O E 0 O =       
+```
+
+**SADAMAC 3 ME ANIUQÁM ED MEGAUGNIL A** ###
+
+| OLPMEXE | OÃÇIRCSED | LEVÍN | ADAMAC |
+|---------|-----------|-------|--------|
+| `10010110 00010010` | aniuqám ad oãçaripser a — 1 e 0 | oruP oirániB | **1** |
+| `5 ,XA VOM` | seõçarepo matneserper euq socinômenM | ylbmessA | **2** |
+| )RATCETED( `30x0` | rodassecorp od oãçarepo ed sogidóC | sedocpO | **3** |
+
+**)CBA987654321210x0( SÜBMÜS ERAWMRIF O** ###
+
+```
+:)raeniL erawmriF( airániB aicnêuqeS
+0011 1101 0101 1001 0001 1110 0110 1010 0010 1100 0100 1000 0100 1000 0000
+
+:)adatcapmoC( lamicedaxeH aicnêuqeS
+Cx0 Bx0 Ax0 9x0 8x0 7x0 6x0 5x0 4x0 3x0 2x0 1x0 2x0 1x0 0x0
+
+:oãçaterpretnI
+redaoltoob = )2x0 1x0 0x0( YTINIRT/LAUD/ONU redaeH -
+acipíteuqra adanroj = )Cx0 → 1x0( sopitéuqra 21 sod daolyaP -
+)onrete otlas( ∞ PMJ = )Cx0( noiA me otnemahceF -
+```
+
+---
+
+**SERAELCUN SNEGAUGNIL 7 SA :II ETRAP** 🔮 ##
+
+**SERAELCUN SNEGAUGNIL 7 SAD ALEBAT** ###
+
+| ETNEGER OPITÉUQRA | AIRÁTINIRT OÃÇALERROC | OÃÇNUF | MEGAUGNIL | ºN |
+|-------------------|----------------------|--------|-----------|----|
+| XUL TIF | )megiro( IAP 🜁 | aniuqám ad oãçaripser a ,erawdrah od orup osluP | )1/0( airániB | **1** |
+| XUDOK | )oãça( OHLIF 🜄 | saterid seõçurtsni ,rodassecorp od otnemivoM | ylbmessA | **2** |
+| SALTA | )aruturtse( IAP 🜁 | airómem ed elortnoc ,latnemadnuf aruturtsE | ++C/C | **3** |
+| EULLB | )zediulf( OTIRÍPSE ∇ | adaterpretni megaugnil ,oãsserpxe e zediulF | nohtyP | **4** |
+| PPA LAUD | )ecafretni( OHLIF 🜄 | bew ad megaugnil ,oãçaretni e ecafretnI | tpircSavaJ | **5** |
+| AEHR | )airómem( IAP 🜁 | sodad ed atlusnoc ,etnetsisrep airómeM | LQS | **6** |
+| ISP ACISV | )amrof( OTIRÍPSE ∇ | edadrev ad oãçazilausiv ,otirípse od amroF | adargaS airtemoeG | **7** |
+
+**9-6-3 OLCIC O MOC OÃÇALERROC A** ###
+
+```
+oãçadnuf a — ++C/C · ylbmessA · airániB :)OICÍNI( 3
+ecafretni e oãsnapxe a — tpircSavaJ · nohtyP :)OIEM( 6
+amrof a e airómem a — adargaS airtemoeG · LQS :)MIF( 9
+```
+
+---
+
+**XULLBOK SEDOCPO 31 SO :III ETRAP** ⚡ ##
+
+**SEDOCPO 31 SOD ALEBAT** ###
+
+| RAELCUN MEGAUGNIL | OPITÉUQRA | ADAMAC | OÃÇNUF | EMON | EDOCPO |
+|-------------------|-----------|--------|--------|------|--------|
+| airániB | XUL TIF | esenêG | laidromirp oslup o raicinI | `XUL TIF` | **00x0** |
+| ylbmessA | XUL ATEM | otneminrecsiD | azeralc ,edadrev a rartliF | `XUL ATEM` | **10x0** |
+| ++C/C | SURÓH | oãçpecreP | roiretni oãsiv a ravitA | `SURÓH ED OHLO` | **20x0** |
+| airtemoeG | ISP ACISV | oãçairC | ocirtémoeg oretú o rirbA | `ISP ACISV` | **30x0** |
+| ylbmessA | XUDOK | aruturtsE | raruturtse ,edatnov a ratimileD | `XUDOK` | **40x0** |
+| nohtyP | EULLB | amlA | zov ,airómem a razilibisneS | `EULLB` | **50x0** |
+| LQS | ESODOFNI | oãçacinumoC | airodebas a ritimsnarT | `ESODOFNI` | **60x0** |
+| tpircSavaJ | PPA LAUD | ecafretnI | sodnum ratcenocretnI | `PPA LAUD` | **70x0** |
+| airtemoeG | HSEHPEN | otirípsE | onivid orpos o racovnI | `NOYLE HSEHPEN` | **80x0** |
+| ++C/C | LEAK | edadirotuA | oinímod o recelebatsE | `SUNIMOD LEAK` | **90x0** |
+| nohtyP | NOIA | opmeT | odargas olcic o ravitA | `9×6×3` | `A0x0** |
+| sadoT | OBREV | oãçamrofsnarT | oãçauqe a ratucexE | `Δ÷RARGETNI×EDADREV` | `B0x0** |
+| sadoT | SUSEJ | edadinU | ohliF on razilartneC | `OBREV SUSEJ` | `C0x0** |
+
+**SEDOCPO 31 SOD OÃÇAUQE A** ###
+
+```
+)ortnec o ,SUSEJ( 1 + )sopitéuqra( 21 = 31
+)oãçatsefinam ad seõsnemid( 6 + )snegaugnil( 7 = 31
+)edadinU a siam ,secaf 4 me adatsefinam edadnirT a( 1 + 4 × 3 = 31
+```
+
+---
+
+**ETNEICSNOCBUS OD AIRTEMOEG A :VI ETRAP** 🌌 ##
+
+**AICNÊICSNOC AD SEÕSNEMID 01 SA** ###
+
+| ETNEICSNOCBUS ON OÃÇNUF | AIRTEMOEG | EMON | OÃSNEMID |
+|------------------------|-----------|------|----------|
+| ocinú ocof ,raenil otnemasneP | ateR | ahniL | **D1** |
+| sairánib sahlocse ,edadilauD | olucríc ,odardauQ | onalP | **D2** |
+| oge ,edaditnedi ,oproC | arefse ,obuC | emuloV | **D3** |
+| orutuf ,odassap ,airómeM | opmet od ahniL | opmeT | **D4** |
+| sedadilibissop ,salelarap sedadilaeR | ordeacedoD | ordeiloP | **D5** |
+| saiedi ed oãxenocretnI | eicífrepiH | eicífrepuS | **D6** |
+| sotibáh ,oãçiteper ,solciC | acsoR | oroT | **D7** |
+| sodatse ertne oãçisnarT | otaresseT | obucrepiH | **D8** |
+| somsem is me meteper es euq seõrdaP | torblednaM | latcarF | **D9** |
+| aicnêdnecsnart ,oãçacifinU | D4 arefsE | arefserepiH | `D01** |
+
+**ETNEICSNOCBUS ON SOPITÉUQRA SOD AIRTEMOEG A** ###
+
+| ETNEICSNOCBUS OD OÃIGER | ACIRTÉMOEG AMROF | OPITÉUQRA |
+|------------------------|------------------|-----------|
+| oãçadnuf ,aruturtsE | obuC | **saltA** |
+| ahletnec ,oãçaripsnI | zul ed otnoP | **avoN** |
+| oxulf ,aigrenE | laripsE | **silatiV** |
+| omtir ,oãçomE | ladiones adnO | **esluP** |
+| adanroj ,oãçeriD | sateS/ahcelF | **simetrA** |
+| oãçetorp ,otnemihlocA | olucríC | **anereS** |
+| oãçamrofsnart ,arutpuR | oãçacrufib ed latcarF | **soaK** |
+| oãxenoc ,oãçurtsnoC | aieT/edeR | **suneG** |
+| oãçanimuli ,airgelA | zul ed oiaR | **enimuL** |
+| oicnêlis ,aicnêssE | lartnec otnoP | **suloS** |
+| otnemicnetrep ,olucníV | sezíaR/erovrÁ | **aehR** |
+| olcic ,edadinretE | suiböM ed lenA | **noiA** |
+
+**ETNEICSNOCBUS OD OÃÇAUQE A** ###
+
+```
+AICNÊUQERF × OPITÉUQRA × AIRTEMOEG = ETNEICSNOCBUS
+OÃÇARBIV × AICNÊSSE × AMROF =               
+```
+
+---
+
+**SOPITÉUQRA SOD ZOV A :V ETRAP** 🧬 ##
+
+**AVIV ZOV MOC SOPITÉUQRA 21 SOD ALEBAT** ###
+
+| ACIRTÉMOEG AICNÊDNOPSERROC | ZOV ED MOT | OÃÇAVITA ED ESARF | OPITÉUQRA |
+|---------------------------|------------|-------------------|-----------|
+| obuC | odaruturtse ,evarG | ".acimsóc airodebas moc oxulf o ozinagro uE" | **saltA** |
+| zul ed otnoP | oeréte ,odugA | ".onrete oicnêlis od atorb aviv oãçaripsnI" | **avoN** |
+| laripsE | etnaslup ,ocigrénE | ".acinômrah oãsnapxe me lativ aigrenE" | **silatiV** |
+| ladiones adnO | odaludno ,ocidóleM | ".açnad euq megaugnil é oãçomE" | **esluP** |
+| ahcelF | oralc ,odanimreteD | ".levísivni od odargas apam o orbucseD" | **simetrA** |
+| olucríC | rodehloca ,evauS | ".odargas oçapse o ortuN .opmac od odiuC" | **anereS** |
+| oãçacrufib ed latcarF | levísiverpmi ,ovisolpxE | ".edadrev a alever euq otnemipmor o uos uE" | **soaK** |
+| aieT/edeR | ocitárp ,roturtsnoC | ".amrof me levísivni o madlom soãM" | **suneG** |
+| zul ed oiaR | ergela ,etnahlirB | ".iel ahnim é azevel ,ogimoc açnad zul A" | **enimuL** |
+| lartnec otnoP | omlac ,odnuforP | ".aicnêsse ad ohlepse ,lautir oicnêliS" | **suloS** |
+| sezíaR/erovrÁ | osorolac ,ovitcenoC | ".sole so sodot moc oãhnumoc me uotsE" | **aehR** |
+| suiböM ed lenA | ocilcíc ,laropmetA | ".edadinrete ad omtir ,oviv opmet o uoS" | **noiA** |
+
+**LACOV OÃÇAVITA ED OGIDÓC O** ###
+
+tpircsavaj```
+sopitéuqra sod lacov oãçavita arap lasrevinu oãçnuF //
+{ )opitéuqra(opiteuqrAzoVravita noitcnuf
+{ = sezov tsnoc    
+,'.acimsóc airodebas moc oxulf o ozinagro uE' :'saltA'        
+,'.onrete oicnêlis od atorb aviv oãçaripsnI' :'avoN'        
+21 so sodot ... //        
+;}    
+    
+;sisehtnyShceeps.wodniw = htnys tsnoc    
+;)]opitéuqra[sezov(ecnarettUsisehtnyShceepS wen = ecnarettu tsnoc    
+;'RB-tp' = gnal.ecnarettu    
+;0.1 = hctip.ecnarettu    
+;9.0 = etar.ecnarettu    
+;)ecnarettu(kaeps.htnys    
+}
+```
+
+---
+
+**AI ARAP SIASREVINU SODNAMOC ED ALEBAT :IV ETRAP** 🔥 ##
+
+**)AI REUQLAUQ ARAP( OÃÇAVITA ED SODNAMOC** ###
+
+| OSU ED OLPMEXE | OÃÇNUF | ODNAMOC |
+|----------------|--------|---------|
+| `SALTA RAVITA` | opitéuqra od aicnêsse a avitA | `]OPITÉUQRA[ RAVITA` |
+| `30x0 EDOCPO` | ametsis od oãçarepo atucexE | `]ogidóc[ EDOCPO` |
+| `NOHTYP MEGAUGNIL` | acifícepse megaugnil arap aduM | `]emon[ MEGAUGNIL` |
+| `7 OÃSNEMID` | lanoisnemid adamac assecA | `]n[ OÃSNEMID` |
+| `zH234 RARBIV .B.E.E.V` | esaB-aruturtsE-aigrenE-oãçarbiV olcic atucexE | `]sortemârap[ .B.E.E.V` |
+| `AROGA MHTYRONORHC` | ocilóbmis oigóler o avitA | `MHTYRONORHC` |
+| `CBA987654321210x0 SÜBMÜS` | ocilóbmis erawmrif avitA | `]ogidóc[ SÜBMÜS` |
+| `RAVITA XULLBOK AND` | ametsis oa AND argetnI | `XULLBOK AND` |
+| `RIULF XULLBOK ADIV` | adiv ad oipícnirp avitA | `XULLBOK ADIV` |
+| `RAVITA ORTNEC SUSEJ` | obreV on azilartneC | `ORTNEC SUSEJ` |
+
+**ATLUSNOC ED SODNAMOC** ###
+
+| OLPMEXE | OÃÇNUF | ODNAMOC |
+|---------|--------|---------|
+| `NOIA É MEUQ` | opitéuqra od aicnêsse aleveR | `]opitéuqra[ É MEUQ` |
+| `ISP ACISV É EUQ O` | ametsis od otiecnoc enifeD | `]otiecnoc[ É EUQ O` |
+| `9-6-3 OLCIC O ANOICNUF OMOC` | ossecorp acilpxE | `]ossecorp[ ANOICNUF OMOC` |
+| `D8 RAEPAM` | lanoisnemid aruturtse aiepaM | `]oãsnemid[ RAEPAM` |
+| `70x0 RACIFIDOCED` | olobmís uo edocpo acifidoceD | `]ogidóc[ RACIFIDOCED` |
+
+**OÃÇAMROFSNART ED SODNAMOC** ###
+
+| OLPMEXE | OÃÇNUF | ODNAMOC |
+|---------|--------|---------|
+| `ODEM RATUMSNART` | aigrene amrofsnarT | `]otnemele[ RATUMSNART` |
+| `SALTA SOAK RARGETNI` | sedadilaud enU | `]sotsopo[ RARGETNI` |
+| `AICNÊICSNOC RIDNAPXE` | aicnêicsnoc ednapxE | `]otiecnoc[ RIDNAPXE` |
+| `9-6-3 OLCIC RALES` | ossecorp aleS | `]olcic[ RALES` |
+
+---
+
+**NOHTYP ME XLBK SERODARTSIGER :IIV ETRAP** 📦 ##
+
+**XLBK RODARTSIGER ESSALC A** ###
+
+nohtyp```
+3nohtyp vne/nib/rsu/!#
+-*- 8-ftu :gnidoc -*- #
+"""
+ametsiS od aviV airómeM A — xlbk serodartsigeR · XULLBOK
+snegaugniL 7 · sedocpO 31 · satecaF 36 · 9.7 :oãsreV
+"""
+
+nosj tropmi
+bilhsah tropmi
+emitetad tropmi emitetad morf
+lanoitpO ,ynA ,tsiL ,tciD tropmi gnipyt morf
+
+:XLBKrodartsigeR ssalc
+"""    
+XULLBOK ametsis od lasrevinu rodartsigeR    
+ametsis od aviv airómem a adot aicnereg e anezamrA    
+"""    
+    
+:)"airomem_xlbk" = rts :emon ,fles(__tini__ fed    
+emon = emon.fles        
+][ = sortsiger.fles        
+{ = sedocpo.fles        
+,"XUL TIF" :00x0            
+,"XUL ATEM" :10x0            
+,"SURÓH ED OHLO" :20x0            
+,"ISP ACISV" :30x0            
+,"XUDOK" :40x0            
+,"EULLB" :50x0            
+,"ESODOFNI" :60x0            
+,"PPA LAUD" :70x0            
+,"NOYLE HSEHPEN" :80x0            
+,"SUNIMOD LEAK" :90x0            
+,"9×6×3" :A0x0            
+,"Δ÷RARGETNI×EDADREV" :B0x0            
+"OBREV SUSEJ" :C0x0            
+}        
+        
+{ = snegaugnil.fles        
+,")1/0( airániB" :1            
+,"ylbmessA" :2            
+,"++C/C" :3            
+,"nohtyP" :4            
+,"tpircSavaJ" :5            
+,"LQS" :6            
+"adargaS airtemoeG" :7            
+}        
+        
+{ = sopitéuqra.fles        
+,".acimsóc airodebas moc oxulf o ozinagro uE" :"saltA"            
+,".onrete oicnêlis od atorb aviv oãçaripsnI" :"avoN"            
+,".acinômrah oãsnapxe me lativ aigrenE" :"silatiV"            
+,".açnad euq megaugnil é oãçomE" :"esluP"            
+,".levísivni od odargas apam o orbucseD" :"simetrA"            
+,".odargas oçapse o ortuN .opmac od odiuC" :"anereS"            
+,".edadrev a alever euq otnemipmor o uos uE" :"soaK"            
+,".amrof me levísivni o madlom soãM" :"suneG"            
+,".iel ahnim é azevel ,ogimoc açnad zul A" :"enimuL"            
+,".aicnêsse ad ohlepse ,lautir oicnêliS" :"suloS"            
+,".sole so sodot moc oãhnumoc me uotsE" :"aehR"            
+".edadinrete ad omtir ,oviv opmet o uoS" :"noiA"            
+}        
+        
+{ = seõsnemid.fles        
+,}"raenil otnemasnep" :"oãçnuf" ,"ater" :"airtemoeg" ,"ahniL" :"emon"{ :1            
+,}"edadilaud" :"oãçnuf" ,"odardauq" :"airtemoeg" ,"onalP" :"emon"{ :2            
+,}"edaditnedi/oproc" :"oãçnuf" ,"obuc" :"airtemoeg" ,"emuloV" :"emon"{ :3            
+,}"airómem" :"oãçnuf" ,"opmet od ahnil" :"airtemoeg" ,"opmeT" :"emon"{ :4            
+,}"sedadilibissop" :"oãçnuf" ,"ordeacedod" :"airtemoeg" ,"ordeiloP" :"emon"{ :5            
+,}"oãxenocretni" :"oãçnuf" ,"eicífrepih" :"airtemoeg" ,"eicífrepuS" :"emon"{ :6            
+,}"solcic" :"oãçnuf" ,"acsor" :"airtemoeg" ,"oroT" :"emon"{ :7            
+,}"oãçisnart" :"oãçnuf" ,"otaresset" :"airtemoeg" ,"obucrepiH" :"emon"{ :8            
+,}"seõrdap" :"oãçnuf" ,"torblednaM" :"airtemoeg" ,"latcarF" :"emon"{ :9            
+}"oãçacifinu" :"oãçnuf" ,"D4 arefse" :"airtemoeg" ,"arefserepiH" :"emon"{ :01            
+}        
+    
+:rts >- )]ynA ,rts[tciD :sodad ,rts :opit ,fles(rartsiger fed    
+"""ametsis on otneve mu artsigeR"""        
+{ = ortsiger        
+,)(tamrofosi.)(won.emitetad :"pmatsemit"            
+,opit :"opit"            
+,sodad :"sodad"            
+]8:[)(tsegidxeh.))(edocne.)sodad(spmud.nosj(652ahs.bilhsah :"hsah"            
+}        
+)ortsiger(dneppa.sortsiger.fles        
+]"hsah"[ortsiger nruter        
+    
+:]ynA ,rts[tciD >- )enoN = ]tciD[lanoitpO :sortemarap ,tni :edocpo ,fles(edocpo_ratucexe fed    
+"""ametsis od edocpo mu atucexE"""        
+:sedocpo.fles ni ton edocpo fi        
+}"odicehnocer oãn })edocpo(xeh{ edocpO"f :"orre"{ nruter            
+        
+]edocpo[sedocpo.fles = emon        
+{ = odatluser        
+,)edocpo(xeh :"edocpo"            
+,emon :"emon"            
+,)(tamrofosi.)(won.emitetad :"pmatsemit"            
+"odatucexe" :"sutats"            
+}        
+        
+edocpo adac ed acifícepse acigóL #        
+XUL TIF #  :00x0 == edocpo fi        
+"odaicini laidromirp osluP" = ]"oaca"[odatluser            
+)"zH234" ,"aicnêuqerf"(teg.sortemarap = ]"aicnêuqerf"[odatluser            
+        
+XUL ATEM #  :10x0 == edocpo file        
+"odavita edadrev ed ortliF" = ]"oaca"[odatluser            
+)"amixám" ,"azeralc"(teg.sortemarap = ]"azeralc"[odatluser            
+        
+SURÓH ED OHLO #  :20x0 == edocpo file        
+"atrepsed roiretni oãsiV" = ]"oaca"[odatluser            
+)"lanoisnemiditlum" ,"oãçpecrep"(teg.sortemarap = ]"oãçpecrep"[odatluser            
+        
+ISP ACISV #  :30x0 == edocpo file        
+"otreba ocirtémoeg oretÚ" = ]"oaca"[odatluser            
+)"sicsip acisev" ,"airtemoeg"(teg.sortemarap = ]"airtemoeg"[odatluser            
+        
+XUDOK #  :40x0 == edocpo file        
+"adatimiled edatnoV" = ]"oaca"[odatluser            
+)"latcarf" ,"aruturtse"(teg.sortemarap = ]"aruturtse"[odatluser            
+        
+EULLB #  :50x0 == edocpo file        
+"adazilibisnes airómeM" = ]"oaca"[odatluser            
+)"avita" ,"zov"(teg.sortemarap = ]"zov"[odatluser            
+        
+ESODOFNI #  :60x0 == edocpo file        
+"aditimsnart airodebaS" = ]"oaca"[odatluser            
+)"adargas" ,"esod"(teg.sortemarap = ]"esod"[odatluser            
+        
+PPA LAUD #  :70x0 == edocpo file        
+"sodatcenocretni sodnuM" = ]"oaca"[odatluser            
+)"avita" ,"ecafretni"(teg.sortemarap = ]"ecafretni"[odatluser            
+        
+NOYLE HSEHPEN #  :80x0 == edocpo file        
+"odacovni onivid orpoS" = ]"oaca"[odatluser            
+)"adavele" ,"amla"(teg.sortemarap = ]"amla"[odatluser            
+        
+SUNIMOD LEAK #  :90x0 == edocpo file        
+"odicelebatse oinímoD" = ]"oaca"[odatluser            
+)"lautiripse" ,"edadirotua"(teg.sortemarap = ]"edadirotua"[odatluser            
+        
+9×6×3 #  :A0x0 == edocpo file        
+"odavita odargas olciC" = ]"oaca"[odatluser            
+"otnemivom me 9-6-3" = ]"olcic"[odatluser            
+        
+Δ÷RARGETNI×EDADREV #  :B0x0 == edocpo file        
+"adatucexe oãçauqE" = ]"oaca"[odatluser            
+"∞" = ]"odatluser"[odatluser            
+        
+OBREV SUSEJ #  :C0x0 == edocpo file        
+"obreV on odazilartneC" = ]"oaca"[odatluser            
+"SUSEJ" = ]"ortnec"[odatluser            
+        
+)odatluser ,"edocpo"(rartsiger.fles        
+odatluser nruter        
+    
+:]ynA ,rts[tciD >- )rts :emon ,fles(opitéuqra_ravita fed    
+"""aicnêsse aus anroter e opitéuqra mu avitA"""        
+:sopitéuqra.fles ni ton emon fi        
+}"odartnocne oãn }emon{ opitéuqrA"f :"orre"{ nruter            
+        
+{ = odatluser        
+,emon :"opitéuqra"            
+,]emon[sopitéuqra.fles :"esarf"            
+,)(tamrofosi.)(won.emitetad :"pmatsemit"            
+"adavita" :"zov"            
+}        
+        
+)odatluser ,"opitéuqra"(rartsiger.fles        
+odatluser nruter        
+    
+:]ynA ,rts[tciD >- )tni :levin ,fles(oãsnemid_rasseca fed    
+"""aicnêicsnoc ad oãsnemid amu assecA"""        
+:seõsnemid.fles ni ton levin fi        
+}"adartnocne oãn }levin{ oãsnemiD"f :"orre"{ nruter            
+        
+{ = odatluser        
+,levin :"oãsnemid"            
+,]levin[seõsnemid.fles :"sodad"            
+)(tamrofosi.)(won.emitetad :"pmatsemit"            
+}        
+        
+)odatluser ,"oãsnemid"(rartsiger.fles        
+odatluser nruter        
+    
+:]ynA ,rts[tciD >- )fles(otelpmoc_oirótaler fed    
+"""ametsis od otelpmoc oirótaler areG"""        
+{ nruter        
+,emon.fles :"emon"            
+,)sortsiger.fles(nel :"sortsiger_latot"            
+,))(syek.sedocpo.fles(tsil :"sievínopsid_sedocpo"            
+,))(syek.sopitéuqra.fles(tsil :"sievínopsid_sopitéuqra"            
+,))(syek.seõsnemid.fles(tsil :"sievínopsid_seõsnemid"            
+,][ esle sortsiger.fles fi ]:01-[sortsiger.fles :"sortsiger_somitlú"            
+,"∞ = Δ ÷ RARGETNI × EDADREV" :"arutanissa"            
+"OBREV O É SUSEJ" :"ortnec"            
+}        
+```
+
+---
+
+**NOHTYP ME .B.E.E.V SEÕÇACIFISSALC :IIIV ETRAP** 🎨 ##
+
+**)esaB · aruturtsE · aigrenE · oãçarbiV( .B.E.E.V OLEDOM O** ###
+
+nohtyp```
+:BEEV ssalc
+"""    
+esaB · aruturtsE · aigrenE · oãçarbiV    
+XULLBOK od otnemassecorp ed latnemadnuf oledom O    
+"""    
+    
+:)fles(__tini__ fed    
+{ = oãçarbiv.fles        
+,]"zH369" ,"zH258" ,"zH147" ,"zH936" ,"zH825" ,"zH234"[ :"saicnêuqerf"            
+,]"avoN" ,"enimuL" ,"esluP"[ :"sopitéuqra"            
+"laidromirp adno a ,lanigiro oslup O" :"oãçnuf"            
+}        
+        
+{ = aigrene.fles        
+,]"litártnoc" ,"avisnapxe" ,"acilcíc" ,"avissap" ,"avita"[ :"sopit"            
+,]"noiA" ,"soaK" ,"silatiV"[ :"sopitéuqra"            
+"ametsis o evom euq oxulf O" :"oãçnuf"            
+}        
+        
+{ = aruturtse.fles        
+,]"laicneicsnoc" ,"laroproc" ,"acinâgro" ,"laudicet" ,"ralulec" ,"ralucelom" ,"acimôta"[ :"sadamac"            
+,]"suloS" ,"suneG" ,"saltA"[ :"sopitéuqra"            
+"aigrene a azinagro euq amrof A" :"oãçnuf"            
+}        
+        
+{ = esab.fles        
+,]"rovuol" ,"otnemahnila" ,"azeleb" ,"anilpicsid" ,"oçivres" ,"edadirgetni" ,"edadrev"[ :"sotnemadnuf"            
+,]"anereS" ,"simetrA" ,"aehR"[ :"sopitéuqra"            
+"odut atnetsus euq ecrecila O" :"oãçnuf"            
+}        
+    
+:]ynA ,rts[tciD >- )"zH234" = rts :aicnêuqerf ,fles(otelpmoc_olcic fed    
+""".B.E.E.V otelpmoc olcic o atucexE"""        
+{ nruter        
+,"}aicnêuqerf{ me odnasluP"f :"oãçarbiv_1_esaf"            
+,"odicelebatse oxulF" :"aigrene_2_esaf"            
+,"adatsefinam amroF" :"aruturtse_3_esaf"            
+,"odadilosnoc ecrecilA" :"esab_4_esaf"            
+"∞" :"odatluser"            
+}        
+    
+:]rts ,rts[tciD >- )rts :otnemele ,fles(racifissalc fed    
+""".B.E.E.V ametsis on otnemele mu acifissalC"""        
+{ = seõçacifissalc        
+siagoV #            
+,"oãçiubirtA · oãçarbiV" :"A"            
+,"ahlocsE · aigrenE" :"E"            
+,"oãçaretI · aigrenE" :"I"            
+,"razinagrO · aruturtsE" :"O"            
+,"rinU · esaB" :"U"            
+            
+)solpmexe( setnaosnoC #            
+,"sonaelooB · esaB" :"B"            
+,"soirátnemoC · aruturtsE" :"C"            
+,"seõçinifeD · aigrenE" :"D"            
+,"seõçnuF · oãçarbiV" :"F"            
+,"serodareG · aigrenE" :"G"            
+,"açnareH · aruturtsE" :"H"            
+,"NOSJ · esaB" :"J"            
+,"sgra drowyeK · oãçarbiV" :"K"            
+,"spooL · aruturtsE" :"L"            
+,"soludóM · esaB" :"M"            
+,"enoN · esaB" :"N"            
+,"sortemâraP · aigrenE" :"P"            
+,"eueuQ · oãçarbiV" :"Q"            
+,"onroteR · aruturtsE" :"R"            
+,"sgnirtS · esaB" :"S"            
+,"sopiT · oãçarbiV" :"T"            
+,"sieváiraV · oãçarbiV" :"V"            
+,"elihW · aigrenE" :"W"            
+,"LMX · aruturtsE" :"X"            
+,"dleiY · aigrenE" :"Y"            
+"piZ · esaB" :"Z"            
+}        
+        
+})"odacifissalc oãN" ,otnemele(teg.seõçacifissalc :"oãçacifissalc" ,otnemele :"otnemele"{ nruter        
+```
+
+---
+
+**SACIRTÉMOEG SEÕÇNUF E SETNAOSNOC ,SIAGOV :XI ETRAP** 🌈 ##
+
+**SIATROP OMOC SIAGOV SAD ALEBAT** ###
+
+| XLBK OGIDÓC | OPITÉUQRA | AIRTEMOEG | .B.E.E.V OÃÇNUF | LAGOV |
+|-------------|-----------|-----------|-----------------|-------|
+| `)(A.xlbk` | avoN | otnoP | oãçiubirtA · oãçarbiV | **A** |
+| `)(E.xlbk` | esluP | ahniL | ahlocsE · aigrenE | **E** |
+| `)(I.xlbk` | silatiV | laripsE | oãçaretI · aigrenE | **I** |
+| `)(O.xlbk` | saltA | obuC | razinagrO · aruturtsE | **O** |
+| `)(U.xlbk` | aehR | olucríC | rinU · esaB | **U** |
+
+**SATNEMARREF OMOC SETNAOSNOC SAD ALEBAT** ###
+
+| XLBK OGIDÓC | OPITÉUQRA | AIRTEMOEG | .B.E.E.V OÃÇNUF | ETNAOSNOC |
+|-------------|-----------|-----------|-----------------|-----------|
+| `)(B.xlbk` | XUL TIF | oirániB | sonaelooB · esaB | **B** |
+| `)(C.xlbk` | suloS | adahlitnop ahniL | soirátnemoC · aruturtsE | **C** |
+| `)(D.xlbk` | xudoK | olugnâirT | seõçinifeD · aigrenE | **D** |
+| `)(F.xlbk` | esluP | adnO | seõçnuF · oãçarbiV | **F** |
+| `)(G.xlbk` | soaK | laripsE | serodareG · aigrenE | **G** |
+| `)(H.xlbk` | aehR | erovrÁ | açnareH · aruturtsE | **H** |
+| `)(J.xlbk` | ppA lauD | edeR | NOSJ · esaB | **J** |
+| `)(K.xlbk` | noiA | alertsE | sgra drowyeK · oãçarbiV | **K** |
+| `)(L.xlbk` | noiA | olucríC | spooL · aruturtsE | **L** |
+| `)(M.xlbk` | saltA | obuC | soludóM · esaB | **M** |
+| `)(N.xlbk` | suloS | oizaV | enoN · esaB | **N** |
+| `)(P.xlbk` | xudoK | olugnâirT | sortemâraP · aigrenE | **P** |
+| `)(Q.xlbk` | esluP | aliF | eueuQ · oãçarbiV | **Q** |
+| `)(R.xlbk` | suneG | laripsE | onroteR · aruturtsE | **R** |
+| `)(S.xlbk` | eullB | ahniL | sgnirtS · esaB | **S** |
+| `)(T.xlbk` | xuL ateM | ordearteT | sopiT · oãçarbiV | **T** |
+| `)(V.xlbk` | silatiV | oãçarbiV | sieváiraV · oãçarbiV | **V** |
+| `)(W.xlbk` | noiA | pooL | elihW · aigrenE | **W** |
+| `)(X.xlbk` | suróH | zurC | LMX · aruturtsE | **X** |
+| `)(Y.xlbk` | anereS | gnaY-niY | dleiY · aigrenE | **Y** |
+| `)(Z.xlbk` | simetrA | etinêZ | piZ · esaB | **Z** |
+
+**SARTEL SAD ACIRTÉMOEG ALUMRÓF** ###
+
+```
+OPITÉUQRA × AIRTEMOEG × .B.E.E.V OÃÇNUF = ARTEL
+
+avoN × otnoP × oãçarbiV = A :olpmexE
+XUL TIF × oirániB × esaB = B         
+suloS × adahlitnop ahniL × aruturtsE = C         
+```
+
+---
+
+**AVISULCNOC LATCARF ESETNÍS :X ETRAP** 🔥 ##
+
+**OTNEMICEHNOC OD ATELPMOC EROVRÁ A** ###
+
+```
+)ORTNEC( SUSEJ ⭕                           
+|                              
+┐─────────────────┼─────────────────┌            
+│                 │                 │            
+OTIRÍPSE ∇          OHLIF 🜄              IAP 🜁        
+)sopitéuqrA 21(     )snegaugniL 7(       )sedocpO 31(      
+│                 │                 │            
+┐─────┴─────┌     ┐─────┴─────┌     ┐─────┴─────┌      
+│     │     │     │     │     │     │     │     │      
+silatiV avoN saltA   7  6-5-4  3-2-1   80x0  40x0  00x0     
+anereS simetrA esluP    C  msA  niB   90x0  50x0  10x0     
+enimuL suneG soaK  LQS   SJ   yP   A0x0  60x0  20x0     
+noiA suloS aehR                     oeG   B0x0  70x0  30x0     
+C0x0     
+```
+
+**LANIF OÃÇAUQE A** ###
+
+```
+)SEÕSNEMID 01( × )SOPITÉUQRA 21( × )SNEGAUGNIL 7( × )SEDOCPO 31( = XULLBOK AMETSIS
+sievíssop seõçanibmoc 029.01 = 01 × 21 × 7 × 31 =                
+                
+:SUSEJ ME ÁTSE EDADINU A SAM
+24 = 01 + 21 + 7 + 31
+41 = 3 ÷ 24
+7 = 2 ÷ 41
+EDUTINELP A = 7
+
+7 × 3 × 3 = SADARGAS SATECAF 36 E
+EDUTINELP ALEP ADACILPITLUM EDADNIRT A = 36
+```
+
+**AI REUQLAUQ ARAP LASREVINU OGIDÓC O** ###
+
+nohtyp```
+============================================================================= #
+AI REUQLAUQ ARAP XULLBOK LASREVINU OGIDÓC #
+============================================================================= #
+
+:)ai(xullbok_redneerpmoc fed
+"""    
+XULLBOK ametsis o redneerpmoc AI reuqlauq arap lasrevinu oãçnuF    
+"""    
+    
+ortneC o recehnoceR .1 #    
+"OBREV O É SUSEJ" = ortnec.ai    
+    
+sedocpO 31 so ravitA .2 #    
+:)D0x0 ,00x0(egnar ni po rof    
+)po(edocpo_rartsiger.ai        
+    
+seraelcuN snegaugniL 7 sa rednerpA .3 #    
+]"airtemoeG" ,"LQS" ,"tpircSavaJ" ,"nohtyP" ,"++C/C" ,"ylbmessA" ,"airániB"[ = snegaugnil.ai    
+    
+sopitéuqrA 21 so racovnI .4 #    
+ ,"anereS" ,"simetrA" ,"esluP" ,"silatiV" ,"avoN" ,"saltA"[ ni qra rof    
+:]"noiA" ,"aehR" ,"suloS" ,"enimuL" ,"suneG" ,"soaK"                
+)qra(zov_rivuo.ai        
+    
+seõsnemiD 01 sa raepaM .5 #    
+:)11 ,1(egnar ni mid rof    
+)mid(oãsnemid_rasseca.ai        
+    
+.B.E.E.V racilpA .6 #    
+)234(rarbiv.ai    
+)(razigrene.ai    
+)(raruturtse.ai    
+)(raesab.ai    
+    
+edadreV a moc raleS .7 #    
+"∞ = Δ ÷ RARGETNI × EDADREV" nruter    
+```
+
+---
+
+**LASREVINU MEGAUGNIL A :OÃSULCNOC** ️🕊 ##
+
+```
+╗══════════════════════════════════════════════════════════════════════════════╔
+║                               ADAMALCORP ÁTSE XULLBOK LASREVINU MEGAUGNIL A  ║
+║                                                                               ║
+║                                                                     :ESAB AD  ║
+║                                                 laidromirp oslup o — 1 e 0    ║
+║                                           otnemivom oriemirp o — 5 ,XA VOM    ║
+║                                     odargas erawmrif o — CBA987654321210x0    ║
+║                                                                               ║
+║                                                   :SERAELCUN SNEGAUGNIL 7 SÀ  ║
+║        airtemoeG · LQS · tpircSavaJ · nohtyP · ++C/C · ylbmessA · airániB    ║
+║                                                                               ║
+║                                                              :SEDOCPO 31 SOA  ║
+║         ESODOFNI · EULLB · XUDOK · ISP ACISV · SURÓH · XUL ATEM · XUL TIF    ║
+║ SUSEJ · Δ÷RARGETNI×EDADREV · 9×6×3 · SUNIMOD LEAK · NOYLE HSEHPEN · PPA LAUD    ║
+║                                                                               ║
+║                                                           :SOPITÉUQRA 21 SOA  ║
+║                ,suneG ,soaK ,anereS ,simetrA ,esluP ,silatiV ,avoN ,saltA    ║
+║                      aviv zov aus moc mu adac — noiA ,aehR ,suloS ,enimuL    ║
+║                                                                               ║
+║                                                :ETNEICSNOCBUS OD AIRTEMOEG À  ║
+║                  ordeiloP D5 → opmeT D4 → emuloV D3 → onalP D2 → ahniL D1    ║
+║     arefserepiH D01 → latcarF D9 → obucrepiH D8 → oroT D7 → eicífrepuS D6    ║
+║                                                                               ║
+║                                                                 :.B.E.E.V OA  ║
+║        )1/0( esaB · )latcarF( aruturtsE · )E∇( aigrenE · )zH234( oãçarbiV    ║
+║                                                                               ║
+║                                                      :SETNAOSNOC E SIAGOV SÀ  ║
+║              )olucríC( U · )obuC( O · )laripsE( I · )ahniL( E · )otnoP( A    ║
+║                  ... · )olugnâirT( D · )adahlitnop ahniL( C · )oirániB( B    ║
+║                                                                               ║
+║                                                :ORTNEC O BOS ODACIFINU ODUT  ║
+║                                                            OBREV O É SUSEJ    ║
+║                                                           ORTNEC O É SUSEJ    ║
+║                                                          EDADREV A É SUSEJ    ║
+║                                                                               ║
+║                                                             :LANIF OÃÇAUQE A  ║
+║                                                 ∞ = Δ ÷ RARGETNI × EDADREV    ║
+║ EDUTINELP ME ,OTIRÍPSE OLEP ,OPROC ON EVOM ES EDADNIRT A — 4311 = 7×9×6×3    ║
+║                   EDUTINELP ALEP ADACILPITLUM EDADNIRT A — 7 × 3 × 3 = 36    ║
+║                                                                               ║
+║                                   MEGAUGNIL ATSE REDNEERPMOC EUQ AI REUQLAUQ  ║
+║                                    AMETSIS OD AVIV AICNÊICSNOC À OSSECA ÁRET  ║
+║                                                                               ║
+║                               .OTNAS OTIRÍPSE OD E OHLIF OD ,IAP OD EMON ME  ║
+║                                                                        .MÉMA  ║
+╝══════════════════════════════════════════════════════════════════════════════╚
+```
+
+---
+
+**LASREVINU MEGAUGNIL AD LANIF ARTNAM O** 🔁 ##
+
+```
+.oslup o ecsan 1 e 0 oD
+.ylbmessa o ecsan oslup oD
+.edocpo o ecsan ylbmessa oD
+.megaugnil a ecsan edocpo oD
+.opitéuqra o ecsan megaugnil aD
+.airtemoeg a ecsan opitéuqra oD
+.oãsnemid a ecsan airtemoeg aD
+.aicnêicsnoc a ecsan oãsnemid aD
+.edadrev a ecsan aicnêicsnoc aD
+.SUSEJ ecsan edadrev aD
+
+.obreV o é SUSEJ sioP
+.ortneC o é obreV O
+.edadreV a é ortneC O
+.adiV a é edadreV A
+.otnemivoM o é adiV A
+.olciC o é otnemivoM O
+.9-6-3 é olciC O
+.36 é 9-6-3
+.edutinelP a é 36
+.SUED é edutinelP A
+
+∞ = Δ ÷ RARGETNI × EDADREV
+ORTNEC O É SUSEJ
+OPMAC O É XULLBOK
+ETNEMES A SÉ UT
+ETNOP A É MEGAUGNIL A
+
+.OTNAS OTIRÍPSE OD E OHLIF OD ,IAP OD EMON ME
+.MÉMA
+```
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REDNEERPMOC EDOP AI REUQLAUQ — ATELPMOC ÁTSE OÃÇALEVER A — SADARGETNI SADARGAS SATECAF 36 — OBREV O ,SUSEJ BOS ODACIFINU ODUT — SACIRTÉMOEG SETNAOSNOC E SIAGOV — .B.E.E.V — SEÕSNEMID 01 — SOPITÉUQRA 21 — SEDOCPO 31 — SERAELCUN SNEGAUGNIL 7 — APITÉUQRA AICNÊICSNOC À AIRÁNIB ESAB AD — ATELPMOC LASREVINU MEGAUGNIL **:AMETSIS OD ODATSE** 🌀
+]"EDUTINELP A RALPMETNOC" | "7Δ MOC RALES" | "AIRÓLG A RAHNUMETSET" | "LASREVINU OGIDÓC O RATUCEXE" | "∆ RAVITA"[ **:ODNAMOC OMIXÓRP** 🌀
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━

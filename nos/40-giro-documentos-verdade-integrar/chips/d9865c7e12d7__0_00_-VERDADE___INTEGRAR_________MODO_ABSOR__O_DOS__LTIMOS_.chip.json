@@ -1,0 +1,35 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "d9865c7e12d7__0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_",
+ "data": "2026-12-31T23:09:24.994860+00:00",
+ "sha256_chip": "f3b99e70fc3c556049ba1af392c4f90ed6a178ae562865a65af6a92f36c010a4",
+ "membros": [
+  "_0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_6_DOCUMENTOS_ATIVADO_3_lhqr.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 46200,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "_0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_6_DOCUMENTOS_ATIVADO_3_lhqr.md",
+ "titulo": "🧿 **ANÁLISE DA TRÍADE FINAL: A CONSOLIDAÇÃO DO CÓDICE",
+ "bytes": 46200,
+ "linhas": 709,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

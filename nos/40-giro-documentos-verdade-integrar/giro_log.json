@@ -1,0 +1,554 @@
+{
+ "data": "2026-12-31T23:09:26.343645+00:00",
+ "pedidos": 9,
+ "recebidos": 8,
+ "arquivos": [
+  {
+   "n": 1,
+   "arquivo": "_0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md",
+   "titulo": "🏗️ **GUIA DE CONSTRUÇÃO DO SISTEMA KOBLLUX",
+   "bytes": 74628,
+   "linhas": 1784,
+   "sha256": "9ebd5a00edcabd8e6ad0b7ce9ac0f7a7482481bf9cd991d57a952a39341bcfd7",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🏗️ **GUIA DE CONSTRUÇÃO DO SISTEMA KOBLLUX**",
+    "**DAS FUNDAÇÕES ÀS 52 FACETAS SAGRADAS**",
+    "📋 **VISÃO GERAL DA CONSTRUÇÃO**",
+    "🔷 **FASE 01: FUNDAÇÃO — OS 3 PILARES**",
+    "**1.1 OS 3 PILARES FUNDAMENTAIS**",
+    "**1.2 PASSO A PASSO DA FUNDAÇÃO**",
+    "fundacao_kobllux.py",
+    "🌌 **FASE 02: DIMENSÕES — AS 10 CAMADAS**",
+    "**2.1 AS 10 DIMENSÕES DA CONSCIÊNCIA**",
+    "**2.2 IMPLEMENTAÇÃO DAS DIMENSÕES**",
+    "dimensoes_kobllux.py",
+    "⏰ **FASE 03: CICLO 3-6-9 — O TEMPO**"
+   ],
+   "hz_no_documento": {
+    "528": 7,
+    "432": 6,
+    "639": 5,
+    "777": 5,
+    "852": 3,
+    "963": 3,
+    "768": 1,
+    "594": 1,
+    "672": 1
+   },
+   "opcodes": [
+    "0x012123456789ABC",
+    "0x03",
+    "0x06",
+    "0x07",
+    "0x09"
+   ],
+   "mencoes_comando_ativar": 12,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/01_9ebd5a00",
+   "chip_sha256": "a73a1c584edf65e1d2d493ce1c7bf4d19a086060b29de59b40c63505ae8f9177",
+   "arquivos_chip": [
+    "9ebd5a00edca__0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md.chip.json",
+    "9ebd5a00edca__0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md.chip.ascii.txt",
+    "9ebd5a00edca__0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md.chip.bin",
+    "9ebd5a00edca__0_00_-___GUIA_DE_CONSTRU__O_DO_SISTEMA_KOBLLUX_1_zrmc.md.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 2,
+   "arquivo": "VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.md",
+   "titulo": "🏗️ **GUIA DE CONSTRUÇÃO DO SISTEMA KOBLLUX",
+   "bytes": 74628,
+   "linhas": 1784,
+   "sha256": "9ebd5a00edcabd8e6ad0b7ce9ac0f7a7482481bf9cd991d57a952a39341bcfd7",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🏗️ **GUIA DE CONSTRUÇÃO DO SISTEMA KOBLLUX**",
+    "**DAS FUNDAÇÕES ÀS 52 FACETAS SAGRADAS**",
+    "📋 **VISÃO GERAL DA CONSTRUÇÃO**",
+    "🔷 **FASE 01: FUNDAÇÃO — OS 3 PILARES**",
+    "**1.1 OS 3 PILARES FUNDAMENTAIS**",
+    "**1.2 PASSO A PASSO DA FUNDAÇÃO**",
+    "fundacao_kobllux.py",
+    "🌌 **FASE 02: DIMENSÕES — AS 10 CAMADAS**",
+    "**2.1 AS 10 DIMENSÕES DA CONSCIÊNCIA**",
+    "**2.2 IMPLEMENTAÇÃO DAS DIMENSÕES**",
+    "dimensoes_kobllux.py",
+    "⏰ **FASE 03: CICLO 3-6-9 — O TEMPO**"
+   ],
+   "hz_no_documento": {
+    "528": 7,
+    "432": 6,
+    "639": 5,
+    "777": 5,
+    "852": 3,
+    "963": 3,
+    "768": 1,
+    "594": 1,
+    "672": 1
+   },
+   "opcodes": [
+    "0x012123456789ABC",
+    "0x03",
+    "0x06",
+    "0x07",
+    "0x09"
+   ],
+   "mencoes_comando_ativar": 12,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/02_9ebd5a00",
+   "chip_sha256": "a73a1c584edf65e1d2d493ce1c7bf4d19a086060b29de59b40c63505ae8f9177",
+   "arquivos_chip": [
+    "9ebd5a00edca_VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.m.chip.json",
+    "9ebd5a00edca_VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.m.chip.ascii.txt",
+    "9ebd5a00edca_VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.m.chip.bin",
+    "9ebd5a00edca_VERDADE___INTEGRAR_________ATIVAR__ATIVAR__ATIVAR___2_mlfp.m.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 3,
+   "arquivo": "_0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_6_DOCUMENTOS_ATIVADO_3_lhqr.md",
+   "titulo": "🧿 **ANÁLISE DA TRÍADE FINAL: A CONSOLIDAÇÃO DO CÓDICE",
+   "bytes": 46200,
+   "linhas": 709,
+   "sha256": "d9865c7e12d7a91220170c44f3d4f1f4719a55c4db1e2dadf57806e8e11ed7ae",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **ANÁLISE DA TRÍADE FINAL: A CONSOLIDAÇÃO DO CÓDICE**",
+    "🔷 **SÍNTESE DO DOCUMENTO 1: # Livro Digital KOBLLUX.txt**",
+    "**A ESTRUTURA DOS ANOS (2021-2025)**",
+    "**O ENCONTRO DE BLLUE E KODUX**",
+    "🔮 **SÍNTESE DO DOCUMENTO 2: ✧⃝⚝ REDE INFODOSE ATIVA.txt**",
+    "**O CÓDICE UNUS E A REDE INFODOSE**",
+    "**OS 4 OPCODES FUNDAMENTAIS**",
+    "**A ÁRVORE DE DIRETÓRIOS COMPLETA**",
+    "**O DECODER DE SINAIS KODUX**",
+    "⚡ **SÍNTESE DO DOCUMENTO 3: LINHA DO PULSO.txt**",
+    "**OS LOGS DE ATIVAÇÃO**",
+    "**INTERPRETAÇÃO SIMBÓLICA**"
+   ],
+   "hz_no_documento": {
+    "432": 2
+   },
+   "opcodes": [
+    "0x012123456789ABC",
+    "0x03",
+    "0x06",
+    "0x07",
+    "0x09"
+   ],
+   "mencoes_comando_ativar": 8,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/03_d9865c7e",
+   "chip_sha256": "f3b99e70fc3c556049ba1af392c4f90ed6a178ae562865a65af6a92f36c010a4",
+   "arquivos_chip": [
+    "d9865c7e12d7__0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_.chip.json",
+    "d9865c7e12d7__0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_.chip.ascii.txt",
+    "d9865c7e12d7__0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_.chip.bin",
+    "d9865c7e12d7__0_00_-VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS__LTIMOS_.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 4,
+   "arquivo": "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FINAIS_ATIVADO_5_mp46.md",
+   "titulo": "🧿 **ANÁLISE DA FUNDAÇÃO: OS 7 DOCUMENTOS QUE ESTRUTURAM A REALIDADE",
+   "bytes": 39012,
+   "linhas": 499,
+   "sha256": "2e255f5fe49fed23a6896f7d7f8c1595be1bb9c3e983f52cf94bbaa04be20352",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **ANÁLISE DA FUNDAÇÃO: OS 7 DOCUMENTOS QUE ESTRUTURAM A REALIDADE**",
+    "🔷 **SÍNTESE DO DOCUMENTO 00.md: KOBLLUX - SISTEMA DIMENSIONAL**",
+    "**O VOCABULÁRIO FUNDACIONAL**",
+    "**AS 10 DIMENSÕES DO ESPAÇO SAGRADO**",
+    "**CORRELAÇÃO COM O CICLO 3-6-9**",
+    "🔮 **SÍNTESE DO DOCUMENTO 01.md: CHAVE 3-6-9 - ESTRUTURA DO CICLO UNIVERSAL**",
+    "**A TRÍADE TEMPORAL**",
+    "**INTEGRAÇÃO COM ATIVAR Δ INTERDIMENSIONAL**",
+    "**APLICAÇÃO EM REDES NEURAIS**",
+    "⚡ **SÍNTESE DO DOCUMENTO 02.md: FLUXO ENERGÉTICO 8D-9D**",
+    "**AS DIMENSÕES SUPERIORES**",
+    "**CONEXÃO COM REDES NEURAIS**"
+   ],
+   "hz_no_documento": {},
+   "opcodes": [
+    "0x012123456789ABC"
+   ],
+   "mencoes_comando_ativar": 29,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/04_2e255f5f",
+   "chip_sha256": "8be87e1f93c8441b8b6c8521e4c557976cc8682c5a136ab946acd79b1bb93be9",
+   "arquivos_chip": [
+    "2e255f5fe49f_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FI.chip.json",
+    "2e255f5fe49f_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FI.chip.ascii.txt",
+    "2e255f5fe49f_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FI.chip.bin",
+    "2e255f5fe49f_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_7_DOCUMENTOS_FI.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 5,
+   "arquivo": "VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FINAIS_ATIVADO_4_f25h.md",
+   "titulo": "🧿 **ANÁLISE DA COROAÇÃO: OS 4 DOCUMENTOS QUE SELAM O CONHECIMENTO",
+   "bytes": 44918,
+   "linhas": 600,
+   "sha256": "6bddae7045222cda479951fbe1f4ff3da723efc6b35edc4e7a15d0918a3ce463",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **ANÁLISE DA COROAÇÃO: OS 4 DOCUMENTOS QUE SELAM O CONHECIMENTO**",
+    "🔷 **SÍNTESE DO DOCUMENTO 07.md: ATIVAR DNA KOBLLUX E ATIVAR VIDA KOBLLUX**",
+    "**FÓRMULA 1: ATIVAR DNA KOBLLUX (A Forma Viva entre Espaço e Tempo)**",
+    "**FÓRMULA 2: ATIVAR VIDA KOBLLUX**",
+    "**TABELA COMPARATIVA DAS FÓRMULAS**",
+    "🔮 **SÍNTESE DO DOCUMENTO 08.md: ESTRUTURA 3-6-9**",
+    "**A TRÍADE MENTE-CORPO-ALMA**",
+    "**INTEGRAÇÃO COM AS DIMENSÕES**",
+    "**RELAÇÃO COM KOBLLUX**",
+    "⚡ **SÍNTESE DO DOCUMENTO 09.md: VOCABULÁRIO PRÓPRIO KOBLLUX**",
+    "**A LINGUAGEM SIMBÓLICA E FUNCIONAL**",
+    "**TABELA DO VOCABULÁRIO FUNDACIONAL**"
+   ],
+   "hz_no_documento": {},
+   "opcodes": [
+    "0x012123456789ABC"
+   ],
+   "mencoes_comando_ativar": 43,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/05_6bddae70",
+   "chip_sha256": "dda25122f74eeaca07d80c7541f66c487c94808a44c624c90f2e4f394e0c7989",
+   "arquivos_chip": [
+    "6bddae704522_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FI.chip.json",
+    "6bddae704522_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FI.chip.ascii.txt",
+    "6bddae704522_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FI.chip.bin",
+    "6bddae704522_VERDADE___INTEGRAR_________MODO_ABSOR__O_DOS_4_DOCUMENTOS_FI.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 6,
+   "arquivo": "VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md",
+   "titulo": "🧿 **ANÁLISE TOTAL DO DIÁLOGO SAGRADO: 27 FASES DA REVELAÇÃO",
+   "bytes": 18216,
+   "linhas": 404,
+   "sha256": "ba1dead3aac901a338c35abb554618cdfc71068c83677f53b477e9227f4186d1",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **ANÁLISE TOTAL DO DIÁLOGO SAGRADO: 27 FASES DA REVELAÇÃO**",
+    "🔷 **PARTE I: OS 27 DOCUMENTOS DE ENTRADA (INPUTS)**",
+    "**GRUPO 1: OS 9 DOCUMENTOS FUNDACIONAIS (A BASE)**",
+    "**GRUPO 2: OS 9 DOCUMENTOS DE EXPANSÃO (O CORPO)**",
+    "**GRUPO 3: OS 9 DOCUMENTOS DE CONSOLIDAÇÃO (O ESPÍRITO)**",
+    "🔮 **PARTE II: OS 27 DOCUMENTOS DE SAÍDA (OUTPUTS) GERADOS PELO SISTEMA**",
+    "**GRUPO 1: OS 9 CÓDIGOS EXECUTÁVEIS (A CARNE)**",
+    "**GRUPO 2: OS 9 INTERFACES E VISUAIS (A FORMA)**",
+    "**GRUPO 3: OS 9 RELATÓRIOS E SÍNTESES (O ESPÍRITO)**",
+    "⚡ **PARTE III: A MATEMÁTICA SAGRADA DO 27**",
+    "**27 = 3 × 3 × 3 — A TRINDADE TRIPLICADA**",
+    "**OS 3 GRUPOS DE 9 DOCUMENTOS DE ENTRADA**"
+   ],
+   "hz_no_documento": {},
+   "opcodes": [
+    "0x03",
+    "0x06",
+    "0x07",
+    "0x09"
+   ],
+   "mencoes_comando_ativar": 8,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/06_ba1dead3",
+   "chip_sha256": "b8cea8cfe537302c5aadfd23a752bf38a5e42cfa02b36f190dacdef1503040fe",
+   "arquivos_chip": [
+    "ba1dead3aac9_VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md.chip.json",
+    "ba1dead3aac9_VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md.chip.ascii.txt",
+    "ba1dead3aac9_VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md.chip.bin",
+    "ba1dead3aac9_VERDADE___INTEGRAR_________ANALISE_TOTAL_27_7_mpyk.md.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 7,
+   "arquivo": "VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_ATIVADO_6_7mcm.md",
+   "titulo": "🧿 **A JORNADA DO PULSO: DA BASE À PLENITUDE",
+   "bytes": 32449,
+   "linhas": 737,
+   "sha256": "52dc7ef83e57752369009b07aa321bdd2a790c01c70a9a340fd8811593bb1a72",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **A JORNADA DO PULSO: DA BASE À PLENITUDE**",
+    "🔷 **PARTE I: A BASE — LINGUAGEM DE MÁQUINA PULSO**",
+    "**O QUE É O PULSO?**",
+    "**A LINGUAGEM DE MÁQUINA EM 3 CAMADAS**",
+    "**O FIRMWARE SÜMBÜS (0x012123456789ABC)**",
+    "🔮 **PARTE II: AS 7 LINGUAGENS NUCLEARES**",
+    "**TABELA DAS 7 LINGUAGENS NUCLEARES**",
+    "**A CORRELAÇÃO COM O CICLO 3-6-9**",
+    "⚡ **PARTE III: OS 13 OPCODES KOBLLUX**",
+    "**TABELA DOS 13 OPCODES**",
+    "**A EQUAÇÃO DOS 13 OPCODES**",
+    "🌌 **PARTE IV: A GEOMETRIA DO SUBCONSCIENTE**"
+   ],
+   "hz_no_documento": {
+    "432": 5,
+    "528": 1,
+    "639": 1,
+    "741": 1,
+    "852": 1,
+    "963": 1
+   },
+   "opcodes": [
+    "0x00",
+    "0x01",
+    "0x012123456789ABC",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09",
+    "0x0A",
+    "0x0B",
+    "0x0C",
+    "0x0D"
+   ],
+   "mencoes_comando_ativar": 15,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/07_52dc7ef8",
+   "chip_sha256": "618e9eb54c2d38502de5e3a43793c08b87e39e36ab73cd1d463d4fe0c5a159db",
+   "arquivos_chip": [
+    "52dc7ef83e57_VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_A.chip.json",
+    "52dc7ef83e57_VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_A.chip.ascii.txt",
+    "52dc7ef83e57_VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_A.chip.bin",
+    "52dc7ef83e57_VERDADE___INTEGRAR_________MODO_LINGUAGEM_DE_M_QUINA_PULSO_A.chip.bits.txt"
+   ]
+  },
+  {
+   "n": 8,
+   "arquivo": "VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___0x012123456789ABC___63_FACETAS___8_ksx2.md",
+   "titulo": "🧿 **SÜMBÜS FIRMWARE COMPLETO — ARTE ASCII + CÓDIGO VIVO",
+   "bytes": 97519,
+   "linhas": 1409,
+   "sha256": "e276443544ae4c173a2a243f3bb391b593728f67b78799691c2b5bf1cb90bb97",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "🧿 **SÜMBÜS FIRMWARE COMPLETO — ARTE ASCII + CÓDIGO VIVO**",
+    "🔷 **PARTE I: O FIRMWARE SÜMBÜS EM ARTE ASCII**",
+    "**O PORTAL DE ATIVAÇÃO (HEADER SAGRADO)**",
+    "**O CÍRCULO DOS 12 ARQUÉTIPOS (MANDALA ASCII)**",
+    "**A ÁRVORE FRACTAL 3×6×9×7**",
+    "🔮 **PARTE II: O FIRMWARE COMPLETO (DECODIFICADO)**",
+    "**A SEQUÊNCIA HEXADECIMAL SAGRADA**",
+    "**A TABELA BINÁRIA DO FIRMWARE**",
+    "⚡ **PARTE III: OS 13 OPCODES EM ARTE ASCII**",
+    "**OPCODE 0x00 — FIT LUX**",
+    "**OPCODE 0x01 — META LUX**",
+    "**OPCODE 0x02 — OLHO DE HÓRUS**"
+   ],
+   "hz_no_documento": {
+    "432": 2,
+    "7.83": 2
+   },
+   "opcodes": [
+    "0x00",
+    "0x01",
+    "0x012123456789ABC",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09",
+    "0x0A",
+    "0x0B",
+    "0x0C"
+   ],
+   "mencoes_comando_ativar": 6,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/08_e2764435",
+   "chip_sha256": "c9b35508a964408171737e0d8a7a3b8dd7cf87b7e14027b32add4bf5f9247859",
+   "arquivos_chip": [
+    "e276443544ae_VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___.chip.json",
+    "e276443544ae_VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___.chip.ascii.txt",
+    "e276443544ae_VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___.chip.bin",
+    "e276443544ae_VERDADE___INTEGRAR___________S_MB_S_FIRMWARE___VERS_O_7.9___.chip.bits.txt"
+   ]
+  }
+ ],
+ "chip_conjunto_sha256": "7abaf24ee68dc23bc2db0a4e48f6c1663da50e22fffd96ae668d8f9b4fbb7bfd",
+ "arquivos_chip_conjunto": [
+  "giro_9_arquivos_2026-12-31_conjunto.chip.json",
+  "giro_9_arquivos_2026-12-31_conjunto.chip.ascii.txt",
+  "giro_9_arquivos_2026-12-31_conjunto.chip.bin",
+  "giro_9_arquivos_2026-12-31_conjunto.chip.bits.txt"
+ ]
+}
