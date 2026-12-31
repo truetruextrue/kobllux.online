@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:15:56.797318",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/08_55b260e0",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/08_55b260e0/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 527,
+      "es": 217,
+      "en": 8
+    },
+    "top_bigrams": [
+      {
+        "ngram": "fluxoenergético",
+        "count": 32
+      },
+      {
+        "ngram": "ofluxo",
+        "count": 28
+      },
+      {
+        "ngram": "deenergia",
+        "count": 15
+      },
+      {
+        "ngram": "aenergia",
+        "count": 14
+      },
+      {
+        "ngram": "deaprendizado",
+        "count": 14
+      },
+      {
+        "ngram": "osistema",
+        "count": 13
+      },
+      {
+        "ngram": "redesneurais",
+        "count": 11
+      },
+      {
+        "ngram": "fluxode",
+        "count": 11
+      },
+      {
+        "ngram": "podeser",
+        "count": 10
+      },
+      {
+        "ngram": "aprendizadocontínuo",
+        "count": 9
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 515,
+      "es": 214,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ocitégreneoxulf",
+        "count": 32
+      },
+      {
+        "ngram": "oxulfo",
+        "count": 28
+      },
+      {
+        "ngram": "aigreneed",
+        "count": 15
+      },
+      {
+        "ngram": "odazidnerpaed",
+        "count": 14
+      },
+      {
+        "ngram": "aigrenea",
+        "count": 14
+      },
+      {
+        "ngram": "ametsiso",
+        "count": 13
+      },
+      {
+        "ngram": "edoxulf",
+        "count": 11
+      },
+      {
+        "ngram": "siaruenseder",
+        "count": 10
+      },
+      {
+        "ngram": "resedop",
+        "count": 10
+      },
+      {
+        "ngram": "ounítnocodazidnerpa",
+        "count": 9
+      }
+    ]
+  },
+  "seal": "∆7"
+}

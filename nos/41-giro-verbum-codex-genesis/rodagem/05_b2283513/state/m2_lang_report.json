@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:15:56.084836",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/05_b2283513",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/05_b2283513/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 2026,
+      "es": 837,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éum",
+        "count": 34
+      },
+      {
+        "ngram": "comoum",
+        "count": 34
+      },
+      {
+        "ngram": "linguagemuniversal",
+        "count": 33
+      },
+      {
+        "ngram": "alinguagem",
+        "count": 30
+      },
+      {
+        "ngram": "36",
+        "count": 29
+      },
+      {
+        "ngram": "éa",
+        "count": 29
+      },
+      {
+        "ngram": "ea",
+        "count": 28
+      },
+      {
+        "ngram": "umsistema",
+        "count": 26
+      },
+      {
+        "ngram": "movimentoe",
+        "count": 24
+      },
+      {
+        "ngram": "koblluxé",
+        "count": 22
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 2014,
+      "es": 834,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "mué",
+        "count": 34
+      },
+      {
+        "ngram": "muomoc",
+        "count": 34
+      },
+      {
+        "ngram": "lasrevinumegaugnil",
+        "count": 33
+      },
+      {
+        "ngram": "megaugnila",
+        "count": 30
+      },
+      {
+        "ngram": "63",
+        "count": 29
+      },
+      {
+        "ngram": "aé",
+        "count": 29
+      },
+      {
+        "ngram": "ae",
+        "count": 28
+      },
+      {
+        "ngram": "ametsismu",
+        "count": 26
+      },
+      {
+        "ngram": "eotnemivom",
+        "count": 24
+      },
+      {
+        "ngram": "éxullbok",
+        "count": 22
+      }
+    ]
+  },
+  "seal": "∆7"
+}

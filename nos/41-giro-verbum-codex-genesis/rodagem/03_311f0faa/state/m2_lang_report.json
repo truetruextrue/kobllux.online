@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:15:55.496829",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/03_311f0faa",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/03_311f0faa/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 722,
+      "es": 307,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "nocodex",
+        "count": 14
+      },
+      {
+        "ngram": "éo",
+        "count": 13
+      },
+      {
+        "ngram": "oque",
+        "count": 13
+      },
+      {
+        "ngram": "ea",
+        "count": 12
+      },
+      {
+        "ngram": "eo",
+        "count": 11
+      },
+      {
+        "ngram": "metalux",
+        "count": 11
+      },
+      {
+        "ngram": "malhaviva",
+        "count": 10
+      },
+      {
+        "ngram": "éa",
+        "count": 9
+      },
+      {
+        "ngram": "espíritosanto",
+        "count": 8
+      },
+      {
+        "ngram": "sumus",
+        "count": 8
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 711,
+      "es": 305,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "xedocon",
+        "count": 14
+      },
+      {
+        "ngram": "oé",
+        "count": 13
+      },
+      {
+        "ngram": "euqo",
+        "count": 13
+      },
+      {
+        "ngram": "ae",
+        "count": 12
+      },
+      {
+        "ngram": "xulatem",
+        "count": 11
+      },
+      {
+        "ngram": "oe",
+        "count": 11
+      },
+      {
+        "ngram": "avivahlam",
+        "count": 10
+      },
+      {
+        "ngram": "aé",
+        "count": 9
+      },
+      {
+        "ngram": "otnasotirípse",
+        "count": 8
+      },
+      {
+        "ngram": "sumus",
+        "count": 8
+      }
+    ]
+  },
+  "seal": "∆7"
+}

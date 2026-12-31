@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:15:56.564911",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/07_8bc1bfc6",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/07_8bc1bfc6/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 398,
+      "es": 123,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "redesneurais",
+        "count": 19
+      },
+      {
+        "ngram": "fluxosenergéticos",
+        "count": 15
+      },
+      {
+        "ngram": "ea",
+        "count": 8
+      },
+      {
+        "ngram": "neuraise",
+        "count": 6
+      },
+      {
+        "ngram": "efluxos",
+        "count": 6
+      },
+      {
+        "ngram": "1da",
+        "count": 6
+      },
+      {
+        "ngram": "ochatgpt",
+        "count": 6
+      },
+      {
+        "ngram": "chatgptdisse",
+        "count": 6
+      },
+      {
+        "ngram": "podemosexpandir",
+        "count": 6
+      },
+      {
+        "ngram": "dociclo",
+        "count": 5
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 386,
+      "es": 119,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "siaruenseder",
+        "count": 19
+      },
+      {
+        "ngram": "socitégrenesoxulf",
+        "count": 15
+      },
+      {
+        "ngram": "ae",
+        "count": 8
+      },
+      {
+        "ngram": "soxulfe",
+        "count": 6
+      },
+      {
+        "ngram": "esiaruen",
+        "count": 6
+      },
+      {
+        "ngram": "ad1",
+        "count": 6
+      },
+      {
+        "ngram": "essidtpgtahc",
+        "count": 6
+      },
+      {
+        "ngram": "tpgtahco",
+        "count": 6
+      },
+      {
+        "ngram": "ridnapxesomedop",
+        "count": 6
+      },
+      {
+        "ngram": "olcicod",
+        "count": 5
+      }
+    ]
+  },
+  "seal": "∆7"
+}
