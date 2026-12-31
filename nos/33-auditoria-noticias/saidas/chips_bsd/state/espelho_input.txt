@@ -1,0 +1,26 @@
+OpenAI diz que IA provou a conjectura de Birch e Swinnerton-Dyer completa
+Publicado
+27 de dez. de 2026
+laveulliure.ad
+
+Relatório
+A OpenAI afirma que sua IA provou a conjectura de Birch e Swinnerton-Dyer completa, ampliando uma alegação mais restrita feita em 19 de dezembro sobre um dos problemas em aberto mais conhecidos da matemática. Oito manuscritos datados de 25 de dezembro foram adicionados ao repositório público da empresa no GitHub na madrugada de domingo, 27 de dezembro, junto com provas formais escritas na linguagem de programação Lean.
+
+Até domingo, não havia relato de confirmação independente das novas provas.
+
+O que a nova alegação acrescenta
+A conjectura trata de curvas elípticas, uma classe de equações central na teoria dos números. A parte dela que se refere ao posto diz que duas medidas de uma curva, uma algébrica e outra analítica, precisam ser iguais.
+
+O comunicado da OpenAI de 19 de dezembro afirmava ter provado essa igualdade para toda curva elíptica sobre os números racionais, mas a empresa disse que deixou o "coeficiente líder indeterminado em geral". Os novos artigos afirmam que esse coeficiente, um número que descreve o comportamento da função associada a uma curva em um ponto-chave, é "exatamente o valor previsto". Eles também estendem o resultado a variedades abelianas, as parentes de dimensão superior das curvas elípticas, sobre corpos de números.
+
+A verificação continua incompleta
+A alegação anterior passou por mais escrutínio externo. Andrew Sutherland, matemático do Instituto de Tecnologia de Massachusetts (MIT), relatou que todas as 48 verificações computacionais que fez nas provas em Lean de 19 de dezembro foram aprovadas e, depois, passaram de novo quando repetidas em 24 de dezembro. A página dele trata dessa versão anterior, não dos novos manuscritos.
+
+O Lean permite verificar resultados sem acompanhar o raciocínio matemático por trás deles. Entender o conteúdo é outro obstáculo, que cabe aos humanos. A Quanta informou, em 21 de dezembro, que os especialistas ainda não tinham tido tempo de analisar em detalhe o manuscrito anterior, de 896 páginas.
+
+A OpenAI também apontou um limite no novo trabalho formal. Segundo a empresa, uma identificação envolvendo uma fórmula ciclotômica depende de resultados de comparação "fora do Lean". A publicação incluiu uma correção a um artigo de 19 de dezembro, que não alterou o enunciado do teorema.
+
+A questão do prêmio
+O Prêmio do Milênio, de US$ 1 milhão, não depende da fórmula mais forte. A Scientific American informou que a demonstração de 19 de dezembro resolveu o problema do Clay Mathematics Institute da forma como foi enunciado, sem provar por completo a fórmula mais ampla.
+
+O instituto não anunciou nenhuma premiação. Em um comunicado de 23 de dezembro, anterior à divulgação dos artigos mais recentes, ele chamou a primeira publicação de um acontecimento de "enorme significado histórico", comparável à demonstração da hipótese de Riemann anunciada em novembro. Acrescentou que o caminho até "o estado necessário de compreensão humana rigorosa será, sem dúvida, árduo".

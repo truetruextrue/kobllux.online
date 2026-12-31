@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T00:34:35.869545",
+  "root": "/home/hatch/workspace/your_files/chips_bsd_2026-12-31",
+  "direct_file": "/home/hatch/workspace/your_files/chips_bsd_2026-12-31/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/chips_bsd_2026-12-31/state/espelho_input.mirror.txt",
+  "direct": {
+    "lines": 26,
+    "chars": 3092,
+    "letters": 2494,
+    "digits": 32,
+    "spaces": 495,
+    "punct": 71,
+    "words": 490,
+    "avg_chars_per_line": 118.923,
+    "avg_words_per_line": 18.846,
+    "avg_chars_per_word": 5.155
+  },
+  "mirror": {
+    "lines": 26,
+    "chars": 3091,
+    "letters": 2494,
+    "digits": 32,
+    "spaces": 494,
+    "punct": 71,
+    "words": 490,
+    "avg_chars_per_line": 118.885,
+    "avg_words_per_line": 18.846,
+    "avg_chars_per_word": 5.155
+  },
+  "seal": "∆7"
+}
