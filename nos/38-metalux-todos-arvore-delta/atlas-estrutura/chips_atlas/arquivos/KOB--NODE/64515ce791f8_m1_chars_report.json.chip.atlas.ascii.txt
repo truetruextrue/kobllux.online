@@ -1,0 +1,6 @@
+⬡ ATLAS · m1_chars_report.json
+  Pulse ≋ opcode CADIAL 0x0B · PULSE · LAPIDAR
+  essência: Ritmo · voz · ressonância
+  firmware: 0x02 · 639Hz (régua separada)
+  ∆ profundidade 3 · sha256 64515ce791f8e46a…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

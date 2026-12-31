@@ -1,0 +1,6 @@
+⬡ ATLAS · m4_sci_art.ascii.txt
+  Solus ◈ opcode CADIAL 0x01 · QA · DETECTAR
+  essência: Silêncio · qualidade · espelho
+  firmware: 0x0B · 963Hz (régua separada)
+  ∆ profundidade 4 · sha256 7d02dae0a945bd1a…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

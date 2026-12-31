@@ -1,0 +1,6 @@
+⬡ ATLAS · m4_sci_art.ascii.txt
+  Vitalis ◉ opcode CADIAL 0x01 · DELTA · PULSAR
+  essência: Energia · momentum · ativação
+  firmware: 0x03 · 528Hz (régua separada)
+  ∆ profundidade 4 · sha256 48bbe0774c0a8195…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
