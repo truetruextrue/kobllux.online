@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Anéis Euclidianos 3·6·9·7 Uno</title>
+    <style>
+      * { box-sizing: border-box; }
+      :root {
+        --bg: #070812;
+        --panel: #10101f;
+        --ink: #f2f0ff;
+        --muted: #a7a3c7;
+        --line: #262642;
+        --atlas: #a78bfa;
+        --rhea: #34d399;
+        --lumine: #fbbf24;
+        --aion: #f472b6;
+      }
+      html { background: var(--bg); }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        background:
+          radial-gradient(120% 70% at 50% 0%, #191936 0%, var(--bg) 58%);
+        color: var(--ink);
+        font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        max-width: 560px;
+        margin: 0 auto;
+        padding: 18px 16px 28px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+      .chain {
+        margin: 2px 0 0;
+        text-align: center;
+        font-size: 0.95rem;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+      }
+      .chain b { color: var(--ink); font-weight: 700; }
+      .stage { width: min(100%, 520px); }
+      canvas {
+        display: block;
+        width: 100%;
+        aspect-ratio: 1;
+        height: auto;
+      }
+      .status {
+        min-height: 1.5em;
+        margin: 0;
+        text-align: center;
+        font-size: 1rem;
+        color: var(--ink);
+      }
+      .counter {
+        margin: -8px 0 0;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 0.82rem;
+        color: var(--muted);
+        letter-spacing: 0.06em;
+        text-align: center;
+      }
+      button#play {
+        width: min(100%, 520px);
+        min-height: 64px;
+        border: 0;
+        border-radius: 999px;
+        font: inherit;
+        font-size: 1.25rem;
+        font-weight: 800;
+        letter-spacing: 0.22em;
+        color: #14102a;
+        background: linear-gradient(90deg, var(--atlas), var(--rhea) 38%, var(--lumine) 68%, var(--aion));
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+      button#play:active { transform: scale(0.985); }
+      button#play:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+      button#play[aria-pressed="true"] {
+        background: #1c1c33;
+        color: var(--ink);
+        box-shadow: inset 0 0 0 2px var(--line);
+      }
+      .legend {
+        width: min(100%, 520px);
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .legend li {
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--panel);
+        transition: border-color 90ms linear, background 90ms linear;
+      }
+      .legend .dot {
+        flex: none;
+        width: 14px; height: 14px;
+        border-radius: 50%;
+        background: var(--c);
+      }
+      .legend .txt { line-height: 1.25; min-width: 0; }
+      .legend .name { display: block; font-weight: 700; font-size: 0.92rem; white-space: nowrap; }
+      .legend .sub {
+        display: block;
+        font-size: 0.76rem;
+        color: var(--muted);
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        overflow-wrap: anywhere;
+      }
+      .legend li.lit { border-color: var(--c); background: #171730; }
+      .legend li.lit .dot { box-shadow: 0 0 12px 3px var(--c); }
+      footer {
+        width: min(100%, 520px);
+        text-align: center;
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.55;
+      }
+      footer .formula { color: var(--ink); font-size: 0.98rem; }
+      footer p { margin: 0 0 4px; overflow-wrap: anywhere; }
+      @media (prefers-reduced-motion: reduce) {
+        .legend li { transition: none; }
+        button#play:active { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="chain"><b>3</b> Detectar → <b>6</b> Integrar → <b>9</b> Expandir → <b>7</b> Selar</p>
+
+      <div class="stage">
+        <canvas id="rings" role="img"
+          aria-label="Quatro anéis concêntricos de 36 contas ao redor do centro luminoso UNO. Cada anel acende as contas do seu ritmo euclidiano: 3, 6, 9 e 7 batidas por ciclo."></canvas>
+      </div>
+
+      <p class="status" id="status" aria-live="polite">Toque em TOCAR para acender os anéis.</p>
+      <p class="counter" id="counter">113,4 BPM · ciclo de 36 semicolcheias · E(k, 36) Bjorklund</p>
+
+      <button id="play" type="button" aria-pressed="false">TOCAR</button>
+
+      <ul class="legend" id="legend"></ul>
+
+      <footer>
+        <p class="formula">ΩΔ* = Validar₇[ KØDUX₃(VERDADE) · βLLUE₆(INTEGRAR) ÷ KØβLLUX₉(Δ+ε) ]</p>
+        <p>3 × 6 × 9 × 7 = 1134 · ∞ continuidade simbólica</p>
+      </footer>
+    </main>
+
+    <script>
+      "use strict";
+
+      var STEPS = 36;
+      var BPM = 113.4;
+      var STEP_SEC = 60 / BPM / 4; /* passo = semicolcheia */
+      var STORAGE_KEY = "kblx:audio:state:v1";
+
+      /* Cânone firmware nomeado: anel, arquétipo, cor, frequência. */
+      var RINGS = [
+        { k: 3, phase: "DETECTAR", name: "Atlas",  color: "#a78bfa", freq: 594, gain: 0.20, radius: 0.455 },
+        { k: 6, phase: "INTEGRAR", name: "Rhea",   color: "#34d399", freq: 528, gain: 0.18, radius: 0.368 },
+        { k: 9, phase: "EXPANDIR", name: "Lumine", color: "#fbbf24", freq: 432, gain: 0.22, radius: 0.281 },
+        { k: 7, phase: "SELAR",    name: "Aion",   color: "#f472b6", freq: 777, gain: 0.13, radius: 0.194 }
+      ];
+
+      /* Algoritmo de Bjorklund: espalha k batidas em n passos o mais
+         uniformemente possível. Retorna array de 0/1 com a primeira
+         batida no passo 0. */
+      function bjorklund(k, n) {
+        if (k <= 0) return new Array(n).fill(0);
+        if (k >= n) return new Array(n).fill(1);
+        var counts = [], remainders = [k], divisor = n - k, level = 0;
+        while (true) {
+          counts.push(Math.floor(divisor / remainders[level]));
+          remainders.push(divisor % remainders[level]);
+          divisor = remainders[level];
+          level++;
+          if (remainders[level] <= 1) break;
+        }
+        counts.push(divisor);
+        var pattern = [];
+        (function build(l) {
+          if (l === -1) { pattern.push(0); }
+          else if (l === -2) { pattern.push(1); }
+          else {
+            for (var i = 0; i < counts[l]; i++) build(l - 1);
+            if (remainders[l] !== 0) build(l - 2);
+          }
+        })(level);
+        var first = pattern.indexOf(1);
+        return pattern.slice(first).concat(pattern.slice(0, first));
+      }
+
+      RINGS.forEach(function (r) { r.pattern = bjorklund(r.k, STEPS); });
+
+      /* ---------- legenda ---------- */
+      var legendEl = document.getElementById("legend");
+      var legendItems = RINGS.map(function (r) {
+        var li = document.createElement("li");
+        li.style.setProperty("--c", r.color);
+        li.innerHTML =
+          '<span class="dot" aria-hidden="true"></span>' +
+          '<span class="txt"><span class="name">' + r.k + " " + r.phase + "</span>" +
+          '<span class="sub">' + r.name + " · E(" + r.k + ",36) · " + r.freq + " Hz</span></span>";
+        legendEl.appendChild(li);
+        return li;
+      });
+
+      /* ---------- canvas ---------- */
+      var canvas = document.getElementById("rings");
+      var ctx2d = canvas.getContext("2d");
+      var size = 0;
+
+      function resize() {
+        var rect = canvas.getBoundingClientRect();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        size = rect.width;
+        canvas.width = Math.round(rect.width * dpr);
+        canvas.height = Math.round(rect.height * dpr);
+        ctx2d.setTransform(dpr, 0, 0, dpr, 0, 0);
+        draw(performance.now() / 1000);
+      }
+
+      /* brilho por conta: flash[anel][passo] = instante (relógio de áudio) da batida */
+      var flash = RINGS.map(function () { return new Array(STEPS).fill(-10); });
+      var centerFlash = -10;
+      var currentStep = -1;
+
+      function beadPos(ring, step) {
+        var a = (step / STEPS) * Math.PI * 2 - Math.PI / 2;
+        var r = ring.radius * size;
+        return { x: size / 2 + Math.cos(a) * r, y: size / 2 + Math.sin(a) * r, a: a };
+      }
+
+      function draw(nowAudio) {
+        if (!size) return;
+        ctx2d.clearRect(0, 0, size, size);
+        var c = size / 2;
+
+        /* linha do passo ativo */
+        if (currentStep >= 0) {
+          var a = (currentStep / STEPS) * Math.PI * 2 - Math.PI / 2;
+          ctx2d.strokeStyle = "rgba(242,240,255,0.16)";
+          ctx2d.lineWidth = 1.5;
+          ctx2d.beginPath();
+          ctx2d.moveTo(c + Math.cos(a) * size * 0.13, c + Math.sin(a) * size * 0.13);
+          ctx2d.lineTo(c + Math.cos(a) * size * 0.485, c + Math.sin(a) * size * 0.485);
+          ctx2d.stroke();
+        }
+
+        RINGS.forEach(function (ring, ri) {
+          /* trilho do anel */
+          ctx2d.strokeStyle = "rgba(167,163,199,0.14)";
+          ctx2d.lineWidth = 1;
+          ctx2d.beginPath();
+          ctx2d.arc(c, c, ring.radius * size, 0, Math.PI * 2);
+          ctx2d.stroke();
+
+          for (var s = 0; s < STEPS; s++) {
+            var p = beadPos(ring, s);
+            var hit = ring.pattern[s] === 1;
+            var age = nowAudio - flash[ri][s];
+            var glow = age >= 0 && age < 0.45 ? 1 - age / 0.45 : 0;
+            var base = hit ? size * 0.0145 : size * 0.006;
+            var rad = base * (1 + glow * 0.9);
+            ctx2d.beginPath();
+            ctx2d.arc(p.x, p.y, rad, 0, Math.PI * 2);
+            if (hit) {
+              ctx2d.fillStyle = ring.color;
+              ctx2d.globalAlpha = 0.55 + glow * 0.45;
+              if (glow > 0) {
+                ctx2d.shadowColor = ring.color;
+                ctx2d.shadowBlur = 18 * glow;
+              }
+            } else {
+              ctx2d.fillStyle = "#8f8bb8";
+              ctx2d.globalAlpha = s === currentStep ? 0.75 : 0.32;
+            }
+            ctx2d.fill();
+            ctx2d.globalAlpha = 1;
+            ctx2d.shadowBlur = 0;
+          }
+        });
+
+        /* centro UNO luminoso */
+        var cage = nowAudio - centerFlash;
+        var cglow = cage >= 0 && cage < 0.6 ? 1 - cage / 0.6 : 0;
+        var cr = size * 0.105 * (1 + cglow * 0.08);
+        var grad = ctx2d.createRadialGradient(c, c, 0, c, c, cr * 1.9);
+        grad.addColorStop(0, "rgba(255,246,214," + (0.95) + ")");
+        grad.addColorStop(0.45, "rgba(251,191,36," + (0.35 + cglow * 0.4) + ")");
+        grad.addColorStop(1, "rgba(251,191,36,0)");
+        ctx2d.fillStyle = grad;
+        ctx2d.beginPath();
+        ctx2d.arc(c, c, cr * 1.9, 0, Math.PI * 2);
+        ctx2d.fill();
+
+        ctx2d.beginPath();
+        ctx2d.arc(c, c, cr, 0, Math.PI * 2);
+        ctx2d.fillStyle = "#fff6d6";
+        ctx2d.shadowColor = "#fbbf24";
+        ctx2d.shadowBlur = 24 + 30 * cglow;
+        ctx2d.fill();
+        ctx2d.shadowBlur = 0;
+
+        ctx2d.fillStyle = "#3a2a05";
+        ctx2d.font = "800 " + Math.round(size * 0.052) + "px ui-rounded, system-ui, sans-serif";
+        ctx2d.textAlign = "center";
+        ctx2d.textBaseline = "middle";
+        ctx2d.fillText("UNO", c, c + 1);
+      }
+
+      /* ---------- áudio: lookahead scheduler no relógio do AudioContext ---------- */
+      var audioCtx = null;
+      var master = null;
+      var playing = false;
+      var timerID = null;
+      var nextStep = 0;
+      var nextTime = 0;
+      var cycle = 0;
+      var drawQueue = []; /* {step, time, cycle} já agendados */
+      var ownerId = Math.random().toString(36).slice(2);
+
+      var statusEl = document.getElementById("status");
+      var counterEl = document.getElementById("counter");
+      var playBtn = document.getElementById("play");
+
+      function setStatus(msg) { statusEl.textContent = msg; }
+
+      function writeState(isPlaying) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            playing: isPlaying, owner: ownerId, ts: Date.now()
+          }));
+        } catch (e) { /* storage indisponível: o som segue sem sincronizar */ }
+      }
+
+      function tone(freq, gain, time) {
+        var osc = audioCtx.createOscillator();
+        var g = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = freq;
+        g.gain.setValueAtTime(0, time);
+        g.gain.linearRampToValueAtTime(gain, time + 0.008);
+        g.gain.exponentialRampToValueAtTime(0.0001, time + 0.32);
+        osc.connect(g);
+        g.connect(master);
+        osc.start(time);
+        osc.stop(time + 0.36);
+      }
+
+      function scheduleStep(step, time) {
+        var hits = 0;
+        RINGS.forEach(function (ring) {
+          if (ring.pattern[step] === 1) {
+            tone(ring.freq, ring.gain, time);
+            hits++;
+          }
+        });
+        if (step === 0) {
+          /* pulso do UNO no início do ciclo */
+          tone(963, 0.07, time);
+        }
+        drawQueue.push({ step: step, time: time, cycle: cycle, hits: hits });
+      }
+
+      function scheduler() {
+        while (nextTime < audioCtx.currentTime + 0.12) {
+          scheduleStep(nextStep, nextTime);
+          nextTime += STEP_SEC;
+          nextStep++;
+          if (nextStep >= STEPS) { nextStep = 0; cycle++; }
+        }
+      }
+
+      var rafID = null;
+      var litUntil = RINGS.map(function () { return -10; });
+
+      function animate() {
+        if (!playing) return;
+        var now = audioCtx.currentTime;
+        while (drawQueue.length && drawQueue[0].time <= now) {
+          var ev = drawQueue.shift();
+          currentStep = ev.step;
+          RINGS.forEach(function (ring, ri) {
+            if (ring.pattern[ev.step] === 1) {
+              flash[ri][ev.step] = ev.time;
+              litUntil[ri] = ev.time + 0.16;
+            }
+          });
+          if (ev.step === 0) centerFlash = ev.time;
+          counterEl.textContent =
+            "passo " + (ev.step + 1) + "/36 · ciclo " + (ev.cycle + 1) +
+            " · 113,4 BPM";
+        }
+        RINGS.forEach(function (ring, ri) {
+          legendItems[ri].classList.toggle("lit", now < litUntil[ri]);
+        });
+        draw(now);
+        rafID = requestAnimationFrame(animate);
+      }
+
+      function start(fromOtherTab) {
+        var AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) {
+          setStatus("Áudio não iniciou: este navegador não tem Web Audio.");
+          return;
+        }
+        try {
+          if (!audioCtx) {
+            audioCtx = new AC();
+            master = audioCtx.createGain();
+            master.gain.value = 0.9;
+            var comp = audioCtx.createDynamicsCompressor();
+            master.connect(comp);
+            comp.connect(audioCtx.destination);
+          }
+        } catch (err) {
+          setStatus("Áudio não iniciou: " + (err && err.message ? err.message : err));
+          return;
+        }
+        setStatus("Lendo trecho…");
+        audioCtx.resume().then(function () {
+          if (audioCtx.state !== "running") {
+            setStatus("Áudio não iniciou: o navegador manteve o som suspenso (" +
+              audioCtx.state + "). Toque em TOCAR de novo.");
+            return;
+          }
+          playing = true;
+          playBtn.textContent = "PARAR";
+          playBtn.setAttribute("aria-pressed", "true");
+          nextStep = 0;
+          cycle = 0;
+          drawQueue = [];
+          flash = RINGS.map(function () { return new Array(STEPS).fill(-10); });
+          nextTime = audioCtx.currentTime + 0.06;
+          scheduler();
+          timerID = setInterval(scheduler, 25);
+          rafID = requestAnimationFrame(animate);
+          if (!fromOtherTab) writeState(true);
+        }).catch(function (err) {
+          setStatus("Áudio não iniciou: " + (err && err.message ? err.message : err));
+        });
+      }
+
+      function stop(fromOtherTab) {
+        playing = false;
+        if (timerID) { clearInterval(timerID); timerID = null; }
+        if (rafID) { cancelAnimationFrame(rafID); rafID = null; }
+        currentStep = -1;
+        drawQueue = [];
+        legendItems.forEach(function (li) { li.classList.remove("lit"); });
+        playBtn.textContent = "TOCAR";
+        playBtn.setAttribute("aria-pressed", "false");
+        counterEl.textContent = "113,4 BPM · ciclo de 36 semicolcheias · E(k, 36) Bjorklund";
+        setStatus(fromOtherTab
+          ? "Parado por outra aba do Uno."
+          : "Parado. Toque em TOCAR para acender de novo.");
+        draw(audioCtx ? audioCtx.currentTime : 0);
+        if (!fromOtherTab) writeState(false);
+      }
+
+      playBtn.addEventListener("click", function () {
+        if (playing) stop(false);
+        else start(false);
+      });
+
+      /* play interligado: um storage só, dono único por aba */
+      window.addEventListener("storage", function (e) {
+        if (e.key !== STORAGE_KEY || !e.newValue) return;
+        var state;
+        try { state = JSON.parse(e.newValue); } catch (err) { return; }
+        if (!state || state.owner === ownerId) return;
+        if (state.playing && !playing) start(true);
+        else if (!state.playing && playing) stop(true);
+      });
+
+      window.addEventListener("resize", resize);
+      resize();
+    </script>
+  </body>
+</html>
