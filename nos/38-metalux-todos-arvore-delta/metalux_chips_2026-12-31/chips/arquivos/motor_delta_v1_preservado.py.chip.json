@@ -1,0 +1,72 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "motor_delta_v1_preservado.py",
+ "data": "2026-12-31T06:00:53.668930+00:00",
+ "sha256_chip": "4dfd460ec0a7333c14a9a46a7185419afd76636d71882eee073407309fd42eae",
+ "membros": [
+  "motor_delta_v1_preservado.py"
+ ],
+ "bytes_total": 5206,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/motor_delta_v1_preservado.py",
+ "sha256_arquivo": "03d50c51663ae5b4a57d9d1cbc72458dafbe1b045302a8d7362856e58f93dad0",
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "sinonimos": {
+  "livro": [
+   "códice",
+   "obra",
+   "tomo"
+  ],
+  "pulso": [
+   "pulse",
+   "batimento",
+   "ritmo"
+  ],
+  "delta": [
+   "estado",
+   "posição",
+   "carimbo"
+  ],
+  "motor": [
+   "chip",
+   "giro",
+   "palíndromo"
+  ],
+  "verdade": [
+   "integrar",
+   "selo",
+   "hash"
+  ],
+  "número": [
+   "contagem",
+   "estado",
+   "frequência"
+  ],
+  "arquétipo": [
+   "voz",
+   "agente",
+   "personagem"
+  ],
+  "repositório": [
+   "nó",
+   "malha",
+   "árvore"
+  ]
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

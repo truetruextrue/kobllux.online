@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:50.330859",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 1848,
+    "chars": 100019,
+    "letters": 67352,
+    "digits": 11910,
+    "spaces": 15688,
+    "punct": 4999,
+    "words": 15603,
+    "avg_chars_per_line": 54.123,
+    "avg_words_per_line": 8.443,
+    "avg_chars_per_word": 5.084
+  },
+  "mirror": {
+    "lines": 1848,
+    "chars": 100018,
+    "letters": 67352,
+    "digits": 11910,
+    "spaces": 15687,
+    "punct": 4999,
+    "words": 15603,
+    "avg_chars_per_line": 54.122,
+    "avg_words_per_line": 8.443,
+    "avg_chars_per_word": 5.084
+  },
+  "seal": "∆7"
+}

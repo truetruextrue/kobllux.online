@@ -1,0 +1,27 @@
+{
+ "chip": "metalux",
+ "nivel": "grupo_pasta",
+ "nome": "motor_delta_repo",
+ "data": "2026-12-31T06:00:53.670531+00:00",
+ "sha256_chip": "56ebb3a53da756c13c0555f14cf367293989112ba8c14081cbff072c0bd28139",
+ "membros": [
+  "MAPA_INTEGRACAO_REPO_REPO.md",
+  "README_DELTA.md",
+  "motor_delta.py",
+  "motor_delta_v1_preservado.py"
+ ],
+ "bytes_total": 12062,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "MAPA_INTEGRACAO_REPO_REPO.md",
+ "data": "2026-12-31T06:00:52.860749+00:00",
+ "sha256_chip": "b014ed65d77ff97cdb23f0caf0be4d23673d79c9cf6030261ab8afda055e8520",
+ "membros": [
+  "MAPA_INTEGRACAO_REPO_REPO.md"
+ ],
+ "bytes_total": 882,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/MAPA_INTEGRACAO_REPO_REPO.md",
+ "sha256_arquivo": "5324358044cbf59f1d09cb00244dd31b50f5d3a295d56734c1dd4f7ac6495c49",
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "sinonimos": {
+  "livro": [],
+  "delta": [
+   "estado"
+  ],
+  "motor": [],
+  "verdade": [
+   "integrar",
+   "hash"
+  ],
+  "repositório": [
+   "nó"
+  ]
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

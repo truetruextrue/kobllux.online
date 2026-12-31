@@ -1,0 +1,72 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/livro_da_vida_2026-12-31/HISTORICO_DIALOGO_KATEX_DELTA.md",
+  "nome": "HISTORICO_DIALOGO_KATEX_DELTA.md",
+  "bytes": 103788,
+  "sha256": "a6b1b0c2c7abc295ea88958ef947b77f78863ebee18d7204bbe43fc488b3d910",
+  "data": "2026-12-31T06:00:50.693896+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "ps_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "hips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ps_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   3,
+   7,
+   71,
+   137,
+   1134,
+   2025,
+   2026,
+   2048,
+   3000,
+   8000000000
+  ],
+  "sinonimos": {
+   "livro": [
+    "códice"
+   ],
+   "pulso": [
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição"
+   ],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz"
+   ],
+   "repositório": [
+    "nó",
+    "malha"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA.md/HISTORICO_DIALOGO_KATEX_DELTA.md"
+ }
+]

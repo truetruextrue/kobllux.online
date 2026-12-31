@@ -1,0 +1,49 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "LIVRO_DA_VIDA_COMPLETO.md",
+ "data": "2026-12-31T06:00:51.941240+00:00",
+ "sha256_chip": "fde2e0243b22808a66ca6f600c8fdef8c2f674cb5f090c2e4cc5460eb638ef5f",
+ "membros": [
+  "LIVRO_DA_VIDA_COMPLETO.md"
+ ],
+ "bytes_total": 32339,
+ "deltas": [
+  3
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "/home/hatch/workspace/your_files/livro_da_vida_2026-12-31/LIVRO_DA_VIDA_COMPLETO.md",
+ "sha256_arquivo": "8e3c0c3184eaaa5d309ea88e72f8eb076feb6a59df915a557101f10084ab1c86",
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "sinonimos": {
+  "livro": [
+   "códice"
+  ],
+  "delta": [
+   "estado"
+  ],
+  "verdade": [
+   "integrar"
+  ],
+  "número": [
+   "contagem",
+   "estado",
+   "frequência"
+  ],
+  "arquétipo": []
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

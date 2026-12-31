@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:00:50.848931",
+  "root": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA_V2.md/HISTORICO_DIALOGO_KATEX_DELTA_V2.md",
+  "direct_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA_V2.md/HISTORICO_DIALOGO_KATEX_DELTA_V2.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/metalux_chips_2026-12-31/rodagem/livro_da_vida/HISTORICO_DIALOGO_KATEX_DELTA_V2.md/HISTORICO_DIALOGO_KATEX_DELTA_V2.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 2026,
+    "chars": 99904,
+    "letters": 67340,
+    "digits": 11910,
+    "spaces": 15656,
+    "punct": 4928,
+    "words": 15601,
+    "avg_chars_per_line": 49.311,
+    "avg_words_per_line": 7.7,
+    "avg_chars_per_word": 5.084
+  },
+  "mirror": {
+    "lines": 2026,
+    "chars": 99904,
+    "letters": 67340,
+    "digits": 11910,
+    "spaces": 15656,
+    "punct": 4928,
+    "words": 15601,
+    "avg_chars_per_line": 49.311,
+    "avg_words_per_line": 7.7,
+    "avg_chars_per_word": 5.084
+  },
+  "seal": "∆7"
+}

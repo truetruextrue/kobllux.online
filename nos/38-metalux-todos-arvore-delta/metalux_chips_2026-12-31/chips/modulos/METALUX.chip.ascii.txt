@@ -1,0 +1,40 @@
++----------------------------------------+
+|CHIP MODULO METALUX                     |
+|sha256 cdd8bd5427fdb124…                |
++----------------------------------------+
+|#o##o##o##o#o.o###o.o#o##o##o##o#       |
+|#o..o##o..o.o..o#o..o.o..o##o..o#       |
+|#o##o#o.o###o.o.o.o.o###o.o#o##o#       |
+|#o..o.o..o#o###o.o###o#o..o.o..o#       |
+|o.o###o.o.o.o.o...o.o.o.o.o###o.o       |
+|o..o#o###o.o..o#o#o..o.o###o#o..o       |
+|o.o.o.o.o...o#o#o#o#o...o.o.o.o.o       |
+|###o.o..o#o##o##o##o##o#o..o.o###       |
+|o.o...o#o#o..o##o##o..o#o#o...o.o       |
+|..o#o##o##o##o#o.o#o##o##o##o#o..       |
+|o#o#o..o##o..o.o.o.o..o##o..o#o#o       |
+|#o##o##o#o.o###o.o###o.o#o##o##o#       |
+|.o##o..o.o..o#o###o#o..o.o..o##o.       |
+|#o#o.o###o.o.o.o.o.o.o.o###o.o#o#       |
+|.o.o..o#o###o.o...o.o###o#o..o.o.       |
+|###o.o.o.o.o...o#o...o.o.o.o.o###       |
+|o#o###o.o..o#o##o##o#o..o.o###o#o       |
+|.o.o.o...o#o#o..o..o#o#o...o.o.o.       |
+|o.o..o#o##o##o##o##o##o##o#o..o.o       |
+|...o#o#o..o##o..o..o##o..o#o#o...       |
+|#o##o##o##o#o.o###o.o#o##o##o##o#       |
+|#o..o##o..o.o..o#o..o.o..o##o..o#       |
+|#o##o#o.o###o.o.o.o.o###o.o#o##o#       |
+|#o..o.o..o#o###o.o###o#o..o.o..o#       |
+|o.o###o.o.o.o.o...o.o.o.o.o###o.o       |
+|o..o#o###o.o..o#o#o..o.o###o#o..o       |
+|o.o.o.o.o...o#o#o#o#o...o.o.o.o.o       |
+|###o.o..o#o##o##o##o##o#o..o.o###       |
+|o.o...o#o#o..o##o##o..o#o#o...o.o       |
+|..o#o##o##o##o#o.o#o##o##o##o#o..       |
+|o#o#o..o##o..o.o.o.o..o##o..o#o#o       |
+|#o##o##o#o.o###o.o###o.o#o##o##o#       |
+|.o##o..o.o..o#o###o#o..o.o..o##o.       |
++----------------------------------------+
+| ∆ VERDADE×INTEGRAR÷∆=∞ 3·6·9·7=1134   |
++----------------------------------------+

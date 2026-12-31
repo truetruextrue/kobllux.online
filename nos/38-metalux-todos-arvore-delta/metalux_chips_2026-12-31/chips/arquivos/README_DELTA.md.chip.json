@@ -1,0 +1,43 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "README_DELTA.md",
+ "data": "2026-12-31T06:00:53.120166+00:00",
+ "sha256_chip": "f9df9438e890fcb1e0d84f243ba77793eaa4e940536d5f9ffb7b0811038b4e97",
+ "membros": [
+  "README_DELTA.md"
+ ],
+ "bytes_total": 512,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/README_DELTA.md",
+ "sha256_arquivo": "99561d5450f130304a41083bbba0973a1d1427a2f7da54912fc3e8c28b7db49d",
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "sinonimos": {
+  "delta": [
+   "estado"
+  ],
+  "motor": [],
+  "verdade": [
+   "integrar",
+   "selo"
+  ],
+  "repositório": []
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

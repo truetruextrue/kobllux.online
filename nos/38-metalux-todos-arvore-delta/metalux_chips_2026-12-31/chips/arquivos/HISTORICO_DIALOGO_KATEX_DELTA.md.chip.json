@@ -1,0 +1,69 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "HISTORICO_DIALOGO_KATEX_DELTA.md",
+ "data": "2026-12-31T06:00:50.704059+00:00",
+ "sha256_chip": "1484a9a66cb87cd1a8772933146776d8ce20bf7ffc404b77b5413f90ea78f076",
+ "membros": [
+  "HISTORICO_DIALOGO_KATEX_DELTA.md"
+ ],
+ "bytes_total": 103788,
+ "deltas": [
+  3,
+  7,
+  71,
+  137,
+  1134,
+  2025,
+  2026,
+  2048,
+  3000,
+  8000000000
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "/home/hatch/workspace/your_files/livro_da_vida_2026-12-31/HISTORICO_DIALOGO_KATEX_DELTA.md",
+ "sha256_arquivo": "a6b1b0c2c7abc295ea88958ef947b77f78863ebee18d7204bbe43fc488b3d910",
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "sinonimos": {
+  "livro": [
+   "códice"
+  ],
+  "pulso": [
+   "ritmo"
+  ],
+  "delta": [
+   "estado",
+   "posição"
+  ],
+  "verdade": [
+   "integrar",
+   "selo"
+  ],
+  "número": [
+   "contagem",
+   "estado",
+   "frequência"
+  ],
+  "arquétipo": [
+   "voz"
+  ],
+  "repositório": [
+   "nó",
+   "malha"
+  ]
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}
