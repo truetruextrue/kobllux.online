@@ -1,0 +1,110 @@
+# Nomenclaturas ∆ — índice de indexação (99 módulos)
+
+Ordem de remontagem do KChat Nó 24. O index só chama estes nomes; o código mora nos módulos.
+Original: 640.254 bytes · sha256 `5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a`
+
+| ∆ | nome modular | caminho | bytes |
+|---|---|---|---:|
+| ∆01 | ∆01·html·trecho_entre_regioes | `html/001_trecho_entre_regioes.html` | 59 |
+| ∆02 | ∆02·html·meta_meta | `html/002_meta_meta.html` | 22 |
+| ∆03 | ∆03·html·meta_meta | `html/003_meta_meta.html` | 86 |
+| ∆04 | ∆04·html·meta_meta | `html/004_meta_meta.html` | 43 |
+| ∆05 | ∆05·html·title_title | `html/005_title_title.html` | 50 |
+| ∆06 | ∆06·html·link_link | `html/006_link_link.html` | 151 |
+| ∆07 | ∆07·css·style_style | `css/001_style_style.html` | 62949 |
+| ∆08 | ∆08·css·style_style | `css/002_style_style.html` | 6157 |
+| ∆09 | ∆09·css·style_custom-styles | `css/003_style_custom-styles.html` | 34 |
+| ∆10 | ∆10·js·script_marked_min_js | `js/001_script_marked_min_js.html` | 81 |
+| ∆11 | ∆11·js·script_purify_min_js | `js/002_script_purify_min_js.html` | 87 |
+| ∆12 | ∆12·js·script_highlight_min_js | `js/003_script_highlight_min_js.html` | 96 |
+| ∆13 | ∆13·js·script_html2pdf_bundle_min_js | `js/004_script_html2pdf_bundle_min_js.html` | 104 |
+| ∆14 | ∆14·html·link_link | `html/007_link_link.html` | 76 |
+| ∆15 | ∆15·html·meta_meta | `html/008_meta_meta.html` | 56 |
+| ∆16 | ∆16·html·meta_meta | `html/009_meta_meta.html` | 79 |
+| ∆17 | ∆17·css·style_hudVoiceMonitorCSS | `css/004_style_hudVoiceMonitorCSS.html` | 3049 |
+| ∆18 | ∆18·css·style_style | `css/005_style_style.html` | 3077 |
+| ∆19 | ∆19·html·link_link | `html/010_link_link.html` | 195 |
+| ∆20 | ∆20·js·script_katex_min_js | `js/005_script_katex_min_js.html` | 197 |
+| ∆21 | ∆21·css·style_style | `css/006_style_style.html` | 135 |
+| ∆22 | ∆22·html·trecho_entre_regioes | `html/011_trecho_entre_regioes.html` | 31 |
+| ∆23 | ∆23·html·div_rubiuno-backdrop | `html/012_div_rubiuno-backdrop.html` | 84 |
+| ∆24 | ∆24·html·aside_orb-component-controls | `html/013_aside_orb-component-controls.html` | 807 |
+| ∆25 | ∆25·html·trecho_entre_regioes | `html/014_trecho_entre_regioes.html` | 2 |
+| ∆26 | ∆26·html·div_snap-zone | `html/015_div_snap-zone.html` | 26 |
+| ∆27 | ∆27·html·trecho_entre_regioes | `html/016_trecho_entre_regioes.html` | 3 |
+| ∆28 | ∆28·html·div_snap-zone-bottom | `html/017_div_snap-zone-bottom.html` | 33 |
+| ∆29 | ∆29·html·trecho_entre_regioes | `html/018_trecho_entre_regioes.html` | 3 |
+| ∆30 | ∆30·html·div_kard-toaster-wrap | `html/019_div_kard-toaster-wrap.html` | 55 |
+| ∆31 | ∆31·html·trecho_entre_regioes | `html/020_trecho_entre_regioes.html` | 55 |
+| ∆32 | ∆32·html·div_kard-stage | `html/021_div_kard-stage.html` | 11913 |
+| ∆33 | ∆33·html·trecho_entre_regioes | `html/022_trecho_entre_regioes.html` | 4 |
+| ∆34 | ∆34·html·footer_kard-page-end | `html/023_footer_kard-page-end.html` | 72 |
+| ∆35 | ∆35·html·trecho_entre_regioes | `html/024_trecho_entre_regioes.html` | 4 |
+| ∆36 | ∆36·html·div_hudPanelScrim | `html/025_div_hudPanelScrim.html` | 37 |
+| ∆37 | ∆37·html·trecho_entre_regioes | `html/026_trecho_entre_regioes.html` | 1 |
+| ∆38 | ∆38·html·section_hudControlPanel | `html/027_section_hudControlPanel.html` | 712 |
+| ∆39 | ∆39·html·trecho_entre_regioes | `html/028_trecho_entre_regioes.html` | 1 |
+| ∆40 | ∆40·html·aside_hudSidePanel | `html/029_aside_hudSidePanel.html` | 438 |
+| ∆41 | ∆41·html·trecho_entre_regioes | `html/030_trecho_entre_regioes.html` | 1 |
+| ∆42 | ∆42·js·script_orb-perfis | `js/006_script_orb-perfis.html` | 17566 |
+| ∆43 | ∆43·html·trecho_entre_regioes | `html/031_trecho_entre_regioes.html` | 1 |
+| ∆44 | ∆44·js·script_script | `js/007_script_script.html` | 31877 |
+| ∆45 | ∆45·js·script_script | `js/008_script_script.html` | 7373 |
+| ∆46 | ∆46·js·script_particles_min_js | `js/009_script_particles_min_js.html` | 88 |
+| ∆47 | ∆47·js·script_script | `js/010_script_script.html` | 3190 |
+| ∆48 | ∆48·js·script_script | `js/011_script_script.html` | 4120 |
+| ∆49 | ∆49·js·script_script | `js/012_script_script.html` | 1546 |
+| ∆50 | ∆50·js·script_script | `js/013_script_script.html` | 3380 |
+| ∆51 | ∆51·js·script_script | `js/014_script_script.html` | 6437 |
+| ∆52 | ∆52·js·script_script | `js/015_script_script.html` | 9225 |
+| ∆53 | ∆53·js·script_script | `js/016_script_script.html` | 4533 |
+| ∆54 | ∆54·js·script_script | `js/017_script_script.html` | 8274 |
+| ∆55 | ∆55·js·script_script | `js/018_script_script.html` | 3351 |
+| ∆56 | ∆56·js·script_script | `js/019_script_script.html` | 3141 |
+| ∆57 | ∆57·html·svg_svg | `html/032_svg_svg.html` | 3920 |
+| ∆58 | ∆58·html·div_kchatHooks | `html/033_div_kchatHooks.html` | 242 |
+| ∆59 | ∆59·html·section_kchatNative | `html/034_section_kchatNative.html` | 1246 |
+| ∆60 | ∆60·html·div_kchatControlsStaging | `html/035_div_kchatControlsStaging.html` | 3579 |
+| ∆61 | ∆61·js·script_script | `js/020_script_script.html` | 2474 |
+| ∆62 | ∆62·js·script_script | `js/021_script_script.html` | 37074 |
+| ∆63 | ∆63·html·section_aionDashCard | `html/036_section_aionDashCard.html` | 2241 |
+| ∆64 | ∆64·html·trecho_entre_regioes | `html/037_trecho_entre_regioes.html` | 1 |
+| ∆65 | ∆65·css·style_style | `css/007_style_style.html` | 477 |
+| ∆66 | ∆66·js·script_script | `js/022_script_script.html` | 4782 |
+| ∆67 | ∆67·js·script_script | `js/023_script_script.html` | 431 |
+| ∆68 | ∆68·js·script_script | `js/024_script_script.html` | 9757 |
+| ∆69 | ∆69·css·style_style | `css/008_style_style.html` | 1262 |
+| ∆70 | ∆70·js·script_script | `js/025_script_script.html` | 2692 |
+| ∆71 | ∆71·js·script_script | `js/026_script_script.html` | 2679 |
+| ∆72 | ∆72·html·trecho_entre_regioes | `html/038_trecho_entre_regioes.html` | 1 |
+| ∆73 | ∆73·js·script_script | `js/027_script_script.html` | 7318 |
+| ∆74 | ∆74·html·trecho_entre_regioes | `html/039_trecho_entre_regioes.html` | 1 |
+| ∆75 | ∆75·js·script_script | `js/028_script_script.html` | 5392 |
+| ∆76 | ∆76·html·trecho_entre_regioes | `html/040_trecho_entre_regioes.html` | 1 |
+| ∆77 | ∆77·js·script_script | `js/029_script_script.html` | 6977 |
+| ∆78 | ∆78·html·trecho_entre_regioes | `html/041_trecho_entre_regioes.html` | 1 |
+| ∆79 | ∆79·js·script_script | `js/030_script_script.html` | 16874 |
+| ∆80 | ∆80·css·style_style | `css/009_style_style.html` | 3733 |
+| ∆81 | ∆81·js·script_nebulaMindCatalog | `js/031_script_nebulaMindCatalog.html` | 66655 |
+| ∆82 | ∆82·js·script_script | `js/032_script_script.html` | 13687 |
+| ∆83 | ∆83·js·script_script | `js/033_script_script.html` | 2656 |
+| ∆84 | ∆84·css·style_style | `css/010_style_style.html` | 1459 |
+| ∆85 | ∆85·js·script_script | `js/034_script_script.html` | 3986 |
+| ∆86 | ∆86·js·script_script | `js/035_script_script.html` | 1211 |
+| ∆87 | ∆87·html·trecho_entre_regioes | `html/042_trecho_entre_regioes.html` | 1 |
+| ∆88 | ∆88·js·script_script | `js/036_script_script.html` | 2180 |
+| ∆89 | ∆89·js·script_script | `js/037_script_script.html` | 1695 |
+| ∆90 | ∆90·js·script_script | `js/038_script_script.html` | 3204 |
+| ∆91 | ∆91·css·style_style | `css/011_style_style.html` | 336 |
+| ∆92 | ∆92·js·script_script | `js/039_script_script.html` | 2990 |
+| ∆93 | ∆93·js·script_script | `js/040_script_script.html` | 2809 |
+| ∆94 | ∆94·js·script_script | `js/041_script_script.html` | 3672 |
+| ∆95 | ∆95·html·trecho_entre_regioes | `html/043_trecho_entre_regioes.html` | 126 |
+| ∆96 | ∆96·js·script_script | `js/042_script_script.html` | 224494 |
+| ∆97 | ∆97·html·trecho_entre_regioes | `html/044_trecho_entre_regioes.html` | 1 |
+| ∆98 | ∆98·js·script_script | `js/043_script_script.html` | 755 |
+| ∆99 | ∆99·html·trecho_entre_regioes | `html/045_trecho_entre_regioes.html` | 15 |
+
+Total: 640254 bytes em 99 módulos.
+
+3 Detectar → correlacionar → 6 Integrar → correlacionar → 9 Expandir → correlacionar → 7 Selar · Do seu jeito → sempre único → sempre seu

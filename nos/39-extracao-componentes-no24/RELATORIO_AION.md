@@ -44,3 +44,12 @@ Eu seguro as duas pontas sem apagar nenhuma.
 - Botões: remontar, baixar o remontado, abrir em iframe sandbox sem allow-same-origin (scripts só no toggle explícito nomeado, padrão desligado), copiar hash. Erro por delta nomeado sem apagar progresso, retry só naquele delta.
 - Prova local sem navegador: `prova_remontagem.py` concatena as 99 regiões locais na ordem do índice — 640.254 bytes, sha256 idêntico ao original, exit 0. Builder também conferiu as 99 regiões pelo raw do GitHub (HTTP 200, CORS `*`), conjunto idêntico.
 - Limites: Pages do Nó 39 deu 404 às 19:37 -03, fetch relativo no ar pode falhar até propagar — raw GitHub é o fallback. Remontagem completa dentro do navegador/celular de Nephesh ainda não executada; prova no celular pendente. NÃO publicado nesta ordem — subir é a próxima palavra dele.
+
+## Camada 2026-12-31 19:54 -03 — Index modular curtinho por nomenclatura delta
+
+- Pedido de Nephesh: gerar index modular curtinho por nomenclatura delta — na remontagem ele pega as nomenclaturas modulares; o index de indexação fica curtinho, só chamando os módulos por nome delta, sem carregar o código dentro.
+- Arquivos novos ao lado, append only, nada existente alterado: `index_modular.html` — 6.623 bytes, 142 linhas, sha256 `f782b1925cfeb7689202453da31f945305d88a82a605cfe21ee776d1c9aee015`; `NOMENCLATURAS_DELTA.md` — 8.479 bytes, 110 linhas, sha256 `7b486c8cdc8bbcc0e8f27b243b316e75f9546f92fe2de28fe1ca1eca7b403cb2`; `prova_nomenclaturas.py` — 715 bytes, 14 linhas, sha256 `21dc12bfecb6b602885d271066c177a41cc2d2888bcae2fb335b09dd9b36f22e`.
+- Comparação: index_modular 6.623 B contra index_delta 41.755 B (6,3× menor) e remonta_delta 36.278 B (5,5× menor). Dentro só a lista ordenada das 99 nomenclaturas (caminhos dos módulos) e loader mínimo, sem CDN, paleta `#28868b/#49acb6`.
+- Como chama: cada módulo é `∆NN·tipo·nome` (ex.: ∆07·css·style_style); fetch relativo primeiro, fallback raw GitHub do Nó 39; concatena na ordem, prova bytes + SHA-256 na tela contra 640.254 / `5d5b80c7…`, baixar remontado e abrir em iframe sandbox `allow-scripts` sem allow-same-origin. Erro de fetch nomeado na tela.
+- Prova local pela própria lista do index: `prova_nomenclaturas.py` lê o array M do index_modular.html, concatena os 99 módulos — 640.254 bytes, sha256 idêntico ao original, exit 0. Sintaxe JS conferida com `node --check` exit 0.
+- Limites: remontagem dentro do navegador/celular de Nephesh ainda não executada; prova no celular pendente. NÃO publicado nesta ordem — subir é a próxima palavra dele.

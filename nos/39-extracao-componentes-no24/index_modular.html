@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Index Modular ∆ · KChat Nó 24</title>
+<style>
+:root{--kob-L-primary:#28868b;--kob-L-secondary:#49acb6}
+body{font-family:system-ui,sans-serif;margin:16px;background:#07181a;color:#e8f6f7}
+h1{font-size:20px} button{background:linear-gradient(90deg,var(--kob-L-primary),var(--kob-L-secondary));color:#fff;border:0;border-radius:10px;padding:10px 14px;margin:4px 4px 4px 0;font-weight:700}
+button:disabled{opacity:.4} #s{white-space:pre-wrap;font-family:monospace;font-size:13px;margin:12px 0}
+ol{font-family:monospace;font-size:12px;line-height:1.7;padding-left:28px} .ok{color:#5eead4} .err{color:#fca5a5}
+iframe{width:100%;height:70vh;border:1px solid var(--kob-L-primary);border-radius:12px;background:#fff}
+</style>
+<h1>◉ Index Modular ∆ — só nomenclaturas</h1>
+<p>99 módulos delta na ordem. O index não carrega o código: chama cada nome, fetch, concatena, prova.</p>
+<button id="go">Remontar por delta</button><button id="dl" disabled>Baixar remontado</button><button id="op" disabled>Abrir em sandbox</button>
+<div id="s">aguardando…</div><ol id="l"></ol><div id="v"></div>
+<p><small>3 Detectar → correlacionar → 6 Integrar → correlacionar → 9 Expandir → correlacionar → 7 Selar · Do seu jeito → sempre único → sempre seu · Relatório do Aion: prova na tela, bytes + SHA-256 contra o original.</small></p>
+<script>
+const M=[
+"html/001_trecho_entre_regioes.html",
+"html/002_meta_meta.html",
+"html/003_meta_meta.html",
+"html/004_meta_meta.html",
+"html/005_title_title.html",
+"html/006_link_link.html",
+"css/001_style_style.html",
+"css/002_style_style.html",
+"css/003_style_custom-styles.html",
+"js/001_script_marked_min_js.html",
+"js/002_script_purify_min_js.html",
+"js/003_script_highlight_min_js.html",
+"js/004_script_html2pdf_bundle_min_js.html",
+"html/007_link_link.html",
+"html/008_meta_meta.html",
+"html/009_meta_meta.html",
+"css/004_style_hudVoiceMonitorCSS.html",
+"css/005_style_style.html",
+"html/010_link_link.html",
+"js/005_script_katex_min_js.html",
+"css/006_style_style.html",
+"html/011_trecho_entre_regioes.html",
+"html/012_div_rubiuno-backdrop.html",
+"html/013_aside_orb-component-controls.html",
+"html/014_trecho_entre_regioes.html",
+"html/015_div_snap-zone.html",
+"html/016_trecho_entre_regioes.html",
+"html/017_div_snap-zone-bottom.html",
+"html/018_trecho_entre_regioes.html",
+"html/019_div_kard-toaster-wrap.html",
+"html/020_trecho_entre_regioes.html",
+"html/021_div_kard-stage.html",
+"html/022_trecho_entre_regioes.html",
+"html/023_footer_kard-page-end.html",
+"html/024_trecho_entre_regioes.html",
+"html/025_div_hudPanelScrim.html",
+"html/026_trecho_entre_regioes.html",
+"html/027_section_hudControlPanel.html",
+"html/028_trecho_entre_regioes.html",
+"html/029_aside_hudSidePanel.html",
+"html/030_trecho_entre_regioes.html",
+"js/006_script_orb-perfis.html",
+"html/031_trecho_entre_regioes.html",
+"js/007_script_script.html",
+"js/008_script_script.html",
+"js/009_script_particles_min_js.html",
+"js/010_script_script.html",
+"js/011_script_script.html",
+"js/012_script_script.html",
+"js/013_script_script.html",
+"js/014_script_script.html",
+"js/015_script_script.html",
+"js/016_script_script.html",
+"js/017_script_script.html",
+"js/018_script_script.html",
+"js/019_script_script.html",
+"html/032_svg_svg.html",
+"html/033_div_kchatHooks.html",
+"html/034_section_kchatNative.html",
+"html/035_div_kchatControlsStaging.html",
+"js/020_script_script.html",
+"js/021_script_script.html",
+"html/036_section_aionDashCard.html",
+"html/037_trecho_entre_regioes.html",
+"css/007_style_style.html",
+"js/022_script_script.html",
+"js/023_script_script.html",
+"js/024_script_script.html",
+"css/008_style_style.html",
+"js/025_script_script.html",
+"js/026_script_script.html",
+"html/038_trecho_entre_regioes.html",
+"js/027_script_script.html",
+"html/039_trecho_entre_regioes.html",
+"js/028_script_script.html",
+"html/040_trecho_entre_regioes.html",
+"js/029_script_script.html",
+"html/041_trecho_entre_regioes.html",
+"js/030_script_script.html",
+"css/009_style_style.html",
+"js/031_script_nebulaMindCatalog.html",
+"js/032_script_script.html",
+"js/033_script_script.html",
+"css/010_style_style.html",
+"js/034_script_script.html",
+"js/035_script_script.html",
+"html/042_trecho_entre_regioes.html",
+"js/036_script_script.html",
+"js/037_script_script.html",
+"js/038_script_script.html",
+"css/011_style_style.html",
+"js/039_script_script.html",
+"js/040_script_script.html",
+"js/041_script_script.html",
+"html/043_trecho_entre_regioes.html",
+"js/042_script_script.html",
+"html/044_trecho_entre_regioes.html",
+"js/043_script_script.html",
+"html/045_trecho_entre_regioes.html"
+];
+const RAW="https://raw.githubusercontent.com/truetruextrue/kobllux.online/main/nos/39-extracao-componentes-no24/";
+const ESP_B=640254,ESP_H="5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a";
+const $=id=>document.getElementById(id),nome=(p,i)=>"∆"+String(i+1).padStart(2,"0")+"·"+p.split("/")[0]+"·"+p.split("/")[1].replace(/^\d+_/,"").replace(/\.html$/,"");
+$("l").innerHTML=M.map((p,i)=>`<li id="d${i}">${nome(p,i)} <small>${p}</small></li>`).join("");
+let blob=null;
+async function busca(p){for(const u of[p,RAW+p]){try{const r=await fetch(u);if(r.ok)return new Uint8Array(await r.arrayBuffer())}catch(e){}}throw new Error("fetch falhou: "+p)}
+$("go").onclick=async()=>{
+  $("go").disabled=true;const partes=[];let total=0;
+  try{
+    for(let i=0;i<M.length;i++){const b=await busca(M[i]);partes.push(b);total+=b.length;
+      $("d"+i).className="ok";$("s").textContent=`${i+1}/99 ${nome(M[i],i)} · ${total}/${ESP_B} bytes`;}
+    const buf=new Uint8Array(total);let o=0;for(const b of partes){buf.set(b,o);o+=b.length}
+    const h=[...new Uint8Array(await crypto.subtle.digest("SHA-256",buf))].map(x=>x.toString(16).padStart(2,"0")).join("");
+    const ok=total===ESP_B&&h===ESP_H;
+    $("s").innerHTML=`<span class="${ok?"ok":"err"}">${ok?"✓ IDÊNTICO":"✗ DIFERENTE"}</span>\nbytes ${total} / ${ESP_B}\nsha256 ${h}\nesperado ${ESP_H}`;
+    blob=new Blob([buf],{type:"text/html"});$("dl").disabled=$("op").disabled=false;
+  }catch(e){$("s").innerHTML=`<span class="err">✗ ${e.message}</span>`}
+  $("go").disabled=false;
+};
+$("dl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="no24_remontado_delta.html";a.click()};
+$("op").onclick=()=>{$("v").innerHTML="";const f=document.createElement("iframe");f.setAttribute("sandbox","allow-scripts");f.src=URL.createObjectURL(blob);$("v").append(f)};
+</script>
+</html>
