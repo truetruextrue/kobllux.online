@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "178f0c49b1fc_04_18_8t19.md",
+ "data": "2026-12-31T23:24:51.925592+00:00",
+ "sha256_chip": "d9d4c7ce191309cc7c8486a106122a4cd048e4b42d3a0669380d98dc5cd26bab",
+ "membros": [
+  "04_18_8t19.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 4737,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "04_18_8t19.md",
+ "titulo": "04 — Ciclo de aprendizado e pensamento estruturado",
+ "bytes": 4737,
+ "linhas": 66,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

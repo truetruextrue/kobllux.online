@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "cd50c1f204f9_07_20_4duv.md",
+ "data": "2026-12-31T23:24:53.604770+00:00",
+ "sha256_chip": "20ac2390a26ec3734dff9469058a18aa38ba2353e145488f7fb3db508c946642",
+ "membros": [
+  "07_20_4duv.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 6018,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "07_20_4duv.md",
+ "titulo": "07 — DNA, VIDA e KOBLLUX fractal",
+ "bytes": 6018,
+ "linhas": 37,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

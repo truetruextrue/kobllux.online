@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:55.609237",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/08_131ede79",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/08_131ede79/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 2323,
+      "es": 562,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ea",
+        "count": 47
+      },
+      {
+        "ngram": "ativarδ",
+        "count": 37
+      },
+      {
+        "ngram": "eo",
+        "count": 29
+      },
+      {
+        "ngram": "osistema",
+        "count": 28
+      },
+      {
+        "ngram": "69",
+        "count": 28
+      },
+      {
+        "ngram": "deevolução",
+        "count": 28
+      },
+      {
+        "ngram": "36",
+        "count": 27
+      },
+      {
+        "ngram": "dosistema",
+        "count": 27
+      },
+      {
+        "ngram": "asdimensões",
+        "count": 26
+      },
+      {
+        "ngram": "conclusão9",
+        "count": 25
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 2311,
+      "es": 558,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ae",
+        "count": 47
+      },
+      {
+        "ngram": "δravita",
+        "count": 37
+      },
+      {
+        "ngram": "oe",
+        "count": 29
+      },
+      {
+        "ngram": "ametsiso",
+        "count": 28
+      },
+      {
+        "ngram": "96",
+        "count": 28
+      },
+      {
+        "ngram": "oãçuloveed",
+        "count": 28
+      },
+      {
+        "ngram": "63",
+        "count": 27
+      },
+      {
+        "ngram": "ametsisod",
+        "count": 27
+      },
+      {
+        "ngram": "seõsnemidsa",
+        "count": 26
+      },
+      {
+        "ngram": "9oãsulcnoc",
+        "count": 25
+      }
+    ]
+  },
+  "seal": "∆7"
+}

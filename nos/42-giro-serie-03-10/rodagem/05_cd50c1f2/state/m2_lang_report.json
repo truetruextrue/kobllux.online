@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:53.315472",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/05_cd50c1f2",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/05_cd50c1f2/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 263,
+      "es": 71,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "espaçoe",
+        "count": 13
+      },
+      {
+        "ngram": "formaviva",
+        "count": 11
+      },
+      {
+        "ngram": "aenergia",
+        "count": 8
+      },
+      {
+        "ngram": "aforma",
+        "count": 8
+      },
+      {
+        "ngram": "vivaentre",
+        "count": 8
+      },
+      {
+        "ngram": "etempo",
+        "count": 7
+      },
+      {
+        "ngram": "ativardna",
+        "count": 7
+      },
+      {
+        "ngram": "entreo",
+        "count": 7
+      },
+      {
+        "ngram": "eo",
+        "count": 7
+      },
+      {
+        "ngram": "davida",
+        "count": 7
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 251,
+      "es": 67,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "eoçapse",
+        "count": 13
+      },
+      {
+        "ngram": "avivamrof",
+        "count": 11
+      },
+      {
+        "ngram": "aigrenea",
+        "count": 8
+      },
+      {
+        "ngram": "ertneaviv",
+        "count": 8
+      },
+      {
+        "ngram": "amrofa",
+        "count": 8
+      },
+      {
+        "ngram": "opmete",
+        "count": 7
+      },
+      {
+        "ngram": "andravita",
+        "count": 7
+      },
+      {
+        "ngram": "oe",
+        "count": 7
+      },
+      {
+        "ngram": "oertne",
+        "count": 7
+      },
+      {
+        "ngram": "xullboko",
+        "count": 7
+      }
+    ]
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:51.694955",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/02_178f0c49",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/02_178f0c49/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 222,
+      "es": 44,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "redesneurais",
+        "count": 8
+      },
+      {
+        "ngram": "dosistema",
+        "count": 8
+      },
+      {
+        "ngram": "depensamento",
+        "count": 4
+      },
+      {
+        "ngram": "pensamentoestruturado",
+        "count": 4
+      },
+      {
+        "ngram": "umciclo",
+        "count": 4
+      },
+      {
+        "ngram": "dedados",
+        "count": 4
+      },
+      {
+        "ngram": "neuraise",
+        "count": 4
+      },
+      {
+        "ngram": "ciclode",
+        "count": 4
+      },
+      {
+        "ngram": "processamento",
+        "count": 4
+      },
+      {
+        "ngram": "expansãoe",
+        "count": 4
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 211,
+      "es": 41,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "siaruenseder",
+        "count": 8
+      },
+      {
+        "ngram": "ametsisod",
+        "count": 8
+      },
+      {
+        "ngram": "edolcic",
+        "count": 4
+      },
+      {
+        "ngram": "olcicmu",
+        "count": 4
+      },
+      {
+        "ngram": "esiaruen",
+        "count": 4
+      },
+      {
+        "ngram": "sodaded",
+        "count": 4
+      },
+      {
+        "ngram": "odaruturtseotnemasnep",
+        "count": 4
+      },
+      {
+        "ngram": "otnemasneped",
+        "count": 4
+      },
+      {
+        "ngram": "otnemassecorp",
+        "count": 4
+      },
+      {
+        "ngram": "eoãsnapxe",
+        "count": 4
+      }
+    ]
+  },
+  "seal": "∆7"
+}

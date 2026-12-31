@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "33b20b0ed246_09_17_gunz.md",
+ "data": "2026-12-31T23:24:54.988698+00:00",
+ "sha256_chip": "be0daf17ed54c4d7ba3a199ab3ed04087c4674717df15ee6b8786fc4f15f1628",
+ "membros": [
+  "09_17_gunz.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 12141,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "09_17_gunz.md",
+ "titulo": "09 — KOBLLUX: vocabulário e dez dimensões",
+ "bytes": 12141,
+ "linhas": 93,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

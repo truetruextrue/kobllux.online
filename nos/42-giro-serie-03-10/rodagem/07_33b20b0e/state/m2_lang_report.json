@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:54.505086",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/07_33b20b0e",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/07_33b20b0e/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 554,
+      "es": 141,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dosistema",
+        "count": 12
+      },
+      {
+        "ngram": "interaçãoentre",
+        "count": 8
+      },
+      {
+        "ngram": "ea",
+        "count": 8
+      },
+      {
+        "ngram": "espaçotempo",
+        "count": 8
+      },
+      {
+        "ngram": "deevolução",
+        "count": 8
+      },
+      {
+        "ngram": "todasas",
+        "count": 7
+      },
+      {
+        "ngram": "ondeo",
+        "count": 7
+      },
+      {
+        "ngram": "vocabuláriopróprio",
+        "count": 6
+      },
+      {
+        "ngram": "aevolução",
+        "count": 6
+      },
+      {
+        "ngram": "eo",
+        "count": 6
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 543,
+      "es": 138,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ametsisod",
+        "count": 12
+      },
+      {
+        "ngram": "ae",
+        "count": 8
+      },
+      {
+        "ngram": "ertneoãçaretni",
+        "count": 8
+      },
+      {
+        "ngram": "opmetoçapse",
+        "count": 8
+      },
+      {
+        "ngram": "oãçuloveed",
+        "count": 8
+      },
+      {
+        "ngram": "sasadot",
+        "count": 7
+      },
+      {
+        "ngram": "oedno",
+        "count": 7
+      },
+      {
+        "ngram": "oãçulovea",
+        "count": 6
+      },
+      {
+        "ngram": "oirpórpoirálubacov",
+        "count": 6
+      },
+      {
+        "ngram": "mued",
+        "count": 6
+      }
+    ]
+  },
+  "seal": "∆7"
+}

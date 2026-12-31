@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:50.908422",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/01_8dcfb5a4",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/01_8dcfb5a4/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 305,
+      "es": 88,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oaprendizado",
+        "count": 10
+      },
+      {
+        "ngram": "fluxoenergético",
+        "count": 9
+      },
+      {
+        "ngram": "dosistema",
+        "count": 9
+      },
+      {
+        "ngram": "redesneurais",
+        "count": 8
+      },
+      {
+        "ngram": "ofluxo",
+        "count": 8
+      },
+      {
+        "ngram": "deexpansão",
+        "count": 6
+      },
+      {
+        "ngram": "deenergia",
+        "count": 5
+      },
+      {
+        "ngram": "expansãoe",
+        "count": 5
+      },
+      {
+        "ngram": "econtração",
+        "count": 5
+      },
+      {
+        "ngram": "evoluçãodo",
+        "count": 4
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 293,
+      "es": 85,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "odazidnerpao",
+        "count": 10
+      },
+      {
+        "ngram": "ocitégreneoxulf",
+        "count": 9
+      },
+      {
+        "ngram": "ametsisod",
+        "count": 9
+      },
+      {
+        "ngram": "oxulfo",
+        "count": 8
+      },
+      {
+        "ngram": "siaruenseder",
+        "count": 8
+      },
+      {
+        "ngram": "oãsnapxeed",
+        "count": 6
+      },
+      {
+        "ngram": "oãçartnoce",
+        "count": 5
+      },
+      {
+        "ngram": "eoãsnapxe",
+        "count": 5
+      },
+      {
+        "ngram": "aigreneed",
+        "count": 5
+      },
+      {
+        "ngram": "lativaigrene",
+        "count": 4
+      }
+    ]
+  },
+  "seal": "∆7"
+}

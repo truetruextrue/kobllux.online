@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:52.726578",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/04_05a2ed0d",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/04_05a2ed0d/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 316,
+      "es": 71,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ativarδ",
+        "count": 13
+      },
+      {
+        "ngram": "fórmulaativar",
+        "count": 10
+      },
+      {
+        "ngram": "espaçoe",
+        "count": 7
+      },
+      {
+        "ngram": "etempo",
+        "count": 6
+      },
+      {
+        "ngram": "umciclo",
+        "count": 6
+      },
+      {
+        "ngram": "modulaçãodo",
+        "count": 5
+      },
+      {
+        "ngram": "doespaço",
+        "count": 5
+      },
+      {
+        "ngram": "δinterdimensionalidade",
+        "count": 5
+      },
+      {
+        "ngram": "ainteração",
+        "count": 5
+      },
+      {
+        "ngram": "interaçãoentre",
+        "count": 5
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 304,
+      "es": 68,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "δravita",
+        "count": 13
+      },
+      {
+        "ngram": "ravitaalumróf",
+        "count": 10
+      },
+      {
+        "ngram": "eoçapse",
+        "count": 7
+      },
+      {
+        "ngram": "opmete",
+        "count": 6
+      },
+      {
+        "ngram": "olcicmu",
+        "count": 6
+      },
+      {
+        "ngram": "oãçaretnia",
+        "count": 5
+      },
+      {
+        "ngram": "edadilanoisnemidretniδ",
+        "count": 5
+      },
+      {
+        "ngram": "oçapseod",
+        "count": 5
+      },
+      {
+        "ngram": "odoãçaludom",
+        "count": 5
+      },
+      {
+        "ngram": "oçapseertne",
+        "count": 5
+      }
+    ]
+  },
+  "seal": "∆7"
+}

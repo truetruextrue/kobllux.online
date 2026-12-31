@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:52.191447",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/03_c46deaa9",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/03_c46deaa9/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 439,
+      "es": 116,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "meio6",
+        "count": 18
+      },
+      {
+        "ngram": "início3",
+        "count": 16
+      },
+      {
+        "ngram": "conclusão9",
+        "count": 15
+      },
+      {
+        "ngram": "ea",
+        "count": 10
+      },
+      {
+        "ngram": "dociclo",
+        "count": 10
+      },
+      {
+        "ngram": "3meio",
+        "count": 8
+      },
+      {
+        "ngram": "ocorpo",
+        "count": 7
+      },
+      {
+        "ngram": "espaçotempo",
+        "count": 6
+      },
+      {
+        "ngram": "afórmula",
+        "count": 6
+      },
+      {
+        "ngram": "parao",
+        "count": 6
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 427,
+      "es": 113,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "6oiem",
+        "count": 18
+      },
+      {
+        "ngram": "3oicíni",
+        "count": 16
+      },
+      {
+        "ngram": "9oãsulcnoc",
+        "count": 15
+      },
+      {
+        "ngram": "ae",
+        "count": 10
+      },
+      {
+        "ngram": "olcicod",
+        "count": 10
+      },
+      {
+        "ngram": "oiem3",
+        "count": 7
+      },
+      {
+        "ngram": "opmetoçapse",
+        "count": 6
+      },
+      {
+        "ngram": "oiemo",
+        "count": 6
+      },
+      {
+        "ngram": "alumrófa",
+        "count": 6
+      },
+      {
+        "ngram": "oarap",
+        "count": 6
+      }
+    ]
+  },
+  "seal": "∆7"
+}

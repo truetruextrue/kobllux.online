@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:24:53.890609",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/06_05ea9864",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_3_2026-12-31/rodagem/06_05ea9864/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 107,
+      "es": 22,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "opresente",
+        "count": 3
+      },
+      {
+        "ngram": "ofuturo",
+        "count": 3
+      },
+      {
+        "ngram": "organizaa",
+        "count": 2
+      },
+      {
+        "ngram": "umaestrutura",
+        "count": 2
+      },
+      {
+        "ngram": "baseadana",
+        "count": 2
+      },
+      {
+        "ngram": "chave3",
+        "count": 2
+      },
+      {
+        "ngram": "36",
+        "count": 2
+      },
+      {
+        "ngram": "69",
+        "count": 2
+      },
+      {
+        "ngram": "opassado",
+        "count": 2
+      },
+      {
+        "ngram": "eo",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 95,
+      "es": 19,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "orutufo",
+        "count": 3
+      },
+      {
+        "ngram": "etneserpo",
+        "count": 3
+      },
+      {
+        "ngram": "edsolcic",
+        "count": 2
+      },
+      {
+        "ngram": "solcicso",
+        "count": 2
+      },
+      {
+        "ngram": "aarap",
+        "count": 2
+      },
+      {
+        "ngram": "otcapmie",
+        "count": 2
+      },
+      {
+        "ngram": "seõçamrofnied",
+        "count": 2
+      },
+      {
+        "ngram": "oomoc",
+        "count": 2
+      },
+      {
+        "ngram": "oe",
+        "count": 2
+      },
+      {
+        "ngram": "odassapo",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

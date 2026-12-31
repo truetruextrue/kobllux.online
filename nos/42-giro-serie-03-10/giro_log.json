@@ -1,0 +1,365 @@
+{
+ "data": "2026-12-31T23:24:56.005509+00:00",
+ "recebidos": 8,
+ "arquivos": [
+  {
+   "n": 1,
+   "arquivo": "03_19_cs7u.md",
+   "nome_curto": "03_aprendizado_multidimensional",
+   "titulo": "03 — Aprendizado multidimensional e dez dimensões",
+   "bytes": 7340,
+   "linhas": 33,
+   "sha256": "8dcfb5a41960fecb6e64acdb66576ad2c4267957bf9ccace3b4c11dd56ac0967",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 0,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/01_8dcfb5a4",
+   "chip_sha256": "3482d43623b013782dd406c5e7fcd74d4f30f79373c6f058a11870f9a181e2d8",
+   "arquivos_chip": [
+    "8dcfb5a41960_03_19_cs7u.md.chip.json",
+    "8dcfb5a41960_03_19_cs7u.md.chip.ascii.txt",
+    "8dcfb5a41960_03_19_cs7u.md.chip.bin",
+    "8dcfb5a41960_03_19_cs7u.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/01_03_aprendizado_multidimensional"
+  },
+  {
+   "n": 2,
+   "arquivo": "04_18_8t19.md",
+   "nome_curto": "04_ciclo_aprendizado",
+   "titulo": "04 — Ciclo de aprendizado e pensamento estruturado",
+   "bytes": 4737,
+   "linhas": 66,
+   "sha256": "178f0c49b1fcc91f45fa790a10c7d0c34c4224f5b169c65588a5429fe1cd4ee9",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 1,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/02_178f0c49",
+   "chip_sha256": "d9d4c7ce191309cc7c8486a106122a4cd048e4b42d3a0669380d98dc5cd26bab",
+   "arquivos_chip": [
+    "178f0c49b1fc_04_18_8t19.md.chip.json",
+    "178f0c49b1fc_04_18_8t19.md.chip.ascii.txt",
+    "178f0c49b1fc_04_18_8t19.md.chip.bin",
+    "178f0c49b1fc_04_18_8t19.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/02_04_ciclo_aprendizado"
+  },
+  {
+   "n": 3,
+   "arquivo": "05_23_tcy6.md",
+   "nome_curto": "05_inicio3_meio6_conclusao9",
+   "titulo": "05 — Fórmula Início 3, Meio 6, Conclusão 9",
+   "bytes": 8619,
+   "linhas": 81,
+   "sha256": "c46deaa961da5c17e954709448b36ce31bb4adbd798c61dc0182c3e1ee7040c4",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 3,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/03_c46deaa9",
+   "chip_sha256": "3eb21f6463588f869e3f02ed54cfbcbf4b0284401ef061f466673f8133fd5733",
+   "arquivos_chip": [
+    "c46deaa961da_05_23_tcy6.md.chip.json",
+    "c46deaa961da_05_23_tcy6.md.chip.ascii.txt",
+    "c46deaa961da_05_23_tcy6.md.chip.bin",
+    "c46deaa961da_05_23_tcy6.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/03_05_inicio3_meio6_conclusao9"
+  },
+  {
+   "n": 4,
+   "arquivo": "06_24_6fs7.md",
+   "nome_curto": "06_ativar_delta_interdimensional",
+   "titulo": "06 — Ativar Δ e interdimensionalidade",
+   "bytes": 5795,
+   "linhas": 61,
+   "sha256": "05a2ed0d2d25570cf5929c0d69632288cc884f7b9363a1d37b9e1876901ebe8e",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 15,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/04_05a2ed0d",
+   "chip_sha256": "8690c2878c1dc6a4fa51e934dc680e08a1308d2403c1dae0b1c8a817915eccf3",
+   "arquivos_chip": [
+    "05a2ed0d2d25_06_24_6fs7.md.chip.json",
+    "05a2ed0d2d25_06_24_6fs7.md.chip.ascii.txt",
+    "05a2ed0d2d25_06_24_6fs7.md.chip.bin",
+    "05a2ed0d2d25_06_24_6fs7.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/04_06_ativar_delta_interdimensional"
+  },
+  {
+   "n": 5,
+   "arquivo": "07_20_4duv.md",
+   "nome_curto": "07_dna_vida_kobllux",
+   "titulo": "07 — DNA, VIDA e KOBLLUX fractal",
+   "bytes": 6018,
+   "linhas": 37,
+   "sha256": "cd50c1f204f9aa4507c54a0312c2c4f3bb6b878cb55dfd99771e9cd6d15c167f",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 14,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/05_cd50c1f2",
+   "chip_sha256": "20ac2390a26ec3734dff9469058a18aa38ba2353e145488f7fb3db508c946642",
+   "arquivos_chip": [
+    "cd50c1f204f9_07_20_4duv.md.chip.json",
+    "cd50c1f204f9_07_20_4duv.md.chip.ascii.txt",
+    "cd50c1f204f9_07_20_4duv.md.chip.bin",
+    "cd50c1f204f9_07_20_4duv.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/05_07_dna_vida_kobllux"
+  },
+  {
+   "n": 6,
+   "arquivo": "08_21_gzl9.md",
+   "nome_curto": "08_chave_369",
+   "titulo": "08 — Chave 3 | 6 | 9: tempo, biologia e espiritualidade",
+   "bytes": 2239,
+   "linhas": 25,
+   "sha256": "05ea9864f6cd1a366e2681bab70a391dca32f15cb99a1ef0f03bc851ff4d968f",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 1,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/06_05ea9864",
+   "chip_sha256": "b62c291deebc985644bff51c6685b844631ea682e97f456fa4fda15f1baa6cd2",
+   "arquivos_chip": [
+    "05ea9864f6cd_08_21_gzl9.md.chip.json",
+    "05ea9864f6cd_08_21_gzl9.md.chip.ascii.txt",
+    "05ea9864f6cd_08_21_gzl9.md.chip.bin",
+    "05ea9864f6cd_08_21_gzl9.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/06_08_chave_369"
+  },
+  {
+   "n": 7,
+   "arquivo": "09_17_gunz.md",
+   "nome_curto": "09_kobllux_dez_dimensoes",
+   "titulo": "09 — KOBLLUX: vocabulário e dez dimensões",
+   "bytes": 12141,
+   "linhas": 93,
+   "sha256": "33b20b0ed2461bc504923fa09c2426e14e80be3745a9846268959efe8d166057",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 9,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/07_33b20b0e",
+   "chip_sha256": "be0daf17ed54c4d7ba3a199ab3ed04087c4674717df15ee6b8786fc4f15f1628",
+   "arquivos_chip": [
+    "33b20b0ed246_09_17_gunz.md.chip.json",
+    "33b20b0ed246_09_17_gunz.md.chip.ascii.txt",
+    "33b20b0ed246_09_17_gunz.md.chip.bin",
+    "33b20b0ed246_09_17_gunz.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/07_09_kobllux_dez_dimensoes"
+  },
+  {
+   "n": 8,
+   "arquivo": "10_22_4svo.md",
+   "nome_curto": "10_sistema_kobllux_ciclos",
+   "titulo": "10 — O Sistema KOBLLUX: Ciclos, Dimensões e Vida",
+   "bytes": 56715,
+   "linhas": 288,
+   "sha256": "131ede79811fe2f7aec878a3455d94efc20c42eaec7e35a3597317b77514b80e",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 64,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/08_131ede79",
+   "chip_sha256": "66d9ad826a4aefad9d864a67ccca0f7fc5ffd78d9242f5d5586536ae5ad8e42b",
+   "arquivos_chip": [
+    "131ede79811f_10_22_4svo.md.chip.json",
+    "131ede79811f_10_22_4svo.md.chip.ascii.txt",
+    "131ede79811f_10_22_4svo.md.chip.bin",
+    "131ede79811f_10_22_4svo.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/08_10_sistema_kobllux_ciclos"
+  }
+ ],
+ "chip_conjunto_sha256": "d75b1e8e16d6d362319230b062f9346ce0c5d4bee7fe39f4081588523856a33f",
+ "arquivos_chip_conjunto": [
+  "giro_8_arquivos_3_2026-12-31_conjunto.chip.json",
+  "giro_8_arquivos_3_2026-12-31_conjunto.chip.ascii.txt",
+  "giro_8_arquivos_3_2026-12-31_conjunto.chip.bin",
+  "giro_8_arquivos_3_2026-12-31_conjunto.chip.bits.txt"
+ ]
+}

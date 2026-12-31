@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "05a2ed0d2d25_06_24_6fs7.md",
+ "data": "2026-12-31T23:24:53.091662+00:00",
+ "sha256_chip": "8690c2878c1dc6a4fa51e934dc680e08a1308d2403c1dae0b1c8a817915eccf3",
+ "membros": [
+  "06_24_6fs7.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 5795,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "06_24_6fs7.md",
+ "titulo": "06 — Ativar Δ e interdimensionalidade",
+ "bytes": 5795,
+ "linhas": 61,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

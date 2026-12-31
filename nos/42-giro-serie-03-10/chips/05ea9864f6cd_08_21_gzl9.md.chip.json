@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "05ea9864f6cd_08_21_gzl9.md",
+ "data": "2026-12-31T23:24:54.202570+00:00",
+ "sha256_chip": "b62c291deebc985644bff51c6685b844631ea682e97f456fa4fda15f1baa6cd2",
+ "membros": [
+  "08_21_gzl9.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 2239,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "08_21_gzl9.md",
+ "titulo": "08 — Chave 3 | 6 | 9: tempo, biologia e espiritualidade",
+ "bytes": 2239,
+ "linhas": 25,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

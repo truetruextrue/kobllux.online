@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "c46deaa961da_05_23_tcy6.md",
+ "data": "2026-12-31T23:24:52.424023+00:00",
+ "sha256_chip": "3eb21f6463588f869e3f02ed54cfbcbf4b0284401ef061f466673f8133fd5733",
+ "membros": [
+  "05_23_tcy6.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 8619,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "05_23_tcy6.md",
+ "titulo": "05 — Fórmula Início 3, Meio 6, Conclusão 9",
+ "bytes": 8619,
+ "linhas": 81,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

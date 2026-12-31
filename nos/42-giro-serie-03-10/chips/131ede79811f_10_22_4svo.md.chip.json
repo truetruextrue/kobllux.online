@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "131ede79811f_10_22_4svo.md",
+ "data": "2026-12-31T23:24:55.998669+00:00",
+ "sha256_chip": "66d9ad826a4aefad9d864a67ccca0f7fc5ffd78d9242f5d5586536ae5ad8e42b",
+ "membros": [
+  "10_22_4svo.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 56715,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "10_22_4svo.md",
+ "titulo": "10 — O Sistema KOBLLUX: Ciclos, Dimensões e Vida",
+ "bytes": 56715,
+ "linhas": 288,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

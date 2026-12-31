@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "8dcfb5a41960_03_19_cs7u.md",
+ "data": "2026-12-31T23:24:51.423810+00:00",
+ "sha256_chip": "3482d43623b013782dd406c5e7fcd74d4f30f79373c6f058a11870f9a181e2d8",
+ "membros": [
+  "03_19_cs7u.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 7340,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "03_19_cs7u.md",
+ "titulo": "03 — Aprendizado multidimensional e dez dimensões",
+ "bytes": 7340,
+ "linhas": 33,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}
