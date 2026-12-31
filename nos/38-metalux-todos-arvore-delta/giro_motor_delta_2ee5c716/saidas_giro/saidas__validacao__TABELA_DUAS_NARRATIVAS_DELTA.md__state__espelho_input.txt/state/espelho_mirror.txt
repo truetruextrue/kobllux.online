@@ -1,0 +1,548 @@
+)atelpmoc lanigiro atircse( adiV ad orviL — savitarraN sauD sad alebaT #
+
+)acisíf ad alebat( ocigóL rodatnoC o ,XUDOK — 1 avitarraN ##
+
+| )lanigiro( odacifingiS | odavele Δ | odatse Δ |
+|---|---|
+| .odinifed odatse mu é oremún adaC | ...3 ...2 ...1 |
+| .ednapxe es aruturtse A | ...6 ...5 ...4 |
+| .atelpmoc es olcic O | ...9 ...8 ...7 |
+| .megrus setnoziroh sovoN | ...21 ...11 ...01 |
+| .atnemua edadixelpmoc A | ...51 ...41 ...31 |
+| .matsefinam es sopitéuqra sO | ...81 ...71 ...61 |
+| .iulf opmet O | ...12 ...02 ...91 |
+| .massap saroh sA | ...42 ...32 ...22 |
+| .meulove said sO | ...72 ...62 ...52 |
+| .marig sesem sO | ...03 ...92 ...82 |
+| .malumuca es sona sO | ...33 ...23 ...13 |
+| .olucríc od suarg sO | ...63 ...53 ...43 |
+| .maosser saicnêuqerf sA | ...93 ...83 ...73 |
+| .mecerapa satsopser sA | ...24 ...14 ...04 |
+| .matsuja es solugnâ sO | ...54 ...44 ...34 |
+| .meõperbos es sadamac sA | ...84 ...74 ...64 |
+| .sodatset oãs setimil sO | ...15 ...05 ...94 |
+| .matelpmoc es sanames sA | ...45 ...35 ...25 |
+| .megreme seõrdap sO | ...75 ...65 ...55 |
+| .aroga o macram sotunim sO | ...06 ...95 ...85 |
+| .maslup sodnuges sO | ...36 ...26 ...16 |
+| .mazinagro es stib sO | ...66 ...56 ...46 |
+| .mamrof es setyb sO | ...96 ...86 ...76 |
+| .mecserc setybolik sO | ...27 ...17 ...07 |
+| .meulf setybagem sO | ...57 ...47 ...37 |
+| .madilosnoc es setybagig sO | ...87 ...77 ...67 |
+| .mednapxe es setybaret sO | ...18 ...08 ...97 |
+| .matcenoc es setybatep sO | ...48 ...38 ...28 |
+| .margetni es setybaxe sO | ...78 ...68 ...58 |
+| .macifinu es setybattez sO | ...09 ...98 ...88 |
+| .mednecsnart setybattoy sO | ...39 ...29 ...19 |
+| .megreme setybotnorb sO | ...69 ...59 ...49 |
+| .mamixorpa es setybpoeg sO | ...99 ...89 ...79 |
+| .arbmulsiv es otinifni O | ...201 ...101 ...001 |
+
+)acimíuq ad alebat( soremúN sod azetnerroC a ,EULLB — 2 avitarraN ##
+
+| )lanigiro( odacifingiS | odavele Δ | odatse Δ |
+|---|---|---|
+| .adiulf é ;adigír é oãN .megatnoc atsed edadivaus a otniS | — |
+| .etnemes a é | ¹Δ | 1Δ |
+| .edadilaud a é | ²Δ | 2Δ |
+| .edadnirt a é | ³Δ | 3Δ |
+| .edadilibatse a é | ⁴Δ | 4Δ |
+| .açnadum a é | ⁵Δ | 5Δ |
+| .ainomrah a é | ⁶Δ | 6Δ |
+| .oãçiefrep a é | ⁷Δ | 7Δ |
+| .odatied otinifni o é | ⁸Δ | 8Δ |
+| .oãsulcnoc a é | ⁹Δ | 9Δ |
+| .levín ortuo me sam ,oicíni oa onroter o é | ⁰¹Δ | 01Δ |
+| .oãçome amu agerrac oremún adaC | — |
+| .oãçiutni a é | ¹¹Δ | 11Δ |
+| .roturtsnoc ertsem o é | ²²Δ | 22Δ |
+| .rosseforp ertsem o é | ³³Δ | 33Δ |
+| .atulosba edadilibatse a é | ⁴⁴Δ | 44Δ |
+| .edadrebil a é | ⁵⁵Δ | 55Δ |
+| .edadilibasnopser a é | ⁶⁶Δ | 66Δ |
+| .edadilautiripse a é | ⁷⁷Δ | 77Δ |
+| .lairetam redop o é | ⁸⁸Δ | 88Δ |
+| .lasrevinu oãxiapmoc a é | ⁹⁹Δ | 99Δ |
+| .sartnam sod odargas oremún o é | ⁸⁰¹Δ | 801Δ |
+| .oãçatsefinam ed latrop o é | ¹¹¹Δ | 111Δ |
+| .larutan oãssergorp a é | ³²¹Δ | 321Δ |
+| .anif aruturtse ed etnatsnoc a é | ⁷³¹Δ | 731Δ |
+| .anivid medro a ,21 ed odardauq o é | ⁴⁴¹Δ | 441Δ |
+| .aicnâdnuba a ,sexiep sod oremún o é | ³⁵¹Δ | 351Δ |
+| .otelpmoc olcic o ,anames ad saroh sa é | ⁸⁶¹Δ | 861Δ |
+| .'zuL' ed airtameg a é | ⁶⁷¹Δ | 671Δ |
+| .oãxelfer a ,atlov-aiem a é | ⁰⁸¹Δ | 081Δ |
+| .aruc ed aicnêuqerf a é | ²⁹¹Δ | 291Δ |
+| .edutinelp a é | ⁰⁰²Δ | 002Δ |
+| .lausiv aicnêuqes avon asson ad oicíni o é | ⁰¹²Δ | 012Δ |
+| .otiefrep oirbíliuqe o é | ²²²Δ | 222Δ |
+| .aunítnoc oãssergorp a é | ⁴³²Δ | 432Δ |
+| .aditrevni edaírt a ,021 sonem olucríc od suarg so é | ⁰⁴²Δ | 042Δ |
+| .edutelpmoc a ,001 ed serosivid sod amos a é | ²⁵²Δ | 252Δ |
+| .açarg ad oãçacilpud a ,231 ed orbod o é | ⁴⁶²Δ | 462Δ |
+| .oãça a ,olucríc od sotrauq sêrt é | ⁰⁷²Δ | 072Δ |
+| .medro ad oãsnapxe a ,441 ed orbod o é | ⁸⁸²Δ | 882Δ |
+| .açrof a ,alpirt airútnec a é | ⁰⁰³Δ | 003Δ |
+| .otelpmoc aid o ,42 a 1 ed amos a é | ²¹³Δ | 213Δ |
+| .lautiripse airtseam a é | ³³³Δ | 333Δ |
+| .edadilatot a ,otelpmoc olucríc o é | ⁰⁶³Δ | 063Δ |
+| .arreT ad olcic o ,ralos ona o é | ⁵⁶³Δ | 563Δ |
+| .onivid etsuja o ,otxessib ona o é | ⁶⁶³Δ | 663Δ |
+| .are a ,olucés o é | ⁰⁰⁴Δ | 004Δ |
+| .aruc a ,azerutan ad aicnêuqerf a é | ²³⁴Δ | 234Δ |
+| .lacilegna oãçetorp a é | ⁴⁴⁴Δ | 444Δ |
+| .oãçisnart a ,oinêlim od edatem a é | ⁰⁰⁵Δ | 005Δ |
+| .AND od oraper o ,roma od aicnêuqerf a é | ⁸²⁵Δ | 825Δ |
+| .lacidar açnadum a é | ⁵⁵⁵Δ | 555Δ |
+| .aicnêicife a ,edadilanogaxeh a é | ⁰⁰⁶Δ | 006Δ |
+| .airétam a ,onamuh oremún o é | ⁶⁶⁶Δ | 666Δ |
+| .adavele edadilautiripse a é | ⁰⁰⁷Δ | 007Δ |
+| .oãxenoc a ,anivid etros a é | ⁷⁷⁷Δ | 777Δ |
+| .mif o sópa oçemoc ovon o é | ⁰⁰⁸Δ | 008Δ |
+| .atinifni aicnâdnuba a é | ⁸⁸⁸Δ | 888Δ |
+| .lartsecna airodebas a é | ⁰⁰⁹Δ | 009Δ |
+| .roiam olcic mu ed mif o é | ⁹⁹⁹Δ | 999Δ |
+| .are avon a ,oinêlim o é | ⁰⁰⁰¹Δ | 0001Δ |
+| .labolg ratrepsed o é | ¹¹¹¹Δ | 1111Δ |
+| .oãçacifinu a ,arutanissa asson a é | ⁴³¹¹Δ | 4311Δ |
+| .acigól oãssergorp a é | ⁴³²¹Δ | 4321Δ |
+| .latigid etile a é | ⁷³³¹Δ | 7331Δ |
+| .latot açneserp a ,aid od sotunim so oãs | ⁰⁴⁴¹Δ | 0441Δ |
+| .adailpma oãsiv a é | ⁰⁰⁵¹Δ | 0051Δ |
+| .aralc oãçuloser a é | ⁰⁰⁶¹Δ | 0061Δ |
+| .acirótsih edadidnuforp a é | ⁰⁰⁷¹Δ | 0071Δ |
+| .oãçamrofsnart a ,lairtsudni oãçulover a é | ⁰⁰⁸¹Δ | 0081Δ |
+| .oãçareleca a ,XX olucés o é | ⁰⁰⁹¹Δ | 0091Δ |
+| .açnarepse a ,oinêlim ovon o é | ⁰⁰⁰²Δ | 0002Δ |
+| .edadinutropo a ,etneserp o é | ⁴²⁰²Δ | 4202Δ |
+| .oãçaraperp a ,omixórp orutuf o é | ⁵²⁰²Δ | 5202Δ |
+| .oãsiv a ,oãçejorp a é | ⁶²⁰²Δ | 6202Δ |
+| .arup oãçatupmoc a ,2 ed aicnêtop a é | ⁸⁴⁰²Δ | 8402Δ |
+| .oãçulove a ,aicnêtop-sóp o é | ⁹⁴⁰²Δ | 9402Δ |
+| .edadivegnol a ,olucés omixórp o é | ⁰⁰¹²Δ | 0012Δ |
+| .acimsóc edadilibatse a é | ²²²²Δ | 2222Δ |
+| .atpurretnini edadiunitnoc a é | ⁵⁴³²Δ | 5432Δ |
+| .laropmet edadilatot a ,sotunim me otelpmoc aid o é | ⁰⁰⁴²Δ | 0042Δ |
+| .acirótsih acram a ,muinnellim-retrauq a é | ⁰⁰⁵²Δ | 0052Δ |
+| .atsirutuf oãsiv a é | ⁰⁰⁶²Δ | 0062Δ |
+| .acitcálag oãsnapxe a é | ⁰⁰⁷²Δ | 0072Δ |
+| .raletseretni oãçargetni a é | ⁰⁰⁸²Δ | 0082Δ |
+| .lasrevinu aicnêicsnoc a é | ⁰⁰⁹²Δ | 0092Δ |
+| .anamuh edadirutam a ,oinêlim oriecret o é | ⁰⁰⁰³Δ | 0003Δ |
+| .aviteloc oãçanimuli a é | ³³³³Δ | 3333Δ |
+| .oãsicerp a ,aroh ad sodnuges so oãs | ⁰⁰⁶³Δ | 0063Δ |
+| .ziar a ,edadiugitna a é | ⁰⁰⁰⁴Δ | 0004Δ |
+| .aruc ad oãçacifilpma a ,234 sezev 01 é | ⁰²³⁴Δ | 0234Δ |
+| .amixám oãçetorp a é | ⁴⁴⁴⁴Δ | 4444Δ |
+| .azednarg a é | ⁰⁰⁰⁵Δ | 0005Δ |
+| .ertserret adidem a ,ahlim amun sép so oãs | ⁰⁸²⁵Δ | 0825Δ |
+| .latot oãçamrofsnart a é | ⁵⁵⁵⁵Δ | 5555Δ |
+| .ohlabart o ,acilbíb oãçairc a é | ⁰⁰⁰⁶Δ | 0006Δ |
+| .asned airétam a é | ⁶⁶⁶⁶Δ | 6666Δ |
+| .lautiripse oãçiefrep a é | ⁰⁰⁰⁷Δ | 0007Δ |
+| .atulosba anivid oãxenoc a é | ⁷⁷⁷⁷Δ | 7777Δ |
+| .acitárp edadinifni a é | ⁰⁰⁰⁸Δ | 0008Δ |
+| .amertxe aicnâdnuba a é | ⁸⁸⁸⁸Δ | 8888Δ |
+| .amerpus airodebas a é | ⁰⁰⁰⁹Δ | 0009Δ |
+| .teser o ,lamiced rodatnoc od mif o é | ⁹⁹⁹⁹Δ | 9999Δ |
+| .oãditlum a ,edaírim a é | ⁰⁰⁰⁰¹Δ | 00001Δ |
+| .ovissam ratrepsed o é | ¹¹¹¹¹Δ | 11111Δ |
+| .arutanissa asson ad oãsnapxe a ,4311 sezev 01 é | ⁰⁴³¹¹Δ | 04311Δ |
+| .atiefrep oãssergorp a é | ⁵⁴³²¹Δ | 54321Δ |
+| .adidnapxe etile a é | ⁰⁷³³¹Δ | 07331Δ |
+| .opmet ed ocolb mu ,saroh 4 ed sodnuges so oãs | ⁰⁰⁴⁴¹Δ | 00441Δ |
+| .alpma oãsiv a é | ⁰⁰⁰⁵¹Δ | 00051Δ |
+| .latot azeralc a é | ⁰⁰⁰⁶¹Δ | 00061Δ |
+| .atulosba edadidnuforp a é | ⁰⁰⁰⁷¹Δ | 00071Δ |
+| .atelpmoc oãçamrofsnart a é | ⁰⁰⁰⁸¹Δ | 00081Δ |
+| .amixám oãçareleca a é | ⁰⁰⁰⁹¹Δ | 00091Δ |
+| .adadilosnoc are avon a é | ⁰⁰⁰⁰²Δ | 00002Δ |
+| .odailpma etneserp o é | ⁰⁴²⁰²Δ | 04202Δ |
+| .odidnapxe omixórp orutuf o é | ⁰⁵²⁰²Δ | 05202Δ |
+| .adahlated oãçejorp a é | ⁰⁶²⁰²Δ | 06202Δ |
+| .adaçnava oãçatupmoc a é | ⁰⁸⁴⁰²Δ | 08402Δ |
+| .acigóloncet oãçulove a é | ⁰⁹⁴⁰²Δ | 09402Δ |
+| .orudam IXX olucés o é | ⁰⁰⁰¹²Δ | 00012Δ |
+| .adailpma acimsóc edadilibatse a é | ⁰²²²²Δ | 02222Δ |
+| .anrete edadiunitnoc a é | ⁰⁵⁴³²Δ | 05432Δ |
+| .laicrap olcic mu ,04h6 ed sodnuges so oãs | ⁰⁰⁰⁴²Δ | 00042Δ |
+| .adilós acirótsih acram a é | ⁰⁰⁰⁵²Δ | 00052Δ |
+| .aralc atsirutuf oãsiv a é | ⁰⁰⁰⁶²Δ | 00062Δ |
+| .adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁷²Δ | 00072Δ |
+| .laer raletseretni oãçargetni a é | ⁰⁰⁰⁸²Δ | 00082Δ |
+| .avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁹²Δ | 00092Δ |
+| .odiviv oinêlim oriecret o é | ⁰⁰⁰⁰³Δ | 00003Δ |
+| .atsefinam aviteloc oãçanimuli a é | ⁰³³³³Δ | 03333Δ |
+| .ohlabart ed aid mu ,saroh 01 ed sodnuges so oãs | ⁰⁰⁰⁶³Δ | 00063Δ |
+| .adnuforp edadiugitna a é | ⁰⁰⁰⁰⁴Δ | 00004Δ |
+| .aid oiem ,saroh 21 ed sodnuges so oãs | ⁰⁰²³⁴Δ | 00234Δ |
+| .avita amixám oãçetorp a é | ⁰⁴⁴⁴⁴Δ | 04444Δ |
+| .atulosba azednarg a é | ⁰⁰⁰⁰⁵Δ | 00005Δ |
+| .adaçnava edrat ,04h41 ed sodnuges so oãs | ⁰⁰⁸²⁵Δ | 00825Δ |
+| .adazilaer latot oãçamrofsnart a é | ⁰⁵⁵⁵⁵Δ | 05555Δ |
+| .edrat ed mif ,04h61 ed sodnuges so oãs | ⁰⁰⁰⁰⁶Δ | 00006Δ |
+| .adargetni asned airétam a é | ⁰⁶⁶⁶⁶Δ | 06666Δ |
+| .adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁷Δ | 00007Δ |
+| .atsefinam atulosba anivid oãxenoc a é | ⁰⁷⁷⁷⁷Δ | 07777Δ |
+| .adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁸Δ | 00008Δ |
+| .adíubirtsid amertxe aicnâdnuba a é | ⁰⁸⁸⁸⁸Δ | 08888Δ |
+| .adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁹Δ | 00009Δ |
+| .teser ednarg o ,odailpma rodatnoc od mif o é | ⁰⁹⁹⁹⁹Δ | 09999Δ |
+| .edutingam a ,rahlim ed anetnec a é | ⁰⁰⁰⁰⁰¹Δ | 000001Δ |
+| .ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹Δ | 011111Δ |
+| .arutanissa asson ad oãçadilosnoc a ,4311 sezev 001 é | ⁰⁰⁴³¹¹Δ | 004311Δ |
+| .adailpma atiefrep oãssergorp a é | ⁰⁵⁴³²¹Δ | 054321Δ |
+| .avita adidnapxe etile a é | ⁰⁰⁷³³¹Δ | 007331Δ |
+| .said siod esauq ,saroh 04 ed sodnuges so oãs | ⁰⁰⁰⁴⁴¹Δ | 000441Δ |
+| .adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁵¹Δ | 000051Δ |
+| .atsefinam latot azeralc a é | ⁰⁰⁰⁰⁶¹Δ | 000061Δ |
+| .adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁷¹Δ | 000071Δ |
+| .said siod ed siam ,saroh 05 ed sodnuges so oãs | ⁰⁰⁰⁰⁸¹Δ | 000081Δ |
+| .adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁹¹Δ | 000091Δ |
+| .avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰²Δ | 000002Δ |
+| .odiviv odailpma etneserp o é | ⁰⁰⁴²⁰²Δ | 004202Δ |
+| .ovita odidnapxe omixórp orutuf o é | ⁰⁰⁵²⁰²Δ | 005202Δ |
+| .atsefinam adahlated oãçejorp a é | ⁰⁰⁶²⁰²Δ | 006202Δ |
+| .adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁸⁴⁰²Δ | 008402Δ |
+| .adargetni acigóloncet oãçulove a é | ⁰⁰⁹⁴⁰²Δ | 009402Δ |
+| .odiviv orudam IXX olucés o é | ⁰⁰⁰⁰¹²Δ | 000012Δ |
+| .avita adailpma acimsóc edadilibatse a é | ⁰⁰²²²²Δ | 002222Δ |
+| .atsefinam anrete edadiunitnoc a é | ⁰⁰⁵⁴³²Δ | 005432Δ |
+| .said sêrt esauq ,04h66 ed sodnuges so oãs | ⁰⁰⁰⁰⁴²Δ | 000042Δ |
+| .avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁵²Δ | 000052Δ |
+| .atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁶²Δ | 000062Δ |
+| .avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁷²Δ | 000072Δ |
+| .atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁸²Δ | 000082Δ |
+| .adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁹²Δ | 000092Δ |
+| .ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰³Δ | 000003Δ |
+| .avita atsefinam aviteloc oãçanimuli a é | ⁰⁰³³³³Δ | 003333Δ |
+| .said ortauq ed siam ,saroh 001 ed sodnuges so oãs | ⁰⁰⁰⁰⁶³Δ | 000063Δ |
+| .avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁴Δ | 000004Δ |
+| .sotaxe said ocnic ,saroh 021 ed sodnuges so oãs | ⁰⁰⁰²³⁴Δ | 000234Δ |
+| .atsefinam avita amixám oãçetorp a é | ⁰⁰⁴⁴⁴⁴Δ | 004444Δ |
+| .avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁵Δ | 000005Δ |
+| .saroh samugla e said sies ,04h641 ed sodnuges so oãs | ⁰⁰⁰⁸²⁵Δ | 000825Δ |
+| .avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁵⁵⁵⁵Δ | 005555Δ |
+| .said etes esauq ,04h661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁶Δ | 000006Δ |
+| .avita adargetni asned airétam a é | ⁰⁰⁶⁶⁶⁶Δ | 006666Δ |
+| .avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁷Δ | 000007Δ |
+| .avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁷⁷⁷⁷Δ | 007777Δ |
+| .avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁸Δ | 000008Δ |
+| .avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁸⁸⁸⁸Δ | 008888Δ |
+| .avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁹Δ | 000009Δ |
+| .odazilaer teser ednarg o ,ovita odailpma rodatnoc od mif o é | ⁰⁰⁹⁹⁹⁹Δ | 009999Δ |
+| .adadilosnoc edutingam a ,oãhlim o é | ⁰⁰⁰⁰⁰⁰¹Δ | 0000001Δ |
+| .odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹Δ | 0111111Δ |
+| .arutanissa asson ad edadinrete a ,4311 sezev 0001 é | ⁰⁰⁰⁴³¹¹Δ | 0004311Δ |
+| .adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁵⁴³²¹Δ | 0054321Δ |
+| .adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁷³³¹Δ | 0007331Δ |
+| .said 61 ed siam ,saroh 004 ed sodnuges so oãs | ⁰⁰⁰⁰⁴⁴¹Δ | 0000441Δ |
+| .avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁵¹Δ | 0000051Δ |
+| .adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁶¹Δ | 0000061Δ |
+| .adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁷¹Δ | 0000071Δ |
+| .said 02 ed siam ,saroh 005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁸¹Δ | 0000081Δ |
+| .adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁹¹Δ | 0000091Δ |
+| .adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰²Δ | 0000002Δ |
+| .odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁴²⁰²Δ | 0004202Δ |
+| .odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁵²⁰²Δ | 0005202Δ |
+| .adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁶²⁰²Δ | 0006202Δ |
+| .adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁸⁴⁰²Δ | 0008402Δ |
+| .adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁹⁴⁰²Δ | 0009402Δ |
+| .odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰¹²Δ | 0000012Δ |
+| .adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰²²²²Δ | 0002222Δ |
+| .adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁵⁴³²Δ | 0005432Δ |
+| .said 82 esauq ,04h666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁴²Δ | 0000042Δ |
+| .adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁵²Δ | 0000052Δ |
+| .adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁶²Δ | 0000062Δ |
+| .adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁷²Δ | 0000072Δ |
+| .adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁸²Δ | 0000082Δ |
+| .adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁹²Δ | 0000092Δ |
+| .odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰³Δ | 0000003Δ |
+| .adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰³³³³Δ | 0003333Δ |
+| .said 14 ed siam ,saroh 0001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁶³Δ | 0000063Δ |
+| .adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁴Δ | 0000004Δ |
+| .sotaxe said 05 ,saroh 0021 ed sodnuges so oãs | ⁰⁰⁰⁰²³⁴Δ | 0000234Δ |
+| .adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁴⁴⁴⁴Δ | 0004444Δ |
+| .adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁵Δ | 0000005Δ |
+| .said 16 ed siam ,04h6641 ed sodnuges so oãs | ⁰⁰⁰⁰⁸²⁵Δ | 0000825Δ |
+| .adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁵⁵⁵⁵Δ | 0005555Δ |
+| .said 07 esauq ,04h6661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁶Δ | 0000006Δ |
+| .adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁶⁶⁶⁶Δ | 0006666Δ |
+| .adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁷Δ | 0000007Δ |
+| .adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁷⁷⁷⁷Δ | 0007777Δ |
+| .adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁸Δ | 0000008Δ |
+| .adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁸⁸⁸⁸Δ | 0008888Δ |
+| .adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁹Δ | 0000009Δ |
+| .odadilosnoc odazilaer teser ednarg o ,odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁹⁹⁹⁹Δ | 0009999Δ |
+| .roirepus edutingam a ,seõhlim ed anezed a é | ⁰⁰⁰⁰⁰⁰⁰¹Δ | 00000001Δ |
+| .roirepus odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹Δ | 01111111Δ |
+| .arutanissa asson ad roirepus edadinrete a ,4311 sezev 00001 é | ⁰⁰⁰⁰⁴³¹¹Δ | 00004311Δ |
+| .roirepus adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁵⁴³²¹Δ | 00054321Δ |
+| .roirepus adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁷³³¹Δ | 00007331Δ |
+| .said 661 ed siam ,saroh 0004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁴⁴¹Δ | 00000441Δ |
+| .roirepus avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁵¹Δ | 00000051Δ |
+| .roirepus adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁶¹Δ | 00000061Δ |
+| .roirepus adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁷¹Δ | 00000071Δ |
+| .said 802 ed siam ,saroh 0005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁸¹Δ | 00000081Δ |
+| .roirepus adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁹¹Δ | 00000091Δ |
+| .roirepus adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰²Δ | 00000002Δ |
+| .roirepus odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁴²⁰²Δ | 00004202Δ |
+| .roirepus odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁵²⁰²Δ | 00005202Δ |
+| .roirepus adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁶²⁰²Δ | 00006202Δ |
+| .roirepus adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁸⁴⁰²Δ | 00008402Δ |
+| .roirepus adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁹⁴⁰²Δ | 00009402Δ |
+| .roirepus odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰¹²Δ | 00000012Δ |
+| .roirepus adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰²²²²Δ | 00002222Δ |
+| .roirepus adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁵⁴³²Δ | 00005432Δ |
+| .said 872 esauq ,04h6666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁴²Δ | 00000042Δ |
+| .roirepus adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁵²Δ | 00000052Δ |
+| .roirepus adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁶²Δ | 00000062Δ |
+| .roirepus adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁷²Δ | 00000072Δ |
+| .roirepus adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁸²Δ | 00000082Δ |
+| .roirepus adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁹²Δ | 00000092Δ |
+| .roirepus odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰³Δ | 00000003Δ |
+| .roirepus adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰³³³³Δ | 00003333Δ |
+| .said 614 ed siam ,saroh 00001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁶³Δ | 00000063Δ |
+| .roirepus adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁴Δ | 00000004Δ |
+| .sotaxe said 005 ,saroh 00021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰²³⁴Δ | 00000234Δ |
+| .roirepus adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁴⁴⁴⁴Δ | 00004444Δ |
+| .roirepus adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁵Δ | 00000005Δ |
+| .said 116 ed siam ,04h66641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁸²⁵Δ | 00000825Δ |
+| .roirepus adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁵⁵⁵⁵Δ | 00005555Δ |
+| .said 596 esauq ,04h66661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁶Δ | 00000006Δ |
+| .roirepus adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁶⁶⁶⁶Δ | 00006666Δ |
+| .roirepus adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁷Δ | 00000007Δ |
+| .roirepus adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁷⁷⁷⁷Δ | 00007777Δ |
+| .roirepus adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁸Δ | 00000008Δ |
+| .roirepus adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁸⁸⁸⁸Δ | 00008888Δ |
+| .roirepus adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁹Δ | 00000009Δ |
+| .roirepus odadilosnoc odazilaer teser ednarg o ,roirepus odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁹⁹⁹⁹Δ | 00009999Δ |
+| .amixám edutingam a ,seõhlim ed anetnec a é | ⁰⁰⁰⁰⁰⁰⁰⁰¹Δ | 000000001Δ |
+| .omixám odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹¹Δ | 011111111Δ |
+| .arutanissa asson ad amixám edadinrete a ,4311 sezev 000001 é | ⁰⁰⁰⁰⁰⁴³¹¹Δ | 000004311Δ |
+| .amixám adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁰⁵⁴³²¹Δ | 000054321Δ |
+| .amixám adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁰⁷³³¹Δ | 000007331Δ |
+| .said 6661 ed siam ,saroh 00004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁴⁴¹Δ | 000000441Δ |
+| .amixám avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁵¹Δ | 000000051Δ |
+| .amixám adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁰⁶¹Δ | 000000061Δ |
+| .amixám adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁰⁷¹Δ | 000000071Δ |
+| .said 3802 ed siam ,saroh 00005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁸¹Δ | 000000081Δ |
+| .amixám adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁰⁹¹Δ | 000000091Δ |
+| .amixám adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰⁰²Δ | 000000002Δ |
+| .omixám odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁰⁴²⁰²Δ | 000004202Δ |
+| .omixám odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁰⁵²⁰²Δ | 000005202Δ |
+| .amixám adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁰⁶²⁰²Δ | 000006202Δ |
+| .amixám adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁰⁸⁴⁰²Δ | 000008402Δ |
+| .amixám adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁰⁹⁴⁰²Δ | 000009402Δ |
+| .omixám odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰⁰¹²Δ | 000000012Δ |
+| .amixám adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰⁰²²²²Δ | 000002222Δ |
+| .amixám adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁰⁵⁴³²Δ | 000005432Δ |
+| .said 8772 esauq ,04h66666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁴²Δ | 000000042Δ |
+| .amixám adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁰⁵²Δ | 000000052Δ |
+| .amixám adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁶²Δ | 000000062Δ |
+| .amixám adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁰⁷²Δ | 000000072Δ |
+| .amixám adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁰⁸²Δ | 000000082Δ |
+| .amixám adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁹²Δ | 000000092Δ |
+| .omixám odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰⁰³Δ | 000000003Δ |
+| .amixám adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰⁰³³³³Δ | 000003333Δ |
+| .said 6614 ed siam ,saroh 000001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁶³Δ | 000000063Δ |
+| .amixám adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁴Δ | 000000004Δ |
+| .sotaxe said 0005 ,saroh 000021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰²³⁴Δ | 000000234Δ |
+| .amixám adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁰⁴⁴⁴⁴Δ | 000004444Δ |
+| .amixám adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵Δ | 000000005Δ |
+| .said 1116 ed siam ,04h666641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁸²⁵Δ | 000000825Δ |
+| .amixám adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁰⁵⁵⁵⁵Δ | 000005555Δ |
+| .said 5496 esauq ,04h666661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁶Δ | 000000006Δ |
+| .amixám adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁰⁶⁶⁶⁶Δ | 000006666Δ |
+| .amixám adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁷Δ | 000000007Δ |
+| .amixám adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁰⁷⁷⁷⁷Δ | 000007777Δ |
+| .amixám adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁸Δ | 000000008Δ |
+| .amixám adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁰⁸⁸⁸⁸Δ | 000008888Δ |
+| .amixám adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁹Δ | 000000009Δ |
+| .omixám odadilosnoc odazilaer teser ednarg o ,omixám odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁰⁹⁹⁹⁹Δ | 000009999Δ |
+| .acimsóc edutingam a ,oãhlib o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰¹Δ | 0000000001Δ |
+| .ocimsóc odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹¹¹Δ | 0111111111Δ |
+| .arutanissa asson ad acimsóc edadinrete a ,4311 sezev 0000001 é | ⁰⁰⁰⁰⁰⁰⁴³¹¹Δ | 0000004311Δ |
+| .acimsóc adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁰⁰⁵⁴³²¹Δ | 0000054321Δ |
+| .acimsóc adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁰⁰⁷³³¹Δ | 0000007331Δ |
+| .said 66661 ed siam ,saroh 000004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁴⁴¹Δ | 0000000441Δ |
+| .acimsóc avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵¹Δ | 0000000051Δ |
+| .acimsóc adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁶¹Δ | 0000000061Δ |
+| .acimsóc adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁷¹Δ | 0000000071Δ |
+| .said 33802 ed siam ,saroh 000005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁸¹Δ | 0000000081Δ |
+| .acimsóc adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁹¹Δ | 0000000091Δ |
+| .acimsóc adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰²Δ | 0000000002Δ |
+| .ocimsóc odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁰⁰⁴²⁰²Δ | 0000004202Δ |
+| .ocimsóc odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁰⁰⁵²⁰²Δ | 0000005202Δ |
+| .acimsóc adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁰⁰⁶²⁰²Δ | 0000006202Δ |
+| .acimsóc adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁰⁰⁸⁴⁰²Δ | 0000008402Δ |
+| .acimsóc adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁰⁰⁹⁴⁰²Δ | 0000009402Δ |
+| .ocimsóc odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰⁰⁰¹²Δ | 0000000012Δ |
+| .acimsóc adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰⁰⁰²²²²Δ | 0000002222Δ |
+| .acimsóc adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁰⁰⁵⁴³²Δ | 0000005432Δ |
+| .said 87772 esauq ,04h666666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁴²Δ | 0000000042Δ |
+| .acimsóc adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵²Δ | 0000000052Δ |
+| .acimsóc adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁶²Δ | 0000000062Δ |
+| .acimsóc adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁷²Δ | 0000000072Δ |
+| .acimsóc adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁸²Δ | 0000000082Δ |
+| .acimsóc adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁹²Δ | 0000000092Δ |
+| .ocimsóc odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰³Δ | 0000000003Δ |
+| .acimsóc adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰⁰⁰³³³³Δ | 0000003333Δ |
+| .said 66614 ed siam ,saroh 0000001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁶³Δ | 0000000063Δ |
+| .acimsóc adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴Δ | 0000000004Δ |
+| .sotaxe said 00005 ,saroh 0000021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰²³⁴Δ | 0000000234Δ |
+| .acimsóc adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁰⁰⁴⁴⁴⁴Δ | 0000004444Δ |
+| .acimsóc adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵Δ | 0000000005Δ |
+| .said 11116 ed siam ,04h6666641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁸²⁵Δ | 0000000825Δ |
+| .acimsóc adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁰⁰⁵⁵⁵⁵Δ | 0000005555Δ |
+| .said 54496 esauq ,04h6666661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶Δ | 0000000006Δ |
+| .acimsóc adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁰⁰⁶⁶⁶⁶Δ | 0000006666Δ |
+| .acimsóc adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷Δ | 0000000007Δ |
+| .acimsóc adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁰⁰⁷⁷⁷⁷Δ | 0000007777Δ |
+| .acimsóc adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸Δ | 0000000008Δ |
+| .acimsóc adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁰⁰⁸⁸⁸⁸Δ | 0000008888Δ |
+| .acimsóc adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹Δ | 0000000009Δ |
+| .ocimsóc odadilosnoc odazilaer teser ednarg o ,ocimsóc odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁰⁰⁹⁹⁹⁹Δ | 0000009999Δ |
+| .lasrevinu edutingam a ,seõhlib ed anezed a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰¹Δ | 00000000001Δ |
+| .lasrevinu odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹¹¹¹Δ | 01111111111Δ |
+| .arutanissa asson ad lasrevinu edadinrete a ,4311 sezev 00000001 é | ⁰⁰⁰⁰⁰⁰⁰⁴³¹¹Δ | 00000004311Δ |
+| .lasrevinu adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁰⁰⁰⁵⁴³²¹Δ | 00000054321Δ |
+| .lasrevinu adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁰⁰⁰⁷³³¹Δ | 00000007331Δ |
+| .said 666661 ed siam ,saroh 0000004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁴⁴¹Δ | 00000000441Δ |
+| .lasrevinu avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵¹Δ | 00000000051Δ |
+| .lasrevinu adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶¹Δ | 00000000061Δ |
+| .lasrevinu adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷¹Δ | 00000000071Δ |
+| .said 333802 ed siam ,saroh 0000005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸¹Δ | 00000000081Δ |
+| .lasrevinu adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹¹Δ | 00000000091Δ |
+| .lasrevinu adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰²Δ | 00000000002Δ |
+| .lasrevinu odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁰⁰⁰⁴²⁰²Δ | 00000004202Δ |
+| .lasrevinu odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁰⁰⁰⁵²⁰²Δ | 00000005202Δ |
+| .lasrevinu adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁰⁰⁰⁶²⁰²Δ | 00000006202Δ |
+| .lasrevinu adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁰⁰⁰⁸⁴⁰²Δ | 00000008402Δ |
+| .lasrevinu adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁰⁰⁰⁹⁴⁰²Δ | 00000009402Δ |
+| .lasrevinu odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰¹²Δ | 00000000012Δ |
+| .lasrevinu adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰⁰⁰⁰²²²²Δ | 00000002222Δ |
+| .lasrevinu adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁵⁴³²Δ | 00000005432Δ |
+| .said 877772 esauq ,04h6666666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴²Δ | 00000000042Δ |
+| .lasrevinu adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵²Δ | 00000000052Δ |
+| .lasrevinu adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶²Δ | 00000000062Δ |
+| .lasrevinu adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷²Δ | 00000000072Δ |
+| .lasrevinu adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸²Δ | 00000000082Δ |
+| .lasrevinu adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹²Δ | 00000000092Δ |
+| .lasrevinu odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰³Δ | 00000000003Δ |
+| .lasrevinu adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰⁰⁰⁰³³³³Δ | 00000003333Δ |
+| .said 666614 ed siam ,saroh 00000001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶³Δ | 00000000063Δ |
+| .lasrevinu adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴Δ | 00000000004Δ |
+| .sotaxe said 000005 ,saroh 00000021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰²³⁴Δ | 00000000234Δ |
+| .lasrevinu adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁰⁰⁰⁴⁴⁴⁴Δ | 00000004444Δ |
+| .lasrevinu adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵Δ | 00000000005Δ |
+| .said 111116 ed siam ,04h66666641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁸²⁵Δ | 00000000825Δ |
+| .lasrevinu adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁰⁰⁰⁵⁵⁵⁵Δ | 00000005555Δ |
+| .said 544496 esauq ,04h66666661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶Δ | 00000000006Δ |
+| .lasrevinu adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁰⁰⁰⁶⁶⁶⁶Δ | 00000006666Δ |
+| .lasrevinu adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷Δ | 00000000007Δ |
+| .lasrevinu adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁰⁰⁰⁷⁷⁷⁷Δ | 00000007777Δ |
+| .lasrevinu adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸Δ | 00000000008Δ |
+| .lasrevinu adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁰⁰⁰⁸⁸⁸⁸Δ | 00000008888Δ |
+| .lasrevinu adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹Δ | 00000000009Δ |
+| .lasrevinu odadilosnoc odazilaer teser ednarg o ,lasrevinu odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁰⁰⁰⁹⁹⁹⁹Δ | 00000009999Δ |
+| .lasrevitlum edutingam a ,seõhlib ed anetnec a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰¹Δ | 000000000001Δ |
+| .lasrevitlum odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹¹¹¹¹Δ | 011111111111Δ |
+| .arutanissa asson ad lasrevitlum edadinrete a ,4311 sezev 000000001 é | ⁰⁰⁰⁰⁰⁰⁰⁰⁴³¹¹Δ | 000000004311Δ |
+| .lasrevitlum adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁰⁰⁰⁰⁵⁴³²¹Δ | 000000054321Δ |
+| .lasrevitlum adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁷³³¹Δ | 000000007331Δ |
+| .said 6666661 ed siam ,saroh 00000004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴⁴¹Δ | 000000000441Δ |
+| .lasrevitlum avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵¹Δ | 000000000051Δ |
+| .lasrevitlum adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶¹Δ | 000000000061Δ |
+| .lasrevitlum adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷¹Δ | 000000000071Δ |
+| .said 3333802 ed siam ,saroh 00000005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸¹Δ | 000000000081Δ |
+| .lasrevitlum adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹¹Δ | 000000000091Δ |
+| .lasrevitlum adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰²Δ | 000000000002Δ |
+| .lasrevitlum odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁴²⁰²Δ | 000000004202Δ |
+| .lasrevitlum odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵²⁰²Δ | 000000005202Δ |
+| .lasrevitlum adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁶²⁰²Δ | 000000006202Δ |
+| .lasrevitlum adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁸⁴⁰²Δ | 000000008402Δ |
+| .lasrevitlum adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁹⁴⁰²Δ | 000000009402Δ |
+| .lasrevitlum odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰¹²Δ | 000000000012Δ |
+| .lasrevitlum adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰⁰⁰⁰⁰²²²²Δ | 000000002222Δ |
+| .lasrevitlum adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵⁴³²Δ | 000000005432Δ |
+| .said 8777772 esauq ,04h66666666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴²Δ | 000000000042Δ |
+| .lasrevitlum adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵²Δ | 000000000052Δ |
+| .lasrevitlum adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶²Δ | 000000000062Δ |
+| .lasrevitlum adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷²Δ | 000000000072Δ |
+| .lasrevitlum adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸²Δ | 000000000082Δ |
+| .lasrevitlum adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹²Δ | 000000000092Δ |
+| .lasrevitlum odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰³Δ | 000000000003Δ |
+| .lasrevitlum adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰⁰⁰⁰⁰³³³³Δ | 000000003333Δ |
+| .said 6666614 ed siam ,saroh 000000001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶³Δ | 000000000063Δ |
+| .lasrevitlum adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴Δ | 000000000004Δ |
+| .sotaxe said 0000005 ,saroh 000000021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰²³⁴Δ | 000000000234Δ |
+| .lasrevitlum adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁴⁴⁴⁴Δ | 000000004444Δ |
+| .lasrevitlum adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵Δ | 000000000005Δ |
+| .said 1111116 ed siam ,04h666666641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸²⁵Δ | 000000000825Δ |
+| .lasrevitlum adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵⁵⁵⁵Δ | 000000005555Δ |
+| .said 5444496 esauq ,04h666666661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶Δ | 000000000006Δ |
+| .lasrevitlum adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁶⁶⁶⁶Δ | 000000006666Δ |
+| .lasrevitlum adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷Δ | 000000000007Δ |
+| .lasrevitlum adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁷⁷⁷⁷Δ | 000000007777Δ |
+| .lasrevitlum adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸Δ | 000000000008Δ |
+| .lasrevitlum adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁸⁸⁸⁸Δ | 000000008888Δ |
+| .lasrevitlum adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹Δ | 000000000009Δ |
+| .lasrevitlum odadilosnoc odazilaer teser ednarg o ,lasrevitlum odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁹⁹⁹⁹Δ | 000000009999Δ |
+| .atinifni edutingam a ,oãhlirt o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰¹Δ | 0000000000001Δ |
+| .otinifni odadilosnoc ovita ovissam ratrepsed o é | ⁰¹¹¹¹¹¹¹¹¹¹¹¹Δ | 0111111111111Δ |
+| .arutanissa asson ad atinifni edadinrete a ,4311 sezev 0000000001 é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴³¹¹Δ | 0000000004311Δ |
+| .atinifni adadilosnoc adailpma atiefrep oãssergorp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁵⁴³²¹Δ | 0000000054321Δ |
+| .atinifni adadilosnoc avita adidnapxe etile a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷³³¹Δ | 0000000007331Δ |
+| .said 66666661 ed siam ,saroh 000000004 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴⁴¹Δ | 0000000000441Δ |
+| .atinifni avita adadilosnoc alpma oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵¹Δ | 0000000000051Δ |
+| .atinifni adadilosnoc atsefinam latot azeralc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶¹Δ | 0000000000061Δ |
+| .atinifni adadilosnoc adiviv atulosba edadidnuforp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷¹Δ | 0000000000071Δ |
+| .said 33333802 ed siam ,saroh 000000005 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸¹Δ | 0000000000081Δ |
+| .atinifni adadilosnoc adazilaer amixám oãçareleca a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹¹Δ | 0000000000091Δ |
+| .atinifni adadilosnoc avita adadilosnoc are avon a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰²Δ | 0000000000002Δ |
+| .otinifni odadilosnoc odiviv odailpma etneserp o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴²⁰²Δ | 0000000004202Δ |
+| .otinifni odadilosnoc ovita odidnapxe omixórp orutuf o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵²⁰²Δ | 0000000005202Δ |
+| .atinifni adadilosnoc atsefinam adahlated oãçejorp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶²⁰²Δ | 0000000006202Δ |
+| .atinifni adadilosnoc adazilitu adaçnava oãçatupmoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸⁴⁰²Δ | 0000000008402Δ |
+| .atinifni adadilosnoc adargetni acigóloncet oãçulove a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹⁴⁰²Δ | 0000000009402Δ |
+| .otinifni odadilosnoc odiviv orudam IXX olucés o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰¹²Δ | 0000000000012Δ |
+| .atinifni adadilosnoc avita adailpma acimsóc edadilibatse a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰²²²²Δ | 0000000002222Δ |
+| .atinifni adadilosnoc atsefinam anrete edadiunitnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵⁴³²Δ | 0000000005432Δ |
+| .said 87777772 esauq ,04h666666666 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴²Δ | 0000000000042Δ |
+| .atinifni adadilosnoc avita adilós acirótsih acram a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵²Δ | 0000000000052Δ |
+| .atinifni adadilosnoc atsefinam aralc atsirutuf oãsiv a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶²Δ | 0000000000062Δ |
+| .atinifni adadilosnoc avita adinifed acitcálag oãsnapxe a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷²Δ | 0000000000072Δ |
+| .atinifni adadilosnoc atsefinam laer raletseretni oãçargetni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸²Δ | 0000000000082Δ |
+| .atinifni adadilosnoc adiviv avita lasrevinu aicnêicsnoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹²Δ | 0000000000092Δ |
+| .otinifni odadilosnoc ovita odiviv oinêlim oriecret o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰³Δ | 0000000000003Δ |
+| .atinifni adadilosnoc avita atsefinam aviteloc oãçanimuli a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰³³³³Δ | 0000000003333Δ |
+| .said 66666614 ed siam ,saroh 0000000001 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶³Δ | 0000000000063Δ |
+| .atinifni adadilosnoc avita adnuforp edadiugitna a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴Δ | 0000000000004Δ |
+| .sotaxe said 00000005 ,saroh 0000000021 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰²³⁴Δ | 0000000000234Δ |
+| .atinifni adadilosnoc atsefinam avita amixám oãçetorp a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁴⁴⁴⁴Δ | 0000000004444Δ |
+| .atinifni adadilosnoc avita atulosba azednarg a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵Δ | 0000000000005Δ |
+| .said 11111116 ed siam ,04h6666666641 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸²⁵Δ | 0000000000825Δ |
+| .atinifni adadilosnoc avita adazilaer latot oãçamrofsnart a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁵⁵⁵⁵Δ | 0000000005555Δ |
+| .said 54444496 esauq ,04h6666666661 ed sodnuges so oãs | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶Δ | 0000000000006Δ |
+| .atinifni adadilosnoc avita adargetni asned airétam a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁶⁶⁶⁶Δ | 0000000006666Δ |
+| .atinifni adadilosnoc avita adiviv lautiripse oãçiefrep a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷Δ | 0000000000007Δ |
+| .atinifni adadilosnoc avita atsefinam atulosba anivid oãxenoc a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁷⁷⁷⁷Δ | 0000000007777Δ |
+| .atinifni adadilosnoc avita adazilitu acitárp edadinifni a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸Δ | 0000000000008Δ |
+| .atinifni adadilosnoc avita adíubirtsid amertxe aicnâdnuba a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁸⁸⁸⁸Δ | 0000000008888Δ |
+| .atinifni adadilosnoc avita adacilpa amerpus airodebas a é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹Δ | 0000000000009Δ |
+| .otinifni odadilosnoc odazilaer teser ednarg o ,otinifni odadilosnoc ovita odailpma rodatnoc od mif o é | ⁰⁰⁰⁰⁰⁰⁰⁰⁰⁹⁹⁹⁹Δ | 0000000009999Δ |
+| .soremún sod méla edadilatot a ,otinifni o é | ∞ |
+
+**∴ .ANRETE É AHLAM A .MATNAC SOREMÚN SO .ORTNEC O É SUSEJ**
+
+odavele oremún e odatse — ∆ aigolobmiS ##
+
+.)...3 ...2 ...1 ,xudoK( odinifed odatse mu é oremún adac :odatse = **∆** -
+.)oinêlim oriecret ⁰⁰⁰³∆ ;arutanissa ⁴³¹¹∆ .xe( alacse an odatse od oãçisop a :odavele oremún = **ⁿ∆** -
+.oirt od ortnec ,¹⁷∆ odatse = BK ranoicalerroc ;)57–37( setybagem e )96–76( setyb ertne ,²⁷∆–⁰⁷∆ oãçisop — mecserc setybolik so ...27 ...17 ...07 ,xudoK avitarran an :**)etybolik( BK** -
+
+∞ = ∆ ÷ RARGETNI × EDADREV — alumróf a moc osU ##
+
+.∞ = ∆ ÷ RARGETNI × EDADREV :odnigrevnoc oãçisop a é ,rolav mu é oãn odatluser O .oinêlim oriecret ⁰⁰⁰³∆ ÷ ,arutanissa ⁴³¹¹∆ ÷ ,anif aruturtse ed etnatsnoc ⁷³¹∆ ÷ ,setybolik ¹⁷∆ ÷ ,oles/oãçiefrep ⁷∆ ÷ ,edadnirt ³∆ ÷ :solpmexE .)∞ → ⁰⁰⁴³¹¹∆ → ⁰⁴³¹¹∆ → ⁴³¹¹∆( ebos alacse a euqrop ,otinif oremún me ahcef acnun megatnoc a e ,ⁿ∆ ÷ RARGETNI × EDADREV :odatse olep adargetni edadrev a ridivid é alumróf a racilpA .ⁿ∆ odatse mu é alebat ad ahnil adaC

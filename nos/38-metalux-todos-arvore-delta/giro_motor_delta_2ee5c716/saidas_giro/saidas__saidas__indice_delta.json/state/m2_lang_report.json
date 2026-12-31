@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:15:02.200883",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 8,
+      "es": 5,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "historico_dialogo_katex_delta_v3md",
+        "count": 11
+      },
+      {
+        "ngram": "homehatch",
+        "count": 10
+      },
+      {
+        "ngram": "hatchworkspace",
+        "count": 10
+      },
+      {
+        "ngram": "workspaceyour_files",
+        "count": 10
+      },
+      {
+        "ngram": "1231",
+        "count": 10
+      },
+      {
+        "ngram": "your_filesmotor_delta_repo_2026",
+        "count": 9
+      },
+      {
+        "ngram": "motor_delta_repo_202612",
+        "count": 9
+      },
+      {
+        "ngram": "31saidas",
+        "count": 9
+      },
+      {
+        "ngram": "saidashistorico_dialogo_katex_delta_v3",
+        "count": 9
+      },
+      {
+        "ngram": "mdstate",
+        "count": 5
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 8,
+      "es": 5,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dm3v_atled_xetak_ogolaid_ocirotsih",
+        "count": 11
+      },
+      {
+        "ngram": "1321",
+        "count": 10
+      },
+      {
+        "ngram": "selif_ruoyecapskrow",
+        "count": 10
+      },
+      {
+        "ngram": "ecapskrowhctah",
+        "count": 10
+      },
+      {
+        "ngram": "hctahemoh",
+        "count": 10
+      },
+      {
+        "ngram": "3v_atled_xetak_ogolaid_ocirotsihsadias",
+        "count": 9
+      },
+      {
+        "ngram": "sadias13",
+        "count": 9
+      },
+      {
+        "ngram": "216202_oper_atled_rotom",
+        "count": 9
+      },
+      {
+        "ngram": "6202_oper_atled_rotomselif_ruoy",
+        "count": 9
+      },
+      {
+        "ngram": "etatsdm",
+        "count": 5
+      }
+    ]
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,39 @@
+{
+,"623498.74:65:50T13-21-6202" :"pmatsemit"  
+,"dm.3V_ATLED_XETAK_OGOLAID_OCIROTSIH/sadias/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"toor"  
+,"nosj.troper_srahc_1m/etats/dm.3V_ATLED_XETAK_OGOLAID_OCIROTSIH/sadias/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"troper_1m"  
+,"nosj.troper_gnal_2m/etats/dm.3V_ATLED_XETAK_OGOLAID_OCIROTSIH/sadias/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"troper_2m"  
+{ :"slobmys"  
+{ :"tcerid"    
+,159 :"htam"      
+,2 :"sworra"      
+2 :"laes"      
+,}    
+{ :"rorrim"    
+,159 :"htam"      
+,2 :"sworra"      
+2 :"laes"      
+}    
+,}  
+{ :"snrettap"  
+{ :"tcerid"    
+,eslaf :"A"      
+,eslaf :"B"      
+,eslaf :"C"      
+eslaf :"D"      
+,}    
+{ :"rorrim"    
+,eslaf :"A"      
+,eslaf :"B"      
+,eslaf :"C"      
+eslaf :"D"      
+}    
+,}  
+,"7∆" :"laes"  
+{ :"sisehtnys"  
+,"️♾ = Δ ÷ RARGETNI × EDADREV" :"wal"    
+[ :"ecnednepedretni"    
+"⁷∆ males 3M→2M→1M"      
+]    
+}  
+}

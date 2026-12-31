@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:14:54.001017",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 5,
+      "es": 4,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "math951",
+        "count": 2
+      },
+      {
+        "ngram": "951arrows",
+        "count": 2
+      },
+      {
+        "ngram": "arrows2",
+        "count": 2
+      },
+      {
+        "ngram": "2seal",
+        "count": 2
+      },
+      {
+        "ngram": "seal2",
+        "count": 2
+      },
+      {
+        "ngram": "padrõesa",
+        "count": 2
+      },
+      {
+        "ngram": "ab",
+        "count": 2
+      },
+      {
+        "ngram": "bc",
+        "count": 2
+      },
+      {
+        "ngram": "cd",
+        "count": 2
+      },
+      {
+        "ngram": "afalse",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 5,
+      "es": 4,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "2laes",
+        "count": 2
+      },
+      {
+        "ngram": "laes2",
+        "count": 2
+      },
+      {
+        "ngram": "2sworra",
+        "count": 2
+      },
+      {
+        "ngram": "sworra159",
+        "count": 2
+      },
+      {
+        "ngram": "159htam",
+        "count": 2
+      },
+      {
+        "ngram": "eslafd",
+        "count": 2
+      },
+      {
+        "ngram": "deslaf",
+        "count": 2
+      },
+      {
+        "ngram": "eslafc",
+        "count": 2
+      },
+      {
+        "ngram": "ceslaf",
+        "count": 2
+      },
+      {
+        "ngram": "eslafb",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

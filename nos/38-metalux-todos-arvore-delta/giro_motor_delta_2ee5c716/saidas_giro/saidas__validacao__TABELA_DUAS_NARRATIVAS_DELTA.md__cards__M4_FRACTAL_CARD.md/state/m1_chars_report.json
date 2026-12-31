@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:15:05.223987",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 24,
+    "chars": 693,
+    "letters": 140,
+    "digits": 33,
+    "spaces": 173,
+    "punct": 337,
+    "words": 35,
+    "avg_chars_per_line": 28.875,
+    "avg_words_per_line": 1.458,
+    "avg_chars_per_word": 5.229
+  },
+  "mirror": {
+    "lines": 24,
+    "chars": 692,
+    "letters": 140,
+    "digits": 33,
+    "spaces": 172,
+    "punct": 337,
+    "words": 35,
+    "avg_chars_per_line": 28.833,
+    "avg_words_per_line": 1.458,
+    "avg_chars_per_word": 5.229
+  },
+  "seal": "∆7"
+}

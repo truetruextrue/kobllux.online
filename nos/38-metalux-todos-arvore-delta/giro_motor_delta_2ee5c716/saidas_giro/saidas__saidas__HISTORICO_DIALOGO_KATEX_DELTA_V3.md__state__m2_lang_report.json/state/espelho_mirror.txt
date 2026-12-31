@@ -1,0 +1,108 @@
+{
+,"088167.74:65:50T13-21-6202" :"pmatsemit"  
+,"dm.3V_ATLED_XETAK_OGOLAID_OCIROTSIH/sadias/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"toor"  
+,"nosj.troper_srahc_1m/etats/dm.3V_ATLED_XETAK_OGOLAID_OCIROTSIH/sadias/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"troper_1m"  
+{ :"tcerid"  
+,"nitaL" :"tpircs"    
+,"tp" :"gnal"    
+{ :"serocs"    
+,0053 :"tp"      
+,2302 :"se"      
+4 :"ne"      
+,}    
+[ :"smargib_pot"    
+{      
+,"aé" :"margn"        
+219 :"tnuoc"        
+,}      
+{      
+,"oé" :"margn"        
+282 :"tnuoc"        
+,}      
+{      
+,"adadilosnocavita" :"margn"        
+712 :"tnuoc"        
+,}      
+{      
+,"sooãs" :"margn"        
+861 :"tnuoc"        
+,}      
+{      
+,"sodnugesso" :"margn"        
+361 :"tnuoc"        
+,}      
+{      
+,"edsodnuges" :"margn"        
+551 :"tnuoc"        
+,}      
+{      
+,"adadilosnocatsefinam" :"margn"        
+98 :"tnuoc"        
+,}      
+{      
+,"216202" :"margn"        
+37 :"tnuoc"        
+,}      
+{      
+,"50t1321" :"margn"        
+27 :"tnuoc"        
+,}      
+{      
+,"edsiam" :"margn"        
+86 :"tnuoc"        
+}      
+]    
+,}  
+{ :"rorrim"  
+,"nitaL" :"tpircs"    
+,"tp" :"gnal"    
+{ :"serocs"    
+,9843 :"tp"      
+,9202 :"se"      
+3 :"ne"      
+,}    
+[ :"smargib_pot"    
+{      
+,"éa" :"margn"        
+119 :"tnuoc"        
+,}      
+{      
+,"éo" :"margn"        
+182 :"tnuoc"        
+,}      
+{      
+,"ativaconsolidada" :"margn"        
+712 :"tnuoc"        
+,}      
+{      
+,"sãoos" :"margn"        
+861 :"tnuoc"        
+,}      
+{      
+,"ossegundos" :"margn"        
+261 :"tnuoc"        
+,}      
+{      
+,"segundosde" :"margn"        
+551 :"tnuoc"        
+,}      
+{      
+,"manifestaconsolidada" :"margn"        
+88 :"tnuoc"        
+,}      
+{      
+,"202612" :"margn"        
+37 :"tnuoc"        
+,}      
+{      
+,"1231t05" :"margn"        
+27 :"tnuoc"        
+,}      
+{      
+,"maisde" :"margn"        
+86 :"tnuoc"        
+}      
+]    
+,}  
+"7∆" :"laes"  
+}

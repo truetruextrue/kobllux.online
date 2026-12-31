@@ -1,0 +1,108 @@
+{
+,"405105.23:85:50T13-21-6202" :"pmatsemit"  
+,"dm.ATLED_SAVITARRAN_SAUD_ALEBAT/oacadilav/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"toor"  
+,"nosj.troper_srahc_1m/etats/dm.ATLED_SAVITARRAN_SAUD_ALEBAT/oacadilav/13-21-6202_oper_atled_rotom/selif_ruoy/ecapskrow/hctah/emoh/" :"troper_1m"  
+{ :"tcerid"  
+,"keerG" :"tpircs"    
+,"tp" :"gnal"    
+{ :"serocs"    
+,1011 :"tp"      
+,966 :"se"      
+1 :"ne"      
+,}    
+[ :"smargib_pot"    
+{      
+,"aé" :"margn"        
+323 :"tnuoc"        
+,}      
+{      
+,"adadilosnocavita" :"margn"        
+501 :"tnuoc"        
+,}      
+{      
+,"oé" :"margn"        
+09 :"tnuoc"        
+,}      
+{      
+,"sooãs" :"margn"        
+56 :"tnuoc"        
+,}      
+{      
+,"sodnugesso" :"margn"        
+46 :"tnuoc"        
+,}      
+{      
+,"edsodnuges" :"margn"        
+26 :"tnuoc"        
+,}      
+{      
+,"adadilosnocatsefinam" :"margn"        
+24 :"tnuoc"        
+,}      
+{      
+,"edsiam" :"margn"        
+03 :"tnuoc"        
+,}      
+{      
+,"odadilosnocovita" :"margn"        
+82 :"tnuoc"        
+,}      
+{      
+,"roirepusadadilosnoc" :"margn"        
+72 :"tnuoc"        
+}      
+]    
+,}  
+{ :"rorrim"  
+,"keerG" :"tpircs"    
+,"tp" :"gnal"    
+{ :"serocs"    
+,2901 :"tp"      
+,766 :"se"      
+2 :"ne"      
+,}    
+[ :"smargib_pot"    
+{      
+,"éa" :"margn"        
+323 :"tnuoc"        
+,}      
+{      
+,"ativaconsolidada" :"margn"        
+501 :"tnuoc"        
+,}      
+{      
+,"éo" :"margn"        
+09 :"tnuoc"        
+,}      
+{      
+,"sãoos" :"margn"        
+56 :"tnuoc"        
+,}      
+{      
+,"ossegundos" :"margn"        
+46 :"tnuoc"        
+,}      
+{      
+,"segundosde" :"margn"        
+26 :"tnuoc"        
+,}      
+{      
+,"manifestaconsolidada" :"margn"        
+24 :"tnuoc"        
+,}      
+{      
+,"maisde" :"margn"        
+03 :"tnuoc"        
+,}      
+{      
+,"ativoconsolidado" :"margn"        
+82 :"tnuoc"        
+,}      
+{      
+,"consolidadasuperior" :"margn"        
+72 :"tnuoc"        
+}      
+]    
+,}  
+"7∆" :"laes"  
+}

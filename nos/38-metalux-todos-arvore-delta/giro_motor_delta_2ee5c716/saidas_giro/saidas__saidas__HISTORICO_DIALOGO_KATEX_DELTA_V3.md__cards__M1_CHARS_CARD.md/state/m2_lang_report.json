@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:14:52.626532",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 9,
+      "es": 6,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "médiachars",
+        "count": 2
+      },
+      {
+        "ngram": "50173",
+        "count": 2
+      },
+      {
+        "ngram": "7832",
+        "count": 2
+      },
+      {
+        "ngram": "5076",
+        "count": 2
+      },
+      {
+        "ngram": "koblluxm1",
+        "count": 1
+      },
+      {
+        "ngram": "m1caracteres",
+        "count": 1
+      },
+      {
+        "ngram": "caracteresmesa",
+        "count": 1
+      },
+      {
+        "ngram": "mesamédia",
+        "count": 1
+      },
+      {
+        "ngram": "médiaespelho",
+        "count": 1
+      },
+      {
+        "ngram": "espelhométrica",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 9,
+      "es": 6,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "37105",
+        "count": 2
+      },
+      {
+        "ngram": "srahcaidém",
+        "count": 2
+      },
+      {
+        "ngram": "2387",
+        "count": 2
+      },
+      {
+        "ngram": "6705",
+        "count": 2
+      },
+      {
+        "ngram": "ohlepseaidém",
+        "count": 1
+      },
+      {
+        "ngram": "aidémasem",
+        "count": 1
+      },
+      {
+        "ngram": "asemseretcarac",
+        "count": 1
+      },
+      {
+        "ngram": "seretcarac1m",
+        "count": 1
+      },
+      {
+        "ngram": "1mxullbok",
+        "count": 1
+      },
+      {
+        "ngram": "xullbokohlepse",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

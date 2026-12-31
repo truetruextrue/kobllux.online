@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:14:54.808481",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1,
+      "es": 1,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "koblluxm4",
+        "count": 1
+      },
+      {
+        "ngram": "m4fractal",
+        "count": 1
+      },
+      {
+        "ngram": "fractalarte",
+        "count": 1
+      },
+      {
+        "ngram": "artesci",
+        "count": 1
+      },
+      {
+        "ngram": "sciespelho",
+        "count": 1
+      },
+      {
+        "ngram": "espelhosize",
+        "count": 1
+      },
+      {
+        "ngram": "size33",
+        "count": 1
+      },
+      {
+        "ngram": "33seed",
+        "count": 1
+      },
+      {
+        "ngram": "seed1542125788152378653",
+        "count": 1
+      },
+      {
+        "ngram": "1542125788152378653invariants",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1,
+      "es": 1,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ohlepseics",
+        "count": 1
+      },
+      {
+        "ngram": "icsetra",
+        "count": 1
+      },
+      {
+        "ngram": "etralatcarf",
+        "count": 1
+      },
+      {
+        "ngram": "latcarf4m",
+        "count": 1
+      },
+      {
+        "ngram": "4mxullbok",
+        "count": 1
+      },
+      {
+        "ngram": "xullbok3568732518875212451",
+        "count": 1
+      },
+      {
+        "ngram": "3568732518875212451dees",
+        "count": 1
+      },
+      {
+        "ngram": "dees33",
+        "count": 1
+      },
+      {
+        "ngram": "33ezis",
+        "count": 1
+      },
+      {
+        "ngram": "ezis0",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

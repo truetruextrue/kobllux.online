@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:15:01.229500",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 48,
+    "chars": 1538,
+    "letters": 247,
+    "digits": 66,
+    "spaces": 447,
+    "punct": 766,
+    "words": 62,
+    "avg_chars_per_line": 32.042,
+    "avg_words_per_line": 1.292,
+    "avg_chars_per_word": 5.242
+  },
+  "mirror": {
+    "lines": 48,
+    "chars": 1537,
+    "letters": 247,
+    "digits": 66,
+    "spaces": 446,
+    "punct": 766,
+    "words": 62,
+    "avg_chars_per_line": 32.021,
+    "avg_words_per_line": 1.292,
+    "avg_chars_per_word": 5.242
+  },
+  "seal": "∆7"
+}

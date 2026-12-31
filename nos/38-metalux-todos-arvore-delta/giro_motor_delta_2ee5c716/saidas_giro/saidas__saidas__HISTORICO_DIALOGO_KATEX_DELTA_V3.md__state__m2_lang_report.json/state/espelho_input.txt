@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T05:56:47.761880",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 3500,
+      "es": 2032,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éa",
+        "count": 912
+      },
+      {
+        "ngram": "éo",
+        "count": 282
+      },
+      {
+        "ngram": "ativaconsolidada",
+        "count": 217
+      },
+      {
+        "ngram": "sãoos",
+        "count": 168
+      },
+      {
+        "ngram": "ossegundos",
+        "count": 163
+      },
+      {
+        "ngram": "segundosde",
+        "count": 155
+      },
+      {
+        "ngram": "manifestaconsolidada",
+        "count": 89
+      },
+      {
+        "ngram": "202612",
+        "count": 73
+      },
+      {
+        "ngram": "1231t05",
+        "count": 72
+      },
+      {
+        "ngram": "maisde",
+        "count": 68
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 3489,
+      "es": 2029,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aé",
+        "count": 911
+      },
+      {
+        "ngram": "oé",
+        "count": 281
+      },
+      {
+        "ngram": "adadilosnocavita",
+        "count": 217
+      },
+      {
+        "ngram": "sooãs",
+        "count": 168
+      },
+      {
+        "ngram": "sodnugesso",
+        "count": 162
+      },
+      {
+        "ngram": "edsodnuges",
+        "count": 155
+      },
+      {
+        "ngram": "adadilosnocatsefinam",
+        "count": 88
+      },
+      {
+        "ngram": "216202",
+        "count": 73
+      },
+      {
+        "ngram": "50t1321",
+        "count": 72
+      },
+      {
+        "ngram": "edsiam",
+        "count": 68
+      }
+    ]
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:15:04.700749",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 10,
+    "chars": 336,
+    "letters": 167,
+    "digits": 15,
+    "spaces": 52,
+    "punct": 102,
+    "words": 50,
+    "avg_chars_per_line": 33.6,
+    "avg_words_per_line": 5.0,
+    "avg_chars_per_word": 3.64
+  },
+  "mirror": {
+    "lines": 10,
+    "chars": 335,
+    "letters": 167,
+    "digits": 15,
+    "spaces": 51,
+    "punct": 102,
+    "words": 50,
+    "avg_chars_per_line": 33.5,
+    "avg_words_per_line": 5.0,
+    "avg_chars_per_word": 3.64
+  },
+  "seal": "∆7"
+}

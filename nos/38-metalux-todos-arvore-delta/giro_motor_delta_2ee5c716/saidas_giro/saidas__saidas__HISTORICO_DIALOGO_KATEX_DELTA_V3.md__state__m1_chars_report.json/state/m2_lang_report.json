@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:14:58.020521",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "und",
+    "scores": {
+      "pt": 0,
+      "es": 0,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "homehatch",
+        "count": 3
+      },
+      {
+        "ngram": "hatchworkspace",
+        "count": 3
+      },
+      {
+        "ngram": "workspaceyour_files",
+        "count": 3
+      },
+      {
+        "ngram": "your_filesmotor_delta_repo_2026",
+        "count": 3
+      },
+      {
+        "ngram": "motor_delta_repo_202612",
+        "count": 3
+      },
+      {
+        "ngram": "1231",
+        "count": 3
+      },
+      {
+        "ngram": "31saidas",
+        "count": 3
+      },
+      {
+        "ngram": "saidashistorico_dialogo_katex_delta_v3",
+        "count": 3
+      },
+      {
+        "ngram": "historico_dialogo_katex_delta_v3md",
+        "count": 3
+      },
+      {
+        "ngram": "mdstate",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "und",
+    "scores": {
+      "pt": 0,
+      "es": 0,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "dm3v_atled_xetak_ogolaid_ocirotsih",
+        "count": 3
+      },
+      {
+        "ngram": "3v_atled_xetak_ogolaid_ocirotsihsadias",
+        "count": 3
+      },
+      {
+        "ngram": "sadias13",
+        "count": 3
+      },
+      {
+        "ngram": "1321",
+        "count": 3
+      },
+      {
+        "ngram": "216202_oper_atled_rotom",
+        "count": 3
+      },
+      {
+        "ngram": "6202_oper_atled_rotomselif_ruoy",
+        "count": 3
+      },
+      {
+        "ngram": "selif_ruoyecapskrow",
+        "count": 3
+      },
+      {
+        "ngram": "ecapskrowhctah",
+        "count": 3
+      },
+      {
+        "ngram": "hctahemoh",
+        "count": 3
+      },
+      {
+        "ngram": "etatsdm",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}

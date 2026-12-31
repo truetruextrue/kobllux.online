@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:15:02.795363",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 14,
+      "es": 9,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "quotquot",
+        "count": 18
+      },
+      {
+        "ngram": "deltacitacao",
+        "count": 11
+      },
+      {
+        "ngram": "spanclass",
+        "count": 10
+      },
+      {
+        "ngram": "classdelta",
+        "count": 10
+      },
+      {
+        "ngram": "citacaodelta",
+        "count": 10
+      },
+      {
+        "ngram": "deltaestado",
+        "count": 10
+      },
+      {
+        "ngram": "estadoid",
+        "count": 10
+      },
+      {
+        "ngram": "iddelta",
+        "count": 10
+      },
+      {
+        "ngram": "datadelta",
+        "count": 10
+      },
+      {
+        "ngram": "spanspan",
+        "count": 9
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 13,
+      "es": 9,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "touqtouq",
+        "count": 18
+      },
+      {
+        "ngram": "oacaticatled",
+        "count": 11
+      },
+      {
+        "ngram": "atledatad",
+        "count": 10
+      },
+      {
+        "ngram": "atleddi",
+        "count": 10
+      },
+      {
+        "ngram": "diodatse",
+        "count": 10
+      },
+      {
+        "ngram": "odatseatled",
+        "count": 10
+      },
+      {
+        "ngram": "atledoacatic",
+        "count": 10
+      },
+      {
+        "ngram": "atledssalc",
+        "count": 10
+      },
+      {
+        "ngram": "ssalcnaps",
+        "count": 10
+      },
+      {
+        "ngram": "napsnaps",
+        "count": 9
+      }
+    ]
+  },
+  "seal": "∆7"
+}

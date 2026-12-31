@@ -1,0 +1,292 @@
+{
+ "prev": "382d144e5ef514b0ed424d8c33dac62c653f4fdcda6e9f40ecbd89e0ada1ad24",
+ "head": "2ee5c7160d28f54db741aab4b2308b5cb82f360cf929eceb4516d61fdadc385c",
+ "commit": "Nó 37 motor delta repo validacao append only",
+ "rate_limit": "GitHub API 403 rate limit apos 6 arquivos; sem novas requisicoes ao provedor nesta tarefa",
+ "files": [
+  {
+   "repo_path": "nos/37-motor-delta-repo/RELATORIO_AION.md",
+   "staged": "RELATORIO_AION.md",
+   "bytes": 329,
+   "sha256": "6d1096773bab6ac93f4181b0a5065f4e39000389520d90e17c5cea05c84ec027",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/index.md",
+   "staged": "index.md",
+   "bytes": 310,
+   "sha256": "6da497fa4d1d7095728f57936ccaf965b19b0e97845172293c6e8bce4f7dd26d",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/MAPA_INTEGRACAO_REPO_REPO.md",
+   "staged": "saidas__MAPA_INTEGRACAO_REPO_REPO.md",
+   "bytes": 882,
+   "sha256": "5324358044cbf59f1d09cb00244dd31b50f5d3a295d56734c1dd4f7ac6495c49",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/README_DELTA.md",
+   "staged": "saidas__README_DELTA.md",
+   "bytes": 512,
+   "sha256": "99561d5450f130304a41083bbba0973a1d1427a2f7da54912fc3e8c28b7db49d",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/motor_delta.py",
+   "staged": "saidas__motor_delta.py",
+   "bytes": 5462,
+   "sha256": "8c5e239f736b271bcd0c2e90249481046a9bb0dddc0eda3501c4ce070d94d107",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/motor_delta_v1_preservado.py",
+   "staged": "saidas__motor_delta_v1_preservado.py",
+   "bytes": 5206,
+   "sha256": "03d50c51663ae5b4a57d9d1cbc72458dafbe1b045302a8d7362856e58f93dad0",
+   "status": "added",
+   "origem": "repo_raw_api"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/cards/M1_CHARS_CARD.md",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md",
+   "bytes": 451,
+   "sha256": "5d98e3988afc997b4f5a134cf3fac7fcbad307dbce350afae4b067280f9cc0a3",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/cards/M2_LANG_CARD.md",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md",
+   "bytes": 269,
+   "sha256": "3fb8a9ad78725c5cac5d6212290486a56b583ee4de619c43b61efe81e70fd046",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/cards/M3_SYMBOL_CARD.md",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md",
+   "bytes": 345,
+   "sha256": "7d431ff128486c499cfa747052161af451b4ed86bf732039bd3dbdfb1ca3787f",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/cards/M4_FRACTAL_CARD.md",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md",
+   "bytes": 1200,
+   "sha256": "8739d3766376a538a326da96692485efb04e5885d441dc5e3bb71d8299df8d72",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/espelho_input.txt",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt",
+   "bytes": 105520,
+   "sha256": "13fc65e37793078a2a1cddaecbec044f2ef30ced10a83ad6b7175e484d7513b2",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/espelho_mirror.txt",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt",
+   "bytes": 105519,
+   "sha256": "6f0f7acb13b0143b1eb013f7ef73414bb9521bbed6b1e939bd91ed02d6cff833",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m1_chars_report.json",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json",
+   "bytes": 1001,
+   "sha256": "084e591a9a4b4af9ff8fa390d440bed6f1036ee4def2193a47839b61e77c41a8",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m2_lang_report.json",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json",
+   "bytes": 1995,
+   "sha256": "7288293de16a1a5d41841f5ca143d3196955b2b736af56d143daf7439643c803",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m3_symbol_report.json",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json",
+   "bytes": 996,
+   "sha256": "088ea475a02ad73ebaa9e442cd827a7512992bf1c5f583467d35301b604dfd94",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m4_fractal_report.json",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json",
+   "bytes": 6207,
+   "sha256": "422903c3053235a45deb2ddabddbd54ab38e5f20f621d4d0fb3f8d7ccfd622ab",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m4_sci_art.pbm.b64",
+   "staged": null,
+   "origem": "nao_baixado_rate_limit_403",
+   "nota": "sem espelho local identico (.pbm.b64); fora do filtro .md/.txt/.html/.json do motor"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m4_sci_art.tri.txt",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt",
+   "bytes": 1122,
+   "sha256": "a6449d9b31a814435acafb22c9bdef754dce4f8ec9b6ae108bf4e944bc558179",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/HISTORICO_DIALOGO_KATEX_DELTA_V3.md/state/m4_sci_art.txt",
+   "staged": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt",
+   "bytes": 2947,
+   "sha256": "3feba1a5c33947fad385fcd1b34cbc20a7937b7552982ce6de1b4f5570915981",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/indice_delta.json",
+   "staged": "saidas__saidas__indice_delta.json",
+   "bytes": 2347,
+   "sha256": "b909eb1c72e598ff09efca16071433a4e7ab9ef594045f423190143773b690c4",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/saidas/relatorio_delta.html",
+   "staged": "saidas__saidas__relatorio_delta.html",
+   "bytes": 2462,
+   "sha256": "348b915db75554e51e4b1673e4e00922c172f9be944f79015c226bb52fa5ae81",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/cards/M1_CHARS_CARD.md",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md",
+   "bytes": 441,
+   "sha256": "1699c7358a5a06cc0a7d15175ef5601def66303a12e2f92a3b969f17c1590e8c",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/cards/M2_LANG_CARD.md",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md",
+   "bytes": 267,
+   "sha256": "51e2556cf1f199e948861c1a3c68c73e127059f56bbf844c2f1ce9788a5e2e1a",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/cards/M3_SYMBOL_CARD.md",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md",
+   "bytes": 349,
+   "sha256": "061cf23f97defa8bb6e05da8bb153d315cb9006375abe3d586d6145165741fd0",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/cards/M4_FRACTAL_CARD.md",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md",
+   "bytes": 1266,
+   "sha256": "70bc1b9828a2fcc3fece28a5242b9f82977e04468ab9bcd8c9009e113dd399f6",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/espelho_input.txt",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt",
+   "bytes": 48330,
+   "sha256": "cbd34831949c13511a2002b1f9498d354ad8e48fa580f82a5e1bd05bd299e2c5",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/espelho_mirror.txt",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt",
+   "bytes": 48329,
+   "sha256": "4c864d774ad87d345130e739bba9f56cfe863f49e4bf313c1a97d501b87938bc",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m1_chars_report.json",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json",
+   "bytes": 988,
+   "sha256": "9f13f6f92e3f03663045f804fcad477ad08882cbd64768a6c08d8343608c96e0",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m2_lang_report.json",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json",
+   "bytes": 2027,
+   "sha256": "27d5c99caff13b7063bd8a60ddaaed93b21750b0b71739cf6ab6a81f22a5ebd6",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m3_symbol_report.json",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json",
+   "bytes": 997,
+   "sha256": "44dda4f9994ba0154b84c4af8a4c93fb045d364cf03b99370834c1ff691c2f44",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m4_fractal_report.json",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json",
+   "bytes": 3271,
+   "sha256": "c661650ac361f3f9812f768298523daa5f8a42ad7f2183075fd955b0c54717d3",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m4_sci_art.pbm.b64",
+   "staged": null,
+   "origem": "nao_baixado_rate_limit_403",
+   "nota": "sem espelho local identico (.pbm.b64); fora do filtro .md/.txt/.html/.json do motor"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m4_sci_art.tri.txt",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt",
+   "bytes": 1122,
+   "sha256": "f6c594f6c55a5f6b56e8fa39e82f6c7b2cd727b41b417f960ec1cf7e1dda1eb5",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/TABELA_DUAS_NARRATIVAS_DELTA.md/state/m4_sci_art.txt",
+   "staged": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt",
+   "bytes": 3044,
+   "sha256": "b66ee92cdb1292feab481a44dc1cab8d3dbd49baae4ee34694476e1707286248",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/indice_delta.json",
+   "staged": "saidas__validacao__indice_delta.json",
+   "bytes": 8342,
+   "sha256": "409958365cc7ab27139fcef69874879be51d8d6880ebe96080c0548d58f6cfc9",
+   "status": "added",
+   "origem": "espelho_local"
+  },
+  {
+   "repo_path": "nos/37-motor-delta-repo/saidas/validacao/relatorio_delta.html",
+   "staged": "saidas__validacao__relatorio_delta.html",
+   "bytes": 62274,
+   "sha256": "dbc2a13b776e61e051c91fec22878f929a3333053db04bdde1ba25356a5970e4",
+   "status": "added",
+   "origem": "espelho_local"
+  }
+ ]
+}

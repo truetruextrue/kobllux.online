@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:14:51.014432",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 8,
+    "chars": 829,
+    "letters": 621,
+    "digits": 10,
+    "spaces": 124,
+    "punct": 73,
+    "words": 115,
+    "avg_chars_per_line": 103.625,
+    "avg_words_per_line": 14.375,
+    "avg_chars_per_word": 5.496
+  },
+  "mirror": {
+    "lines": 8,
+    "chars": 828,
+    "letters": 621,
+    "digits": 10,
+    "spaces": 123,
+    "punct": 73,
+    "words": 115,
+    "avg_chars_per_line": 103.5,
+    "avg_words_per_line": 14.375,
+    "avg_chars_per_word": 5.496
+  },
+  "seal": "∆7"
+}

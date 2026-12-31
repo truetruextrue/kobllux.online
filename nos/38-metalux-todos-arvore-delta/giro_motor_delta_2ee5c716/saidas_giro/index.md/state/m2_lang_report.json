@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T06:14:50.320615",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md",
+  "m1_report": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 12,
+      "es": 5,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "nó37",
+        "count": 1
+      },
+      {
+        "ngram": "37motor",
+        "count": 1
+      },
+      {
+        "ngram": "motordo",
+        "count": 1
+      },
+      {
+        "ngram": "dorepositório",
+        "count": 1
+      },
+      {
+        "ngram": "repositóriorégua",
+        "count": 1
+      },
+      {
+        "ngram": "réguatemporal",
+        "count": 1
+      },
+      {
+        "ngram": "temporalspans",
+        "count": 1
+      },
+      {
+        "ngram": "spansdelta",
+        "count": 1
+      },
+      {
+        "ngram": "deltaclass",
+        "count": 1
+      },
+      {
+        "ngram": "classid",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 10,
+      "es": 5,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oirótisoperod",
+        "count": 1
+      },
+      {
+        "ngram": "odrotom",
+        "count": 1
+      },
+      {
+        "ngram": "rotom73",
+        "count": 1
+      },
+      {
+        "ngram": "73ón",
+        "count": 1
+      },
+      {
+        "ngram": "ónadatucexe",
+        "count": 1
+      },
+      {
+        "ngram": "adatucexeoãn",
+        "count": 1
+      },
+      {
+        "ngram": "oãnoãçargetni",
+        "count": 1
+      },
+      {
+        "ngram": "oãçargetnidm",
+        "count": 1
+      },
+      {
+        "ngram": "dmoper_oper_oacargetni_apam",
+        "count": 1
+      },
+      {
+        "ngram": "oper_oper_oacargetni_apamsadias",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

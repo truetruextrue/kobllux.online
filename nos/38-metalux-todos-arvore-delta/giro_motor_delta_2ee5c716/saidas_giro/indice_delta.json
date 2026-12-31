@@ -1,0 +1,2276 @@
+[
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/RELATORIO_AION.md",
+  "nome": "RELATORIO_AION.md",
+  "bytes": 329,
+  "sha256": "6d1096773bab6ac93f4181b0a5065f4e39000389520d90e17c5cea05c84ec027",
+  "data": "2026-12-31T06:14:49.827219+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M1 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M2 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M3 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ATORIO_AION.md/state/m4_sci_art.pbm | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/index.md",
+  "nome": "index.md",
+  "bytes": 310,
+  "sha256": "6da497fa4d1d7095728f57936ccaf965b19b0e97845172293c6e8bce4f7dd26d",
+  "data": "2026-12-31T06:14:50.793793+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M1 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M2 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M3 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ro_2ee5c716/saidas_giro/index.md/state/m4_sci_art.pbm | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "delta": [],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "hash"
+   ],
+   "repositório": [
+    "nó"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__MAPA_INTEGRACAO_REPO_REPO.md",
+  "nome": "saidas__MAPA_INTEGRACAO_REPO_REPO.md",
+  "bytes": 882,
+  "sha256": "5324358044cbf59f1d09cb00244dd31b50f5d3a295d56734c1dd4f7ac6495c49",
+  "data": "2026-12-31T06:14:51.604533+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "→ /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ome/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [],
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "hash"
+   ],
+   "repositório": [
+    "nó"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__MAPA_INTEGRACAO_REPO_REPO.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__README_DELTA.md",
+  "nome": "saidas__README_DELTA.md",
+  "bytes": 512,
+  "sha256": "99561d5450f130304a41083bbba0973a1d1427a2f7da54912fc3e8c28b7db49d",
+  "data": "2026-12-31T06:14:52.392842+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M1 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M2 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "[KOBLLUX] M3 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "md/state/m4_sci_art.pbm | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "repositório": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__README_DELTA.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md",
+  "bytes": 451,
+  "sha256": "5d98e3988afc997b4f5a134cf3fac7fcbad307dbce350afae4b067280f9cc0a3",
+  "data": "2026-12-31T06:14:53.017108+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M1_CHARS_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md",
+  "bytes": 269,
+  "sha256": "3fb8a9ad78725c5cac5d6212290486a56b583ee4de619c43b61efe81e70fd046",
+  "data": "2026-12-31T06:14:53.689554+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M2_LANG_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md",
+  "bytes": 345,
+  "sha256": "7d431ff128486c499cfa747052161af451b4ed86bf732039bd3dbdfb1ca3787f",
+  "data": "2026-12-31T06:14:54.417653+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M3_SYMBOL_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md",
+  "bytes": 1200,
+  "sha256": "8739d3766376a538a326da96692485efb04e5885d441dc5e3bb71d8299df8d72",
+  "data": "2026-12-31T06:14:55.201413+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__cards__M4_FRACTAL_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt",
+  "bytes": 105520,
+  "sha256": "13fc65e37793078a2a1cddaecbec044f2ef30ced10a83ad6b7175e484d7513b2",
+  "data": "2026-12-31T06:14:56.318765+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   3,
+   7,
+   71,
+   137,
+   1134,
+   2025,
+   2026,
+   2048,
+   3000,
+   8000000000
+  ],
+  "sinonimos": {
+   "livro": [
+    "códice"
+   ],
+   "pulso": [
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição"
+   ],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz"
+   ],
+   "repositório": [
+    "nó",
+    "malha"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_input.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt",
+  "bytes": 105519,
+  "sha256": "6f0f7acb13b0143b1eb013f7ef73414bb9521bbed6b1e939bd91ed02d6cff833",
+  "data": "2026-12-31T06:14:57.725049+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__espelho_mirror.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json",
+  "bytes": 1001,
+  "sha256": "084e591a9a4b4af9ff8fa390d440bed6f1036ee4def2193a47839b61e77c41a8",
+  "data": "2026-12-31T06:14:58.402550+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "aidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "das__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "aidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m1_chars_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json",
+  "bytes": 1995,
+  "sha256": "7288293de16a1a5d41841f5ca143d3196955b2b736af56d143daf7439643c803",
+  "data": "2026-12-31T06:14:59.007782+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "aidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m2_lang_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json",
+  "bytes": 996,
+  "sha256": "088ea475a02ad73ebaa9e442cd827a7512992bf1c5f583467d35301b604dfd94",
+  "data": "2026-12-31T06:14:59.894884+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "das__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "aidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "s__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "das__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": [],
+   "verdade": [
+    "integrar"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m3_symbol_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json",
+  "bytes": 6207,
+  "sha256": "422903c3053235a45deb2ddabddbd54ab38e5f20f621d4d0fb3f8d7ccfd622ab",
+  "data": "2026-12-31T06:15:00.520285+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "s__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "das__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "_saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "s__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_fractal_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt",
+  "bytes": 1122,
+  "sha256": "a6449d9b31a814435acafb22c9bdef754dce4f8ec9b6ae108bf4e944bc558179",
+  "data": "2026-12-31T06:15:01.116519+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.tri.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt",
+  "nome": "saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt",
+  "bytes": 2947,
+  "sha256": "3feba1a5c33947fad385fcd1b34cbc20a7937b7552982ce6de1b4f5570915981",
+  "data": "2026-12-31T06:15:01.912418+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": [],
+   "verdade": [
+    "integrar"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__HISTORICO_DIALOGO_KATEX_DELTA_V3.md__state__m4_sci_art.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__indice_delta.json",
+  "nome": "saidas__saidas__indice_delta.json",
+  "bytes": 2347,
+  "sha256": "b909eb1c72e598ff09efca16071433a4e7ab9ef594045f423190143773b690c4",
+  "data": "2026-12-31T06:15:02.504476+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": " OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "M2 OK → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "K → /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "pbm | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [
+    "códice"
+   ],
+   "pulso": [
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz"
+   ],
+   "repositório": [
+    "nó",
+    "malha"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__indice_delta.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__saidas__relatorio_delta.html",
+  "nome": "saidas__saidas__relatorio_delta.html",
+  "bytes": 2462,
+  "sha256": "348b915db75554e51e4b1673e4e00922c172f9be944f79015c226bb52fa5ae81",
+  "data": "2026-12-31T06:15:03.105985+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "→ /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ome/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   3,
+   7,
+   71,
+   137,
+   1134,
+   2025,
+   2026,
+   2048,
+   3000,
+   8000000000
+  ],
+  "sinonimos": {
+   "livro": [
+    "códice"
+   ],
+   "pulso": [
+    "ritmo"
+   ],
+   "delta": [
+    "estado",
+    "posição"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [
+    "voz"
+   ],
+   "repositório": [
+    "nó",
+    "malha"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__saidas__relatorio_delta.html"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md",
+  "bytes": 441,
+  "sha256": "1699c7358a5a06cc0a7d15175ef5601def66303a12e2f92a3b969f17c1590e8c",
+  "data": "2026-12-31T06:15:03.826131+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M1_CHARS_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md",
+  "bytes": 267,
+  "sha256": "51e2556cf1f199e948861c1a3c68c73e127059f56bbf844c2f1ce9788a5e2e1a",
+  "data": "2026-12-31T06:15:04.495080+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M2_LANG_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md",
+  "bytes": 349,
+  "sha256": "061cf23f97defa8bb6e05da8bb153d315cb9006375abe3d586d6145165741fd0",
+  "data": "2026-12-31T06:15:05.115646+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M3_SYMBOL_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md",
+  "bytes": 1266,
+  "sha256": "70bc1b9828a2fcc3fece28a5242b9f82977e04468ab9bcd8c9009e113dd399f6",
+  "data": "2026-12-31T06:15:05.914867+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__cards__M4_FRACTAL_CARD.md"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt",
+  "bytes": 48330,
+  "sha256": "cbd34831949c13511a2002b1f9498d354ad8e48fa580f82a5e1bd05bd299e2c5",
+  "data": "2026-12-31T06:15:07.001953+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "das_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   22,
+   33,
+   44,
+   55,
+   66,
+   70,
+   71,
+   72,
+   77,
+   88,
+   99,
+   108,
+   111,
+   123,
+   137,
+   144,
+   153,
+   168,
+   176,
+   180,
+   192,
+   200,
+   210,
+   222,
+   234,
+   240,
+   252,
+   264,
+   270,
+   288,
+   300,
+   312,
+   333,
+   360,
+   365,
+   366,
+   400,
+   432,
+   444,
+   500,
+   528,
+   555,
+   600,
+   666,
+   700,
+   777,
+   800,
+   888,
+   900,
+   999,
+   1000,
+   1111,
+   1134,
+   1234,
+   1337,
+   1440,
+   1500,
+   1600,
+   1700,
+   1800,
+   1900,
+   2000,
+   2024,
+   2025,
+   2026,
+   2048,
+   2049,
+   2100,
+   2222,
+   2345,
+   2400,
+   2500,
+   2600,
+   2700,
+   2800,
+   2900,
+   3000,
+   3333,
+   3600,
+   4000,
+   4320,
+   4444,
+   5000,
+   5280,
+   5555,
+   6000,
+   6666,
+   7000,
+   7777,
+   8000,
+   8888,
+   9000,
+   9999,
+   10000,
+   11111,
+   11340,
+   12345,
+   13370,
+   14400,
+   15000,
+   16000,
+   17000,
+   18000,
+   19000,
+   20000,
+   20240,
+   20250,
+   20260,
+   20480,
+   20490,
+   21000,
+   22220,
+   23450,
+   24000,
+   25000,
+   26000,
+   27000,
+   28000,
+   29000,
+   30000,
+   33330,
+   36000,
+   40000,
+   43200,
+   44440,
+   50000,
+   52800,
+   55550,
+   60000,
+   66660,
+   70000,
+   77770,
+   80000,
+   88880,
+   90000,
+   99990,
+   100000,
+   111110,
+   113400,
+   123450,
+   133700,
+   144000,
+   150000,
+   160000,
+   170000,
+   180000,
+   190000,
+   200000,
+   202400,
+   202500,
+   202600,
+   204800,
+   204900,
+   210000,
+   222200,
+   234500,
+   240000,
+   250000,
+   260000,
+   270000,
+   280000,
+   290000,
+   300000,
+   333300,
+   360000,
+   400000,
+   432000,
+   444400,
+   500000,
+   528000,
+   555500,
+   600000,
+   666600,
+   700000,
+   777700,
+   800000,
+   888800,
+   900000,
+   999900,
+   1000000,
+   1111110,
+   1134000,
+   1234500,
+   1337000,
+   1440000,
+   1500000,
+   1600000,
+   1700000,
+   1800000,
+   1900000,
+   2000000,
+   2024000,
+   2025000,
+   2026000,
+   2048000,
+   2049000,
+   2100000,
+   2222000,
+   2345000,
+   2400000,
+   2500000,
+   2600000,
+   2700000,
+   2800000,
+   2900000,
+   3000000,
+   3333000,
+   3600000,
+   4000000,
+   4320000,
+   4444000,
+   5000000,
+   5280000,
+   5555000,
+   6000000,
+   6666000,
+   7000000,
+   7777000,
+   8000000,
+   8888000,
+   9000000,
+   9999000,
+   10000000,
+   11111110,
+   11340000,
+   12345000,
+   13370000,
+   14400000,
+   15000000,
+   16000000,
+   17000000,
+   18000000,
+   19000000,
+   20000000,
+   20240000,
+   20250000,
+   20260000,
+   20480000,
+   20490000,
+   21000000,
+   22220000,
+   23450000,
+   24000000,
+   25000000,
+   26000000,
+   27000000,
+   28000000,
+   29000000,
+   30000000,
+   33330000,
+   36000000,
+   40000000,
+   43200000,
+   44440000,
+   50000000,
+   52800000,
+   55550000,
+   60000000,
+   66660000,
+   70000000,
+   77770000,
+   80000000,
+   88880000,
+   90000000,
+   99990000,
+   100000000,
+   111111110,
+   113400000,
+   123450000,
+   133700000,
+   144000000,
+   150000000,
+   160000000,
+   170000000,
+   180000000,
+   190000000,
+   200000000,
+   202400000,
+   202500000,
+   202600000,
+   204800000,
+   204900000,
+   210000000,
+   222200000,
+   234500000,
+   240000000,
+   250000000,
+   260000000,
+   270000000,
+   280000000,
+   290000000,
+   300000000,
+   333300000,
+   360000000,
+   400000000,
+   432000000,
+   444400000,
+   500000000,
+   528000000,
+   555500000,
+   600000000,
+   666600000,
+   700000000,
+   777700000,
+   800000000,
+   888800000,
+   900000000,
+   999900000,
+   1000000000,
+   1111111110,
+   1134000000,
+   1234500000,
+   1337000000,
+   1440000000,
+   1500000000,
+   1600000000,
+   1700000000,
+   1800000000,
+   1900000000,
+   2000000000,
+   2024000000,
+   2025000000,
+   2026000000,
+   2048000000,
+   2049000000,
+   2100000000,
+   2222000000,
+   2345000000,
+   2400000000,
+   2500000000,
+   2600000000,
+   2700000000,
+   2800000000,
+   2900000000,
+   3000000000,
+   3333000000,
+   3600000000,
+   4000000000,
+   4320000000,
+   4444000000,
+   5000000000,
+   5280000000,
+   5555000000,
+   6000000000,
+   6666000000,
+   7000000000,
+   7777000000,
+   8000000000,
+   8888000000,
+   9000000000,
+   9999000000,
+   10000000000,
+   11111111110,
+   11340000000,
+   12345000000,
+   13370000000,
+   14400000000,
+   15000000000,
+   16000000000,
+   17000000000,
+   18000000000,
+   19000000000,
+   20000000000,
+   20240000000,
+   20250000000,
+   20260000000,
+   20480000000,
+   20490000000,
+   21000000000,
+   22220000000,
+   23450000000,
+   24000000000,
+   25000000000,
+   26000000000,
+   27000000000,
+   28000000000,
+   29000000000,
+   30000000000,
+   33330000000,
+   36000000000,
+   40000000000,
+   43200000000,
+   44440000000,
+   50000000000,
+   52800000000,
+   55550000000,
+   60000000000,
+   66660000000,
+   70000000000,
+   77770000000,
+   80000000000,
+   88880000000,
+   90000000000,
+   99990000000,
+   100000000000,
+   111111111110,
+   113400000000,
+   123450000000,
+   133700000000,
+   144000000000,
+   150000000000,
+   160000000000,
+   170000000000,
+   180000000000,
+   190000000000,
+   200000000000,
+   202400000000,
+   202500000000,
+   202600000000,
+   204800000000,
+   204900000000,
+   210000000000,
+   222200000000,
+   234500000000,
+   240000000000,
+   250000000000,
+   260000000000,
+   270000000000,
+   280000000000,
+   290000000000,
+   300000000000,
+   333300000000,
+   360000000000,
+   400000000000,
+   432000000000,
+   444400000000,
+   500000000000,
+   528000000000,
+   555500000000,
+   600000000000,
+   666600000000,
+   700000000000,
+   777700000000,
+   800000000000,
+   888800000000,
+   900000000000,
+   999900000000,
+   1000000000000,
+   1111111111110,
+   1134000000000,
+   1234500000000,
+   1337000000000,
+   1440000000000,
+   1500000000000,
+   1600000000000,
+   1700000000000,
+   1800000000000,
+   1900000000000,
+   2000000000000,
+   2024000000000,
+   2025000000000,
+   2026000000000,
+   2048000000000,
+   2049000000000,
+   2100000000000,
+   2222000000000,
+   2345000000000,
+   2400000000000,
+   2500000000000,
+   2600000000000,
+   2700000000000,
+   2800000000000,
+   2900000000000,
+   3000000000000,
+   3333000000000,
+   3600000000000,
+   4000000000000,
+   4320000000000,
+   4444000000000,
+   5000000000000,
+   5280000000000,
+   5555000000000,
+   6000000000000,
+   6666000000000,
+   7000000000000,
+   7777000000000,
+   8000000000000,
+   8888000000000,
+   9000000000000,
+   9999000000000
+  ],
+  "sinonimos": {
+   "livro": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_input.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt",
+  "bytes": 48329,
+  "sha256": "4c864d774ad87d345130e739bba9f56cfe863f49e4bf313c1a97d501b87938bc",
+  "data": "2026-12-31T06:15:07.998529+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__espelho_mirror.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json",
+  "bytes": 988,
+  "sha256": "9f13f6f92e3f03663045f804fcad477ad08882cbd64768a6c08d8343608c96e0",
+  "data": "2026-12-31T06:15:08.910721+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "aidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m1_chars_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json",
+  "bytes": 2027,
+  "sha256": "27d5c99caff13b7063bd8a60ddaaed93b21750b0b71739cf6ab6a81f22a5ebd6",
+  "data": "2026-12-31T06:15:09.789432+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m2_lang_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json",
+  "bytes": 997,
+  "sha256": "44dda4f9994ba0154b84c4af8a4c93fb045d364cf03b99370834c1ff691c2f44",
+  "data": "2026-12-31T06:15:10.793885+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "aidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "das__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "aidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": [],
+   "verdade": [
+    "integrar"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m3_symbol_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json",
+  "bytes": 3271,
+  "sha256": "c661650ac361f3f9812f768298523daa5f8a42ad7f2183075fd955b0c54717d3",
+  "data": "2026-12-31T06:15:11.521121+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "das__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "aidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "s__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "das__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_fractal_report.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt",
+  "bytes": 1122,
+  "sha256": "f6c594f6c55a5f6b56e8fa39e82f6c7b2cd727b41b417f960ec1cf7e1dda1eb5",
+  "data": "2026-12-31T06:15:12.196412+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "s_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {},
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.tri.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt",
+  "nome": "saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt",
+  "bytes": 3044,
+  "sha256": "b66ee92cdb1292feab481a44dc1cab8d3dbd49baae4ee34694476e1707286248",
+  "data": "2026-12-31T06:15:13.093216+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "16/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "aidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   7
+  ],
+  "sinonimos": {
+   "delta": [],
+   "motor": [],
+   "verdade": [
+    "integrar"
+   ]
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__TABELA_DUAS_NARRATIVAS_DELTA.md__state__m4_sci_art.txt"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__indice_delta.json",
+  "nome": "saidas__validacao__indice_delta.json",
+  "bytes": 8342,
+  "sha256": "409958365cc7ab27139fcef69874879be51d8d6880ebe96080c0548d58f6cfc9",
+  "data": "2026-12-31T06:15:14.019191+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "→ /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "ome/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [],
+  "sinonimos": {
+   "livro": [],
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__indice_delta.json"
+ },
+ {
+  "arquivo": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/entrada_repo/saidas__validacao__relatorio_delta.html",
+  "nome": "saidas__validacao__relatorio_delta.html",
+  "bytes": 62274,
+  "sha256": "dbc2a13b776e61e051c91fec22878f929a3333053db04bdde1ba25356a5970e4",
+  "data": "2026-12-31T06:15:15.300904+00:00",
+  "motores": {
+   "m1": {
+    "exit": 0,
+    "stdout_tail": "hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/m1_chars_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/cards/M1_CHARS_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m2": {
+    "exit": 0,
+    "stdout_tail": "e/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/m2_lang_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/cards/M2_LANG_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m3": {
+    "exit": 0,
+    "stdout_tail": "tch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/m3_symbol_report.json | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/cards/M3_SYMBOL_CARD.md\n",
+    "stderr_tail": ""
+   },
+   "m4": {
+    "exit": 0,
+    "stdout_tail": "hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/state/m4_sci_art.tri.txt | /home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html/cards/M4_FRACTAL_CARD.md\n",
+    "stderr_tail": ""
+   }
+  },
+  "deltas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   22,
+   33,
+   44,
+   55,
+   66,
+   70,
+   71,
+   72,
+   77,
+   88,
+   99,
+   108,
+   111,
+   123,
+   137,
+   144,
+   153,
+   168,
+   176,
+   180,
+   192,
+   200,
+   210,
+   222,
+   234,
+   240,
+   252,
+   264,
+   270,
+   288,
+   300,
+   312,
+   333,
+   360,
+   365,
+   366,
+   400,
+   432,
+   444,
+   500,
+   528,
+   555,
+   600,
+   666,
+   700,
+   777,
+   800,
+   888,
+   900,
+   999,
+   1000,
+   1111,
+   1134,
+   1234,
+   1337,
+   1440,
+   1500,
+   1600,
+   1700,
+   1800,
+   1900,
+   2000,
+   2024,
+   2025,
+   2026,
+   2048,
+   2049,
+   2100,
+   2222,
+   2345,
+   2400,
+   2500,
+   2600,
+   2700,
+   2800,
+   2900,
+   3000,
+   3333,
+   3600,
+   4000,
+   4320,
+   4444,
+   5000,
+   5280,
+   5555,
+   6000,
+   6666,
+   7000,
+   7777,
+   8000,
+   8888,
+   9000,
+   9999,
+   10000,
+   11111,
+   11340,
+   12345,
+   13370,
+   14400,
+   15000,
+   16000,
+   17000,
+   18000,
+   19000,
+   20000,
+   20240,
+   20250,
+   20260,
+   20480,
+   20490,
+   21000,
+   22220,
+   23450,
+   24000,
+   25000,
+   26000,
+   27000,
+   28000,
+   29000,
+   30000,
+   33330,
+   36000,
+   40000,
+   43200,
+   44440,
+   50000,
+   52800,
+   55550,
+   60000,
+   66660,
+   70000,
+   77770,
+   80000,
+   88880,
+   90000,
+   99990,
+   100000,
+   111110,
+   113400,
+   123450,
+   133700,
+   144000,
+   150000,
+   160000,
+   170000,
+   180000,
+   190000,
+   200000,
+   202400,
+   202500,
+   202600,
+   204800,
+   204900,
+   210000,
+   222200,
+   234500,
+   240000,
+   250000,
+   260000,
+   270000,
+   280000,
+   290000,
+   300000,
+   333300,
+   360000,
+   400000,
+   432000,
+   444400,
+   500000,
+   528000,
+   555500,
+   600000,
+   666600,
+   700000,
+   777700,
+   800000,
+   888800,
+   900000,
+   999900,
+   1000000,
+   1111110,
+   1134000,
+   1234500,
+   1337000,
+   1440000,
+   1500000,
+   1600000,
+   1700000,
+   1800000,
+   1900000,
+   2000000,
+   2024000,
+   2025000,
+   2026000,
+   2048000,
+   2049000,
+   2100000,
+   2222000,
+   2345000,
+   2400000,
+   2500000,
+   2600000,
+   2700000,
+   2800000,
+   2900000,
+   3000000,
+   3333000,
+   3600000,
+   4000000,
+   4320000,
+   4444000,
+   5000000,
+   5280000,
+   5555000,
+   6000000,
+   6666000,
+   7000000,
+   7777000,
+   8000000,
+   8888000,
+   9000000,
+   9999000,
+   10000000,
+   11111110,
+   11340000,
+   12345000,
+   13370000,
+   14400000,
+   15000000,
+   16000000,
+   17000000,
+   18000000,
+   19000000,
+   20000000,
+   20240000,
+   20250000,
+   20260000,
+   20480000,
+   20490000,
+   21000000,
+   22220000,
+   23450000,
+   24000000,
+   25000000,
+   26000000,
+   27000000,
+   28000000,
+   29000000,
+   30000000,
+   33330000,
+   36000000,
+   40000000,
+   43200000,
+   44440000,
+   50000000,
+   52800000,
+   55550000,
+   60000000,
+   66660000,
+   70000000,
+   77770000,
+   80000000,
+   88880000,
+   90000000,
+   99990000,
+   100000000,
+   111111110,
+   113400000,
+   123450000,
+   133700000,
+   144000000,
+   150000000,
+   160000000,
+   170000000,
+   180000000,
+   190000000,
+   200000000,
+   202400000,
+   202500000,
+   202600000,
+   204800000,
+   204900000,
+   210000000,
+   222200000,
+   234500000,
+   240000000,
+   250000000,
+   260000000,
+   270000000,
+   280000000,
+   290000000,
+   300000000,
+   333300000,
+   360000000,
+   400000000,
+   432000000,
+   444400000,
+   500000000,
+   528000000,
+   555500000,
+   600000000,
+   666600000,
+   700000000,
+   777700000,
+   800000000,
+   888800000,
+   900000000,
+   999900000,
+   1000000000,
+   1111111110,
+   1134000000,
+   1234500000,
+   1337000000,
+   1440000000,
+   1500000000,
+   1600000000,
+   1700000000,
+   1800000000,
+   1900000000,
+   2000000000,
+   2024000000,
+   2025000000,
+   2026000000,
+   2048000000,
+   2049000000,
+   2100000000,
+   2222000000,
+   2345000000,
+   2400000000,
+   2500000000,
+   2600000000,
+   2700000000,
+   2800000000,
+   2900000000,
+   3000000000,
+   3333000000,
+   3600000000,
+   4000000000,
+   4320000000,
+   4444000000,
+   5000000000,
+   5280000000,
+   5555000000,
+   6000000000,
+   6666000000,
+   7000000000,
+   7777000000,
+   8000000000,
+   8888000000,
+   9000000000,
+   9999000000,
+   10000000000,
+   11111111110,
+   11340000000,
+   12345000000,
+   13370000000,
+   14400000000,
+   15000000000,
+   16000000000,
+   17000000000,
+   18000000000,
+   19000000000,
+   20000000000,
+   20240000000,
+   20250000000,
+   20260000000,
+   20480000000,
+   20490000000,
+   21000000000,
+   22220000000,
+   23450000000,
+   24000000000,
+   25000000000,
+   26000000000,
+   27000000000,
+   28000000000,
+   29000000000,
+   30000000000,
+   33330000000,
+   36000000000,
+   40000000000,
+   43200000000,
+   44440000000,
+   50000000000,
+   52800000000,
+   55550000000,
+   60000000000,
+   66660000000,
+   70000000000,
+   77770000000,
+   80000000000,
+   88880000000,
+   90000000000,
+   99990000000,
+   100000000000,
+   111111111110,
+   113400000000,
+   123450000000,
+   133700000000,
+   144000000000,
+   150000000000,
+   160000000000,
+   170000000000,
+   180000000000,
+   190000000000,
+   200000000000,
+   202400000000,
+   202500000000,
+   202600000000,
+   204800000000,
+   204900000000,
+   210000000000,
+   222200000000,
+   234500000000,
+   240000000000,
+   250000000000,
+   260000000000,
+   270000000000,
+   280000000000,
+   290000000000,
+   300000000000,
+   333300000000,
+   360000000000,
+   400000000000,
+   432000000000,
+   444400000000,
+   500000000000,
+   528000000000,
+   555500000000,
+   600000000000,
+   666600000000,
+   700000000000,
+   777700000000,
+   800000000000,
+   888800000000,
+   900000000000,
+   999900000000,
+   1000000000000,
+   1111111111110,
+   1134000000000,
+   1234500000000,
+   1337000000000,
+   1440000000000,
+   1500000000000,
+   1600000000000,
+   1700000000000,
+   1800000000000,
+   1900000000000,
+   2000000000000,
+   2024000000000,
+   2025000000000,
+   2026000000000,
+   2048000000000,
+   2049000000000,
+   2100000000000,
+   2222000000000,
+   2345000000000,
+   2400000000000,
+   2500000000000,
+   2600000000000,
+   2700000000000,
+   2800000000000,
+   2900000000000,
+   3000000000000,
+   3333000000000,
+   3600000000000,
+   4000000000000,
+   4320000000000,
+   4444000000000,
+   5000000000000,
+   5280000000000,
+   5555000000000,
+   6000000000000,
+   6666000000000,
+   7000000000000,
+   7777000000000,
+   8000000000000,
+   8888000000000,
+   9000000000000,
+   9999000000000
+  ],
+  "sinonimos": {
+   "livro": [],
+   "delta": [
+    "estado"
+   ],
+   "motor": [],
+   "verdade": [
+    "integrar",
+    "selo"
+   ],
+   "número": [
+    "contagem",
+    "estado",
+    "frequência"
+   ],
+   "arquétipo": [],
+   "repositório": []
+  },
+  "pasta": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/saidas__validacao__relatorio_delta.html"
+ }
+]

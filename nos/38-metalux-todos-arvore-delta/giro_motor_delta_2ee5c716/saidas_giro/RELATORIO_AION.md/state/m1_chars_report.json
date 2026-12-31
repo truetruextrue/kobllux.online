@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:14:49.223543",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/RELATORIO_AION.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 3,
+    "chars": 321,
+    "letters": 230,
+    "digits": 24,
+    "spaces": 48,
+    "punct": 19,
+    "words": 51,
+    "avg_chars_per_line": 107.0,
+    "avg_words_per_line": 17.0,
+    "avg_chars_per_word": 4.98
+  },
+  "mirror": {
+    "lines": 3,
+    "chars": 320,
+    "letters": 230,
+    "digits": 24,
+    "spaces": 47,
+    "punct": 19,
+    "words": 51,
+    "avg_chars_per_line": 106.667,
+    "avg_words_per_line": 17.0,
+    "avg_chars_per_word": 4.98
+  },
+  "seal": "∆7"
+}

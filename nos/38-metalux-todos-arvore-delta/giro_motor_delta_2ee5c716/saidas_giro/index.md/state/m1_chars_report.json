@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T06:14:50.089424",
+  "root": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md",
+  "direct_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/motor_delta_repo_2026-12-31/giro_2ee5c716/saidas_giro/index.md/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 3,
+    "chars": 287,
+    "letters": 207,
+    "digits": 8,
+    "spaces": 44,
+    "punct": 25,
+    "words": 40,
+    "avg_chars_per_line": 95.667,
+    "avg_words_per_line": 13.333,
+    "avg_chars_per_word": 5.45
+  },
+  "mirror": {
+    "lines": 3,
+    "chars": 286,
+    "letters": 207,
+    "digits": 8,
+    "spaces": 43,
+    "punct": 25,
+    "words": 40,
+    "avg_chars_per_line": 95.333,
+    "avg_words_per_line": 13.333,
+    "avg_chars_per_word": 5.45
+  },
+  "seal": "∆7"
+}
