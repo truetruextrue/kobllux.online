@@ -1,0 +1,6 @@
+⬡ ATLAS · SUSPIRO_2026-12-10.kbx
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 1ff0825764fb265f…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

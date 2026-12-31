@@ -1,0 +1,6 @@
+⬡ ATLAS · propagar_mapa_lado_a.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 14a7b23a1636f521…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

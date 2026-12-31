@@ -1,0 +1,6 @@
+⬡ ATLAS · incident_1767436744.txt
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 351b4e09cebbf743…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
