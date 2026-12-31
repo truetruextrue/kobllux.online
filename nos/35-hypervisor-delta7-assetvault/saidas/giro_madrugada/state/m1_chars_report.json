@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T01:44:44.721466",
+  "root": "/home/hatch/workspace/your_files/giro_madrugada_2026-12-31",
+  "direct_file": "/home/hatch/workspace/your_files/giro_madrugada_2026-12-31/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/giro_madrugada_2026-12-31/state/espelho_input.mirror.txt",
+  "direct": {
+    "lines": 20,
+    "chars": 1559,
+    "letters": 973,
+    "digits": 257,
+    "spaces": 250,
+    "punct": 79,
+    "words": 286,
+    "avg_chars_per_line": 77.95,
+    "avg_words_per_line": 14.3,
+    "avg_chars_per_word": 4.301
+  },
+  "mirror": {
+    "lines": 20,
+    "chars": 1558,
+    "letters": 973,
+    "digits": 257,
+    "spaces": 249,
+    "punct": 79,
+    "words": 286,
+    "avg_chars_per_line": 77.9,
+    "avg_words_per_line": 14.3,
+    "avg_chars_per_word": 4.301
+  },
+  "seal": "∆7"
+}

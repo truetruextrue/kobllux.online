@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T01:44:44.771550",
+  "root": "/home/hatch/workspace/your_files/giro_madrugada_2026-12-31",
+  "m1_report": "/home/hatch/workspace/your_files/giro_madrugada_2026-12-31/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 40,
+      "es": 25,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "36e",
+        "count": 3
+      },
+      {
+        "ngram": "públicoprivado",
+        "count": 3
+      },
+      {
+        "ngram": "camadanó",
+        "count": 3
+      },
+      {
+        "ngram": "202612",
+        "count": 2
+      },
+      {
+        "ngram": "2358",
+        "count": 2
+      },
+      {
+        "ngram": "0144",
+        "count": 2
+      },
+      {
+        "ngram": "nó34",
+        "count": 2
+      },
+      {
+        "ngram": "publicadopúblico",
+        "count": 2
+      },
+      {
+        "ngram": "arquivostodas",
+        "count": 2
+      },
+      {
+        "ngram": "todasas",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 37,
+      "es": 25,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "e63",
+        "count": 3
+      },
+      {
+        "ngram": "odavirpocilbúp",
+        "count": 3
+      },
+      {
+        "ngram": "ónadamac",
+        "count": 3
+      },
+      {
+        "ngram": "4410",
+        "count": 2
+      },
+      {
+        "ngram": "216202",
+        "count": 2
+      },
+      {
+        "ngram": "8532",
+        "count": 2
+      },
+      {
+        "ngram": "00sadías",
+        "count": 2
+      },
+      {
+        "ngram": "sadíassa",
+        "count": 2
+      },
+      {
+        "ngram": "sasadot",
+        "count": 2
+      },
+      {
+        "ngram": "sadotsoviuqra",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}
