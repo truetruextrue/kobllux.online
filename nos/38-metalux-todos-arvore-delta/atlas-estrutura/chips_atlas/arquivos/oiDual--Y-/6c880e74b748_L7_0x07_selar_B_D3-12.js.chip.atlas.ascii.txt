@@ -1,0 +1,6 @@
+⬡ ATLAS · L7_0x07_selar_B_D3-12.js
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 6c880e74b748beca…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

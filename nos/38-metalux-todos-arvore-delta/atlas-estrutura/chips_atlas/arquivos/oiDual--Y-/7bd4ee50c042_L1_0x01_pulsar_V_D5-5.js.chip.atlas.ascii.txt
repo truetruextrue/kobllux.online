@@ -1,0 +1,6 @@
+⬡ ATLAS · L1_0x01_pulsar_V_D5-5.js
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 7bd4ee50c0429fcf…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

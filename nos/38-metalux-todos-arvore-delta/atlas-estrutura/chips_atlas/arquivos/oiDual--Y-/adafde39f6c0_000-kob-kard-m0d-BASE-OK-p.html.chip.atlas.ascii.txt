@@ -1,0 +1,6 @@
+⬡ ATLAS · 000-kob-kard-m0d-BASE-OK-p.html
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 adafde39f6c0669e…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

@@ -1,0 +1,6 @@
+⬡ ATLAS · L4_0x07_kobllux-geometry_B_D3-3.js
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 98a9426b4f9dfe86…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

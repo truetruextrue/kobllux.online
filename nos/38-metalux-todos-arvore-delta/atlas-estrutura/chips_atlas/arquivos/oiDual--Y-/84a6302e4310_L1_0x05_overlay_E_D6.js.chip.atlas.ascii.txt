@@ -1,0 +1,6 @@
+⬡ ATLAS · L1_0x05_overlay_E_D6.js
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 4 · sha256 84a6302e43104180…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
