@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Remonta ∆ · KChat Nó 24</title>
+<style>
+  :root{
+    color-scheme: light dark;
+    --kob-L-primary:#28868b;
+    --kob-L-secondary:#49acb6;
+    --kob-voice-primary:#28868b;
+    --kob-voice-secondary:#49acb6;
+    --bg:#eef6f6; --panel:#ffffff; --panel2:#e3f0f0;
+    --text:#10292b; --muted:#4c6a6d; --line:#c4dcdd;
+    --ok:#147a3d; --ok-bg:#e2f4e7; --err:#b3261e; --err-bg:#fbe7e5;
+    --warn-bg:#fdf3d8; --warn:#7a5b00;
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#07191b; --panel:#0c2629; --panel2:#103336;
+      --text:#e8f6f6; --muted:#9fc4c6; --line:#1d4a4e;
+      --ok:#5fd68b; --ok-bg:#0e2e1c; --err:#ff9d94; --err-bg:#3a1512;
+      --warn-bg:#33290a; --warn:#ffd97a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.5;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  .wrap{width:min(920px,100%);margin:0 auto;padding:18px 14px 34px}
+  button{font:inherit;min-height:44px;cursor:pointer}
+  button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--kob-L-secondary);outline-offset:2px}
+  a{color:var(--kob-L-primary);font-weight:600}
+  @media (prefers-color-scheme: dark){a{color:var(--kob-L-secondary)}}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+
+  /* ---------- topo: orb n=9 + título + cadeia ---------- */
+  .topo{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .orb{
+    --orb-n:9; position:relative; flex:0 0 auto;
+    width:84px;height:84px;border-radius:50%;
+    background:radial-gradient(circle at 34% 28%,#fff 0 6%,var(--kob-voice-secondary) 26%,var(--kob-voice-primary) 58%,transparent 74%);
+    display:grid;place-items:center;
+    color:#fff;font-weight:800;font-size:30px;text-shadow:0 1px 6px rgba(0,0,0,.45);
+  }
+  .orb::before,.orb::after{
+    content:"";position:absolute;border-radius:50%;border:1.5px solid var(--kob-L-secondary);
+  }
+  .orb::before{inset:-7px;opacity:.65;animation:gira 9.99s linear infinite;border-top-color:transparent}
+  .orb::after{inset:-15px;opacity:.35;animation:gira-rev 4.32s linear infinite;border-bottom-color:transparent}
+  @keyframes gira{to{transform:rotate(360deg)}}
+  @keyframes gira-rev{to{transform:rotate(-360deg)}}
+  @media (prefers-reduced-motion:reduce){.orb::before,.orb::after{animation:none}}
+  h1{font-size:clamp(24px,6vw,38px);line-height:1.12;margin:0}
+  h1 .delta{color:var(--kob-L-primary)}
+  @media (prefers-color-scheme: dark){h1 .delta{color:var(--kob-L-secondary)}}
+  .sub{color:var(--muted);margin:6px 0 0;max-width:56ch}
+  .cadeia{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+  .cadeia li{
+    border:1.5px solid var(--line);border-radius:999px;padding:7px 13px;
+    font-size:13.5px;font-weight:650;color:var(--muted);background:var(--panel);
+  }
+  .cadeia li b{color:var(--kob-L-primary);font-size:15px}
+  @media (prefers-color-scheme: dark){.cadeia li b{color:var(--kob-L-secondary)}}
+  .cadeia li.ativa{border-color:var(--kob-L-primary);background:var(--panel2);color:var(--text)}
+  .cadeia li.feita{border-color:var(--kob-L-secondary);color:var(--text)}
+
+  /* ---------- cartões ---------- */
+  .card{
+    background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);
+    padding:16px;margin-top:16px;
+  }
+  .card h2{font-size:17px;margin:0 0 10px}
+  .grade{display:grid;gap:16px}
+  @media (min-width:760px){.grade{grid-template-columns:1fr 300px}.grade .card{margin-top:16px}}
+
+  /* ---------- controles ---------- */
+  .botoes{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{
+    border:1.5px solid var(--kob-L-primary);border-radius:12px;padding:10px 16px;
+    background:var(--panel);color:var(--text);font-weight:700;
+  }
+  .btn:hover:not(:disabled){background:var(--panel2)}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .btn.principal{
+    background:linear-gradient(135deg,var(--kob-L-primary),var(--kob-L-secondary));
+    color:#fff;border-color:transparent;font-size:16.5px;padding:12px 22px;
+  }
+  .toggle-scripts{
+    display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px;
+    border:1.5px dashed var(--line);border-radius:12px;cursor:pointer;min-height:44px;
+  }
+  .toggle-scripts input{width:22px;height:22px;flex:0 0 auto;margin-top:1px;accent-color:var(--kob-L-primary)}
+  .toggle-scripts small{display:block;color:var(--muted)}
+  .fonte{color:var(--muted);font-size:13.5px;margin:12px 0 0}
+  .status-linha{margin:10px 0 0;font-weight:650;min-height:1.5em}
+
+  /* ---------- progresso ---------- */
+  .barra{height:16px;border-radius:999px;background:var(--panel2);border:1.5px solid var(--line);overflow:hidden;margin-top:8px}
+  .barra > div{height:100%;width:0;background:linear-gradient(90deg,var(--kob-L-primary),var(--kob-L-secondary));transition:width .25s ease}
+  @media (prefers-reduced-motion:reduce){.barra > div{transition:none}}
+  .progresso-nums{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14.5px}
+  .progresso-nums b{font-variant-numeric:tabular-nums}
+  .atual{color:var(--muted);font-size:13.5px;margin:6px 0 0;min-height:1.5em}
+
+  /* ---------- veredito / verificação ---------- */
+  .veredito{border-radius:12px;padding:13px 15px;font-weight:750;margin-bottom:12px;background:var(--panel2);border:1.5px solid var(--line)}
+  .veredito.ok{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+  .veredito.erro{background:var(--err-bg);color:var(--err);border-color:var(--err)}
+  .veredito.aviso{background:var(--warn-bg);color:var(--warn);border-color:var(--warn)}
+  dl.prova{margin:0;display:grid;gap:10px}
+  dl.prova > div{display:grid;gap:2px}
+  @media (min-width:640px){dl.prova > div{grid-template-columns:190px 1fr;gap:14px}}
+  dl.prova dt{color:var(--muted);font-size:13.5px;font-weight:650}
+  dl.prova dd{margin:0;font-size:14.5px}
+  .dif-ok{color:var(--ok);font-weight:750}
+  .dif-erro{color:var(--err);font-weight:750}
+
+  /* ---------- observer N/S/L/O ---------- */
+  .observer{display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto auto auto;gap:8px;align-items:center;justify-items:center;text-align:center}
+  .ponto{
+    width:100%;border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;background:var(--panel2);
+    font-size:13px;color:var(--muted);
+  }
+  .ponto b{display:block;font-size:19px;color:var(--text)}
+  .ponto.ativo{border-color:var(--kob-L-primary);box-shadow:0 0 0 3px color-mix(in srgb,var(--kob-L-secondary) 35%,transparent);color:var(--text)}
+  .ponto-n{grid-column:2;grid-row:1}
+  .ponto-o{grid-column:1;grid-row:2}
+  .ponto-centro{grid-column:2;grid-row:2;font-size:26px;color:var(--kob-L-primary);font-weight:800}
+  @media (prefers-color-scheme: dark){.ponto-centro{color:var(--kob-L-secondary)}}
+  .ponto-l{grid-column:3;grid-row:2}
+  .ponto-s{grid-column:2;grid-row:3}
+  .observer-nota{color:var(--muted);font-size:13px;margin:10px 0 0;text-align:center}
+
+  /* ---------- erros ---------- */
+  .erros{margin:0;padding-left:20px}
+  .erros li{margin:6px 0;color:var(--err);font-size:14px}
+  .sem-erros{color:var(--muted);margin:0;font-size:14px}
+
+  /* ---------- lista de deltas ---------- */
+  .lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .delta-row{
+    border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--panel);
+    display:grid;gap:3px;scroll-margin-top:14px;
+  }
+  .delta-row.alvo{border-color:var(--kob-L-primary);box-shadow:0 0 0 3px color-mix(in srgb,var(--kob-L-secondary) 35%,transparent)}
+  .delta-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+  .ordem{font-weight:800;color:var(--kob-L-primary);font-variant-numeric:tabular-nums}
+  @media (prefers-color-scheme: dark){.ordem{color:var(--kob-L-secondary)}}
+  .nome{font-weight:700}
+  .tipo{
+    font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+    border:1.5px solid var(--kob-L-secondary);color:var(--kob-L-primary);
+    border-radius:999px;padding:1px 8px;
+  }
+  @media (prefers-color-scheme: dark){.tipo{color:var(--kob-L-secondary)}}
+  .pill{margin-left:auto;font-size:12.5px;font-weight:750;border-radius:999px;padding:3px 10px;background:var(--panel2);color:var(--muted)}
+  .pill.buscando{background:var(--warn-bg);color:var(--warn)}
+  .pill.ok{background:var(--ok-bg);color:var(--ok)}
+  .pill.erro{background:var(--err-bg);color:var(--err)}
+  .delta-meta{color:var(--muted);font-size:12.5px}
+  .delta-erro{color:var(--err);font-size:13.5px;font-weight:650}
+  .retry{justify-self:start;margin-top:6px;border:1.5px solid var(--err);color:var(--err);background:transparent;border-radius:10px;padding:8px 14px;font-weight:750}
+  .vazio{color:var(--muted)}
+
+  /* ---------- iframe ---------- */
+  #secao-iframe[hidden]{display:none}
+  iframe#remontado{width:100%;height:min(78vh,760px);border:1.5px solid var(--line);border-radius:12px;background:#fff}
+  .sandbox-nota{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+
+  footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}
+  footer .mantra{color:var(--text);font-weight:700;font-size:15.5px}
+  footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topo">
+    <div class="orb" role="img" aria-label="Orb n igual a 9">9</div>
+    <div>
+      <h1>Remonta <span class="delta">∆</span> · KChat Nó 24</h1>
+      <p class="sub">Chama as <b>99 regiões</b> do mural uma a uma pelo endereço delta,
+      faz <b>fetch</b> de cada arquivo diante do portal, concatena na ordem exata da
+      partição e prova na tela: bytes e SHA-256 contra o HTML original do Nó 24.</p>
+    </div>
+  </header>
+
+  <ol class="cadeia" aria-label="Cadeia 3 6 9 7">
+    <li id="fase-3"><b>3</b> Detectar · ler o índice</li>
+    <li id="fase-6"><b>6</b> Integrar · fetch dos deltas</li>
+    <li id="fase-9"><b>9</b> Expandir · remontar</li>
+    <li id="fase-7"><b>7</b> Selar · verificar o hash</li>
+  </ol>
+
+  <div class="grade">
+    <section class="card" aria-labelledby="titulo-controles">
+      <h2 id="titulo-controles">Remontagem em runtime</h2>
+      <div class="botoes">
+        <button type="button" class="btn principal" id="btn-remontar">∆ Remontar pelos deltas</button>
+        <button type="button" class="btn" id="btn-baixar" disabled>Baixar HTML remontado</button>
+        <button type="button" class="btn" id="btn-abrir" disabled>Abrir remontado no iframe</button>
+        <button type="button" class="btn" id="btn-copiar-hash" disabled>Copiar hash remontado</button>
+      </div>
+      <label class="toggle-scripts" for="toggle-scripts">
+        <input type="checkbox" id="toggle-scripts">
+        <span>Permitir scripts do remontado no iframe
+          <small>Toggle explícito, desligado por padrão. Ligado = sandbox <span class="mono">allow-scripts</span>,
+          nunca <span class="mono">allow-same-origin</span>. Desligado = sandbox vazio, nenhum script roda.</small>
+        </span>
+      </label>
+      <p class="fonte" id="fonte">Fonte: tentando o índice relativo <span class="mono">INDICE_COMPONENTES.json</span>;
+      se falhar, fallback para o raw do GitHub
+      <span class="mono">raw.githubusercontent.com/truetruextrue/kobllux.online/main/nos/39-extracao-componentes-no24/</span>.</p>
+      <p class="status-linha" id="status" role="status" aria-live="polite">Lendo o índice dos componentes…</p>
+
+      <div class="barra" role="progressbar" id="barra" aria-label="Progresso da remontagem"
+           aria-valuemin="0" aria-valuemax="99" aria-valuenow="0"><div id="barra-fill"></div></div>
+      <div class="progresso-nums">
+        <span>Deltas: <b id="num-deltas">0/99</b></span>
+        <span>Bytes acumulados: <b id="num-bytes">0</b> de <b>640.254</b></span>
+        <span>Falhas: <b id="num-falhas">0</b></span>
+      </div>
+      <p class="atual" id="atual"></p>
+    </section>
+
+    <section class="card" aria-labelledby="titulo-observer">
+      <h2 id="titulo-observer">Observer</h2>
+      <div class="observer" aria-label="Observer norte sul leste oeste">
+        <div class="ponto ponto-n" id="ponto-N"><b>N</b>norte · html<br><span data-contagem>0/45</span></div>
+        <div class="ponto ponto-o" id="ponto-O"><b>O</b>oeste · dados<br><span data-contagem>0/0</span></div>
+        <div class="ponto-centro" aria-hidden="true">∆</div>
+        <div class="ponto ponto-l" id="ponto-L"><b>L</b>leste · css<br><span data-contagem>0/11</span></div>
+        <div class="ponto ponto-s" id="ponto-S"><b>S</b>sul · js<br><span data-contagem>0/43</span></div>
+      </div>
+      <p class="observer-nota">O ponto acende conforme o tipo do delta que está sendo buscado.
+      Dados (oeste) são camada de dentro, fora da partição das 99 regiões.</p>
+    </section>
+  </div>
+
+  <section class="card" aria-labelledby="titulo-prova">
+    <h2 id="titulo-prova">Prova contra o original</h2>
+    <div class="veredito" id="veredito">Ainda não remontado — a prova aparece aqui, verde se idêntico, vermelho nomeando a diferença se não.</div>
+    <dl class="prova">
+      <div>
+        <dt>Bytes remontados × original</dt>
+        <dd><b id="prova-bytes">—</b> × <b>640.254</b> <span id="prova-bytes-dif"></span></dd>
+      </div>
+      <div>
+        <dt>SHA-256 remontado</dt>
+        <dd class="mono" id="prova-sha">—</dd>
+      </div>
+      <div>
+        <dt>SHA-256 original (Nó 24)</dt>
+        <dd class="mono">5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a</dd>
+      </div>
+      <div>
+        <dt>Motor de hash</dt>
+        <dd id="prova-motor">crypto.subtle quando disponível; fallback nomeado SHA-256 puro em JS se indisponível.</dd>
+      </div>
+      <div>
+        <dt>Original ao vivo</dt>
+        <dd><a href="https://truetruextrue.github.io/kobllux.online/nos/24-oraculo-fractal-word/index.html" target="_blank" rel="noopener">kobllux.online/nos/24-oraculo-fractal-word</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="card" id="secao-iframe" hidden aria-labelledby="titulo-iframe">
+    <h2 id="titulo-iframe">Remontado em iframe sandbox</h2>
+    <p class="sandbox-nota" id="sandbox-nota"></p>
+    <iframe id="remontado" title="HTML do KChat Nó 24 remontado pelos deltas" sandbox=""></iframe>
+  </section>
+
+  <section class="card" aria-labelledby="titulo-erros">
+    <h2 id="titulo-erros">Erros por delta</h2>
+    <div id="erros-box"><p class="sem-erros">Nenhum erro até aqui. Se um delta falhar, o erro é nomeado aqui e na linha dele, sem apagar o progresso — com botão de tentar de novo só naquele delta.</p></div>
+  </section>
+
+  <section class="card" aria-labelledby="titulo-lista">
+    <h2 id="titulo-lista">As 99 regiões na ordem da partição</h2>
+    <ol class="lista" id="lista"><li class="vazio">Aguardando o índice…</li></ol>
+  </section>
+
+  <footer>
+    <p class="mantra">Do seu jeito → sempre único → sempre seu.</p>
+    <p>Relatório do Aion: 3 Detectar → 6 Integrar → 9 Expandir → 7 Selar.
+    Cada delta chamado pelo seu endereço <span class="mono">#delta-&lt;tipo&gt;-&lt;nome&gt;-&lt;nº&gt;-&lt;hash&gt;</span>,
+    o mesmo do index_delta do mural.</p>
+  </footer>
+</div>
+
+<script>
+"use strict";
+/* ============================================================
+   REMONTA ∆ · KChat Nó 24
+   Lê INDICE_COMPONENTES.json (relativo primeiro, fallback raw
+   GitHub), busca as 99 regiões delta a delta na ordem da
+   partição, concatena os bytes exatos e verifica bytes +
+   SHA-256 contra o original. Sem CDN.
+   ============================================================ */
+var ESPERADO_BYTES = 640254;
+var ESPERADO_SHA = "5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a";
+var RAW_BASE = "https://raw.githubusercontent.com/truetruextrue/kobllux.online/main/nos/39-extracao-componentes-no24/";
+var INDICE_NOME = "INDICE_COMPONENTES.json";
+var DIRECAO = { "html": "N", "js": "S", "css": "L", "dados": "O" };
+
+var $ = function (id) { return document.getElementById(id); };
+var estado = {
+  regioes: [],          /* regiões ordenadas por inicio */
+  partes: {},           /* indice -> Uint8Array (só deltas ok) */
+  situacao: {},         /* indice -> aguardando|buscando|ok|erro */
+  fonteIndice: null,    /* "relativo" | "raw" */
+  rodando: false,
+  remontado: null,      /* Uint8Array final */
+  hashRemontado: null,
+  motorHash: null
+};
+
+/* ---------- endereço delta: mesmo do index_delta ---------- */
+function slug(s) {
+  return String(s || "sem-nome").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "sem-nome";
+}
+function deltaOf(c) {
+  var num = (String(c.arquivo || "").match(/\/(\d+)_/) || [])[1] || "000";
+  return "delta-" + slug(c.tipo) + "-" + slug(c.nome) + "-" + num + "-" + String(c.sha256 || "").slice(0, 8);
+}
+function fmt(n) { return Number(n || 0).toLocaleString("pt-BR"); }
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (ch) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+  });
+}
+
+/* ---------- SHA-256: crypto.subtle + fallback puro nomeado ---------- */
+function sha256Puro(bytes) {
+  /* Fallback: SHA-256 puro em JS, usado só se crypto.subtle estiver indisponível. */
+  var K = [
+    0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+    0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+    0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+    0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+    0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+    0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+    0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+    0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  function rotr(x, n) { return (x >>> n) | (x << (32 - n)); }
+  var len = bytes.length;
+  var total = (((len + 9 + 63) >> 6) << 6);
+  var msg = new Uint8Array(total);
+  msg.set(bytes);
+  msg[len] = 0x80;
+  var bitsHi = Math.floor(len / 0x20000000), bitsLo = (len << 3) >>> 0;
+  var dv = new DataView(msg.buffer);
+  dv.setUint32(total - 8, bitsHi >>> 0);
+  dv.setUint32(total - 4, bitsLo);
+  var w = new Int32Array(64);
+  for (var bloco = 0; bloco < total; bloco += 64) {
+    var t;
+    for (t = 0; t < 16; t++) w[t] = dv.getInt32(bloco + t * 4);
+    for (t = 16; t < 64; t++) {
+      var s0 = rotr(w[t-15], 7) ^ rotr(w[t-15], 18) ^ (w[t-15] >>> 3);
+      var s1 = rotr(w[t-2], 17) ^ rotr(w[t-2], 19) ^ (w[t-2] >>> 10);
+      w[t] = (w[t-16] + s0 + w[t-7] + s1) | 0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for (t = 0; t < 64; t++) {
+      var S1 = rotr(e,6) ^ rotr(e,11) ^ rotr(e,25);
+      var ch = (e & f) ^ (~e & g);
+      var t1 = (h + S1 + ch + K[t] + w[t]) | 0;
+      var S0 = rotr(a,2) ^ rotr(a,13) ^ rotr(a,22);
+      var maj = (a & b) ^ (a & c) ^ (b & c);
+      var t2 = (S0 + maj) | 0;
+      h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0; H[1]=(H[1]+b)|0; H[2]=(H[2]+c)|0; H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0; H[5]=(H[5]+f)|0; H[6]=(H[6]+g)|0; H[7]=(H[7]+h)|0;
+  }
+  return H.map(function (x) { return ("00000000" + (x >>> 0).toString(16)).slice(-8); }).join("");
+}
+function sha256Hex(bytes) {
+  if (window.crypto && crypto.subtle && crypto.subtle.digest) {
+    return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+      estado.motorHash = "crypto.subtle";
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return ("0" + b.toString(16)).slice(-2);
+      }).join("");
+    }).catch(function () {
+      estado.motorHash = "fallback SHA-256 puro em JS (crypto.subtle falhou)";
+      return sha256Puro(bytes);
+    });
+  }
+  estado.motorHash = "fallback SHA-256 puro em JS (crypto.subtle indisponível neste contexto)";
+  return Promise.resolve(sha256Puro(bytes));
+}
+
+/* ---------- fetch com erro nomeado ---------- */
+function fetchBytes(url) {
+  return fetch(url, { cache: "no-store" }).then(function (r) {
+    if (!r.ok) throw new Error("HTTP " + r.status + " em " + url);
+    return r.arrayBuffer();
+  }).then(function (buf) { return new Uint8Array(buf); });
+}
+function urlRelativa(arquivo) {
+  return String(arquivo).split("/").map(encodeURIComponent).join("/");
+}
+function urlRaw(arquivo) { return RAW_BASE + urlRelativa(arquivo); }
+
+/* ---------- UI: fase, status, progresso, observer ---------- */
+function setFase(n) {
+  [3, 6, 9, 7].forEach(function (f) {
+    var el = $("fase-" + f);
+    el.classList.toggle("ativa", f === n);
+    el.classList.toggle("feita", [3, 6, 9, 7].indexOf(f) < [3, 6, 9, 7].indexOf(n));
+  });
+}
+function setStatus(txt) { $("status").textContent = txt; }
+function contagens() {
+  var ok = 0, falhas = 0, bytes = 0;
+  estado.regioes.forEach(function (c, i) {
+    if (estado.situacao[i] === "ok") { ok++; bytes += estado.partes[i].length; }
+    if (estado.situacao[i] === "erro") falhas++;
+  });
+  return { ok: ok, falhas: falhas, bytes: bytes, total: estado.regioes.length };
+}
+function atualizarProgresso() {
+  var c = contagens();
+  var total = c.total || 99;
+  $("num-deltas").textContent = c.ok + "/" + total;
+  $("num-bytes").textContent = fmt(c.bytes);
+  $("num-falhas").textContent = String(c.falhas);
+  $("barra-fill").style.width = (total ? (c.ok / total) * 100 : 0) + "%";
+  $("barra").setAttribute("aria-valuemax", String(total));
+  $("barra").setAttribute("aria-valuenow", String(c.ok));
+  /* observer: buscados/total por direção */
+  ["N", "S", "L", "O"].forEach(function (dir) {
+    var tot = 0, feitos = 0;
+    estado.regioes.forEach(function (r, i) {
+      if (DIRECAO[r.tipo] === dir) { tot++; if (estado.situacao[i] === "ok") feitos++; }
+    });
+    var el = $("ponto-" + dir).querySelector("[data-contagem]");
+    if (el) el.textContent = feitos + "/" + tot;
+  });
+}
+function acenderObserver(tipo) {
+  ["N", "S", "L", "O"].forEach(function (dir) {
+    $("ponto-" + dir).classList.toggle("ativo", DIRECAO[tipo] === dir);
+  });
+}
+function registrarErro(texto) {
+  var box = $("erros-box");
+  var ul = box.querySelector("ul.erros");
+  if (!ul) { box.innerHTML = ""; ul = document.createElement("ul"); ul.className = "erros"; box.appendChild(ul); }
+  var li = document.createElement("li");
+  li.textContent = texto;
+  ul.appendChild(li);
+}
+
+/* ---------- lista de deltas ---------- */
+function montarLista() {
+  var lista = $("lista");
+  lista.innerHTML = "";
+  estado.regioes.forEach(function (c, i) {
+    var delta = deltaOf(c);
+    var li = document.createElement("li");
+    li.className = "delta-row";
+    li.id = delta;
+    li.innerHTML =
+      '<div class="delta-top">' +
+        '<span class="ordem">' + (i + 1) + '</span>' +
+        '<span class="nome">' + esc(c.nome) + '</span>' +
+        '<span class="tipo">' + esc(c.tipo) + '</span>' +
+        '<span class="pill" data-pill>aguardando</span>' +
+      '</div>' +
+      '<div class="delta-meta mono">#' + esc(delta) + '</div>' +
+      '<div class="delta-meta mono">' + esc(c.arquivo) + ' · ' + fmt(c.bytes) + ' bytes · posição ' +
+        fmt(c.inicio) + '–' + fmt(c.fim) + ' no original</div>' +
+      '<div class="delta-erro" data-erro hidden></div>' +
+      '<button type="button" class="retry" data-retry hidden>Tentar de novo este delta</button>';
+    li.querySelector("[data-retry]").addEventListener("click", function () { tentarDelta(i, true); });
+    lista.appendChild(li);
+  });
+  atualizarProgresso();
+  destacarHash();
+}
+function linha(i) { return $("lista").children[i]; }
+function marcarLinha(i, situacao, erroTexto) {
+  estado.situacao[i] = situacao;
+  var li = linha(i);
+  if (!li) return;
+  var pill = li.querySelector("[data-pill]");
+  pill.className = "pill" + (situacao === "aguardando" ? "" : " " + situacao);
+  pill.textContent = { aguardando: "aguardando", buscando: "buscando…", ok: "ok ✓", erro: "erro ✗" }[situacao];
+  var erroEl = li.querySelector("[data-erro]");
+  if (erroTexto) { erroEl.textContent = erroTexto; erroEl.hidden = false; }
+  else { erroEl.textContent = ""; erroEl.hidden = true; }
+  li.querySelector("[data-retry]").hidden = situacao !== "erro";
+  atualizarProgresso();
+}
+function destacarHash() {
+  var h = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (h.indexOf("delta-") !== 0) return;
+  var alvo = document.getElementById(h);
+  if (!alvo) return;
+  alvo.classList.add("alvo");
+  alvo.scrollIntoView({ block: "center" });
+}
+
+/* ---------- índice: relativo primeiro, fallback raw ---------- */
+function lerIndice() {
+  setFase(3);
+  setStatus("3 Detectar · lendo " + INDICE_NOME + " (relativo primeiro)…");
+  return fetchBytes(INDICE_NOME).then(function (bytes) {
+    return { bytes: bytes, fonte: "relativo" };
+  }).catch(function (erroRel) {
+    setStatus("Índice relativo falhou (" + erroRel.message + ") — tentando o fallback raw do GitHub…");
+    return fetchBytes(RAW_BASE + INDICE_NOME).then(function (bytes) {
+      return { bytes: bytes, fonte: "raw" };
+    }).catch(function (erroRaw) {
+      throw new Error("Não consegui ler o índice nem relativo (" + erroRel.message +
+        ") nem no raw do GitHub (" + erroRaw.message + "). Confere a conexão e toca em Remontar para tentar de novo.");
+    });
+  }).then(function (res) {
+    var texto = new TextDecoder("utf-8").decode(res.bytes);
+    var dados;
+    try { dados = JSON.parse(texto); }
+    catch (e) { throw new Error("O índice veio, mas não é JSON válido: " + e.message); }
+    if (!dados || !Array.isArray(dados.componentes)) {
+      throw new Error("O índice não traz componentes[] — nada para remontar a partir dele.");
+    }
+    estado.fonteIndice = res.fonte;
+    estado.regioes = dados.componentes
+      .filter(function (c) { return c.camada === "região"; })
+      .sort(function (a, b) { return (a.inicio || 0) - (b.inicio || 0); });
+    estado.partes = {};
+    estado.situacao = {};
+    estado.regioes.forEach(function (c, i) { estado.situacao[i] = "aguardando"; });
+    $("fonte").innerHTML = res.fonte === "relativo"
+      ? "Fonte: índice e deltas relativos a esta página (mesma pasta do mural); cada delta que falhar relativo tenta o raw do GitHub."
+      : "Fonte: índice relativo indisponível aqui, então índice e deltas vêm do fallback raw do GitHub " +
+        '<span class="mono">raw.githubusercontent.com/truetruextrue/kobllux.online/main/nos/39-extracao-componentes-no24/</span>.';
+    montarLista();
+    setStatus("Índice lido (" + res.fonte + "): " + estado.regioes.length +
+      " regiões na ordem da partição. Toca em Remontar para buscar delta a delta.");
+    return estado.regioes;
+  });
+}
+
+/* ---------- um delta: relativo primeiro, fallback raw ---------- */
+function buscarDelta(c) {
+  if (estado.fonteIndice === "raw") {
+    /* o portal relativo já se provou ausente nesta página: direto no raw */
+    return fetchBytes(urlRaw(c.arquivo));
+  }
+  return fetchBytes(urlRelativa(c.arquivo)).catch(function (erroRel) {
+    return fetchBytes(urlRaw(c.arquivo)).catch(function (erroRaw) {
+      throw new Error("relativo: " + erroRel.message + " · raw: " + erroRaw.message);
+    });
+  });
+}
+function tentarDelta(i, sozinho) {
+  var c = estado.regioes[i];
+  var delta = deltaOf(c);
+  marcarLinha(i, "buscando");
+  acenderObserver(c.tipo);
+  $("atual").textContent = "Buscando " + (contagens().ok + 1) + "/" + estado.regioes.length +
+    " · " + c.nome + " · #" + delta;
+  return buscarDelta(c).then(function (bytes) {
+    if (bytes.length !== c.bytes) {
+      throw new Error("bytes diferentes: vieram " + fmt(bytes.length) +
+        ", o índice espera " + fmt(c.bytes) + " neste delta.");
+    }
+    return sha256Hex(bytes).then(function (hash) {
+      if (c.sha256 && hash !== c.sha256) {
+        throw new Error("SHA-256 do delta diferente do índice: veio " + hash.slice(0, 16) +
+          "…, esperado " + String(c.sha256).slice(0, 16) + "…");
+      }
+      estado.partes[i] = bytes;
+      marcarLinha(i, "ok");
+      return true;
+    });
+  }).catch(function (erro) {
+    delete estado.partes[i];
+    var msg = "Delta " + (i + 1) + " (#" + delta + ", " + c.arquivo + ") falhou: " + erro.message;
+    marcarLinha(i, "erro", msg);
+    registrarErro(msg);
+    return false;
+  }).then(function (ok) {
+    if (sozinho) finalizarSeCompleto();
+    return ok;
+  });
+}
+
+/* ---------- remontar: delta a delta, na ordem ---------- */
+function remontar() {
+  if (estado.rodando) return;
+  estado.rodando = true;
+  $("btn-remontar").disabled = true;
+  var preparar = estado.regioes.length ? Promise.resolve() : lerIndice();
+  preparar.then(function () {
+    var c = contagens();
+    if (c.ok === c.total && c.total > 0) {
+      /* já completo: refaz do zero, buscando tudo de novo */
+      estado.partes = {};
+      estado.remontado = null;
+      estado.hashRemontado = null;
+      estado.regioes.forEach(function (r, i) { marcarLinha(i, "aguardando"); });
+      atualizarBotoes();
+    }
+    setFase(6);
+    var faltam = [];
+    estado.regioes.forEach(function (r, i) { if (estado.situacao[i] !== "ok") faltam.push(i); });
+    setStatus("6 Integrar · buscando " + faltam.length + " delta(s), um a um, na ordem da partição…");
+    var fila = Promise.resolve();
+    faltam.forEach(function (i) {
+      fila = fila.then(function () { return tentarDelta(i, false); });
+    });
+    return fila;
+  }).then(function () {
+    finalizarSeCompleto();
+  }).catch(function (erro) {
+    setStatus(erro.message);
+    registrarErro(erro.message);
+    var v = $("veredito");
+    v.className = "veredito erro";
+    v.textContent = "✗ " + erro.message;
+  }).then(function () {
+    estado.rodando = false;
+    $("btn-remontar").disabled = false;
+    acenderObserver(null);
+  });
+}
+
+/* ---------- selar: concatenar + verificar ---------- */
+function finalizarSeCompleto() {
+  var c = contagens();
+  if (!c.total || c.ok !== c.total) {
+    if (c.total) {
+      setStatus("Remontagem incompleta: " + c.ok + "/" + c.total + " deltas ok, " +
+        c.falhas + " falha(s) nomeada(s) acima. Progresso preservado — tenta de novo o delta que falhou ou toca em Remontar.");
+      var v = $("veredito");
+      v.className = "veredito aviso";
+      v.textContent = "Incompleto: faltam " + (c.total - c.ok) + " de " + c.total +
+        " deltas (" + c.falhas + " com erro nomeado). Baixar e abrir só liberam com os " + c.total + " na mão.";
+    }
+    atualizarBotoes();
+    return;
+  }
+  setFase(9);
+  setStatus("9 Expandir · concatenando os " + c.total + " deltas na ordem exata…");
+  var totalBytes = 0;
+  estado.regioes.forEach(function (r, i) { totalBytes += estado.partes[i].length; });
+  var junto = new Uint8Array(totalBytes);
+  var pos = 0;
+  estado.regioes.forEach(function (r, i) {
+    junto.set(estado.partes[i], pos);
+    pos += estado.partes[i].length;
+  });
+  estado.remontado = junto;
+  setFase(7);
+  setStatus("7 Selar · calculando o SHA-256 do remontado…");
+  sha256Hex(junto).then(function (hash) {
+    estado.hashRemontado = hash;
+    var bytesOk = junto.length === ESPERADO_BYTES;
+    var hashOk = hash === ESPERADO_SHA;
+    $("prova-bytes").textContent = fmt(junto.length);
+    var dif = $("prova-bytes-dif");
+    if (bytesOk) { dif.textContent = "— diferença 0 ✓"; dif.className = "dif-ok"; }
+    else {
+      var d = junto.length - ESPERADO_BYTES;
+      dif.textContent = "— diferença de " + (d > 0 ? "+" : "") + fmt(d) + " bytes ✗";
+      dif.className = "dif-erro";
+    }
+    $("prova-sha").textContent = hash;
+    $("prova-motor").textContent = estado.motorHash + ".";
+    var v = $("veredito");
+    if (bytesOk && hashOk) {
+      v.className = "veredito ok";
+      v.textContent = "✓ IDÊNTICO ao original: " + fmt(junto.length) +
+        " bytes e SHA-256 iguais aos do KChat Nó 24. Os " + c.total + " deltas remontam o HTML original.";
+      setStatus("Selado ✓ — remontado idêntico ao original. Baixar, abrir no sandbox ou copiar o hash, na tua palavra.");
+    } else {
+      v.className = "veredito erro";
+      v.textContent = "✗ DIFERENTE do original: " +
+        (!bytesOk ? "bytes " + fmt(junto.length) + " ≠ " + fmt(ESPERADO_BYTES) + ". " : "") +
+        (!hashOk ? "SHA-256 remontado ≠ SHA-256 original (os dois estão nomeados abaixo)." : "");
+      setStatus("Selado com diferença nomeada na prova — nada escondido.");
+    }
+    $("atual").textContent = "";
+    atualizarBotoes();
+  });
+}
+function atualizarBotoes() {
+  var pronto = !!estado.remontado;
+  $("btn-baixar").disabled = !pronto;
+  $("btn-abrir").disabled = !pronto;
+  $("btn-copiar-hash").disabled = !estado.hashRemontado;
+}
+
+/* ---------- baixar / abrir sandbox / copiar hash ---------- */
+$("btn-remontar").addEventListener("click", remontar);
+$("btn-baixar").addEventListener("click", function () {
+  if (!estado.remontado) return;
+  var blob = new Blob([estado.remontado], { type: "text/html;charset=utf-8" });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = "kchat-no24-remontado.html";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  setStatus("Download do HTML remontado disparado (" + fmt(estado.remontado.length) + " bytes).");
+});
+function aplicarIframe() {
+  if (!estado.remontado) return;
+  var scripts = $("toggle-scripts").checked;
+  var iframe = $("remontado");
+  iframe.setAttribute("sandbox", scripts ? "allow-scripts" : "");
+  $("sandbox-nota").textContent = scripts
+    ? "Sandbox: allow-scripts (toggle ligado por ti), sem allow-same-origin — os scripts do remontado rodam isolados desta página."
+    : "Sandbox vazio (toggle desligado): nenhum script do remontado roda; só a marcação e o estilo aparecem.";
+  iframe.srcdoc = new TextDecoder("utf-8").decode(estado.remontado);
+  $("secao-iframe").hidden = false;
+}
+$("btn-abrir").addEventListener("click", function () {
+  aplicarIframe();
+  $("secao-iframe").scrollIntoView({ block: "start" });
+});
+$("toggle-scripts").addEventListener("change", function () {
+  if (!$("secao-iframe").hidden) aplicarIframe();
+  setStatus($("toggle-scripts").checked
+    ? "Toggle ligado: scripts permitidos no iframe (allow-scripts, sem allow-same-origin)."
+    : "Toggle desligado: iframe sem scripts (sandbox vazio).");
+});
+$("btn-copiar-hash").addEventListener("click", function () {
+  if (!estado.hashRemontado) return;
+  var feito = function () { setStatus("Hash remontado copiado: " + estado.hashRemontado); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(estado.hashRemontado).then(feito).catch(function () { copiarFallback(); });
+  } else copiarFallback();
+  function copiarFallback() {
+    var ta = document.createElement("textarea");
+    ta.value = estado.hashRemontado;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); feito(); }
+    catch (e) { setStatus("Não consegui copiar automaticamente — o hash está na prova, dá para selecionar e copiar."); }
+    ta.remove();
+  }
+});
+window.addEventListener("hashchange", destacarHash);
+
+/* ---------- arranque: detecta o índice, remontar é na palavra ---------- */
+lerIndice().catch(function (erro) {
+  setStatus(erro.message);
+  registrarErro(erro.message);
+  var v = $("veredito");
+  v.className = "veredito erro";
+  v.textContent = "✗ " + erro.message;
+  $("lista").innerHTML = '<li class="vazio">Sem índice, sem lista de deltas. Toca em Remontar para tentar ler de novo.</li>';
+});
+</script>
+</body>
+</html>

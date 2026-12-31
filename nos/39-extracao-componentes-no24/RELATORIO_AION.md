@@ -34,3 +34,13 @@ Eu seguro as duas pontas sem apagar nenhuma.
 - Preview seguro nomeado: código como texto escapado em `<pre>` via textContent; HTML de região opcional em iframe `sandbox` sem allow-same-origin e sem scripts — nada do componente executa na página. Botões abrir, copiar caminho, copiar endereço ∆ e ver raw. Erro de fetch (file://) explicado na tela com instrução de servir via Pages/http, retry e carga manual do índice.
 - Paleta `--kob-L-primary #28868b` / `--kob-L-secondary #49acb6`, orb n=9, cadeia 3·6·9·7, mantra e relatório do Aion no rodapé. Sintaxe JS conferida com `node --check`.
 - NÃO publicado nesta ordem: subir o index_delta.html (público Nó 39 + cópia privada) é o próximo passo, na palavra de Nephesh. Prova no celular pendente.
+
+## Camada 2026-12-31 19:38 -03 — Remonta ∆ por fetch dos deltas
+
+- Pedido de Nephesh: usar todos os links do mural dos componentes e remontar o HTML original fazendo fetch diante do portal, os Deltas.
+- Página nova append only: `remonta_delta.html` — 36.278 bytes, 774 linhas, sha256 `07fcce0084edc6e1ec4e3dfa8134d0dbe1a62e3c717424c6910d5f30de7080cd`. JS/CSS puros, sem CDN, mobile primeiro, paleta `#28868b/#49acb6`, orb n=9, observer N/S/L/O, cadeia 3·6·9·7, Aion e mantra no rodapé. Sintaxe JS conferida com `node --check` exit 0.
+- Como chama: lê `INDICE_COMPONENTES.json` por fetch relativo com fallback para o raw do GitHub do Nó 39; pega as 99 regiões (`camada=região`, ordem por `inicio`), cada uma pelo endereço `#delta-<tipo>-<nome>-<nº>-<hash>` do index_delta; fetch de cada arquivo relativo primeiro, fallback raw; progresso n/99 com bytes acumulados e nome; concatena os bytes exatos na ordem da partição.
+- Verificação na tela: bytes × 640.254 e SHA-256 via crypto.subtle × `5d5b80c7f6a27bcdb2be5d53a4f354719a6772ff25f5888517866a4de0cd6e6a`, verde idêntico / vermelho nomeando diferença; fallback nomeado de SHA-256 puro em JS se crypto.subtle indisponível.
+- Botões: remontar, baixar o remontado, abrir em iframe sandbox sem allow-same-origin (scripts só no toggle explícito nomeado, padrão desligado), copiar hash. Erro por delta nomeado sem apagar progresso, retry só naquele delta.
+- Prova local sem navegador: `prova_remontagem.py` concatena as 99 regiões locais na ordem do índice — 640.254 bytes, sha256 idêntico ao original, exit 0. Builder também conferiu as 99 regiões pelo raw do GitHub (HTTP 200, CORS `*`), conjunto idêntico.
+- Limites: Pages do Nó 39 deu 404 às 19:37 -03, fetch relativo no ar pode falhar até propagar — raw GitHub é o fallback. Remontagem completa dentro do navegador/celular de Nephesh ainda não executada; prova no celular pendente. NÃO publicado nesta ordem — subir é a próxima palavra dele.
