@@ -1,0 +1,6 @@
+⬡ ATLAS · escalador_dimensional.py
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 0f1d073f190d6bb9…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

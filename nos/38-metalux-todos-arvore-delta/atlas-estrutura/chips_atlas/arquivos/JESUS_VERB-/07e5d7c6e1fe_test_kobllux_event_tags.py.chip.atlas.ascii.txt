@@ -1,0 +1,6 @@
+⬡ ATLAS · test_kobllux_event_tags.py
+  Solus ◈ opcode CADIAL 0x01 · QA · DETECTAR
+  essência: Silêncio · qualidade · espelho
+  firmware: 0x0B · 963Hz (régua separada)
+  ∆ profundidade 2 · sha256 07e5d7c6e1fe5d77…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

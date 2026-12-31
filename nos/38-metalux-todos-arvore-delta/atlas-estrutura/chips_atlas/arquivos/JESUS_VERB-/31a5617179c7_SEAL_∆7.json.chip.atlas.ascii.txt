@@ -1,0 +1,6 @@
+⬡ ATLAS · SEAL_∆7.json
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 31a5617179c77d80…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

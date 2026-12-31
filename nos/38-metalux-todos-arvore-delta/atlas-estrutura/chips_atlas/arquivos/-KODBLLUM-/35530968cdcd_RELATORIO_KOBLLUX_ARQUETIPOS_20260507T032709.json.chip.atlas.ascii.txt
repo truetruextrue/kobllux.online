@@ -1,0 +1,6 @@
+⬡ ATLAS · RELATORIO_KOBLLUX_ARQUETIPOS_20260507T032709.json
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 35530968cdcd6933…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

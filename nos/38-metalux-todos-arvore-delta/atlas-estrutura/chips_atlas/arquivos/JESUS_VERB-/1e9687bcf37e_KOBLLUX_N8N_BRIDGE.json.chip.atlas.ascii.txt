@@ -1,0 +1,6 @@
+⬡ ATLAS · KOBLLUX_N8N_BRIDGE.json
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 1e9687bcf37ee6db…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
