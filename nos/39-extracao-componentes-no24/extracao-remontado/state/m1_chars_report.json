@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T23:05:51.811955",
+  "root": "/home/hatch/workspace/your_files/extracao_remontado_2026-12-31",
+  "direct_file": "/home/hatch/workspace/your_files/extracao_remontado_2026-12-31/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/extracao_remontado_2026-12-31/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 403,
+    "chars": 50232,
+    "letters": 28401,
+    "digits": 6372,
+    "spaces": 8086,
+    "punct": 6628,
+    "words": 6163,
+    "avg_chars_per_line": 124.645,
+    "avg_words_per_line": 15.293,
+    "avg_chars_per_word": 5.763
+  },
+  "mirror": {
+    "lines": 403,
+    "chars": 50231,
+    "letters": 28401,
+    "digits": 6372,
+    "spaces": 8085,
+    "punct": 6628,
+    "words": 6163,
+    "avg_chars_per_line": 124.643,
+    "avg_words_per_line": 15.293,
+    "avg_chars_per_word": 5.763
+  },
+  "seal": "∆7"
+}

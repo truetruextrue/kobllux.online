@@ -1,0 +1,1 @@
+function stopTicker(){if(interval){clearInterval(interval);interval=0}}

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:05:51.887313",
+  "root": "/home/hatch/workspace/your_files/extracao_remontado_2026-12-31",
+  "m1_report": "/home/hatch/workspace/your_files/extracao_remontado_2026-12-31/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1349,
+      "es": 286,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "bracematching",
+        "count": 208
+      },
+      {
+        "ngram": "funcaofunção",
+        "count": 207
+      },
+      {
+        "ngram": "funçãofuncoes",
+        "count": 207
+      },
+      {
+        "ngram": "funçãonomeada",
+        "count": 207
+      },
+      {
+        "ngram": "nomeadaleitura",
+        "count": 207
+      },
+      {
+        "ngram": "leituraestática",
+        "count": 207
+      },
+      {
+        "ngram": "estáticabrace",
+        "count": 207
+      },
+      {
+        "ngram": "conteudocomponente",
+        "count": 47
+      },
+      {
+        "ngram": "purodo",
+        "count": 47
+      },
+      {
+        "ngram": "dobloco",
+        "count": 47
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 1343,
+      "es": 284,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "gnihctamecarb",
+        "count": 208
+      },
+      {
+        "ngram": "ecarbacitátse",
+        "count": 207
+      },
+      {
+        "ngram": "acitátsearutiel",
+        "count": 207
+      },
+      {
+        "ngram": "arutieladaemon",
+        "count": 207
+      },
+      {
+        "ngram": "adaemonoãçnuf",
+        "count": 207
+      },
+      {
+        "ngram": "seocnufoãçnuf",
+        "count": 207
+      },
+      {
+        "ngram": "oãçnufoacnuf",
+        "count": 207
+      },
+      {
+        "ngram": "ocolbod",
+        "count": 47
+      },
+      {
+        "ngram": "odorup",
+        "count": 47
+      },
+      {
+        "ngram": "etnenopmocoduetnoc",
+        "count": 47
+      }
+    ]
+  },
+  "seal": "∆7"
+}

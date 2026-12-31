@@ -1,0 +1,1 @@
+function toast(text){text=String(text||'').trim().slice(0,180);if(!text)return;const now=Date.now();if(last.text===text&&now-last.at<650)return;last={text,at:now};const d=document.createElement('div');d.className='d7-toast';d.textContent=text;root.append(d);while(root.children.length>3)root.firstElementChild.remove();setTimeout(()=>d.remove(),2400)}

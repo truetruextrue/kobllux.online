@@ -1,0 +1,3 @@
+html[data-d7-voice-orb] #avatarTarget .hud-profile-trace path{stroke:var(--d7-voice-trace,var(--hud-orb-secondary))}
+html[data-d7-voice-orb="paused"] #avatarTarget .hud-profile-sphere{animation-play-state:paused!important}
+#voiceOrbWorkflow pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:18rem;overflow:auto}

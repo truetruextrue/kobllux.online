@@ -1,0 +1,1 @@
+function clear(){restore();playing=null}

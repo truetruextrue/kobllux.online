@@ -1,0 +1,1 @@
+function route(s){const n=normalize(s);return aliases[n]||n}

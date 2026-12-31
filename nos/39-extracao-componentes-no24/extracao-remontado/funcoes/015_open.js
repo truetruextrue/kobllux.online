@@ -1,0 +1,1 @@
+function open(){card.classList.remove('closed','orb','hud','kard-bottom','kard-docked');card.classList.add('content-visible');card.style.left='';card.style.top='';$('kard-stage').append(card)}

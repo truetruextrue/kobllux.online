@@ -1,0 +1,1 @@
+function kchatOpenControl(id) { window.KOBLLUX_KCHAT_NAV(id); }

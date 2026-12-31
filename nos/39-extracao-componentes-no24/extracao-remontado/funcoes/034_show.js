@@ -1,0 +1,1 @@
+function show(which,focus=true){if(!isHeader())return;active=which;setOpen(top,which==='top');setOpen(side,which==='side');pull.setAttribute('aria-expanded',String(which==='top'));menu.setAttribute('aria-expanded',String(which==='side'));scrim.hidden=false;if(focus) (which==='top'?$('hudPanelClose'):$('hudSideClose')).focus()}

@@ -1,0 +1,1 @@
+function route(){const k=location.hash.slice(1);if(!['chat','biblioteca','brain'].includes(k))return;window.setMode('hud');requestAnimationFrame(()=>{if(k==='chat')window.KOBLLUX_KCHAT_OPEN();else if(k==='biblioteca')window.KOBLLUX_MIND_LIBRARY.show();else window.KOBLLUX_KCHAT_NAV('drawerSettings')})}

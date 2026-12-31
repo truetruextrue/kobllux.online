@@ -1,0 +1,1 @@
+function fmt(r){return r.perfil+' · '+(r.zpr?.opcode||'opcode não confirmado')+' · '+r.frequencia_catalogo+' · n='+r.geometria.n}

@@ -1,0 +1,1 @@
+function plain(text){return String(text).replace(mathRx,(_,a,b,c,d)=>(window.KOB_D7_MATH_SPEECH?.formula(a??b??c??d).text||formula(a??b??c??d)))}

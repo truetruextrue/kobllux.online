@@ -1,0 +1,1 @@
+const hue=(c)=>{const m=/^#?([0-9a-f]{6})$/i.exec(c||'');if(!m)return 190;let r=parseInt(m[1].slice(0,2),16),g=parseInt(m[1].slice(2,4),16),b=parseInt(m[1].slice(4,6),16),mx=Math.max(r,g,b),mn=Math.min(r,g,b);if(mx===mn)return 190;let h=mx===r?((g-b)/(mx-mn))%6:mx===g?(b-r)/(mx-mn)+2:(r-g)/(mx-mn)+4;return Math.round((h*60+360)%360);}

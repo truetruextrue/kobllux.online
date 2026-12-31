@@ -1,0 +1,1 @@
+function jump(page,num){panel.open('top');get('hudPageTab'+page).click();requestAnimationFrame(()=>{get('hudPage'+page).querySelectorAll('.hud-subnav button')[num-1]?.click()})}

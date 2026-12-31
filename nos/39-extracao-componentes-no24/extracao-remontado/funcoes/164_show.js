@@ -1,0 +1,1 @@
+function show(){window.KOBLLUX_HUD_PANELS.close(false);window.KOBLLUX_KCHAT_CLOSE();const card=get('mainCard');if(!card.classList.contains('hud')||card.classList.contains('kard-bottom'))window.setMode('hud');root.hidden=false;render()}

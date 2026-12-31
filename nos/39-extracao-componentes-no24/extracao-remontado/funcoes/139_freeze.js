@@ -1,0 +1,1 @@
+function freeze(s){if(s?.startedAt!==null&&s?.startedAt!==undefined){s.elapsed+=performance.now()-s.startedAt;s.startedAt=null}}

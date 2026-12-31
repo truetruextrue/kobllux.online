@@ -1,0 +1,3 @@
+function finish(e,cancel=false){if(!gesture||gesture.id!==e.pointerId)return;const g=gesture;gesture=null;const dy=e.clientY-g.start;top.classList.remove('dragging');top.style.removeProperty('transform');try{g.target.releasePointerCapture(e.pointerId)}catch{}
+ if(g.moved){suppressUntil=performance.now()+350;if(cancel){if(g.closing)show('top',false);else close(false);return} if(g.closing){if(dy< -42)close();else show('top',false)}else if(dy>42)show('top');else close(false)}
+}

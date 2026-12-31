@@ -1,0 +1,1 @@
+function bindBlock(node){if(node.closest('pre,code')||node.querySelector(':scope > .d7-book-block-tools'))return;const host=el('div',undefined,'d7-book-block-tools');host.setAttribute('data-book-tools','');host.append(button('Copiar',()=>copy(blockText(node))),button('Ler',()=>window.KOBLLUX_NEBULA_LIBRARIAN.speak(blockText(node))));node.prepend(host)}

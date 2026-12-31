@@ -1,0 +1,1 @@
+function hide(){ticket++;root.hidden=true;observer.disconnect();release();previewPane.hidden=true;content.replaceChildren();current=null;currentRaw=null}

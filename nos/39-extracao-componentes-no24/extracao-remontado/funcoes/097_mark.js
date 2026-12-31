@@ -1,0 +1,1 @@
+function mark(receipt,statusText){state.status=statusText;state.last={...receipt,status:statusText};get('aionLastReceipt').textContent=JSON.stringify(state.last,null,2);refreshSummary()}

@@ -1,0 +1,1 @@
+function node(run,id,nome,entrada,fn){const t=performance.now(),started=now();let v;try{v=fn()}catch(e){v={estado:'ERRO',saida:{tipo:e.name}}}run.nos.push({id,nome,entrada,saida:v.saida,estado:v.estado,inicio:started,duracao_observacao_ms:+(performance.now()-t).toFixed(3),tipo:'observacao_local'});return v.saida}

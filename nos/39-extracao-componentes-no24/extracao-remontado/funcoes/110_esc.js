@@ -1,0 +1,1 @@
+const esc=t=>{const d=el('span',t);return d.innerHTML}

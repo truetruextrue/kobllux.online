@@ -1,0 +1,1 @@
+function hudCards(){const a=[...local().slice(0,4),...source.items.filter(x=>category(x).includes('PI_')).slice(0,3)];mini.replaceChildren(...a.map(x=>{const b=el('button',label(x));b.title=id(x);b.onclick=()=>{show();open(x)};return b}))}

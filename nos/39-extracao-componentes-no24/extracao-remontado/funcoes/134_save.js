@@ -1,0 +1,5 @@
+async function save(raw,kind='resposta',language='markdown'){if(!raw.trim())return msg('Nada para cristalizar.');if(enc.encode(raw).length>1048576)return msg('Acima do limite de 1 MiB.');if(/AIza[\w-]{30,}|\bsk-[A-Za-z0-9_-]{20,}|\bgh[pousr]_[A-Za-z0-9]{20,}|-----BEGIN .*PRIVATE KEY-----/i.test(raw))return msg('Possível credencial; não salva.');
+ const sha256=await hash(raw),key=prefix+sha256;if(localStorage.getItem(key)!==null){msg('Π já cristalizado');return}
+ const r={schema:'kobllux.nebula.librarian.d7',id:sha256,sha256,raw,title:kind+' · '+current(),kind,language,perfil:current(),bytes:enc.encode(raw).length,at:new Date().toISOString(),origem:'KChat · resposta/código'};
+ try{const json=JSON.stringify(r);localStorage.setItem(key,json);if(localStorage.getItem(key)!==json)throw Error('readback');msg('Π Salvo na Nébula · '+sha256.slice(0,10));render()}catch{msg('Falha de armazenamento. Nada confirmado.')}
+}

@@ -1,0 +1,1 @@
+function toggle(which){if(active===which)close();else show(which)}

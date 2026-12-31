@@ -1,0 +1,1 @@
+function receipts(){const rows=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k?.startsWith(receiptPrefix)){const v=JSON.parse(localStorage.getItem(k));if(v?.id)rows.push(v)}}}catch{}return rows.sort((a,b)=>a.inicio.localeCompare(b.inicio))}

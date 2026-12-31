@@ -1,0 +1,1 @@
+function blockText(n){const q=n.cloneNode(true);q.querySelectorAll('button,[data-book-tools],script,style,input').forEach(x=>x.remove());return q.textContent.trim()}

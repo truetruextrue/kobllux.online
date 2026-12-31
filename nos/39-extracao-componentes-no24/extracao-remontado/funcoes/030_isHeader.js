@@ -1,0 +1,1 @@
+function isHeader(){return card.classList.contains('hud')&&!card.classList.contains('kard-bottom')}

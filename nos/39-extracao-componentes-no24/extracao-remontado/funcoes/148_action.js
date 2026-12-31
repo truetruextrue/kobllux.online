@@ -1,0 +1,1 @@
+function action(text,title,fn){const b=el('button',text);b.type='button';b.className='tool-btn nebula-action';b.title=title;b.setAttribute('aria-label',title);b.onclick=fn;return b}

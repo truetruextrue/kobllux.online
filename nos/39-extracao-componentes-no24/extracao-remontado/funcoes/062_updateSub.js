@@ -1,0 +1,1 @@
+function updateSub(i){const p=pages[i];p.buttons.forEach((b,j)=>b.setAttribute('aria-current',String(j===indices[i])));p.out.textContent=(indices[i]+1)+' / 2'}

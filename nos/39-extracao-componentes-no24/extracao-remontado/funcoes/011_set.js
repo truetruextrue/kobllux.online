@@ -1,0 +1,1 @@
+const set=(s,v)=>{try{localStorage.setItem('kobllux:orb-card-d7:'+s,JSON.stringify(v))}catch{}}

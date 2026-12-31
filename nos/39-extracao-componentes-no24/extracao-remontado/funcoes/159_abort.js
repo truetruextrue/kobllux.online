@@ -1,0 +1,1 @@
+const abort=()=>{if(hold?.card===c){clearTimeout(hold.timer);hold=null}}

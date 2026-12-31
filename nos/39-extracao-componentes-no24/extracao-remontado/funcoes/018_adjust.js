@@ -1,0 +1,1 @@
+const adjust=()=>{$('clockTime').textContent=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});$('heartbeatText').textContent=navigator.onLine?'LOCAL':'OFFLINE'}

@@ -1,0 +1,1 @@
+const visit=rules=>{for(const r of rules){if(r.selectorText){selectors.push(r.selectorText);for(const m of r.selectorText.matchAll(/\.([\w-]+)/g))classes.push(m[1]);for(const m of r.selectorText.matchAll(/#([\w-]+)/g))ids.push(m[1])}if(r.cssRules)visit(r.cssRules)}}

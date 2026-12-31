@@ -1,0 +1,1 @@
+const hex=(h,s,l)=>{s/=100;l/=100;const k=x=>(x+h/30)%12,a=s*Math.min(l,1-l),f=x=>l-a*Math.max(-1,Math.min(k(x)-3,Math.min(9-k(x),1))),b=x=>Math.round(255*x).toString(16).padStart(2,'0');return '#'+b(f(0))+b(f(8))+b(f(4));}

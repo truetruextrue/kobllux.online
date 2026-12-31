@@ -1,0 +1,1 @@
+function arg(depth){while(/\s/.test(s[i]||'')&&i<s.length)i++;if(s[i]==='{'){i++;return scan('}',depth+1)}if(s[i]==='\\'){const m=s.slice(i+1).match(/^[A-Za-z]+/);if(m){i+=1+m[0].length;return words[m[0]]??('comando '+m[0])}}return s[i++]??''}

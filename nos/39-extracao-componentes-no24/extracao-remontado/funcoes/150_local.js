@@ -1,0 +1,1 @@
+function local(){return (window.KOBLLUX_NEBULA_LIBRARIAN?.list()||[]).map(r=>({...r,local:true,size:r.bytes,cats:['Π LOCAL'],path:r.sha256,owner:'Local',repo:'Nébula Π'}))}

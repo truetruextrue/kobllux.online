@@ -1,0 +1,1 @@
+function down(e){if(!isHeader()||e.button!==0)return;e.preventDefault();e.stopPropagation();const closing=active==='top';gesture={id:e.pointerId,start:e.clientY,closing,target:e.currentTarget};e.currentTarget.setPointerCapture(e.pointerId)}

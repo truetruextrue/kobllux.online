@@ -1,0 +1,1 @@
+function excerpt(text,terms){const lines=text.split(/\r?\n/);let best=0,idx=0;for(let i=0;i<lines.length;i++){const v=score(lines[i],terms);if(v>best){best=v;idx=i}}return lines.slice(Math.max(0,idx-2),idx+7).join('\n').slice(0,MAX_EXCERPT)}

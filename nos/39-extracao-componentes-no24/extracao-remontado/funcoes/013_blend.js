@@ -1,0 +1,1 @@
+function blend(a,b){const A=hex(a),B=hex(b);if(!/^#[0-9a-f]{6}$/i.test(A)||!/^#[0-9a-f]{6}$/i.test(B))return A;return '#'+[1,3,5].map(i=>Math.round((parseInt(A.slice(i,i+2),16)+parseInt(B.slice(i,i+2),16))/2).toString(16).padStart(2,'0')).join('')}

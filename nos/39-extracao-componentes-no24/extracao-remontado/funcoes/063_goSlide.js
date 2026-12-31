@@ -1,0 +1,1 @@
+function goSlide(i,j,instant=false){const p=pages[i];indices[i]=j;const left=p.slides[j].offsetLeft-p.slides[0].offsetLeft;p.rail.scrollTo({left,behavior:instant||reduced.matches?'instant':'smooth'});updateSub(i)}

@@ -1,0 +1,1 @@
+const status=s=>{get('aionBrainStatus').textContent=s}
