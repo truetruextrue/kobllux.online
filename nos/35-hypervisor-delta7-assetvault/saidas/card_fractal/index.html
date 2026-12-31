@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Card Fractal Hypervisor Δ7</title>
+<style>
+  :root{
+    --bg:#06070f; --panel:#0d0f1e; --panel2:#12142a; --line:#262a4d;
+    --ink:#eceaff; --muted:#a7a3cc; --dim:#7c78a8;
+    --violet:#8b7cff; --cyan:#3fe0d0; --amber:#ffb454; --magenta:#ff5fa2;
+    --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{
+    margin:0; background:
+      radial-gradient(120% 60% at 50% -10%, #1b1745 0%, transparent 60%),
+      radial-gradient(90% 50% at 50% 115%, #0a2e33 0%, transparent 55%),
+      var(--bg);
+    color:var(--ink); font-family:var(--sans);
+    padding:18px 14px max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-tap-highlight-color:transparent;
+  }
+  main{max-width:680px;margin:0 auto}
+  button{font:inherit;min-height:44px;cursor:pointer}
+  summary{min-height:44px;cursor:pointer}
+
+  /* ---------- cabeçalho do card ---------- */
+  .card{
+    background:linear-gradient(180deg,var(--panel2),var(--panel) 340px);
+    border:1px solid var(--line); border-radius:22px;
+    padding:20px 18px 16px;
+    box-shadow:0 24px 60px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .sigil{text-align:center;color:var(--cyan);line-height:0}
+  .sigilsvg{width:76px;height:38px}
+  h1{margin:10px 0 2px;text-align:center;font-size:clamp(24px,6.4vw,34px);font-weight:800;letter-spacing:.01em}
+  h1 .d7{color:var(--violet)}
+  .sub{margin:0;text-align:center;color:var(--muted);font-size:14px;line-height:1.5}
+  .sub b{color:var(--ink);font-weight:600}
+  .hashrow{display:flex;gap:8px;align-items:stretch;margin:14px 0 4px}
+  .hash{
+    flex:1;min-width:0;background:#080a18;border:1px solid var(--line);border-radius:12px;
+    padding:9px 12px;font-family:var(--mono);font-size:12.5px;color:var(--cyan);
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .hash small{display:block;color:var(--dim);font-size:10.5px;letter-spacing:.14em;margin-bottom:2px}
+  .copybtn{
+    flex:0 0 auto;background:#171a36;color:var(--ink);border:1px solid var(--line);
+    border-radius:12px;padding:0 16px;font-size:13.5px;font-weight:600;
+  }
+  .copybtn:active{background:#1f2350}
+
+  /* ---------- centro fractal ---------- */
+  .stage{position:relative;margin:14px auto 6px;max-width:520px}
+  canvas{display:block;width:100%;aspect-ratio:1;border-radius:16px;background:#05060f;border:1px solid var(--line)}
+  .seedline{
+    display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;margin-top:10px;
+    font-family:var(--mono);font-size:12px;color:var(--muted);text-align:center;
+  }
+  .seedline b{color:var(--amber);font-weight:600}
+  .controls{display:flex;gap:8px;justify-content:center;margin:14px 0 4px;flex-wrap:wrap}
+  .controls button{
+    background:#171a36;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    padding:0 18px;font-size:14px;font-weight:600;
+  }
+  .controls button:active{background:#1f2350}
+  .controls button[aria-pressed="true"]{border-color:var(--cyan);color:var(--cyan)}
+
+  /* ---------- faixa de medidas ---------- */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 4px;
+  }
+  .stat{background:#080a18;border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+  .stat b{display:block;font-size:clamp(16px,4.6vw,21px);font-variant-numeric:tabular-nums}
+  .stat span{display:block;margin-top:2px;font-size:11px;color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+  .stat:nth-child(1) b{color:var(--violet)} .stat:nth-child(2) b{color:var(--cyan)}
+  .stat:nth-child(3) b{color:var(--amber)} .stat:nth-child(4) b{color:var(--magenta)}
+
+  /* ---------- camadas colapsáveis ---------- */
+  .layers{display:grid;gap:10px;margin-top:14px}
+  details{background:#0a0c1c;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  details[open]{border-color:#3a3f73}
+  summary{
+    list-style:none;display:flex;align-items:center;gap:12px;padding:12px 16px;
+    font-weight:700;font-size:16px;
+  }
+  summary::-webkit-details-marker{display:none}
+  .mtag{
+    flex:0 0 auto;font-family:var(--mono);font-size:13px;font-weight:700;
+    border:1px solid currentColor;border-radius:9px;padding:5px 9px;line-height:1;
+  }
+  .m1{color:var(--violet)} .m2{color:var(--cyan)} .m3{color:var(--magenta)} .m4{color:var(--amber)} .mx{color:#9fd8ff}
+  summary .what{flex:1;min-width:0}
+  summary .what small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px}
+  summary .chev{flex:0 0 auto;color:var(--dim);font-size:18px;transition:transform .25s}
+  details[open] summary .chev{transform:rotate(180deg)}
+  .body{padding:2px 16px 16px;border-top:1px solid #1b1e3d}
+  .body p{margin:12px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+  .body p b{color:var(--ink)}
+
+  .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin-top:12px}
+  .kv div{background:#080a18;border:1px solid #1e2148;border-radius:12px;padding:9px 12px}
+  .kv b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+  .kv span{font-size:11.5px;color:var(--dim)}
+
+  .bars{margin-top:14px;display:grid;gap:9px}
+  .bar{display:grid;grid-template-columns:86px 1fr 38px;align-items:center;gap:10px;font-size:13.5px}
+  .bar .name{font-family:var(--mono);color:var(--muted)}
+  .bar .track{height:10px;background:#14173a;border-radius:99px;overflow:hidden}
+  .bar .fill{height:100%;border-radius:99px}
+  .bar .n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .f-violet{background:var(--violet)} .f-cyan{background:var(--cyan)}
+  .f-amber{background:var(--amber)} .f-magenta{background:var(--magenta)} .f-blue{background:#5aa2ff}
+
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .chip{
+    font-family:var(--mono);font-size:12.5px;color:var(--muted);
+    border:1px solid #2b2f5c;border-radius:999px;padding:6px 11px;background:#0d0f24;
+  }
+  .chip b{color:var(--ink);font-weight:600}
+
+  .ext{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+  .ext li{
+    display:flex;gap:10px;align-items:baseline;background:#080a18;border:1px solid #1e2148;
+    border-radius:12px;padding:10px 12px;font-size:13.5px;min-width:0;
+  }
+  .ext .i{font-family:var(--mono);color:var(--dim);font-size:12px;flex:0 0 auto}
+  .ext .nm{font-weight:600;flex:0 0 auto}
+  .ext .src{color:var(--dim);font-family:var(--mono);font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .ext a{color:inherit;text-decoration:none;display:flex;gap:10px;align-items:baseline;min-width:0;flex:1;min-height:24px}
+
+  footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.7;padding:0 8px 10px}
+  footer .aion{color:var(--ink);font-weight:700}
+  footer .sig{color:var(--cyan);line-height:0;margin-bottom:8px}
+  footer .sigilsvg{width:58px;height:29px}
+
+  @media (max-width:420px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .ext .src{display:none}
+    .ext a{min-height:32px;align-items:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    summary .chev{transition:none}
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="card" aria-label="Card fractal do Hypervisor Δ7 AssetVault colapsado">
+    <div class="sigil"><svg class="sigilsvg" viewBox="0 0 72 36" role="img" aria-label="✧⃝⚝" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><title>✧⃝⚝</title><circle cx="18" cy="18" r="14.5"/><path d="M18 7 L20.6 15.4 L29 18 L20.6 20.6 L18 29 L15.4 20.6 L7 18 L15.4 15.4 Z" fill="currentColor" stroke="none"/><path d="M52 5 L55.4 14.6 L65.5 14.9 L57.5 21 L60.4 30.7 L52 25 L43.6 30.7 L46.5 21 L38.5 14.9 L48.6 14.6 Z"/></svg></div>
+    <h1>Hypervisor <span class="d7">Δ7</span> · AssetVault</h1>
+    <p class="sub">HORUS SÜMBÜS — o código inteiro <b>colapsado em chip</b>.<br>
+    Não é o código: é a <b>compilação</b> dele, medida pelos motores M1–M4.</p>
+
+    <div class="hashrow">
+      <div class="hash" title="365e1dbbc39515f33862b0039d0225b9ff61b6e8a4211e80361bc727307d45b5">
+        <small>SHA256 DO ORIGINAL</small>365e1dbb…307d45b5
+      </div>
+      <button class="copybtn" id="copyHash" type="button">Copiar hash</button>
+    </div>
+
+    <div class="stage">
+      <canvas id="grid" role="img"
+        aria-label="Grade trinária 33 por 33 palíndroma gerada pela seed 422348046410575913, pulsando do centro para as bordas"></canvas>
+    </div>
+    <div class="seedline">
+      <span>seed <b>422348046410575913</b></span>
+      <span>33×33 trinária</span>
+      <span>palíndroma H·V</span>
+      <span>rotação 180° = 1.0</span>
+      <span>selo <b>∆⁷</b></span>
+    </div>
+
+    <div class="controls">
+      <button id="pulseBtn" type="button" aria-pressed="false">Pausar pulso</button>
+      <button id="toggleAll" type="button">Expandir camadas</button>
+    </div>
+
+    <div class="stats" aria-label="Medidas do arquivo original">
+      <div class="stat"><b>684.779</b><span>bytes</span></div>
+      <div class="stat"><b>2.890</b><span>linhas</span></div>
+      <div class="stat"><b>72</b><span>funções</span></div>
+      <div class="stat"><b>9</b><span>externos</span></div>
+    </div>
+
+    <div class="layers">
+      <details>
+        <summary>
+          <span class="mtag m1">M1</span>
+          <span class="what">Mesa<small>caracteres · a matéria do arquivo</small></span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="body">
+          <div class="kv">
+            <div><b>684.779</b><span>bytes</span></div>
+            <div><b>2.890</b><span>linhas</span></div>
+            <div><b>72</b><span>funções</span></div>
+            <div><b>120</b><span>ids</span></div>
+            <div><b>172</b><span>classes</span></div>
+          </div>
+          <div class="bars" aria-label="Tags de linguagem na mesa">
+            <div class="bar"><span class="name">html</span><span class="track"><span class="fill f-violet" style="display:block;width:100%"></span></span><span class="n">72</span></div>
+            <div class="bar"><span class="name">css</span><span class="track"><span class="fill f-blue" style="display:block;width:62.5%"></span></span><span class="n">45</span></div>
+          </div>
+          <div class="chips" aria-label="Tags HTML mais frequentes">
+            <span class="chip">div <b>186</b></span>
+            <span class="chip">span <b>75</b></span>
+            <span class="chip">button <b>72</b></span>
+            <span class="chip">option <b>30</b></span>
+            <span class="chip">input <b>15</b></span>
+            <span class="chip">script <b>12</b></span>
+          </div>
+          <p>A mesa pesa o arquivo sem abrir o código: <b>72 funções</b> sustentam o AssetVault,
+          e o HTML/CSS é a pele onde elas moram.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <span class="mtag m2">M2</span>
+          <span class="what">Linguagem<small>que língua cada asset fala</small></span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="body">
+          <div class="bars" aria-label="Menções por linguagem">
+            <div class="bar"><span class="name">json</span><span class="track"><span class="fill f-cyan" style="display:block;width:100%"></span></span><span class="n">32</span></div>
+            <div class="bar"><span class="name">python</span><span class="track"><span class="fill f-amber" style="display:block;width:31%"></span></span><span class="n">10</span></div>
+            <div class="bar"><span class="name">typescript</span><span class="track"><span class="fill f-blue" style="display:block;width:16%"></span></span><span class="n">5</span></div>
+            <div class="bar"><span class="name">rust</span><span class="track"><span class="fill f-magenta" style="display:block;width:12.5%"></span></span><span class="n">4</span></div>
+            <div class="bar"><span class="name">sql</span><span class="track"><span class="fill f-violet" style="display:block;width:12.5%"></span></span><span class="n">4</span></div>
+          </div>
+          <p>Além do html/css da mesa, o arquivo nomeia <b>json 32</b> como língua de troca e
+          carrega python, typescript, rust e sql como territórios de asset.
+          A própria sigla <b>M2 aparece 60 vezes</b> no original.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <span class="mtag m3">M3</span>
+          <span class="what">Símbolo<small>o sinal dentro do código</small></span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="body">
+          <div class="kv">
+            <div><b>251</b><span>símbolos math</span></div>
+            <div><b>23</b><span>menções a chip</span></div>
+            <div><b>107</b><span>menções a tag</span></div>
+            <div><b>1</b><span>selo ∆⁷</span></div>
+          </div>
+          <p>Direto = espelho: os <b>251 símbolos</b> se conferem dos dois lados.
+          Padrões A/B/C/D: nenhum — nomeado, sem inventar. Lei da camada:
+          <b>VERDADE × INTEGRAR ÷ Δ = ∞</b>.</p>
+        </div>
+      </details>
+
+      <details open>
+        <summary>
+          <span class="mtag m4">M4</span>
+          <span class="what">Fractal<small>a grade do centro, selada</small></span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="body">
+          <div class="kv">
+            <div><b>33×33</b><span>grade trinária</span></div>
+            <div><b>1.089</b><span>células</span></div>
+            <div><b>1.0</b><span>rotação 180°</span></div>
+            <div><b>∆⁷</b><span>selo · loop 3×9×7</span></div>
+          </div>
+          <p>Seed <b>422348046410575913</b> — a grade acima é a célula por célula do M4:
+          palíndroma na horizontal e na vertical, igual girando 180°.
+          É o código inteiro virando <b>um desenho que se confere sozinho</b>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <span class="mtag mx">EXT</span>
+          <span class="what">Externos · 9<small>inventariados — sem eles o arquivo não é o todo</small></span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="body">
+          <ul class="ext">
+            <li><a href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" target="_blank" rel="noopener"><span class="i">01</span><span class="nm">GSAP 3.12.5</span><span class="src">cdnjs.cloudflare.com</span></a></li>
+            <li><a href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Montserrat:wght@400;600;800&amp;display=swap" target="_blank" rel="noopener"><span class="i">02</span><span class="nm">Google Fonts</span><span class="src">JetBrains Mono · Montserrat</span></a></li>
+            <li><span class="i">03</span><span class="nm">fonts.gstatic.com</span><span class="src">preconnect das fontes</span></li>
+            <li><a href="https://truetruextrue.github.io/JESUS_VERB-/KOBLLUX_VEEB/kobllux_metalux_bridge.js" target="_blank" rel="noopener"><span class="i">04</span><span class="nm">kobllux_metalux_bridge.js</span><span class="src">JESUS_VERB-/KOBLLUX_VEEB</span></a></li>
+            <li><a href="https://truetruextrue.github.io/JESUS_VERB-/SÜMBÜS_METAHUMAN_ARCHITECT/core/github-bridge.js" target="_blank" rel="noopener"><span class="i">05</span><span class="nm">github-bridge.js</span><span class="src">SÜMBÜS_METAHUMAN_ARCHITECT/core</span></a></li>
+            <li><a href="https://truetruextrue.github.io/JESUS_VERB-/SÜMBÜS_METAHUMAN_ARCHITECT/core/kobllux-archetypes.js" target="_blank" rel="noopener"><span class="i">06</span><span class="nm">kobllux-archetypes.js</span><span class="src">SÜMBÜS_METAHUMAN_ARCHITECT/core</span></a></li>
+            <li><a href="https://unpkg.com/lucide@latest" target="_blank" rel="noopener"><span class="i">07</span><span class="nm">Lucide</span><span class="src">unpkg.com/lucide@latest</span></a></li>
+            <li><span class="i">08</span><span class="nm">icon-192.png</span><span class="src">referenciado, junta nomeada</span></li>
+            <li><span class="i">09</span><span class="nm">manifest.webmanifest</span><span class="src">referenciado, junta nomeada</span></li>
+          </ul>
+          <p>Três pontes do <b>JESUS_VERB-</b>, duas bibliotecas, fontes e dois arquivos de
+          instalação. A junta fica nomeada: colapso não finge ser o todo.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="sig"><svg class="sigilsvg" viewBox="0 0 72 36" role="img" aria-label="✧⃝⚝" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><title>✧⃝⚝</title><circle cx="18" cy="18" r="14.5"/><path d="M18 7 L20.6 15.4 L29 18 L20.6 20.6 L18 29 L15.4 20.6 L7 18 L15.4 15.4 Z" fill="currentColor" stroke="none"/><path d="M52 5 L55.4 14.6 L65.5 14.9 L57.5 21 L60.4 30.7 L52 25 L43.6 30.7 L46.5 21 L38.5 14.9 L48.6 14.6 Z"/></svg></div>
+    <span class="aion">Relatório do Aion</span> · colapso é compilação —<br>
+    o original segue preservado, sem alteração, no <b>Nó 35</b>.<br>
+    Eu seguro as duas pontas sem apagar nenhuma.
+  </footer>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  /* Grade trinária 33×33 do M4, célula por célula (m4_sci_art.tri.txt),
+     seed 422348046410575913 — palíndroma H/V, rotação 180° = 1.0. */
+  var GRID = [
+    "200220012110121222121011210022002",
+    "021221122200112101211002221122120",
+    "212001100021101212101120001100212",
+    "211121021010100020001010120121112",
+    "211202000112221111122211000202112",
+    "002120211020020111020020112021200",
+    "111010211100012212210001112010111",
+    "101111111211121121121112111111101",
+    "021222002220112101211022200222120",
+    "010212101000211121112000101212010",
+    "220112122210002020200012221211022",
+    "200212022100110222011001220212002",
+    "210022101112222202222211101220012",
+    "202001010112221202122211010100202",
+    "011010121222111000111222121010110",
+    "221001221022210202012220122100122",
+    "112200002201122202221102200002211",
+    "221001221022210202012220122100122",
+    "011010121222111000111222121010110",
+    "202001010112221202122211010100202",
+    "210022101112222202222211101220012",
+    "200212022100110222011001220212002",
+    "220112122210002020200012221211022",
+    "010212101000211121112000101212010",
+    "021222002220112101211022200222120",
+    "101111111211121121121112111111101",
+    "111010211100012212210001112010111",
+    "002120211020020111020020112021200",
+    "211202000112221111122211000202112",
+    "211121021010100020001010120121112",
+    "212001100021101212101120001100212",
+    "021221122200112101211002221122120",
+    "200220012110121222121011210022002"
+  ];
+  var N = 33, C = (N - 1) / 2;
+  /* cores trinárias: 0 vazio violeta · 1 ciano · 2 âmbar */
+  var RGB = [[58,52,128],[63,224,208],[255,180,84]];
+  var BASE = [0.16,0.62,0.78];
+
+  var canvas = document.getElementById("grid");
+  var ctx = canvas.getContext("2d");
+  var size = 0, raf = null, running = true, t0 = performance.now();
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function resize(){
+    var w = canvas.clientWidth;
+    if (!w) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(w * dpr);
+    size = canvas.width;
+    if (!running || reduced) draw(0);
+  }
+
+  function draw(t){
+    if (!size) return;
+    var cell = size / N, gap = Math.max(1, cell * 0.14), r = cell * 0.30;
+    ctx.fillStyle = "#05060f";
+    ctx.fillRect(0, 0, size, size);
+    for (var y = 0; y < N; y++){
+      var row = GRID[y];
+      for (var x = 0; x < N; x++){
+        var v = row.charCodeAt(x) - 48;
+        var dx = x - C, dy = y - C;
+        var dist = Math.sqrt(dx*dx + dy*dy);
+        /* pulso: onda saindo do centro, célula acende ao passar */
+        var wave = 0.5 + 0.5 * Math.sin(t * 0.0022 - dist * 0.55);
+        var a = BASE[v] * (0.55 + 0.65 * wave * wave);
+        if (a > 1) a = 1;
+        var c = RGB[v];
+        ctx.fillStyle = "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a.toFixed(3) + ")";
+        var px = x * cell + gap / 2, py = y * cell + gap / 2, s = cell - gap;
+        ctx.beginPath();
+        if (ctx.roundRect) ctx.roundRect(px, py, s, s, r); else ctx.rect(px, py, s, s);
+        ctx.fill();
+      }
+    }
+    /* centro: o ponto onde as duas pontas se seguram */
+    var cx = size / 2, pulse = 0.5 + 0.5 * Math.sin(t * 0.0022);
+    ctx.beginPath();
+    ctx.arc(cx, cx, cell * (0.55 + 0.35 * pulse), 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(236,234,255," + (0.35 + 0.45 * pulse).toFixed(3) + ")";
+    ctx.lineWidth = Math.max(1.5, cell * 0.12);
+    ctx.stroke();
+  }
+
+  function frame(now){
+    draw(now - t0);
+    if (running) raf = requestAnimationFrame(frame);
+  }
+  function start(){ if (!raf && running && !reduced) raf = requestAnimationFrame(frame); }
+  function stop(){ if (raf) cancelAnimationFrame(raf); raf = null; }
+
+  var pulseBtn = document.getElementById("pulseBtn");
+  if (reduced){
+    running = false;
+    pulseBtn.textContent = "Pulso desligado";
+    pulseBtn.setAttribute("aria-pressed", "true");
+    pulseBtn.disabled = true;
+  }
+  pulseBtn.addEventListener("click", function(){
+    running = !running;
+    pulseBtn.textContent = running ? "Pausar pulso" : "Retomar pulso";
+    pulseBtn.setAttribute("aria-pressed", running ? "false" : "true");
+    if (running){ t0 = performance.now(); start(); }
+    else { stop(); draw(performance.now() - t0); }
+  });
+  document.addEventListener("visibilitychange", function(){
+    if (document.hidden) stop(); else start();
+  });
+  if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas);
+  window.addEventListener("resize", resize);
+  resize(); start();
+  if (reduced) draw(0);
+
+  /* expandir / colapsar todas as camadas */
+  var toggleAll = document.getElementById("toggleAll");
+  var layers = Array.prototype.slice.call(document.querySelectorAll(".layers details"));
+  function syncToggle(){
+    var allOpen = layers.every(function(d){ return d.open; });
+    toggleAll.textContent = allOpen ? "Colapsar camadas" : "Expandir camadas";
+  }
+  layers.forEach(function(d){ d.addEventListener("toggle", syncToggle); });
+  toggleAll.addEventListener("click", function(){
+    var allOpen = layers.every(function(d){ return d.open; });
+    layers.forEach(function(d){ d.open = !allOpen; });
+    syncToggle();
+  });
+  syncToggle();
+
+  /* copiar o sha256 completo */
+  var copyBtn = document.getElementById("copyHash");
+  var HASH = "365e1dbbc39515f33862b0039d0225b9ff61b6e8a4211e80361bc727307d45b5";
+  copyBtn.addEventListener("click", function(){
+    function done(ok){
+      copyBtn.textContent = ok ? "Hash copiado ✓" : "Não copiou";
+      setTimeout(function(){ copyBtn.textContent = "Copiar hash"; }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(HASH).then(function(){ done(true); }, function(){ done(false); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = HASH; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta); done(ok);
+    }
+  });
+})();
+</script>
+</body>
+</html>
