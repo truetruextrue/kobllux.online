@@ -1,0 +1,6 @@
+⬡ ATLAS · SELO_2026-12-10.md
+  Artemis ◎ opcode CADIAL 0x03 · DETECT · CONVERGIR
+  essência: Análise · varredura · descoberta
+  firmware: 0x04 · 672Hz (régua separada)
+  ∆ profundidade 3 · sha256 be67966ff4eb4a0d…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
