@@ -1,0 +1,34 @@
+{
+ "chip": "metalux",
+ "nivel": "conjunto",
+ "nome": "giro_8_arquivos_2_2026-12-31_conjunto",
+ "data": "2026-12-31T23:15:56.926056+00:00",
+ "sha256_chip": "9408e29bdb3b4a08d9779d4e53a5ad4372ddf9b16dedeaccb861c6147e1dc691",
+ "membros": [
+  "_0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geometria_Sagrada_do_Verbo_Vivo-Todas_as_fontes_26-02-2026__9_lxou.md",
+  "_0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX__12_9bce.md",
+  "_0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_simb_lica__espiritual_e_integrada_ao_teu_Codex_10_nrqg.md",
+  "O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-08-2025__11_8oam.md",
+  "1_0_-_Projeto_KOBLLUX_13_nv8b.md",
+  "00_14_d2tq.md",
+  "01_15_tod8.md",
+  "02_16_xrsu.md"
+ ],
+ "n_membros": 8,
+ "bytes_total": 429808,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "n_arquivos": 8,
+ "nota": "lote Verbum Codex / Genesis / Projeto KOBLLUX 2026-12-31 20:15 -03",
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "5e1baa9e3f07__0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geom",
+ "data": "2026-12-31T23:15:55.108454+00:00",
+ "sha256_chip": "bbbb4db1cc2cf9cd2accdcdbb54393060a65c5a7cfba3144201a3f30b7d1f6c2",
+ "membros": [
+  "_0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geometria_Sagrada_do_Verbo_Vivo-Todas_as_fontes_26-02-2026__9_lxou.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 252059,
+ "deltas": [
+  7
+ ],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "_0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geometria_Sagrada_do_Verbo_Vivo-Todas_as_fontes_26-02-2026__9_lxou.md",
+ "titulo": "Guia da fonte",
+ "bytes": 252059,
+ "linhas": 3736,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

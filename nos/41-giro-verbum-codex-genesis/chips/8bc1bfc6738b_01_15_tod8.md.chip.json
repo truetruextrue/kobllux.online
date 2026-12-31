@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "8bc1bfc6738b_01_15_tod8.md",
+ "data": "2026-12-31T23:15:56.685899+00:00",
+ "sha256_chip": "ae57faf671ac2b6b98d95f454560e5b5b5f91a229c4c55d0c0011628f37b93ed",
+ "membros": [
+  "01_15_tod8.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 10526,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "01_15_tod8.md",
+ "titulo": "O texto apresenta a Estrutura do Ciclo Universal, um modelo conceitual que organiza a evolução da realidade através da C",
+ "bytes": 10526,
+ "linhas": 61,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

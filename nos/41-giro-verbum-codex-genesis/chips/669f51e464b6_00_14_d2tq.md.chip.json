@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "669f51e464b6_00_14_d2tq.md",
+ "data": "2026-12-31T23:15:56.459865+00:00",
+ "sha256_chip": "a98bd9f3299fd7abce0e7c666af5c18900660ae551d225241b18f77651215808",
+ "membros": [
+  "00_14_d2tq.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 10232,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "00_14_d2tq.md",
+ "titulo": "O texto apresenta o KOBLLUX, um sistema dinâmico e organizacional que utiliza uma geometria filosófica para descrever a ",
+ "bytes": 10232,
+ "linhas": 103,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

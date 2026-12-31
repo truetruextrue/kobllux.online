@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "55b260e0cfb5_02_16_xrsu.md",
+ "data": "2026-12-31T23:15:56.921996+00:00",
+ "sha256_chip": "8e6cea85cb08f3a7cdff264f206c0a19d8bf001e0b584daef27f39ab88ce1d36",
+ "membros": [
+  "02_16_xrsu.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 16558,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "02_16_xrsu.md",
+ "titulo": "O texto explora um modelo conceitual onde o fluxo energético atua como o elo de integração entre as dimensões 8D e 9D, c",
+ "bytes": 16558,
+ "linhas": 65,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

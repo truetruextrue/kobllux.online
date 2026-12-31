@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "b751b4527a18_O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-",
+ "data": "2026-12-31T23:15:55.935122+00:00",
+ "sha256_chip": "05fac8ee1410bbcd8b15fef3b06debbdf08249c1bc37ccdbd299cd8841ace23e",
+ "membros": [
+  "O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-08-2025__11_8oam.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 56626,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-08-2025__11_8oam.md",
+ "titulo": "Guia da fonte",
+ "bytes": 56626,
+ "linhas": 296,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

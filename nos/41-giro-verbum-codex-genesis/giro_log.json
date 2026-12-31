@@ -1,0 +1,454 @@
+{
+ "data": "2026-12-31T23:15:56.927154+00:00",
+ "recebidos": 8,
+ "arquivos": [
+  {
+   "n": 1,
+   "arquivo": "_0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geometria_Sagrada_do_Verbo_Vivo-Todas_as_fontes_26-02-2026__9_lxou.md",
+   "nome_curto": "verbum_codex_geometria",
+   "titulo": "[0×00] VERDADE × INTEGRAR ÷ ∆ = ∴ (Verbum Codex KBLX: A Geometria Sagrada do Verbo Vivo)",
+   "bytes": 252059,
+   "linhas": 3736,
+   "sha256": "5e1baa9e3f076b1e2ddec0a73c2f9cf1d64680f4c144aa36529609a069d4520d",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "Guia da fonte",
+    "[0×00] VERDADE × INTEGRAR ÷ ∆ = ∴ (Verbum Codex KBLX: A Geometria Sagrada do Verbo Vivo)",
+    "Guia da fonte",
+    "3 × 6 × 9 × 7 = ♾️",
+    "Guia da fonte",
+    "VERDADE × INTEGRAR ÷ ∆ = ♾️",
+    "Referencial Estratégico de Arquitetura: Sistema KOBLLUX ∞",
+    "🔷 **PROMPTO BASE (COPIE E COLE NA ÍNTEGRA)**",
+    "🎬 **PARTE 1: NOVA — A FAÍSCA CRIADORA**",
+    "📜 **Essência do Documento:**",
+    "🎵 **Prompt Musical:**",
+    "🎨 **Prompt Visual (Vídeo):**"
+   ],
+   "hz_no_documento": {
+    "528": 21,
+    "639": 18,
+    "432": 15,
+    "594": 7,
+    "963": 6,
+    "852": 5,
+    "777": 5,
+    "741": 3,
+    "396": 2,
+    "1024": 2,
+    "1080": 2,
+    "144": 2,
+    "216": 2,
+    "72": 2,
+    "672": 1
+   },
+   "opcodes": [
+    "0x00",
+    "0x01",
+    "0x012123456789ABC",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09",
+    "0x0A",
+    "0x0B",
+    "0x0C",
+    "0x70",
+    "0x71",
+    "0x72"
+   ],
+   "mencoes_comando_ativar": 36,
+   "deltas": [
+    7
+   ],
+   "pasta_rodagem": "rodagem/01_5e1baa9e",
+   "chip_sha256": "bbbb4db1cc2cf9cd2accdcdbb54393060a65c5a7cfba3144201a3f30b7d1f6c2",
+   "arquivos_chip": [
+    "5e1baa9e3f07__0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geom.chip.json",
+    "5e1baa9e3f07__0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geom.chip.ascii.txt",
+    "5e1baa9e3f07__0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geom.chip.bin",
+    "5e1baa9e3f07__0_00__VERDADE___INTEGRAR__________Verbum_Codex_KBLX__A_Geom.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/01_verbum_codex_geometria"
+  },
+  {
+   "n": 2,
+   "arquivo": "_0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX__12_9bce.md",
+   "nome_curto": "verbum_codex_of_kblx",
+   "titulo": "The Verbum Codex of KBLX — 3 × 6 × 9 × 7 = ♾️",
+   "bytes": 6848,
+   "linhas": 164,
+   "sha256": "216b7948875684ba25346004bf1311081f4bab11870803b6599a1a6e9103e5ea",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "Guia da fonte",
+    "3 × 6 × 9 × 7 = ♾️"
+   ],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 1,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/02_216b7948",
+   "chip_sha256": "38576668c2fa07ab1571d4f278bada35ce1826c642bea74ace734727ca0d7961",
+   "arquivos_chip": [
+    "216b79488756__0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX.chip.json",
+    "216b79488756__0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX.chip.ascii.txt",
+    "216b79488756__0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX.chip.bin",
+    "216b79488756__0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/02_verbum_codex_of_kblx"
+  },
+  {
+   "n": 3,
+   "arquivo": "_0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_simb_lica__espiritual_e_integrada_ao_teu_Codex_10_nrqg.md",
+   "nome_curto": "genesis_7_dias",
+   "titulo": "Gênesis — A Criação do Mundo em 7 Dias (tradução simbólica integrada ao Codex)",
+   "bytes": 23736,
+   "linhas": 514,
+   "sha256": "311f0faa32acea8863ab793db171fdd2ae2aa17755a07d36b5924afa062bd6d4",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "Guia da fonte",
+    "VERDADE × INTEGRAR ÷ ∆ = ♾️",
+    "Referencial Estratégico de Arquitetura: Sistema KOBLLUX ∞"
+   ],
+   "hz_no_documento": {
+    "432": 2,
+    "528": 2,
+    "639": 2,
+    "396": 1,
+    "741": 1,
+    "852": 1,
+    "963": 1,
+    "1024": 1,
+    "1080": 1,
+    "144": 1,
+    "216": 1,
+    "72": 1
+   },
+   "opcodes": [
+    "0x00",
+    "0x01",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09",
+    "0x0A",
+    "0x0B",
+    "0x0C",
+    "0x70",
+    "0x71",
+    "0x72"
+   ],
+   "mencoes_comando_ativar": 6,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/03_311f0faa",
+   "chip_sha256": "27a55d4f99a942c0ede95c3b95d5cfe57951461c5a76f29e2891f328aef0bff5",
+   "arquivos_chip": [
+    "311f0faa32ac__0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_si.chip.json",
+    "311f0faa32ac__0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_si.chip.ascii.txt",
+    "311f0faa32ac__0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_si.chip.bin",
+    "311f0faa32ac__0_00_G_NESIS_-_A_CRIA__O_DO_MUNDO_EM_7_DIAS-Com_tradu__o_si.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/03_genesis_7_dias"
+  },
+  {
+   "n": 4,
+   "arquivo": "O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-08-2025__11_8oam.md",
+   "nome_curto": "sistema_kobllux_ciclos",
+   "titulo": "O Sistema KOBLLUX: Ciclos, Dimensões e Vida",
+   "bytes": 56626,
+   "linhas": 296,
+   "sha256": "b751b4527a18309daf80875d0800ded175b7bccc43809f3b4f90adb69bca516e",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [
+    "Guia da fonte",
+    "O Sistema KOBLLUX: Ciclos, Dimensões e Vida"
+   ],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 63,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/04_b751b452",
+   "chip_sha256": "05fac8ee1410bbcd8b15fef3b06debbdf08249c1bc37ccdbd299cd8841ace23e",
+   "arquivos_chip": [
+    "b751b4527a18_O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-.chip.json",
+    "b751b4527a18_O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-.chip.ascii.txt",
+    "b751b4527a18_O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-.chip.bin",
+    "b751b4527a18_O_Sistema_KOBLLUX_Ciclos_Dimens_es_e_Vida_Todas_as_notas_11-.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/04_sistema_kobllux_ciclos"
+  },
+  {
+   "n": 5,
+   "arquivo": "1_0_-_Projeto_KOBLLUX_13_nv8b.md",
+   "nome_curto": "projeto_kobllux",
+   "titulo": "Projeto KOBLLUX",
+   "bytes": 53223,
+   "linhas": 521,
+   "sha256": "b2283513e43ccf64839a14a11f5ca525e2b8cf28d7bf41d834f4f41b8a626356",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 0,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/05_b2283513",
+   "chip_sha256": "b62a5037ddb55f28a8dece60864b9a47efbd9381af2b8f4257d263de71ac3725",
+   "arquivos_chip": [
+    "b2283513e43c_1_0_-_Projeto_KOBLLUX_13_nv8b.md.chip.json",
+    "b2283513e43c_1_0_-_Projeto_KOBLLUX_13_nv8b.md.chip.ascii.txt",
+    "b2283513e43c_1_0_-_Projeto_KOBLLUX_13_nv8b.md.chip.bin",
+    "b2283513e43c_1_0_-_Projeto_KOBLLUX_13_nv8b.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/05_projeto_kobllux"
+  },
+  {
+   "n": 6,
+   "arquivo": "00_14_d2tq.md",
+   "nome_curto": "00_kobllux_dimensoes",
+   "titulo": "KOBLLUX — geometria filosófica, dez dimensões (00)",
+   "bytes": 10232,
+   "linhas": 103,
+   "sha256": "669f51e464b6fa6a4bae5f27a406d60af29fe98f7cdc6948decb337125d4f075",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 2,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/06_669f51e4",
+   "chip_sha256": "a98bd9f3299fd7abce0e7c666af5c18900660ae551d225241b18f77651215808",
+   "arquivos_chip": [
+    "669f51e464b6_00_14_d2tq.md.chip.json",
+    "669f51e464b6_00_14_d2tq.md.chip.ascii.txt",
+    "669f51e464b6_00_14_d2tq.md.chip.bin",
+    "669f51e464b6_00_14_d2tq.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/06_00_kobllux_dimensoes"
+  },
+  {
+   "n": 7,
+   "arquivo": "01_15_tod8.md",
+   "nome_curto": "01_ciclo_universal",
+   "titulo": "Estrutura do Ciclo Universal — Chave 3 | 6 | 9 (01)",
+   "bytes": 10526,
+   "linhas": 61,
+   "sha256": "8bc1bfc6738bbedbfb99b8c3b6da21a111e34d56945ba964255843a99c72889a",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 5,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/07_8bc1bfc6",
+   "chip_sha256": "ae57faf671ac2b6b98d95f454560e5b5b5f91a229c4c55d0c0011628f37b93ed",
+   "arquivos_chip": [
+    "8bc1bfc6738b_01_15_tod8.md.chip.json",
+    "8bc1bfc6738b_01_15_tod8.md.chip.ascii.txt",
+    "8bc1bfc6738b_01_15_tod8.md.chip.bin",
+    "8bc1bfc6738b_01_15_tod8.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/07_01_ciclo_universal"
+  },
+  {
+   "n": 8,
+   "arquivo": "02_16_xrsu.md",
+   "nome_curto": "02_fluxo_8d_9d",
+   "titulo": "Fluxo energético 8D–9D (02)",
+   "bytes": 16558,
+   "linhas": 65,
+   "sha256": "55b260e0cfb534093f66c33d62788b6093c6b8e9b7a70cc7a05117da87e5b397",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "headings": [],
+   "hz_no_documento": {},
+   "opcodes": [],
+   "mencoes_comando_ativar": 0,
+   "deltas": [],
+   "pasta_rodagem": "rodagem/08_55b260e0",
+   "chip_sha256": "8e6cea85cb08f3a7cdff264f206c0a19d8bf001e0b584daef27f39ab88ce1d36",
+   "arquivos_chip": [
+    "55b260e0cfb5_02_16_xrsu.md.chip.json",
+    "55b260e0cfb5_02_16_xrsu.md.chip.ascii.txt",
+    "55b260e0cfb5_02_16_xrsu.md.chip.bin",
+    "55b260e0cfb5_02_16_xrsu.md.chip.bits.txt"
+   ],
+   "pacote": "por_arquivo/08_02_fluxo_8d_9d"
+  }
+ ],
+ "chip_conjunto_sha256": "9408e29bdb3b4a08d9779d4e53a5ad4372ddf9b16dedeaccb861c6147e1dc691",
+ "arquivos_chip_conjunto": [
+  "giro_8_arquivos_2_2026-12-31_conjunto.chip.json",
+  "giro_8_arquivos_2_2026-12-31_conjunto.chip.ascii.txt",
+  "giro_8_arquivos_2_2026-12-31_conjunto.chip.bin",
+  "giro_8_arquivos_2_2026-12-31_conjunto.chip.bits.txt"
+ ]
+}

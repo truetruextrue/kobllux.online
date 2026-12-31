@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "216b79488756__0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX",
+ "data": "2026-12-31T23:15:55.337749+00:00",
+ "sha256_chip": "38576668c2fa07ab1571d4f278bada35ce1826c642bea74ace734727ca0d7961",
+ "membros": [
+  "_0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX__12_9bce.md"
+ ],
+ "n_membros": 1,
+ "bytes_total": 6848,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "_0_00_-VERDADE___INTEGRAR_________-_The_Verbum_Codex_of_KBLX__12_9bce.md",
+ "titulo": "Guia da fonte",
+ "bytes": 6848,
+ "linhas": 164,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

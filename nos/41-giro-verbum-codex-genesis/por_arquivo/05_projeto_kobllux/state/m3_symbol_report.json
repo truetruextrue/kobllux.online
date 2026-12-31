@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-31T23:15:56.160312",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/05_b2283513",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/05_b2283513/state/m1_chars_report.json",
+  "m2_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/05_b2283513/state/m2_lang_report.json",
+  "symbols": {
+    "direct": {
+      "math": 477
+    },
+    "mirror": {
+      "math": 477
+    }
+  },
+  "patterns": {
+    "direct": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false
+    },
+    "mirror": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false
+    }
+  },
+  "seal": "∆7",
+  "synthesis": {
+    "law": "VERDADE × INTEGRAR ÷ Δ = ♾️",
+    "interdependence": [
+      "M1→M2→M3 selam ∆⁷"
+    ]
+  }
+}

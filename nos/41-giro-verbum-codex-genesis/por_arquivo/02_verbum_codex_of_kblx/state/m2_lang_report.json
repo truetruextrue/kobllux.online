@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:15:55.216378",
+  "root": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/02_216b7948",
+  "m1_report": "/home/hatch/workspace/your_files/giro_8_arquivos_2_2026-12-31/rodagem/02_216b7948/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 179,
+      "es": 89,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "overbo",
+        "count": 9
+      },
+      {
+        "ngram": "oque",
+        "count": 8
+      },
+      {
+        "ngram": "averdade",
+        "count": 7
+      },
+      {
+        "ngram": "verbovivo",
+        "count": 5
+      },
+      {
+        "ngram": "jesuso",
+        "count": 5
+      },
+      {
+        "ngram": "quenos",
+        "count": 4
+      },
+      {
+        "ngram": "oeixo",
+        "count": 3
+      },
+      {
+        "ngram": "valoreterno",
+        "count": 3
+      },
+      {
+        "ngram": "verdadeintegrar",
+        "count": 3
+      },
+      {
+        "ngram": "𓂀olho",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 168,
+      "es": 86,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "obrevo",
+        "count": 9
+      },
+      {
+        "ngram": "euqo",
+        "count": 8
+      },
+      {
+        "ngram": "edadreva",
+        "count": 7
+      },
+      {
+        "ngram": "ovivobrev",
+        "count": 5
+      },
+      {
+        "ngram": "osusej",
+        "count": 4
+      },
+      {
+        "ngram": "soneuq",
+        "count": 4
+      },
+      {
+        "ngram": "onreterolav",
+        "count": 3
+      },
+      {
+        "ngram": "oxieo",
+        "count": 3
+      },
+      {
+        "ngram": "rargetniedadrev",
+        "count": 3
+      },
+      {
+        "ngram": "ohlo𓂀",
+        "count": 3
+      }
+    ]
+  },
+  "seal": "∆7"
+}
