@@ -1,0 +1,28 @@
+{
+ "chips_json": 8437,
+ "chips_ascii": 8437,
+ "chips_bits": 8437,
+ "niveis": {
+  "grupo": 1117,
+  "modulo": 12,
+  "arquivo": 7308
+ },
+ "por_arquetipo": {
+  "Atlas": 5764,
+  "Lumine": 1071,
+  "Vitalis": 402,
+  "Aion": 325,
+  "Rhea": 246,
+  "Genus": 150,
+  "Pulse": 124,
+  "Nova": 114,
+  "Artemis": 76,
+  "Kaos": 75,
+  "Solus": 57,
+  "Serena": 33
+ },
+ "spans": 8240,
+ "ids_unicos": 8240,
+ "erros": [],
+ "ok": true
+}

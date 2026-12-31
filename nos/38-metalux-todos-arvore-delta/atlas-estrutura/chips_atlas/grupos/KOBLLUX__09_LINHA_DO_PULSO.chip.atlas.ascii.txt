@@ -1,0 +1,6 @@
+⬡ ATLAS · 09_LINHA_DO_PULSO
+  Pulse ≋ opcode CADIAL 0x0B · PULSE · LAPIDAR
+  essência: Ritmo · voz · ressonância
+  firmware: 0x02 · 639Hz (régua separada)
+  ∆ profundidade 1 · sha256 06aff32b25f7c49e…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

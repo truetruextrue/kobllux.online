@@ -1,0 +1,66 @@
+{
+ "data_ordem": "2026-12-31T03:25:00-03:00",
+ "arquivos": 7111,
+ "grupos": 1117,
+ "modulos": 12,
+ "spans_delta": 8240,
+ "ids_unicos": 7132,
+ "por_arquetipo_cadial": {
+  "Atlas": 4932,
+  "Lumine": 878,
+  "Vitalis": 324,
+  "Aion": 272,
+  "Rhea": 200,
+  "Genus": 125,
+  "Pulse": 97,
+  "Nova": 91,
+  "Kaos": 62,
+  "Artemis": 58,
+  "Solus": 48,
+  "Serena": 24
+ },
+ "por_repositorio": {
+  "KOB--NODE": 1892,
+  "JESUS_VERB-": 1786,
+  "oiDual--Y-": 1730,
+  "KOBLLUX": 867,
+  "KOBLLUX.": 586,
+  "KOBLLUX_ORGANIZADO": 145,
+  "-KODBLLUM-": 67,
+  "dual-app-kobllux-online": 21,
+  "VERDADE-INTEGRAR-": 7,
+  "minuz": 7,
+  "fiat-lux": 3
+ },
+ "estrutura_atlas": {
+  "criador_de_estrutura": "Atlas",
+  "regua_cadial": {
+   "fonte": "kobllux_readme_generator.py (JESUS_VERB-)",
+   "arquetipo": "Atlas",
+   "opcode": "0x00",
+   "regra": "BOOT",
+   "acao": "ESTRUTURAR",
+   "essencia": "Estrutura · mapa · fundação",
+   "hz": 768,
+   "veeb": "A",
+   "rung": 1,
+   "sym": "⬡"
+  },
+  "regua_firmware": {
+   "fonte": "cânone firmware KOBLLUX",
+   "arquetipo": "Atlas",
+   "opcode": "0x00",
+   "hz": 594
+  },
+  "reguas_misturadas": false
+ },
+ "meta_comando": [
+  "detectar",
+  "correlacionar",
+  "integrar",
+  "correlacionar",
+  "expandir",
+  "correlacionar",
+  "selar"
+ ]
+}

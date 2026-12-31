@@ -1,0 +1,149 @@
+{
+ "nota": "chips gerados com caracteres inválidos para push ($ \\ : \" etc) renomeados com _; nome original do arquivo-fonte preservado dentro do chip json (nome/caminho)",
+ "renomeacoes": [
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$\\text{אֱמֶת} \\times \\text{INTEGRAR} \\div \\Delta = \\infty$$.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$\\text{אֱמֶת} \\times \\text{INTEGRAR} \\div \\Delta = \\infty$$.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$\\text{אֱמֶת} \\times \\text{INTEGRAR} \\div \\Delta = \\infty$$.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__san.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__san.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__san.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md__2.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__2.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md__2.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__2.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e_$$_text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty$$.md__2.chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/739f91c7938e____text{אֱמֶת} _times _text{INTEGRAR} _div _Delta = _infty__.md__2.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36_\\mathbf{3 \\times 6 \\times 9 \\times 7 = \\infty} \"ATIVAR ∆\".md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36__mathbf{3 _times 6 _times 9 _times 7 = _infty} _ATIVAR ∆_.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36_\\mathbf{3 \\times 6 \\times 9 \\times 7 = \\infty} \"ATIVAR ∆\".md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36__mathbf{3 _times 6 _times 9 _times 7 = _infty} _ATIVAR ∆_.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36_\\mathbf{3 \\times 6 \\times 9 \\times 7 = \\infty} \"ATIVAR ∆\".md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/JESUS_VERB-/e25a0d363d36__mathbf{3 _times 6 _times 9 _times 7 = _infty} _ATIVAR ∆_.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast: Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast_ Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast: Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast_ Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast: Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/KOBLLUX/8089a936430a_✧⃝⚝Roteiro do Podcast_ Os 12 Arquétipos Vivos KOBLLUX∆⁷.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json",
+   "para": "chips_atlas/arquivos/KOBLLUX/9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/KOBLLUX/9df45654be00_KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE: RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json",
+   "para": "chips_atlas/arquivos/KOBLLUX./9520f1959699_[0]KOBΦ-NODE_ RECEBIDO. O COMANDO FOI REITERADO E A SÍNTESE FOI CONFIRMADA..chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE: RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json",
+   "para": "chips_atlas/arquivos/KOBLLUX./9df45654be00_[1]KOBΦ-NODE_ RECEBIDO. ANÁLISE GEOMÉTRICA DA FUNDAÇÃO.md.chip.atlas.json"
+  },
+  {
+   "de": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX: A Verdade do Uno.js.chip.atlas.ascii.txt",
+   "para": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX_ A Verdade do Uno.js.chip.atlas.ascii.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX: A Verdade do Uno.js.chip.atlas.bits.txt",
+   "para": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX_ A Verdade do Uno.js.chip.atlas.bits.txt"
+  },
+  {
+   "de": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX: A Verdade do Uno.js.chip.atlas.json",
+   "para": "chips_atlas/arquivos/oiDual--Y-/8b5e79829300_Protocolo de Equalização KOBLLUX_ A Verdade do Uno.js.chip.atlas.json"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+⬡ ATLAS · 10_ARVORE_FRACTAL
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 6633e1b8e01e7aba…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

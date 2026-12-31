@@ -1,0 +1,291 @@
+{
+ "data_ordem": "2026-12-31T03:25:00-03:00",
+ "regua_cadial": {
+  "fonte": "kobllux_readme_generator.py (JESUS_VERB-) + README.md JESUS_VERB-",
+  "arquetipos": {
+   "Atlas": {
+    "regra": "BOOT",
+    "opcode": "0x00",
+    "hz": 768,
+    "sym": "⬡",
+    "veeb": "A",
+    "rung": 1,
+    "essencia": "Estrutura · mapa · fundação",
+    "acao": "ESTRUTURAR"
+   },
+   "Nova": {
+    "regra": "SEED",
+    "opcode": "0x02",
+    "hz": 432,
+    "sym": "✦",
+    "veeb": "A",
+    "rung": 2,
+    "essencia": "Semente · inspiração · nova ideia",
+    "acao": "DETECTAR"
+   },
+   "Vitalis": {
+    "regra": "DELTA",
+    "opcode": "0x01",
+    "hz": 528,
+    "sym": "◉",
+    "veeb": "O",
+    "rung": 3,
+    "essencia": "Energia · momentum · ativação",
+    "acao": "PULSAR"
+   },
+   "Pulse": {
+    "regra": "PULSE",
+    "opcode": "0x0B",
+    "hz": 594,
+    "sym": "≋",
+    "veeb": "I",
+    "rung": 4,
+    "essencia": "Ritmo · voz · ressonância",
+    "acao": "LAPIDAR"
+   },
+   "Artemis": {
+    "regra": "DETECT",
+    "opcode": "0x03",
+    "hz": 672,
+    "sym": "◎",
+    "veeb": "A",
+    "rung": 5,
+    "essencia": "Análise · varredura · descoberta",
+    "acao": "CONVERGIR"
+   },
+   "Serena": {
+    "regra": "GUARD",
+    "opcode": "0x09",
+    "hz": 528,
+    "sym": "❋",
+    "veeb": "U",
+    "rung": 6,
+    "essencia": "Cuidado · proteção · campo seguro",
+    "acao": "INTEGRAR"
+   },
+   "Kaos": {
+    "regra": "LIMPAR",
+    "opcode": "0x07",
+    "hz": 777,
+    "sym": "⚡",
+    "veeb": "E",
+    "rung": 7,
+    "essencia": "Ruptura · transformação · limpeza",
+    "acao": "SELAR"
+   },
+   "Genus": {
+    "regra": "SYNTH",
+    "opcode": "0x0B",
+    "hz": 852,
+    "sym": "⬢",
+    "veeb": "O",
+    "rung": 8,
+    "essencia": "Síntese · forma · construção",
+    "acao": "TEMPORIZAR"
+   },
+   "Lumine": {
+    "regra": "RENDER",
+    "opcode": "0x0C",
+    "hz": 963,
+    "sym": "☀",
+    "veeb": "A",
+    "rung": 9,
+    "essencia": "Luz · visual · interface",
+    "acao": "TRANSCENDER"
+   },
+   "Solus": {
+    "regra": "QA",
+    "opcode": "0x01",
+    "hz": 432,
+    "sym": "◈",
+    "veeb": "U",
+    "rung": 10,
+    "essencia": "Silêncio · qualidade · espelho",
+    "acao": "DETECTAR"
+   },
+   "Rhea": {
+    "regra": "INTEGRAR",
+    "opcode": "0x04",
+    "hz": 528,
+    "sym": "∞",
+    "veeb": "U",
+    "rung": 11,
+    "essencia": "Vínculo · rede · integração",
+    "acao": "FLUIR"
+   },
+   "Aion": {
+    "regra": "SELAR",
+    "opcode": "0x05",
+    "hz": 639,
+    "sym": "⧗",
+    "veeb": "I",
+    "rung": 12,
+    "essencia": "Tempo · memória · eternidade",
+    "acao": "TEMPORIZAR"
+   }
+  },
+  "dir_map": {
+   "00_CORE": "Atlas",
+   "00_FUNDACAO": "Atlas",
+   "01_DIMENSOES": "Atlas",
+   "02_CICLO_369": "Aion",
+   "03_FLUXO_ENERGETICO": "Vitalis",
+   "04_APRENDIZADO": "Nova",
+   "05_PENSAMENTO_ESTRUTURADO": "Atlas",
+   "06_ATIVACAO": "Vitalis",
+   "07_NARRATIVA_TEMPORAL": "Aion",
+   "08_REDE_INFODOSE": "Rhea",
+   "09_LINHA_DO_PULSO": "Pulse",
+   "10_ARVORE_FRACTAL": "Genus",
+   "11_CIENCIAS_CLASSIFICADAS": "Artemis",
+   "12_VEEB": "Genus",
+   "13_DOCUMENTACAO": "Atlas",
+   "14_UTILS": "Kaos",
+   "15_APPS": "Lumine",
+   "16_ASCII_ART": "Lumine",
+   "000_AUDIO": "Pulse",
+   "000_VIDEOS": "Lumine",
+   "17_MIDIA_INFODOSE": "Pulse",
+   "0Z_ASSETS": "Lumine",
+   "ARQUETIPOS": "Atlas",
+   "BOOT": "Atlas",
+   "MYRMIDE": "Rhea",
+   "KΦꓷDΦꓘ": "Kaos",
+   "KOBLLUX_∆³_Design_System": "Genus",
+   "_index": "Aion",
+   "archetypes": "Atlas",
+   "docs": "Lumine",
+   "inbox": "Nova",
+   "kobllux": "Atlas",
+   "output": "Genus",
+   "web": "Lumine",
+   "01_ATIVAR_DELTA": "Vitalis",
+   "02_KOBLLUX_CORE": "Atlas",
+   "03_FORMA_VIVA": "Genus",
+   "01_1D_LINHA": "Atlas",
+   "02_2D_PLANO": "Atlas",
+   "03_3D_VOLUME": "Atlas",
+   "04_4D_TEMPO": "Aion",
+   "05_5D_POLIEDRO": "Vitalis",
+   "06_6D_SUPERFICIE": "Rhea",
+   "07_7D_TORO": "Aion",
+   "08_8D_HIPERCUBO": "Genus",
+   "09_9D_FRACTAL": "Genus",
+   "10_10D_HIPERESFERA": "Lumine",
+   "01_FASE_3_MENTE": "Nova",
+   "02_FASE_6_CORPO": "Vitalis",
+   "03_FASE_9_ALMA": "Aion",
+   "01_NIVEL_8D_UNIVERSAL": "Vitalis",
+   "02_NIVEL_9D_CORPO": "Pulse",
+   "01_NIVEL_CONCRETO": "Atlas",
+   "02_NIVEL_DINAMICO": "Vitalis",
+   "03_NIVEL_ABSTRATO": "Artemis",
+   "01_CAPTACAO_DADOS": "Artemis",
+   "02_PROCESSAMENTO": "Atlas",
+   "03_ACAO_MOVIMENTO": "Vitalis",
+   "04_REFLEXAO_AJUSTE": "Serena",
+   "05_EXPANSAO_EVOLUCAO": "Nova",
+   "06_UNIFICACAO": "Rhea",
+   "07_FLUXO_ENERGETICO": "Vitalis",
+   "08_REDES_NEURAIS": "Rhea",
+   "09_CICLO_EC": "Aion",
+   "02_ATIVAR_INTERDIMENSIONAL": "Rhea",
+   "01_MANUAIS": "Atlas",
+   "02_CODEX": "Aion",
+   "03_ARQUETIPOS": "Atlas",
+   "04_SIMBOLOS": "Lumine",
+   "01_SCRIPTS": "Kaos",
+   "02_LOGS": "Aion",
+   "03_CONFIG": "Atlas",
+   "04_TEMPLATES": "Genus",
+   "01_SEMENTE": "Nova",
+   "02_PONTE": "Rhea",
+   "03_MANIFESTO": "Genus",
+   "SCRIPTS": "Atlas",
+   "SEALS": "Aion",
+   "CFG": "Atlas",
+   "HUB": "Rhea",
+   "TMP": "Kaos",
+   "INTAKE": "Nova",
+   "CAPTURE": "Artemis",
+   "RULES": "Atlas",
+   "INGEST": "Rhea",
+   "INDEX": "Artemis",
+   "BANK": "Aion",
+   "CONTROLS": "Serena",
+   "QUEUE": "Pulse",
+   "OUT": "Genus",
+   "VIEW": "Lumine",
+   "OBJ": "Genus",
+   "SSML": "Pulse",
+   "VOZ": "Pulse",
+   "LOGS": "Aion",
+   "SEEDS": "Nova",
+   "SCI_ART": "Lumine",
+   "original": "Atlas",
+   "mirrors": "Rhea",
+   "trees": "Genus",
+   "context": "Atlas",
+   "items": "Aion",
+   "docs_seals": "Aion",
+   "js": "Lumine",
+   "icons": "Lumine"
+  },
+  "classify": "DIR_MAP exato → heurísticas por palavra-chave → default Atlas"
+ },
+ "regua_firmware": {
+  "fonte": "cânone firmware KOBLLUX",
+  "arquetipos": {
+   "Atlas": {
+    "opcode": "0x00",
+    "hz": 594
+   },
+   "Nova": {
+    "opcode": "0x01",
+    "hz": 432
+   },
+   "Pulse": {
+    "opcode": "0x02",
+    "hz": 639
+   },
+   "Vitalis": {
+    "opcode": "0x03",
+    "hz": 528
+   },
+   "Artemis": {
+    "opcode": "0x04",
+    "hz": 672
+   },
+   "Serena": {
+    "opcode": "0x05",
+    "hz": 528
+   },
+   "Kaos": {
+    "opcode": "0x06",
+    "hz": 741
+   },
+   "Aion": {
+    "opcode": "0x07",
+    "hz": 777
+   },
+   "Genus": {
+    "opcode": "0x08",
+    "hz": 594
+   },
+   "Lumine": {
+    "opcode": "0x09",
+    "hz": 432
+   },
+   "Rhea": {
+    "opcode": "0x0A",
+    "hz": 528
+   },
+   "Solus": {
+    "opcode": "0x0B",
+    "hz": 963
+   }
+  }
+ },
+ "reguas_misturadas": false,
+ "nota": "Hz/opcode CADIAL e firmware são réguas distintas; campos separados em cada chip."
+}
