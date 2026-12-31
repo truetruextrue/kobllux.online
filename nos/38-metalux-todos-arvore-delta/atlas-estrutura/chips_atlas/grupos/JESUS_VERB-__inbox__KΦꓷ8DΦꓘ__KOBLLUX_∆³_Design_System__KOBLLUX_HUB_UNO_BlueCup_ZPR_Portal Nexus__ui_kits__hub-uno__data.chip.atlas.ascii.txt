@@ -1,0 +1,6 @@
+⬡ ATLAS · data
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 7 · sha256 76299629e609f09a…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
