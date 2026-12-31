@@ -1,0 +1,6 @@
+⬡ ATLAS · BOOT_0X00_O_Sistema_KOBLLUX_Ciclos_Dimensoes_e_Vid_VEEB-A_D1.md
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 b751b4527a18309d…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

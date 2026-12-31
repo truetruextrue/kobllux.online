@@ -1,0 +1,6 @@
+⬡ ATLAS · kobllux_fractal_etapa5_espelho.html
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 3 · sha256 c27f387466470571…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

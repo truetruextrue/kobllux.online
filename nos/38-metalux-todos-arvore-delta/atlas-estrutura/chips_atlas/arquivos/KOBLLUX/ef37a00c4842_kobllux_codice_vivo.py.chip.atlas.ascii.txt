@@ -1,0 +1,6 @@
+⬡ ATLAS · kobllux_codice_vivo.py
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 ef37a00c48424fa5…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

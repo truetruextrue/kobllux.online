@@ -1,0 +1,6 @@
+⬡ ATLAS · kobllux_narrativo_geom.py
+  Genus ⬢ opcode CADIAL 0x0B · SYNTH · TEMPORIZAR
+  essência: Síntese · forma · construção
+  firmware: 0x08 · 594Hz (régua separada)
+  ∆ profundidade 2 · sha256 9ce7e2f419946e49…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷

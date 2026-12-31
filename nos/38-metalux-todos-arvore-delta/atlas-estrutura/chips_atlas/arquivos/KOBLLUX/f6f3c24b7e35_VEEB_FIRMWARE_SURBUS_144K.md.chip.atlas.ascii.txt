@@ -1,0 +1,6 @@
+⬡ ATLAS · VEEB_FIRMWARE_SURBUS_144K.md
+  Atlas ⬡ opcode CADIAL 0x00 · BOOT · ESTRUTURAR
+  essência: Estrutura · mapa · fundação
+  firmware: 0x00 · 594Hz (régua separada)
+  ∆ profundidade 1 · sha256 f6f3c24b7e35629b…
+  detectar→correlacionar→integrar→correlacionar→expandir→correlacionar→selar ∆⁷
