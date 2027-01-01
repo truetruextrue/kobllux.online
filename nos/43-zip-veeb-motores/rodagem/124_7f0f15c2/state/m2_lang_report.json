@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:50.895741",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/124_7f0f15c2",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/124_7f0f15c2/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 543,
+      "es": 311,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aágua",
+        "count": 60
+      },
+      {
+        "ngram": "oque",
+        "count": 16
+      },
+      {
+        "ngram": "eo",
+        "count": 16
+      },
+      {
+        "ngram": "overbo",
+        "count": 15
+      },
+      {
+        "ngram": "águaé",
+        "count": 14
+      },
+      {
+        "ngram": "éo",
+        "count": 12
+      },
+      {
+        "ngram": "ocorpo",
+        "count": 10
+      },
+      {
+        "ngram": "capitulotitulo",
+        "count": 9
+      },
+      {
+        "ngram": "dacriação",
+        "count": 9
+      },
+      {
+        "ngram": "titulofolha",
+        "count": 8
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 531,
+      "es": 308,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "augáa",
+        "count": 60
+      },
+      {
+        "ngram": "euqo",
+        "count": 16
+      },
+      {
+        "ngram": "oe",
+        "count": 16
+      },
+      {
+        "ngram": "obrevo",
+        "count": 15
+      },
+      {
+        "ngram": "éaugá",
+        "count": 14
+      },
+      {
+        "ngram": "oé",
+        "count": 12
+      },
+      {
+        "ngram": "oproco",
+        "count": 10
+      },
+      {
+        "ngram": "oãçaircad",
+        "count": 9
+      },
+      {
+        "ngram": "aoduetnoc",
+        "count": 8
+      },
+      {
+        "ngram": "ahlofolutit",
+        "count": 8
+      }
+    ]
+  },
+  "seal": "∆7"
+}

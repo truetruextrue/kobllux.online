@@ -1,0 +1,191 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+nohtyP me ocitádiD oledoM — B.E.E.V OTEJORP
+esaB • aruturtsE • aigrenE • oãçarbiV = B.E.E.V
+
+:saigolana odnasu orez od nohtyP anisne tpircs etsE
+rinU ,razinagrO ,raretI ,rehlocsE ,riubirtA :)U ,O ,I ,E ,A( siagoV -
+).cte ,seõçinifeD ,soirátnemoC ,sonaelooB( saçep/satnemarref :setnaosnoC -
+ogidóc od lacitamarg arofátem :sovitejdA / sovitnatsbuS / sobreV -
+
+:odnadoR
+yp.ledom_beev nohtyp    
+"""
+
+tsiL ,tciD tropmi gnipyt morf
+
+------------------------------------------------------------ #
+saigolana ed alebaT )0 #
+------------------------------------------------------------ #
+
+{ = SIAGOV
+,")sopit e sieváirav( oãçiubirtA" :"A"    
+,")esle/file/fi( ahlocsE" :"E"    
+,")elihw/rof( oãçaretI" :"I"    
+,")seõçnuf( razinagrO" :"O"    
+,")soiránoicid/satsil( rinU" :"U"    
+}
+
+{ = SETNAOSNOC
+,")eslaF/eurT( sonaelooB" :"B"    
+,")seõçacilpxe #( soirátnemoC" :"C"    
+,")fed( seõçinifeD" :"D"    
+,") ... ,nel ,tnirp( ni-tliub seõçnuF" :"F"    
+,")elihw ,rof( spooL" :"L"    
+,")... tropmi( soludóM" :"M"    
+,")oãçnuf ad sadartne( sortemâraP" :"P"    
+,")nruter( onroteR" :"R"    
+,")"otxet"( sgnirtS" :"S"    
+,")... rts ,loob ,taolf ,tni( sopiT" :"T"    
+}
+
+------------------------------------------------------------ #
+)sacigógadep seõçnuf( acitárp an siagoV )1 #
+------------------------------------------------------------ #
+
+:tciD >- )"oidém" = rts :ohnamat ,"luza" = rts :roc ,eurT = loob :ovita ,tni :edadi ,rts :emon(riubirta_A fed
+""".)sovitejda + sovitnatsbus( socisáb sodad adraug :oãçiubirtA — A"""    
+lifrep ,edadi ,emon :sovitnatsbuS #    
+ohnamat ,roc ,ovita :sovitejdA #    
+{ = lifrep    
+,emon :"emon"        
+,edadi :"edadi"        
+,ovita :"ovita"        
+,roc :"roc"        
+,ohnamat :"ohnamat"        
+}    
+lifrep nruter    
+
+:rts >- )tciD :lifrep(rehlocse_E fed
+""".)esle/fi( oãçidnoc amu me esab moc sohnimac ediced :ahlocsE — E"""    
+:81 => ]"edadi"[lifrep fi    
+"edadi_ed_roiam" nruter        
+:esle    
+"edadi_ed_ronem" nruter        
+
+:]tni[tsiL >- )tni :qerf(rareti_I fed
+""".)aicnêuqerf( 'oãçarbiv' a emrofnoc sossap areg :oãçaretI — I"""    
+][ = sossap    
+:)1 + qerf ,1(egnar ni i rof    
+ovitareti otnemivom #  )i(dneppa.sossap        
+sossap nruter    
+
+:tciD >- )]tciD[tsiL :sortsiger(razinagro_O fed
+""".)sievázilituer seõçnuf( emuser e agerga :razinagrO — O"""    
+)sortsiger ni ger rof ]"aigrene"[ger(mus = sossap_latot    
+{ nruter    
+,)sortsiger(nel :"sortsiger_dtq"        
+,sossap_latot :"aigrene_amos"        
+,0.0 esle sortsiger fi )sortsiger(nel / sossap_latot :"aigrene_aidem"        
+}    
+
+:tciD >- )tciD :omuser ,tciD :lifrep(rinu_U fed
+""".lanif odatse mu me )soiránoicid/satsil( seõçeloc atnuj :rinU — U"""    
+}omuser** ,lifrep**{ = odatse    
+odatse nruter    
+
+------------------------------------------------------------ #
+ogidóc me B.E.E.V )2 #
+------------------------------------------------------------ #
+
+:tciD >- )3 = tni :qerf_oacarbiv ,tni :edadi ,rts :emon(ralumis_beev fed
+"""    
+.)qerf( somatucexe seõçareti satnauq alortnoc :oãçarbiV — V    
+.ametsis o ecetsaba e ossap adac a ecserc :aigrenE — E    
+.otnemivom o madraug )soiránoicid ed atsil( sortsiger :aruturtsE — E    
+.)tohspans( odadilosnoc lanif odatse :esaB — B    
+"""    
+sovitejda + sovitnatsbus — )oãçiubirtA( A #    
+)"oidém"=ohnamat ,"luza"=roc ,eurT=ovita ,edadi=edadi ,emon=emon(riubirta_A = lifrep    
+
+)ahlocsE( E #    
+)lifrep(rehlocse_E = oacacifissalc    
+
+sossap so alortnoc oãçarbiv — )oãçaretI( I #    
+)qerf_oacarbiv(rareti_I = sossap    
+
+)sortsiger rinu( sodad ed aruturtsE #    
+][ = sortsiger    
+0 = aigrene    
+:sossap ni ossap rof    
+otnemivom o moc ebos aigrene #  ossap =+ aigrene        
+{(dneppa.sortsiger        
+,ossap :"ossap"            
+,aigrene :"aigrene"            
+,oacacifissalc :"oacacifissalc"            
+)}        
+
+sortsiger sod omuser — )razinagrO( O #    
+)sortsiger(razinagro_O = omuser    
+
+"esaB" odatse mu avlas — )rinU( U #    
+)omuser ,lifrep(rinu_U = esab    
+
+lacitamarg :lanoicida oãçamrofnI #    
+]"nruter" ,"mus" ,"dneppa" ,"nel" ,"tnirp"[ = sobrev    
+]"esab" ,"aigrene" ,"sossap" ,"sortsiger" ,"lifrep"[ = sovitnatsbus    
+]"'oidém'=ohnamat" ,"'luza'=roc" ,"eurT=ovita"[ = sovitejda    
+
+{ = odatluser    
+,SIAGOV :"SIAGOV"        
+,SETNAOSNOC :"SETNAOSNOC"        
+,lifrep :"lifrep"        
+,oacacifissalc :"oacacifissalc"        
+,sossap :"sossap"        
+,sortsiger :"sortsiger"        
+,omuser :"omuser"        
+,esab :"esab"        
+{ :"acitamarg"        
+,sobrev :"sobrev"            
+,sovitnatsbus :"sovitnatsbus"            
+,sovitejda :"sovitejda"            
+}        
+}    
+odatluser nruter    
+
+------------------------------------------------------------ #
+oãçartsnomeD )3 #
+------------------------------------------------------------ #
+
+:)(saigolana_ed_salebat_rartsom fed
+)"=== )seralip( siagoV ==="(tnirp    
+:)(smeti.SIAGOV ni v ,k rof    
+)"}v{ :}k{"f(tnirp        
+)"=== )satnemarref( setnaosnoC ===n\"(tnirp    
+:)(smeti.SETNAOSNOC ni v ,k rof    
+)"}v{ :}k{"f(tnirp        
+)(tnirp    
+
+:)(omed fed
+oãrdap serolav odnasu selpmis olpmexE #    
+)(saigolana_ed_salebat_rartsom    
+)4=qerf_oacarbiv ,91=edadi ,"airaM"=emon(ralumis_beev = odatluser    
+
+sacitádid seõsserpmI #    
+)"=== )A( lifreP ==="(tnirp    
+)]"lifrep"[odatluser(tnirp    
+
+)"=== )E( oãçacifissalC ===n\"(tnirp    
+)]"oacacifissalc"[odatluser(tnirp    
+
+)"=== )I( sossaP ===n\"(tnirp    
+)]"sossap"[odatluser(tnirp    
+
+)"=== )aruturtse( sortsigeR ===n\"(tnirp    
+:]"sortsiger"[odatluser ni ger rof    
+)ger(tnirp        
+
+)"=== )O( omuseR ===n\"(tnirp    
+)]"omuser"[odatluser(tnirp    
+
+)"=== )U( esaB ===n\"(tnirp    
+)]"esab"[odatluser(tnirp    
+
+)"=== ogidóC od acitámarG ===n\"(tnirp    
+))]"sobrev"[]"acitamarg"[odatluser(nioj." ," ,":sobreV"(tnirp    
+))]"sovitnatsbus"[]"acitamarg"[odatluser(nioj." ," ,":sovitnatsbuS"(tnirp    
+))]"sovitejda"[]"acitamarg"[odatluser(nioj." ," ,":sovitejdA"(tnirp    
+
+:"__niam__" == __eman__ fi
+)(omed    

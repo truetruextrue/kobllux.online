@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:48.185272",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/110_d65dce26",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/110_d65dce26/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 96,
+      "es": 32,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "colorf",
+        "count": 17
+      },
+      {
+        "ngram": "appendcolor",
+        "count": 13
+      },
+      {
+        "ngram": "ifcol",
+        "count": 11
+      },
+      {
+        "ngram": "printcolor",
+        "count": 10
+      },
+      {
+        "ngram": "partesappend",
+        "count": 10
+      },
+      {
+        "ngram": "selfnode",
+        "count": 9
+      },
+      {
+        "ngram": "nodeast",
+        "count": 9
+      },
+      {
+        "ngram": "selfgeneric_visit",
+        "count": 9
+      },
+      {
+        "ngram": "generic_visitnode",
+        "count": 9
+      },
+      {
+        "ngram": "nodedef",
+        "count": 9
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 88,
+      "es": 30,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "froloc",
+        "count": 17
+      },
+      {
+        "ngram": "rolocdneppa",
+        "count": 13
+      },
+      {
+        "ngram": "locfi",
+        "count": 11
+      },
+      {
+        "ngram": "roloctnirp",
+        "count": 10
+      },
+      {
+        "ngram": "flesenon",
+        "count": 10
+      },
+      {
+        "ngram": "dneppasetrap",
+        "count": 10
+      },
+      {
+        "ngram": "tsaedon",
+        "count": 9
+      },
+      {
+        "ngram": "edonfles",
+        "count": 9
+      },
+      {
+        "ngram": "flesedon",
+        "count": 9
+      },
+      {
+        "ngram": "edontisiv_cireneg",
+        "count": 9
+      }
+    ]
+  },
+  "seal": "∆7"
+}

@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:46.603027",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/106_d206d121",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/106_d206d121/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 47,
+      "es": 20,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "selfnode",
+        "count": 9
+      },
+      {
+        "ngram": "nodeast",
+        "count": 9
+      },
+      {
+        "ngram": "selfgeneric_visit",
+        "count": 9
+      },
+      {
+        "ngram": "generic_visitnode",
+        "count": 9
+      },
+      {
+        "ngram": "nodedef",
+        "count": 9
+      },
+      {
+        "ngram": "ifcol",
+        "count": 8
+      },
+      {
+        "ngram": "partesappend",
+        "count": 8
+      },
+      {
+        "ngram": "dictstr",
+        "count": 7
+      },
+      {
+        "ngram": "noneself",
+        "count": 6
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 6
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 43,
+      "es": 18,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "flesenon",
+        "count": 10
+      },
+      {
+        "ngram": "tsaedon",
+        "count": 9
+      },
+      {
+        "ngram": "edonfles",
+        "count": 9
+      },
+      {
+        "ngram": "flesedon",
+        "count": 9
+      },
+      {
+        "ngram": "edontisiv_cireneg",
+        "count": 9
+      },
+      {
+        "ngram": "tisiv_cirenegfles",
+        "count": 9
+      },
+      {
+        "ngram": "locfi",
+        "count": 8
+      },
+      {
+        "ngram": "dneppasetrap",
+        "count": 8
+      },
+      {
+        "ngram": "rtstcid",
+        "count": 7
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 6
+      }
+    ]
+  },
+  "seal": "∆7"
+}

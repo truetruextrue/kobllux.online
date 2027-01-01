@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-31T23:53:51.089801",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/125_e3b0c442",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/125_e3b0c442/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "und",
+    "scores": {
+      "pt": 0,
+      "es": 0,
+      "en": 0
+    },
+    "top_bigrams": []
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "und",
+    "scores": {
+      "pt": 0,
+      "es": 0,
+      "en": 0
+    },
+    "top_bigrams": []
+  },
+  "seal": "∆7"
+}
