@@ -1,0 +1,259 @@
+yp.moeg_ovitarran_xullbok #
+-*- 8-ftu :gnidoc -*- #
+"""
+ocirtémoeG ovitarraN — XULLBOK
+:argetnI
+)ortuen/arret/zul/etion/ocimsoc( otua/launam amet moc )ISNA( adiroloc avitarraN -
+)ordeartet iksnipreiS( JBO latcarf ed lanoicpo oãçareG -
+)amet ,solobmís ,opmet ,sohnamat ,652AHS/5DM sehsah( IC arap NOSJ ed oãssimE -
+tcirts-- ,fer-nosj-- ,lla-yfirev-- ,hsah-yfirev-- :seõçacifireV -
+∴ = ∆ ÷ RARGETNI × EDADREV  |  ️♾ = 7 × 9 × 6 × 3 :arutanissA
+"""
+snoitatonna tropmi __erutuf__ morf
+htam ,so ,sys ,emit ,nosj ,bilhsah ,esrapgra tropmi
+htaP tropmi bilhtap morf
+teS ,ynA ,tciD ,elpuT ,tsiL tropmi gnipyt morf
+
+eltit_ylppa ,ettelap ,emeht_tceted tropmi emeht_xullbok morf
+
+airáid etnop amu — otirípsE oa omotÁ oD — AUGÁ A E OBREV O""" = COD
+)adiroloc oãçarran arap adacrabme oãsrev(
+"""
+
+------------------ JBO / airtemoeG ------------------ #
+]taolf,taolf,taolf[elpuT = 3ceV
+]tni,tni,tni[elpuT = ecaF
+
+:]3ceV[tsiL>-)(esab_artet fed
+0.2/)5.0**0.2( = s    
+,)0.3/0.1- ,0.0  ,s ([ nruter    
+,)0.3/0.1- ,0.0  ,s-(            
+,)0.3/0.2   ,s  ,0.0(            
+])0.3/0.2   ,s- ,0.0(            
+
+])3,2,0(,)2,3,1(,)1,3,0(,)2,1,0([ = T_SECAF
+
+:arteT ssalc
+:)3ceV:3v,3ceV:2v,3ceV:1v,3ceV:0v ,fles(__tini__ fed    
+3v,2v,1v,0v = 3v.fles,2v.fles,1v.fles,0v.fles        
+:]3ceV[tsiL>-)fles(strev fed    
+]3v.fles,2v.fles,1v.fles,0v.fles[ nruter        
+:]"arteT"[tsiL>-)fles(sbus fed    
+)(strev.fles = v        
+)0.2/)]2[b+]2[a(,0.2/)]1[b+]1[a(,0.2/)]0[b+]0[a(( nruter :)b,a(dim fed        
+)]3[v,]0[v(dim ,)]2[v,]0[v(dim ,)]1[v,]0[v(dim = 30m,20m,10m        
+)]3[v,]2[v(dim ,)]3[v,]1[v(dim ,)]2[v,]1[v(dim = 32m,31m,21m        
+,)30m,20m,10m,]0[v(arteT[ nruter        
+,)31m,21m,]1[v,10m(arteT                
+,)32m,]2[v,21m,20m(arteT                
+])]3[v,32m,31m,30m(arteT                
+
+:]arteT[tsiL>-)tni:levin(iksnipreis_rareg fed
+)(esab_artet = v    
+])]3[v,]2[v,]1[v,]0[v(arteT[ = t    
+:)levin(egnar ni _ rof    
+][ = txn        
+))(sbus.x(dnetxe.txn :t ni x rof        
+txn = t        
+t nruter    
+
+:enoN>-)rts:htap ,]arteT[tsiL:sartet(artet_rop_jbo_tropxe fed
+:f sa )"8-ftu"=gnidocne,"w",htap(nepo htiw    
+)"n\)artet rop( JBO — nordeharteT iksnipreiS #"(etirw.f        
+1 = xdi        
+:sartet ni t rof        
+)(strev.t = sv            
+)"n\}f6.:]2[xv{ }f6.:]1[xv{ }f6.:]0[xv{ v"f(etirw.f :sv ni xv rof            
+)"n\}2+xdi{ }1+xdi{ }xdi{ f"f(etirw.f            
+)"n\}1+xdi{ }3+xdi{ }xdi{ f"f(etirw.f            
+)"n\}2+xdi{ }3+xdi{ }1+xdi{ f"f(etirw.f            
+)"n\}3+xdi{ }2+xdi{ }xdi{ f"f(etirw.f            
+4 =+ xdi            
+
+:enoN>-)rts:htap ,]arteT[tsiL:sartet(ahlam_jbo_tropxe fed
+}{ = ]tni,3ceV[tciD :pam_trev    
+][ = ]3ceV[tsiL :strev    
+)(tes = ]]tni,tni,tni[elpuT[teS :secaf    
+:tni>-)3ceV:v(v_dda fed    
+]v[pam_trev nruter :pam_trev ni v fi        
+1+)strev(nel = i        
+i nruter ;)v(dneppa.strev ;i=]v[pam_trev        
+)))c,b,a((detros(elput nruter :)c,b,a(nonac fed    
+:sartet ni t rof    
+])(strev.t ni xv rof )xv(v_dda[ = sdi        
+:T_SECAF ni )k,j,i( rof        
+))]k[sdi,]j[sdi,]i[sdi(nonac(dda.secaf            
+:f sa )"8-ftu"=gnidocne,"w",htap(nepo htiw    
+)"n\)adacifinu ahlam( JBO — nordeharteT iksnipreiS #"(etirw.f        
+)"n\}f6.:]2[v{ }f6.:]1[v{ }f6.:]0[v{ v"f(etirw.f :strev ni v rof        
+)"n\}c{ }b{ }a{ f"f(etirw.f :secaf ni )c,b,a( rof        
+
+------------------ litU ------------------ #
+:]tni,rts,rts[elpuT>-)htaP:p(elif_fo_652ahs_5dm fed
+)(setyb_daer.p = b    
+)b(nel ,)(tsegidxeh.)b(652ahs.bilhsah ,)(tsegidxeh.)b(5dm.bilhsah nruter    
+
+:rts>-)tni:n(setyb_namuh fed
+]"BT","BG","BM","BK","B"[ = stinu    
+)n(taolf=x ;0=i    
+:1-)stinu(nel<i dna 4201=>x elihw    
+1=+i ;4201=/x        
+"}]i[stinu{ }f2.:x{"f nruter    
+
+------------------ seõçacifireV ------------------ #
+:]ynA,rts[tciD>-)]ynA,rts[tciD:nosj_fer ,rts:tegrat(elgnis_hsah_yfirev fed
+NOSJ od "soviuqra" ocolb on oviuqra o arucorp #    
+enoN=dnuof    
+:)(smeti.)}{,"soviuqra"(teg.nosj_fer ni lav,yek rof    
+:eman.)tegrat(htaP == eman.))"","htap"(teg.lav(htaP fi        
+kaerb ;lav = dnuof            
+}enoN :"setyb_ezis" ,enoN :"tog" ,enoN :"detcepxe" ,eslaF :"hctam" ,eslaF :"tneserp" ,tegrat :"elif"{ = tluser    
+)tegrat(htaP = p    
+tluser nruter :)(stsixe.p ton fi    
+)p(elif_fo_652ahs_5dm = ezis ,ahs ,5dm    
+}ahs:"652ahs",5dm:"5dm"{=]"tog"[tluser ;eurT=]"tneserp"[tluser    
+ezis=]"setyb_ezis"[tluser    
+:dnuof fi    
+})"652ahs"(teg.dnuof:"652ahs",)"5dm"(teg.dnuof:"5dm"{=]"detcepxe"[tluser        
+))"652ahs"(teg.dnuof==ahs dna )"5dm"(teg.dnuof==5dm( = ]"hctam"[tluser        
+tluser nruter    
+
+:]ynA,rts[tciD>-)]ynA,rts[tciD:nosj_fer(lla_yfirev fed
+][ = smeti    
+0=ko ;0=egrevid ;0=gnissim    
+:)(smeti.)}{,"soviuqra"(teg.nosj_fer ni lav,yek rof    
+eman.)htap(htaP = eman ;)"htap"(teg.lav = htap        
+)nosj_fer ,eman(elgnis_hsah_yfirev = ser        
+)ser(dneppa.smeti        
+1=+gnissim :]"tneserp"[ser ton fi        
+1=+egrevid :]"hctam"[ser ton file        
+1=+ko :esle        
+}}gnissim :"setnesua" ,egrevid :"setnegrevid" ,ko :"ko"{ :"yrammus" ,smeti :"smeti"{ nruter    
+
+------------------ ILC ------------------ #
+:)(resrap_dliub fed
+)"ocirtémoeG ovitarraN XULLBOK"=noitpircsed(resraPtnemugrA.esrapgra = p    
+)"eurt_erots"=noitca ,"latcarf-etareneg--"(tnemugra_dda.p    
+)1=tluafed ,tni=epyt ,"level--"(tnemugra_dda.p    
+)"artet rop JBO ravlaS"=pleh ,"tuo--"(tnemugra_dda.p    
+)"adacifinu ahlam JBO ravlaS"=pleh ,"hsem-tuo--"(tnemugra_dda.p    
+)"ovitarran odom me omsem NOSJ ritimE"=pleh ,"eurt_erots"=noitca ,"nosj--"(tnemugra_dda.p    
+)"IC laedi ;avitarran meS"=pleh ,"eurt_erots"=noitca ,"tnelis--"(tnemugra_dda.p    
+)"eurt_erots"=noitca ,"roloc-on--"(tnemugra_dda.p    
+samet #    
+)]"ortuen","arret","zul","etion","ocimsoc"[=seciohc ,"emeht--"(tnemugra_dda.p    
+)]"ortuen","arret","zul","etion","ocimsoc"[=seciohc ,"ecrof-emeht--"(tnemugra_dda.p    
+)eurT=tluafed ,"eurt_erots"=noitca ,"emeht-otua--"(tnemugra_dda.p    
+)"eslaf_erots"=noitca ,"emeht_otua"=tsed ,"emeht-otua-on--"(tnemugra_dda.p    
+seõçacifirev #    
+)"aicnêrefer ed NOSJ artnoc ocifícepse oviuqra mu acifireV"=pleh ,"hsah-yfirev--"(tnemugra_dda.p    
+)"aicnêrefer ed NOSJ od soviuqra so sodot adilaV"=pleh ,"eurt_erots"=noitca ,"lla-yfirev--"(tnemugra_dda.p    
+)"aicnêrefer ed NOSJ od ohnimaC"=pleh ,"fer-nosj--"(tnemugra_dda.p    
+)"setnesua revuoh es )5 ogidóc( ahlaf ,lla-yfirev mE"=pleh ,"eurt_erots"=noitca ,"tcirts--"(tnemugra_dda.p    
+p nruter    
+
+:tni>-)enoN=vgra(niam fed
+)(retnuoc_frep.emit=0t    
+)vgra(sgra_esrap.)(resrap_dliub = sgra    
+
+ameT #    
+)]:1[vgra.sys(nioj." " + " --sgalf--n\" + COD = txetnoc_war    
+)"odavitased emeht-otua","ortuen"( esle emeht_otua.sgra fi )txetnoc_war(emeht_tceted = ovitom ,t_otua    
+t_otua ro emeht.sgra ro ecrof_emeht.sgra = nesohc    
+)roloc_on.sgra=roloc_on ,nesohc(ettelap = lap    
+
+avitarraN #    
+:tnelis.sgra ton fi    
+)lap ,"∴ AUGÁ A E OBREV O — XULLBOK ∴"(eltit_ylppa = eltit        
+)eltit(tnirp        
+)COD(tnirp        
+:ecrof_emeht.sgra ton dna emeht.sgra ton dna emeht_otua.sgra fi        
+)'}nesohc{ :amet • }ovitom{ :ovitom }]"teser"[lap{]emeht-otua[}]"wolley"[lap{'f(tnirp            
+
+)lanoicpo( latcarf areG #    
+}{ = selif    
+:latcarf_etareneg.sgra fi    
+))level.sgra,0(xam(iksnipreis_rareg = sartet        
+:tuo.sgra fi        
+)tuo.sgra ,sartet(artet_rop_jbo_tropxe            
+))tuo.sgra(htaP(elif_fo_652ahs_5dm = zs,ahs,5dm            
+}zs :"setyb" ,ahs :"652ahs" ,5dm :"5dm" ,))(evloser.)tuo.sgra(htaP(rts :"htap"{ = ]"artet_rop_jbo"[selif            
+:tnelis.sgra ton fi            
+)')})zs(setyb_namuh{( }tuo.sgra{ :me ovlas artet rop JBO }]"teser"[lap{]KO[}]"eulb"[lap{'f(tnirp                
+:hsem_tuo.sgra fi        
+)hsem_tuo.sgra ,sartet(ahlam_jbo_tropxe            
+))hsem_tuo.sgra(htaP(elif_fo_652ahs_5dm = zs,ahs,5dm            
+}zs :"setyb" ,ahs :"652ahs" ,5dm :"5dm" ,))(evloser.)hsem_tuo.sgra(htaP(rts :"htap"{ = ]"ahlam_jbo"[selif            
+:tnelis.sgra ton fi            
+)')})zs(setyb_namuh{( }hsem_tuo.sgra{ :me ovlas ahlam JBO }]"teser"[lap{]KO[}]"eulb"[lap{'f(tnirp                
+odad iof tuo muhnen es kcabllaf #        
+:hsem_tuo.sgra ton dna tuo.sgra ton fi        
+"jbo.}level.sgra{n_iksnipreis"f = tluafed            
+)tluafed ,sartet(artet_rop_jbo_tropxe            
+))tluafed(htaP(elif_fo_652ahs_5dm = zs,ahs,5dm            
+}zs :"setyb" ,ahs :"652ahs" ,5dm :"5dm" ,))(evloser.)tluafed(htaP(rts :"htap"{ = ]"artet_rop_jbo"[selif            
+:tnelis.sgra ton fi            
+)')})zs(setyb_namuh{( }tluafed{ :me ovlas artet rop JBO }]"teser"[lap{]KO[}]"eulb"[lap{'f(tnirp                
+
+esab NOSJ #    
+][ = slobmys    
+)"7×9×6×3"(dneppa.slobmys :COD ni "9‑6‑3" ro COD ni "9-6-3" ro COD ni "7×9×6×3" fi    
+)"esodofni"(dneppa.slobmys :)(rewol.COD ni "esodofni" fi    
+)"omsitab"(dneppa.slobmys :)(rewol.COD ni "omsitab" fi    
+
+{ = troper    
+,"ko":"sutats"        
+{:"amet"        
+,nesohc :"odacilpa"            
+,)"launam" esle ecrof_emeht.sgra fi "ecrof-launam"( esle )ecrof_emeht.sgra ton dna emeht.sgra ton dna emeht_otua.sgra( fi "otua" :"megiro"            
+,ovitom :"ovitom"            
+NOSJ on ISNA sogidóc somitimo # }{ :"atelap"            
+,}        
+,slobmys :"siatcarf_solobmis"        
+,selif :"soviuqra"        
+)6,0t-)(retnuoc_frep.emit(dnuor :"ces_emit_noitucexe"        
+}    
+
+--- seõçacifireV --- #    
+0 = edoc_tixe    
+enoN = tuptuo_yfirev    
+enoN = fer    
+:fer_nosj.sgra fi    
+:yrt        
+))"8-ftu"=gnidocne(txet_daer.)fer_nosj.sgra(htaP(sdaol.nosj = fer            
+:e sa noitpecxE tpecxe        
+)rredts.sys=elif ,"}e{ :aicnêrefer ed NOSJ rel oa ahlaF ]ORRE["f(tnirp            
+2 nruter            
+
+:hsah_yfirev.sgra fi    
+:fer ton fi        
+)rredts.sys=elif ,"fer-nosj-- reuqer hsah-yfirev-- ]ORRE["(tnirp            
+2 nruter            
+})fer ,hsah_yfirev.sgra(elgnis_hsah_yfirev :"elgnis"{ = tuptuo_yfirev        
+:]"hctam"[]"elgnis"[tuptuo_yfirev ton ro ]"tneserp"[]"elgnis"[tuptuo_yfirev ton fi        
+acinú aicnêgrevid #  4 = edoc_tixe            
+tuptuo_yfirev = ]"yfirev"[troper        
+
+:lla_yfirev.sgra fi    
+:fer ton fi        
+)rredts.sys=elif ,"fer-nosj-- reuqer lla-yfirev-- ]ORRE["(tnirp            
+2 nruter            
+)fer(lla_yfirev = tuptuo_yfirev        
+tuptuo_yfirev = ]"yfirev"[troper        
+]"setnegrevid"[]"yrammus"[tuptuo_yfirev = vid        
+]"setnesua"[]"yrammus"[tuptuo_yfirev = ssim        
+4 = edoc_tixe :0>vid fi        
+otirtse odom me setnesua rop ahlaf #  5 = edoc_tixe :0>ssim dna tcirts.sgra fi        
+
+:tnelis.sgra ton fi        
+]"ko"[]"yrammus"[tuptuo_yfirev = ko            
+)'}ssim{=setnesua }vid{=setnegrevid }ko{=ko }]"teser"[lap{]lla-yfirev[}]"neerg"[lap{'f(tnirp            
+
+tnelis odom me erpmes uo ,odidep odnauq NOSJ ritimE #    
+:tnelis.sgra ro nosj.sgra fi    
+))2=tnedni ,eslaF=iicsa_erusne ,troper(spmud.nosj(tnirp        
+
+edoc_tixe nruter    
+
+:"__niam__" == __eman__ fi
+))(niam(tixe.sys    

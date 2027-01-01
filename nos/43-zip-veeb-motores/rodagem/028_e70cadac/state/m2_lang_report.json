@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:31.901894",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/028_e70cadac",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/028_e70cadac/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 88,
+      "es": 31,
+      "en": 6
+    },
+    "top_bigrams": [
+      {
+        "ngram": "argssilent",
+        "count": 19
+      },
+      {
+        "ngram": "ifargs",
+        "count": 18
+      },
+      {
+        "ngram": "argsnivel",
+        "count": 15
+      },
+      {
+        "ngram": "printcolor",
+        "count": 14
+      },
+      {
+        "ngram": "colorf",
+        "count": 13
+      },
+      {
+        "ngram": "salvar_json_logpayload",
+        "count": 11
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 11
+      },
+      {
+        "ngram": "orargs",
+        "count": 10
+      },
+      {
+        "ngram": "ifnot",
+        "count": 10
+      },
+      {
+        "ngram": "payloadstatus",
+        "count": 10
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 77,
+      "es": 28,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "tnelissgra",
+        "count": 19
+      },
+      {
+        "ngram": "sgrafi",
+        "count": 18
+      },
+      {
+        "ngram": "levinsgra",
+        "count": 15
+      },
+      {
+        "ngram": "roloctnirp",
+        "count": 14
+      },
+      {
+        "ngram": "froloc",
+        "count": 13
+      },
+      {
+        "ngram": "daolyapgol_nosj_ravlas",
+        "count": 11
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 11
+      },
+      {
+        "ngram": "sgraro",
+        "count": 10
+      },
+      {
+        "ngram": "tonfi",
+        "count": 10
+      },
+      {
+        "ngram": "tsal_evas_osladaolyap",
+        "count": 10
+      }
+    ]
+  },
+  "seal": "∆7"
+}
