@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:35.588505",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/045_a46b7e70",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/045_a46b7e70/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 25,
+      "es": 10,
+      "en": 6
+    },
+    "top_bigrams": [
+      {
+        "ngram": "argssilent",
+        "count": 24
+      },
+      {
+        "ngram": "ifnot",
+        "count": 18
+      },
+      {
+        "ngram": "notargs",
+        "count": 18
+      },
+      {
+        "ngram": "printc",
+        "count": 15
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 15
+      },
+      {
+        "ngram": "silentprint",
+        "count": 13
+      },
+      {
+        "ngram": "ifargs",
+        "count": 12
+      },
+      {
+        "ngram": "fwrite",
+        "count": 9
+      },
+      {
+        "ngram": "originreason",
+        "count": 9
+      },
+      {
+        "ngram": "ff",
+        "count": 8
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 20,
+      "es": 9,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "tnelissgra",
+        "count": 24
+      },
+      {
+        "ngram": "sgraton",
+        "count": 18
+      },
+      {
+        "ngram": "tonfi",
+        "count": 18
+      },
+      {
+        "ngram": "ctnirp",
+        "count": 15
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 15
+      },
+      {
+        "ngram": "sgrafi",
+        "count": 12
+      },
+      {
+        "ngram": "tnirptnelis",
+        "count": 12
+      },
+      {
+        "ngram": "etirwf",
+        "count": 9
+      },
+      {
+        "ngram": "nosaernigiro",
+        "count": 9
+      },
+      {
+        "ngram": "sgraro",
+        "count": 8
+      }
+    ]
+  },
+  "seal": "∆7"
+}

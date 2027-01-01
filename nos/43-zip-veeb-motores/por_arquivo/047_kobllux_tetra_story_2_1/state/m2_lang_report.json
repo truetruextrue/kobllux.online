@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:35.780960",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/047_2430b09c",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/047_2430b09c/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 58,
+      "es": 24,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "20",
+        "count": 9
+      },
+      {
+        "ngram": "fwrite",
+        "count": 9
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 8
+      },
+      {
+        "ngram": "ff",
+        "count": 7
+      },
+      {
+        "ngram": "writef",
+        "count": 7
+      },
+      {
+        "ngram": "00",
+        "count": 6
+      },
+      {
+        "ngram": "03",
+        "count": 6
+      },
+      {
+        "ngram": "midv",
+        "count": 6
+      },
+      {
+        "ngram": "v0",
+        "count": 6
+      },
+      {
+        "ngram": "v1",
+        "count": 6
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 48,
+      "es": 21,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "02",
+        "count": 9
+      },
+      {
+        "ngram": "etirwf",
+        "count": 9
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 8
+      },
+      {
+        "ngram": "fetirw",
+        "count": 7
+      },
+      {
+        "ngram": "30",
+        "count": 6
+      },
+      {
+        "ngram": "0v",
+        "count": 6
+      },
+      {
+        "ngram": "vdim",
+        "count": 6
+      },
+      {
+        "ngram": "2v",
+        "count": 6
+      },
+      {
+        "ngram": "1v",
+        "count": 6
+      },
+      {
+        "ngram": "nordehartetiksnipreis",
+        "count": 5
+      }
+    ]
+  },
+  "seal": "∆7"
+}
