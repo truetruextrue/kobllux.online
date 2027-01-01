@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "23614db5e5a8_kobllux_veeb_story_16_.py",
+ "data": "2026-12-31T23:53:47.096333+00:00",
+ "sha256_chip": "0179710277f4e213e9ac1e0c3422c00bee76dc467ebed534df3f3a03f4d5b578",
+ "membros": [
+  "kobllux_veeb_story (16).py"
+ ],
+ "n_membros": 1,
+ "bytes_total": 5230,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "kobllux_veeb_story (16).py",
+ "origem": "zip",
+ "bytes": 5230,
+ "linhas": 115,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

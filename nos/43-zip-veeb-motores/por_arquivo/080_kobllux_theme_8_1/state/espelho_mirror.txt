@@ -1,0 +1,221 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+emeht-otua + acitámorc arutanissa — ELUDOM EMEHT XULLBOK
+========================================================
+
+:)️♾ = 7 × 9 × 6 × 3( adavreserp aicnêssE
+️♾ → )opmet/hsah( rales )7( → )NOSJ/rareg/rarran( ridnapxe )9( → )seroc+amet( rargetni )6( →  ratceted )3(
+
+∴ = ∆ ÷ RARGETNI × EDADREV :aviv oãçauqE
+
+:artnecnoc oludóm etsE
+.)auqa ,ortuen ,arret ,zul ,etion ,ocimsoc( amet rop ISNA satelaP -
+.)dleiy/cnysa ,tpecxe/yrt ,augá ,SURÓH ED OHLO ,ESODOFNI ,XUL ATEM ,XUL TIF ,adiv ad rolf ,sicsip acisev ,7→0 ,7‑9‑6‑3( siatcarf solobmís ed oãçceteD -
+.)oãrdap rop odagil( emeht-otua > launam emeht > ecrof_emeht :aicnêdecerp moc amet ed oãsiceD -
+.lanimret on ovitom moc ]emeht-otua[ egdaB -
+.XULLBOK stpircs so sodot me osu arap oenêgomoh }...{amet NOSJ ocolB -
+
+:)adazitetnis airótsih( XULLBOK arutanissA
+.)ortnec on OBREV( oviV ecidóC é XULLBOK -
+.onroter → oãsnapxe → oãçargetni → megiro :olcic o ales 7×9×6×3 otnemivom O -
+.)oproc( socinôtalP sodilóS ,)orpos( adiV ad rolF ,)obreV od acob( sicsiP aciseV -
+,)oãsiv( SURÓH ED OHLO ,)olucátpecer( EULLB ,)oxie( XUDOK ,)3/oslup( XUL TIF :setnenopmoC -
+.)omsinagro( XULLBOK ,)oãssimsnart( ESODOFNI ,)azeralc( XUL ATEM  
+"""
+
+snoitatonna tropmi __erutuf__ morf
+tcidsa ,ssalcatad tropmi sessalcatad morf
+lanoitpO ,ynA ,tciD tropmi gnipyt morf
+er tropmi
+
+------------------------- #
+)ISNA + aicnêrefer ed xeh( satelaP #
+------------------------- #
+
+{ = SETTELAP_TLUAFED
+,}"CF480C#":"tnecca","533C2F#":"wolley","2F7EE6#":"neerg","6E9AA5#":"eulb","FFB61D#":"eltit"{  :"ocimsoc"    
+,}"8B3A49#":"tnecca","51CCAF#":"wolley","CAFE68#":"neerg","CF3DD7#":"eulb","3A3A3A#":"eltit"{    :"etion"    
+,}"9F978E#":"tnecca","42FBBF#":"wolley","993D43#":"neerg","AF5A06#":"eulb","FFFFFF#":"eltit"{      :"zul"    
+,}"D5075C#":"tnecca","883D2F#":"wolley","384C19#":"neerg","3A6AC6#":"eulb","951BCE#":"eltit"{    :"arret"    
+,}"EF4B8D#":"tnecca","A86EDF#":"wolley","0D3F7A#":"neerg","DF5C39#":"eulb","BE7E5E#":"eltit"{   :"ortuen"    
+,}"8FC818#":"tnecca","740EDF#":"wolley","EE3D22#":"neerg","8FDB83#":"eulb","4DAEE5#":"eltit"{     :"auqa"    
+}
+
+)sacilóbmis seroc ;soxif sodaemon solitse mes( srepleh ISNA #
+:ISNA ssalc
+"m0[330\" = TESER    
+"m1[330\" =  DLOB    
+"m2[330\" =   MID    
+
+)siaer xeh seroc racificepse mes ,oãrdap snot( 79-09/73-03 sogidóc arap siépap somaepam #    
+"m43[330\" =    EULB_GF    
+"m63[330\" =    NAYC_GF    
+"m23[330\" =   NEERG_GF    
+"m33[330\" =  WOLLEY_GF    
+"m53[330\" = ATNEGAM_GF    
+"m73[330\" =   ETIHW_GF    
+"m09[330\" =    YERG_GF    
+
+:]rts ,rts[tciD >- )eslaF=loob :roloc_on ,rts :emeht(ettelap_isna fed
+"""    
+.amet o arap ISNA sogidóc → siépap ed apam mu anroteR    
+.teser ,)oles/7( tnecca ,)oãsnapxe/9( wolley ,)oãçargetni/6( neerg ,)ohlepse/3( eulb ,eltit :siépaP    
+"""    
+:roloc_on fi    
+,"mid","dlob","teser","tnecca","wolley","neerg","eulb","eltit"[ ni k rof "":k{ nruter        
+}]"yrt_f","cnysa_f","rewolf_f","acisev_f","7070f","963f"                               
+)esafnê ed situs seõçairav sometnam( amet rop acilóbmis oãçiubirtsiD #    
+:"etion" == emeht fi    
+ETIHW_GF.ISNA ,WOLLEY_GF.ISNA ,NEERG_GF.ISNA ,NAYC_GF.ISNA ,YERG_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+:"arret" == emeht file    
+ATNEGAM_GF.ISNA ,WOLLEY_GF.ISNA ,NEERG_GF.ISNA ,EULB_GF.ISNA ,WOLLEY_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+:"zul" == emeht file    
+ATNEGAM_GF.ISNA ,WOLLEY_GF.ISNA ,NEERG_GF.ISNA ,EULB_GF.ISNA ,ETIHW_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+:"auqa" == emeht file    
+ATNEGAM_GF.ISNA ,WOLLEY_GF.ISNA ,NAYC_GF.ISNA ,EULB_GF.ISNA ,NAYC_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+:"ortuen" == emeht file    
+ATNEGAM_GF.ISNA ,WOLLEY_GF.ISNA ,NEERG_GF.ISNA ,EULB_GF.ISNA ,ETIHW_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+)tluafed( ocimsoc #  :esle    
+ATNEGAM_GF.ISNA ,WOLLEY_GF.ISNA ,NEERG_GF.ISNA ,EULB_GF.ISNA ,ATNEGAM_GF.ISNA = tnecca ,wolley ,neerg ,eulb ,eltit        
+
+)etnematicilpxe sadaralced sam ,samsem sa res medop( siatcarf solobmís arap siaicepse seroC #    
+9‑6‑3 #       EULB_GF.ISNA =   963f    
+onroter/olcic / 7→0 #     WOLLEY_GF.ISNA =  7070f    
+sicsip acisev #       NAYC_GF.ISNA =  sev_f    
+adiv ad rolf #      NEERG_GF.ISNA = wolf_f    
+dleiy/cnysa #    ATNEGAM_GF.ISNA =cnysa_f    
+)etion( tpecxe/yrt #       YERG_GF.ISNA =  yrt_f    
+
+{ nruter    
+,tnecca :"tnecca" ,wolley :"wolley" ,neerg :"neerg" ,eulb :"eulb" ,eltit :"eltit"        
+,MID.ISNA :"mid" ,DLOB.ISNA :"dlob" ,TESER.ISNA :"teser"        
+yrt_f :"yrt_f" ,cnysa_f :"cnysa_f" ,wolf_f :"rewolf_f" ,sev_f :"acisev_f" ,7070f :"7070f" ,963f :"963f"        
+}    
+
+------------------------- #
+oãçceteD & solobmíS #
+------------------------- #
+
+{ = SNRETTAP_LOBMYS_
+,)"963|b\)9*s\]x×-[*s\6*s\]x×-[*s\3(b\"r(elipmoc.er :"963_oardap"    
+,)"b\7*s\→*s\0b\|)0*s\]-\>→[*s\7(|)7*s\]-\>→[*s\0("r(elipmoc.er :"707_oardap"    
+,)I.er ,"b\sicsip+s\acisevb\|b\acisevb\"r(elipmoc.er :"sicsip_acisev"    
+,)I.er ,"b\efil+s\fo+s\rewolfb\|b\adiv+s\ad+s\rolfb\"r(elipmoc.er :"adiv_ad_rolf"    
+,)I.er ,"b\xul*s\tifb\"r(elipmoc.er :"xul_tif"    
+,)I.er ,"b\xul*s\atemb\"r(elipmoc.er :"xul_atem"    
+,)I.er ,"b\esodofnib\"r(elipmoc.er :"esodofni"    
+,)I.er ,"b\surohb\|b\sur]óo[h+s\ed+s\ohlob\"r(elipmoc.er :"suroh_ed_ohlo"    
+,)I.er ,"retaw|b\aug]áa[b\"r(elipmoc.er :"auga"    
+}
+
+:]ynA ,rts[tciD >- )enoN=]rts[lanoitpO :txet_edoc ,rts :txet(slobmys_tceted fed
+"" ro txet = t    
+"" ro txet_edoc = c    
+}{ = tuo    
+:)(smeti.SNRETTAP_LOBMYS_ ni xr ,yek rof    
+))t(hcraes.xr(loob = ]yek[tuo        
+sacincét snegatnoC #    
+))c ,"b\)dleiy|tiawa|cnysa(b\"r(hcraes.er(loob = ]"cnysa_dleiy"[tuo    
+))c ,"b\tpecxe|*s\:*s\yrtb\"r(lladnif.er(nel = ]"tpecxe_yrt"[tuo    
+atem & sesailA #    
+))t ,")3*.6*.9*.7(|)7*.9*.6*.3("r(hcraes.er(loob = ]"7_963_oardap"[tuo    
+tuo nruter    
+
+------------------------- #
+ameT ed oãsiceD #
+------------------------- #
+
+ssalcatad@
+:noisiceDemehT ssalc
+rts :odacilpa    
+"otua" | "launam" | "ecrof" #    rts :megiro    
+rts :ovitom    
+]rts ,rts[tciD :atelap    
+
+:noisiceDemehT >- )]ynA ,rts[tciD :slobmys(ediced_otua_ fed
+soticílpxe sovitom moc airótiv ed medro :sargeR #    
+:)"7_963_oardap"(teg.slobmys ro )"963_oardap"(teg.slobmys fi    
+"odatceted 7-9-6-3 oãrdap" = ovitom        
+"ocimsoc" = emeht        
+:2 => )0 ,"tpecxe_yrt"(teg.slobmys file    
+"sodartnocne tpecxe/yrt })'tpecxe_yrt'(teg.slobmys{"f = ovitom        
+"etion" = emeht        
+:)"auga"(teg.slobmys file    
+")adiuqíl avitarran( odatceted augá amet" = ovitom        
+"auqa" = emeht        
+:)"adiv_ad_rolf"(teg.slobmys ro )"sicsip_acisev"(teg.slobmys file    
+"adatceted )rolf/acisev( adargas airtemoeg" = ovitom        
+"zul" = emeht        
+:esle    
+"ortuen amet — setrof sohlitag mes" = ovitom        
+"ortuen" = emeht        
+)]"ortuen"[SETTELAP_TLUAFED ,emeht(teg.SETTELAP_TLUAFED = lap    
+)lap=atelap ,ovitom=ovitom ,"otua"=megiro ,emeht=odacilpa(noisiceDemehT nruter    
+
+(emeht_ediced fed
+,rts :txetnoc_txet    
+,enoN=]rts[lanoitpO :txetnoc_edoc    
+,enoN=]rts[lanoitpO :emeht    
+,enoN=]rts[lanoitpO :ecrof_emeht    
+eurT=loob :emeht_otua    
+:noisiceDemehT >- )
+"""    
+.ortuen > emeht_otua > launam emeht > ecrof_emeht :aicnêdecerP    
+"""    
+)"" ro txetnoc_edoc ,txetnoc_txet(slobmys_tceted = slobmys    
+:ecrof_emeht fi    
+ecrof_emeht = deilppa        
+"etnemlaunam odaçrof amet" = ovitom        
+"ecrof" = megiro        
+:emeht file    
+emeht = deilppa        
+"launam amet" = ovitom        
+"launam" = megiro        
+:emeht_otua file    
+)slobmys(ediced_otua_ nruter        
+:esle    
+"ortuen" = deilppa        
+"ortuen oãrdap ;emeht-otua mes" = ovitom        
+"launam" = megiro        
+
+)]"ortuen"[SETTELAP_TLUAFED ,deilppa(teg.SETTELAP_TLUAFED = lap    
+)lap=atelap ,ovitom=ovitom ,megiro=megiro ,deilppa=odacilpa(noisiceDemehT nruter    
+
+------------------------- #
+kcolb NOSJ & egdaB #
+------------------------- #
+
+:rts >- )eslaF=loob :roloc_on ,]ynA ,rts[tciD :slobmys ,noisiceDemehT :noisiced(emeht_otua_egdab fed
+)roloc_on=roloc_on ,odacilpa.noisiced(ettelap_isna = lap    
+]"dlob"[lap = b ;]"teser"[lap = r ;]"tnecca"[lap = a ;]"eltit"[lap = t    
+"}odacilpa.noisiced{ }r{:amet •}a{ }ovitom.noisiced{ }r{:ovitom}a{ }r{]emeht-otua[}t{}b{"f nruter    
+
+:]ynA ,rts[tciD >- )noisiceDemehT :noisiced(kcolb_amet fed
+{ nruter    
+,odacilpa.noisiced :"odacilpa"        
+,megiro.noisiced :"megiro"        
+,ovitom.noisiced :"ovitom"        
+,atelap.noisiced :"atelap"        
+}    
+
+------------------------- #
+onretxe omusnoc arap odipár oirátilitU #
+------------------------- #
+
+(slobmys_dna_emeht_ediced fed
+,rts :txetnoc_txet    
+,enoN=]rts[lanoitpO :txetnoc_edoc    
+,enoN=]rts[lanoitpO :emeht    
+,enoN=]rts[lanoitpO :ecrof_emeht    
+,eurT=loob :emeht_otua    
+,eslaF=loob :roloc_on    
+:]ynA ,rts[tciD >- )
+)"" ro txetnoc_edoc ,txetnoc_txet(slobmys_tceted = slobmys    
+)emeht_otua ,ecrof_emeht ,emeht ,txetnoc_edoc ,txetnoc_txet(emeht_ediced = noisiced    
+"" esle "otua" == megiro.noisiced fi )roloc_on=roloc_on ,slobmys ,noisiced(emeht_otua_egdab = egdab    
+{ nruter    
+,)noisiced(kcolb_amet :"amet"        
+,slobmys :"siatcarf_solobmis"        
+,egdab :"egdab"        
+}    

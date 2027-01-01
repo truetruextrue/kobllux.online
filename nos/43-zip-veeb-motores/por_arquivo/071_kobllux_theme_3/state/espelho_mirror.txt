@@ -1,0 +1,32 @@
+yp.emeht_xullbok #
+-*- 8-ftu :gnidoc -*- #
+{ = ISNA
+,"m0[b1x\" :"teser"    
+,"m1[b1x\" :"dlob"    
+,"m2[b1x\" :"mid"    
+,"m4[b1x\" :"enilrednu"    
+}
+
+{ = SETTELAP
+,}"m252;231;291;2;83[b1x\":"tnecca","m35;591;242;2;83[b1x\":"wolley","m242;132;011;2;83[b1x\":"neerg","m032;961;09;2;83[b1x\":"eulb","m552;701;902;2;83[b1x\":"eltit"{ :"ocimsoc"    
+,}"m552;051;002;2;83[b1x\":"tnecca","m081;022;022;2;83[b1x\":"wolley","m012;002;061;2;83[b1x\":"neerg","m552;061;041;2;83[b1x\":"eulb","m552;441;021;2;83[b1x\":"eltit"{   :"etion"    
+,}"m08;021;552;2;83[b1x\":"tnecca","m06;012;052;2;83[b1x\":"wolley","m081;012;0;2;83[b1x\":"neerg","m552;071;0;2;83[b1x\":"eulb","m0;671;552;2;83[b1x\":"eltit"{     :"zul"    
+,}"m002;021;081;2;83[b1x\":"tnecca","m08;081;012;2;83[b1x\":"wolley","m021;091;001;2;83[b1x\":"neerg","m002;041;08;2;83[b1x\":"eulb","m06;021;091;2;83[b1x\":"eltit"{   :"arret"    
+,}"m53[b1x\":"tnecca","m33[b1x\":"wolley","m23[b1x\":"neerg","m63[b1x\":"eulb","m73[b1x\":"eltit"{  :"ortuen"    
+}
+
+:)txet(emeht_tceted fed
+"etnanimod lanis mes"=ovitom ;"ortuen" = t    
+"odatceted 9-6-3 oãrdap"=ovitom ;"ocimsoc"=t :)]"9‑6‑3","9-6-3","7×9×6×3"[ ni x rof txet ni x(yna fi    
+"aicnêdive me orre/oãçecxe ed sadamac"=ovitom ;"etion"=t :txet ni "tpecxe" dna txet ni ":yrt" file    
+"sodatceted serodareg/onorcníssa oxulf"=ovitom ;"zul"=t :)]" dleiy" ," tiawa" ," cnysa"[ ni x rof txet ni x(yna file    
+"oãçacifirev/sehsah/soviuqra ed seõçarepo"=ovitom ;"arret"=t :)]"652ahs" ,"5dm" ,"hsah" ,"jbo."[ ni x rof txet ni x(yna file    
+ovitom ,t nruter    
+
+:)eslaF=roloc_on ,emeht(ettelap fed
+ :roloc_on fi    
+}"":"teser"{ | }]"tnecca","wolley","neerg","eulb","eltit"[ ni k rof "":k{ nruter        
+}]"teser"[ISNA :"teser"{ | ))]"ortuen"[SETTELAP ,emeht(teg.SETTELAP(tcid nruter    
+
+:)lap ,s(eltit_ylppa fed
+'}]"teser"[lap{}s{}]"eltit"[lap{'f nruter    

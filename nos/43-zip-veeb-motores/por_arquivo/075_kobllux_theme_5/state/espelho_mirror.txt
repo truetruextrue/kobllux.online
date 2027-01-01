@@ -1,0 +1,48 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+.socitámorc sodadatem e ISNA satelap — emehT XULLBOK
+"""
+
+{ = SETTELAP
+{ :"ocimsoc"    
+,"FFB61D#" :"eltit"        
+,"6E9AA5#"  :"eulb"        
+,"2F7EE6#" :"neerg"        
+,"533C2F#":"wolley"        
+,"CF480C#":"tnecca"        
+{ :"isna"        
+,"m59[330\" :"eltit"            
+,"m49[330\"  :"txet"            
+,"m69[330\"  :"eton"            
+,"m29[330\"    :"ko"            
+,"m39[330\"  :"nraw"            
+,"m19[330\"   :"rre"            
+"m0[330\" :"teser"            
+}        
+,}    
+{ :"ortuen"    
+,"FFFFFF#" :"eltit"        
+,"0CEA0A#"  :"eulb"        
+,"8AFB3A#" :"neerg"        
+,"E89C6D#":"wolley"        
+,"0B0B0B#":"tnecca"        
+{ :"isna"        
+,"m79[330\" :"eltit"            
+,"m73[330\"  :"txet"            
+,"m09[330\"  :"eton"            
+,"m29[330\"    :"ko"            
+,"m39[330\"  :"nraw"            
+,"m19[330\"   :"rre"            
+"m0[330\" :"teser"            
+}        
+}    
+}
+
+:]rts ,rts[elput >- )rts :txet(emeht_tceted fed
+ortuen oãnes ;odatceted 7x9x6x3 es ocimsóc rireferP #    
+:))txet ,"7*s\]×x[*s\9*s\]×x[*s\6*s\]×x[*s\3"r(hcraes.er ro )txet ni "7×9×6×3"(( fi    
+"odatceted 7-9-6-3 oãrdap" ,"ocimsoc" nruter        
+"odatceted oirátiroirp oãrdap muhnen" ,"ortuen" nruter    
+
+er tropmi

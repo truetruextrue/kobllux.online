@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "842c4b2856ab_kobllux_theme_1_.py",
+ "data": "2026-12-31T23:53:39.697426+00:00",
+ "sha256_chip": "484afd541a44e8c34aea84e346a3c463d973a55e44dc4617280e30d84dcf9f2f",
+ "membros": [
+  "kobllux_theme (1).py"
+ ],
+ "n_membros": 1,
+ "bytes_total": 2259,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "kobllux_theme (1).py",
+ "origem": "zip",
+ "bytes": 2259,
+ "linhas": 48,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

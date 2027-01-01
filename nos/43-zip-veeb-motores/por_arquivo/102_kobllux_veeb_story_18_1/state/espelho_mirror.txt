@@ -1,0 +1,105 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+XULLBOK ameT moc ovitarraN ecidóC — yp.yrots_beev_xullbok
+"""
+emit ,nosj ,tsa ,esrapgra tropmi
+htaP tropmi bilhtap morf
+tsiL ,tciD tropmi gnipyt morf
+
+kcolb_emeht ,emeht_tceted ,ettelap_isna tropmi emeht_xullbok morf
+
+)eslaF=roloc_on ,"ortuen"(ettelap_isna = C
+eslaF=ROLOC_ON
+
+:)rts :otxet ,rts :olutit(rarran fed
+67*"─"=arrab    
+)arrab(tnirp ;))olutit+" ✦"(]"eltit_c"[C(tnirp ;)arrab+"n\"(tnirp    
+)"n\"+)(pirtsr.otxet(tnirp    
+
+:]tni ,rts[tciD >- )rts :crs(nohtyp_ezylana fed
+)crs(esrap.tsa = eert    
+}0:"963_smun",0:"dleiy",0:"cnysa",0:"tpecxe",0:"yrt",0:"sessalc",0:"snoitcnuf",0:"stropmi"{ = atad    
+:)rotisiVedoN.tsa(V ssalc    
+1=+]"stropmi"[atad :)n,fles(tropmI_tisiv fed        
+1=+]"stropmi"[atad :)n,fles(morFtropmI_tisiv fed        
+)n(tisiv_cireneg.fles ;1=+]"snoitcnuf"[atad :)n,fles(feDnoitcnuF_tisiv fed        
+)n(tisiv_cireneg.fles ;1=+]"cnysa"[atad ;1=+]"snoitcnuf"[atad :)n,fles(feDnoitcnuFcnysA_tisiv fed        
+)n(tisiv_cireneg.fles ;1=+]"sessalc"[atad :)n,fles(feDssalC_tisiv fed        
+)n(tisiv_cireneg.fles ;)sreldnah.n(nel =+ ]"tpecxe"[atad ;1=+]"yrt"[atad :)n,fles(yrT_tisiv fed        
+1=+]"dleiy"[atad :)n,fles(dleiY_tisiv fed        
+:)n,fles(tnatsnoC_tisiv fed        
+:)"963" ni d rof )eulav.n(rts ni d(yna dna ))taolf,tni(,eulav.n(ecnatsnisi fi            
+1=+]"963_smun"[atad                
+)eert(tisiv.)(V    
+atad nruter    
+
+:]rts[tsiL >- )]tni,rts[tciD :stats(stats_morf_slobmys fed
+][=smys    
+)"9-6-3 oãrdap"(dneppa.smys :0>]"963_smun"[stats fi    
+)")tpecxe/yrt sotium( etion"(dneppa.smys :2=>]"tpecxe"[stats+]"yrt"[stats fi    
+)")dleiy/cnysa( oxulf"(dneppa.smys :0>]"dleiy"[stats ro 0>]"cnysa"[stats fi    
+]"ortuen"[ ro smys nruter    
+
+:)(resrapgra_dliub fed
+)"ameT moc ecidóC — YROTS BEEV XULLBOK"=noitpircsed(resraPtnemugrA.esrapgra=p    
+)")lanoicpo( rarran a yp. oviuqra"=pleh ,"?"=sgran ,"oviuqra"(tnemugra_dda.p    
+)"eurt_erots"=noitca ,"roloc-on--"(tnemugra_dda.p    
+)"eurt_erots"=noitca ,"nosj--"(tnemugra_dda.p    
+)"eurt_erots"=noitca ,"tnelis--"(tnemugra_dda.p    
+)]"ortuen","arret","zul","etion","ocimsoc"[=seciohc ,"emeht--"(tnemugra_dda.p    
+)]"ortuen","arret","zul","etion","ocimsoc"[=seciohc ,"ecrof-emeht--"(tnemugra_dda.p    
+)eurT=tluafed ,"eurt_erots"=noitca ,"emeht_otua"=tsed ,"emeht-otua--"(tnemugra_dda.p    
+)"eslaf_erots"=noitca ,"emeht_otua"=tsed ,"emeht-otua-on--"(tnemugra_dda.p    
+p nruter    
+
+:tni>-)enoN=vgra(niam fed
+ROLOC_ON ,C labolg    
+)vgra(sgra_esrap.)(resrapgra_dliub = sgra    
+)roloc_on.sgra(loob=ROLOC_ON    
+)(retnuoc_frep.emit=0t    
+
+}0:"963_smun",0:"dleiy",0:"cnysa",0:"tpecxe",0:"yrt",0:"sessalc",0:"snoitcnuf",0:"stropmi"{=stats ;""=crs    
+:)(stsixe.)oviuqra.sgra(htaP dna oviuqra.sgra fi    
+)"erongi"=srorre ,"8-ftu"=gnidocne(txet_daer.)oviuqra.sgra(htaP = crs        
+)crs(nohtyp_ezylana = stats :yrt        
+ssap :noitpecxE tpecxe        
+
+{ = txetnoc    
+,0>]"963_smun"[stats :"963_sah"        
+,2=>)]"tpecxe"[stats+]"yrt"[stats( :"tpecxe_yrt_ynam"        
+,eslaF :"srorre_dah"        
+,)0>]"dleiy"[stats ro 0>]"cnysa"[stats( :"cnysa_sah"        
+,eslaF :"selif_sucof"        
+}    
+"ortuen" ,"etnanimod lanis mes" ,"otua" = emeht ,nosaer ,nigiro    
+:ecrof_emeht.sgra fi    
+"ecrof-emeht-- rop otircserbos" ,"odacrof" ,ecrof_emeht.sgra = nosaer ,nigiro ,emeht        
+:emeht.sgra file    
+"emeht-- rop odanoiceles" ,"launam" ,emeht.sgra = nosaer ,nigiro ,emeht        
+:emeht_otua.sgra file    
+"otua"=nigiro ;)txetnoc(emeht_tceted = nosaer ,emeht        
+
+)ROLOC_ON=roloc_on ,emeht(ettelap_isna = C    
+
+:tnelis.sgra ton fi    
+:"otua"==nigiro fi        
+))"}emeht{ :amet • }nosaer{ :ovitom ]emeht-otua["f(]"tnecca_c"[C(tnirp            
+,"acilpxE euq ecidóC O — YROTS BEEV XULLBOK"(rarran        
+)".airótsih mariv })')sonroter/solcic( aicnêgremE'(]'wolley_c'[C{ e })')oxulf/stropmi( aicnânosseR'(]'neerg_c'[C{ ,})')9-6-3( seõrdaP'(]'eulb_c'[C{"f               
+:oviuqra.sgra fi        
+,"ogidóC od oirámuS"(rarran            
+)"}]'963_smun'[stats{ :963_smun • }]'dleiy'[stats{/}]'cnysa'[stats{ :dleiy/cnysa • }]'tpecxe'[stats{/}]'yrt'[stats{ :tpecxe/yrt • }]'sessalc'[stats{ :sessalc • }]'snoitcnuf'[stats{ :seõçnuf • }]'stropmi'[stats{ :stropmi"f                   
+
+:tnelis.sgra ro nosj.sgra fi    
+,0:"adias_ogidoc","ko":"sutats"{=daolyap        
+,)6,0t-)(retnuoc_frep.emit(dnuor :"ces_emit_noitucexe"                 
+,)nosaer ,nigiro ,emeht(kcolb_emeht :"amet"                 
+,oviuqra.sgra :"oviuqra"                 
+,)stats(stats_morf_slobmys :"siatcarf_solobmis"                 
+}stats :"oiramus"                 
+))2 esle tnelis.sgra fi enoN=tnedni ,eslaF=iicsa_erusne ,daolyap(spmud.nosj(tnirp        
+0 nruter    
+
+:"__niam__"==__eman__ fi
+))(niam(tixEmetsyS esiar    

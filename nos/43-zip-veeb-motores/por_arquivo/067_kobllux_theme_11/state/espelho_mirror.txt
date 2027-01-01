@@ -1,0 +1,70 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+amet ed oãçceted + XULLBOK satelaP — yp.emeht_xullbok
+:ecenroF
+xeh satelap :SEMEHT -
+lepap rop roc ed seõçnuf moc tcid anroter :)eslaF=roloc_on ,eman_emeht(ettelap_isna -
+sianis ed oiránoicid mu ed ritrap a ovitom e amet ediced :)txetnoc(emeht_tceted -
+sodadatem e atelap moc NOSJ ed ocolb areg :)nosaer ,nigiro ,emeht(kcolb_emeht -
+"""
+tciD ,elpuT tropmi gnipyt morf
+
+{ = SEMEHT
+,}"CF480C#":"tnecca","533C2F#":"wolley","2F7EE6#":"neerg","6E9AA5#":"eulb","FFB61D#":"eltit"{  :"ocimsoc"    
+,}"1AF8A8#":"tnecca","A4A95B#":"wolley","A76AB5#":"neerg","89A715#":"eulb","0B2988#":"eltit"{    :"etion"    
+,}"A92EFF#":"tnecca","563DFF#":"wolley","87FF8A#":"neerg","FF6A66#":"eulb","563D6F#":"eltit"{      :"zul"    
+,}"35E6E8#":"tnecca","A33A2C#":"wolley","C6ABD6#":"neerg","5C88F3#":"eulb","E3C5C7#":"eltit"{    :"arret"    
+,}"AAAAAA#":"tnecca","245C1E#":"wolley","6A1DE8#":"neerg","5EAAA8#":"eulb","BBBBBB#":"eltit"{   :"ortuen"    
+}
+
+{ = PAM_ISNA
+oralc atnegam #   ,59 :"eltit"    
+,49 :"eulb"    
+,29 :"neerg"    
+,39 :"wolley"    
+onaic #  ,69 :"tnecca"    
+,19 :"der"    
+,2 :"mid"    
+1 :"dlob"    
+}
+
+:rts >- )rts :s ,tni :edoc(parw_ fed
+"m0[330\}s{m}edoc{[330\"f nruter    
+
+:)eslaF=loob :roloc_on ,rts :eman_emeht(ettelap_isna fed
+"""    
+:seõçnuf moc oiránoicid mu anroteR    
+teser ,dlob_c ,mid_c ,der_c ,tnecca_c ,wolley_c ,neerg_c ,eulb_c ,eltit_c    
+.eurT=roloc_on es urc otxet o manroter uo ISNA macilpa euq    
+"""    
+:)edoc(ekam_ fed    
+))s ,edoc(parw_ :s adbmal( esle roloc_on fi )s :s adbmal( nruter        
+{ nruter    
+,)]"eltit"[PAM_ISNA(ekam_  :"eltit_c"        
+,)]"eulb"[PAM_ISNA(ekam_   :"eulb_c"        
+,)]"neerg"[PAM_ISNA(ekam_  :"neerg_c"        
+,)]"wolley"[PAM_ISNA(ekam_ :"wolley_c"        
+,)]"tnecca"[PAM_ISNA(ekam_ :"tnecca_c"        
+,)]"der"[PAM_ISNA(ekam_    :"der_c"        
+,)]"mid"[PAM_ISNA(ekam_    :"mid_c"        
+,)]"dlob"[PAM_ISNA(ekam_   :"dlob_c"        
+,"m0[330\" esle roloc_on fi ""    :"teser"        
+}    
+
+:]rts ,rts[elpuT >- )]loob ,rts[tciD :txetnoc(emeht_tceted fed
+"""    
+.)ovitom ,amet( anroter e amet o ediceD    
+;etion >- sorre/tpecxe_yrt_sotium ;ocimsoc >- 9-6-3 :edadiroirP    
+.ortuen esle ;arret >- sehsah/soviuqra_ocof ;zul >- dleiy/cnysa                
+"""    
+"odatceted 9-6-3 oãrdap" ,"ocimsoc" nruter             :)"963_sah"(teg.txetnoc fi    
+:)"srorre_dah"(teg.txetnoc ro )"tpecxe_yrt_ynam"(teg.txetnoc fi    
+"aicnêdive me orre/oãçecxe ed sadamac" ,"etion" nruter                                            
+"sodatceted serodareg/onorcníssa oxulf" ,"zul" nruter            :)"cnysa_sah"(teg.txetnoc fi    
+"oãçacifirev/sehsah/soviuqra ed seõçarepo" ,"arret" nruter          :)"selif_sucof"(teg.txetnoc fi    
+"etnanimod lanis mes" ,"ortuen" nruter    
+
+:]tcejbo ,rts[tciD >- )rts :nosaer ,rts :nigiro ,rts :emeht(kcolb_emeht fed
+)]"ortuen"[SEMEHT ,emeht(teg.SEMEHT = lap    
+}lap :"atelap" ,nosaer :"ovitom" ,nigiro :"megiro" ,emeht :"odacilpa"{ nruter    

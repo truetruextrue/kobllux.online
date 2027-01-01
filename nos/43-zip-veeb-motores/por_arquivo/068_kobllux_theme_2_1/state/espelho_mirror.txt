@@ -1,0 +1,41 @@
+-*- 8-ftu :gnidoc -*- #
+"""
+.XULLBOK ailímaf a arap emeht-otua e satelaP — yp.emeht_xullbok
+️♾ → rales → ridnapxe → rargetni → ratceted :7×9×6×3 arutanissA
+"""
+{ = SETTELAP
+,}"CF480C#":"tnecca","533C2F#":"wolley","2F7EE6#":"neerg","6E9AA5#":"eulb","FFB61D#":"eltit"{ :"ocimsoc"    
+,}"6B274F#":"tnecca","42FBBF#":"wolley","993D43#":"neerg","AF5A06#":"eulb","8B3A49#":"eltit"{   :"etion"    
+,}"7F558A#":"tnecca","803BAE#":"wolley","E55C22#":"neerg","6F28B3#":"eulb","4F5F5F#":"eltit"{     :"zul"    
+,}"60779D#":"tnecca","40A8AC#":"wolley","61CC48#":"neerg","5E64F4#":"eulb","083A3A#":"eltit"{   :"arret"    
+,}"AA1A1A#":"tnecca","0F8E2E#":"wolley","8B3A49#":"neerg","B84746#":"eulb","1E5DBC#":"eltit"{  :"ortuen"    
+}
+
+:]rts,rts[elput >- )rts :txetnoc(emeht_tceted fed
+""".otxet on socitnâmes sianis ed ritrap a amet o ediceD"""    
+)(rewol.txetnoc = xtc    
+:xtc ni "9‑6‑3" ro xtc ni "9-6-3" ro txetnoc ni "7×9×6×3" fi    
+"odatceted 9-6-3 oãrdap" ,"ocimsoc" nruter        
+:xtc ni "tpecxe" dna xtc ni ":yrt" fi    
+"aicnêdive me orre/oãçecxe ed sadamac" ,"etion" nruter        
+:xtc ni "dleiy" ro xtc ni "tiawa" ro xtc ni "cnysa" fi    
+"sodatceted serodareg/onorcníssa oxulf" ,"zul" nruter        
+:xtc ni "5dm" ro xtc ni "652ahs" ro xtc ni "hsah" ro xtc ni "jbo" fi    
+"sadatceted sehsah/soviuqra ed seõçarepo" ,"arret" nruter        
+"etnanimod lanis mes" ,"ortuen" nruter    
+
+)seroc 61/8 arap atelap a etnemacigol odnaepam ,ocisáb( srepleh ISNA #
+{ = ISNA
+,"m0[b1x\" :"teser"    
+,"m1[b1x\" :"dlob"    
+oralc atnegam #   ,"m59[b1x\" :"eltit"    
+,"m49[b1x\" :"eulb"    
+,"m29[b1x\" :"neerg"    
+,"m39[b1x\" :"wolley"    
+atnegam #  ,"m53[b1x\" :"tnecca"    
+}
+
+:rts >- )eurT=elbane ,rts :txet ,rts :noitces(eziroloc fed
+txet nruter :elbane ton fi    
+)"" ,noitces(teg.ISNA = edoc    
+txet esle edoc fi "}]'teser'[ISNA{}txet{}edoc{"f nruter    

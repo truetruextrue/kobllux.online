@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:39.508279",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/066_6d684306",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/066_6d684306/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 21,
+      "es": 7,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "_makeansi_map",
+        "count": 8
+      },
+      {
+        "ngram": "contextget",
+        "count": 5
+      },
+      {
+        "ngram": "ifcontext",
+        "count": 4
+      },
+      {
+        "ngram": "ansi_palettetheme_name",
+        "count": 2
+      },
+      {
+        "ngram": "falseretorna",
+        "count": 2
+      },
+      {
+        "ngram": "comfunções",
+        "count": 2
+      },
+      {
+        "ngram": "detect_themecontext",
+        "count": 2
+      },
+      {
+        "ngram": "temae",
+        "count": 2
+      },
+      {
+        "ngram": "umdicionário",
+        "count": 2
+      },
+      {
+        "ngram": "theme_blocktheme",
+        "count": 2
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 17,
+      "es": 4,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "pam_isnaekam_",
+        "count": 8
+      },
+      {
+        "ngram": "tegtxetnoc",
+        "count": 5
+      },
+      {
+        "ngram": "txetnocfi",
+        "count": 4
+      },
+      {
+        "ngram": "seõçnufmoc",
+        "count": 2
+      },
+      {
+        "ngram": "eman_emehtettelap_isna",
+        "count": 2
+      },
+      {
+        "ngram": "oiránoicidmu",
+        "count": 2
+      },
+      {
+        "ngram": "eamet",
+        "count": 2
+      },
+      {
+        "ngram": "txetnocemeht_tceted",
+        "count": 2
+      },
+      {
+        "ngram": "emehtkcolb_emeht",
+        "count": 2
+      },
+      {
+        "ngram": "rtsrts",
+        "count": 2
+      }
+    ]
+  },
+  "seal": "∆7"
+}
