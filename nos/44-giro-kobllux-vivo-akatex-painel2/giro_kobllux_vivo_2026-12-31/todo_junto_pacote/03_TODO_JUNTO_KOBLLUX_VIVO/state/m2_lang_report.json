@@ -1,0 +1,108 @@
+{
+  "timestamp": "2027-01-01T01:44:00.915826",
+  "root": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd",
+  "m1_report": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 8134,
+      "es": 3203,
+      "en": 11
+    },
+    "top_bigrams": [
+      {
+        "ngram": "whitespace",
+        "count": 2055
+      },
+      {
+        "ngram": "spacepre",
+        "count": 2051
+      },
+      {
+        "ngram": "stylewhite",
+        "count": 2048
+      },
+      {
+        "ngram": "prewrap",
+        "count": 1997
+      },
+      {
+        "ngram": "spanstyle",
+        "count": 1202
+      },
+      {
+        "ngram": "spandiv",
+        "count": 762
+      },
+      {
+        "ngram": "bstyle",
+        "count": 745
+      },
+      {
+        "ngram": "divdiv",
+        "count": 737
+      },
+      {
+        "ngram": "tddiv",
+        "count": 646
+      },
+      {
+        "ngram": "divtd",
+        "count": 646
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 8127,
+      "es": 3201,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ecapsetihw",
+        "count": 2055
+      },
+      {
+        "ngram": "erpecaps",
+        "count": 2051
+      },
+      {
+        "ngram": "etihwelyts",
+        "count": 2048
+      },
+      {
+        "ngram": "parwerp",
+        "count": 1997
+      },
+      {
+        "ngram": "elytsnaps",
+        "count": 1202
+      },
+      {
+        "ngram": "vidnaps",
+        "count": 762
+      },
+      {
+        "ngram": "elytsb",
+        "count": 745
+      },
+      {
+        "ngram": "vidvid",
+        "count": 737
+      },
+      {
+        "ngram": "dtvid",
+        "count": 646
+      },
+      {
+        "ngram": "viddt",
+        "count": 646
+      }
+    ]
+  },
+  "seal": "∆7"
+}

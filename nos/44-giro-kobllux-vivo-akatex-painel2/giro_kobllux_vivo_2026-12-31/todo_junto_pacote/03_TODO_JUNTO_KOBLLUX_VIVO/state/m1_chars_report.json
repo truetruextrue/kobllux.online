@@ -1,0 +1,31 @@
+{
+  "timestamp": "2027-01-01T01:44:00.585549",
+  "root": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd",
+  "direct_file": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 1847,
+    "chars": 538301,
+    "letters": 346394,
+    "digits": 29664,
+    "spaces": 58571,
+    "punct": 102579,
+    "words": 86474,
+    "avg_chars_per_line": 291.446,
+    "avg_words_per_line": 46.819,
+    "avg_chars_per_word": 4.361
+  },
+  "mirror": {
+    "lines": 1847,
+    "chars": 538301,
+    "letters": 346394,
+    "digits": 29664,
+    "spaces": 58571,
+    "punct": 102579,
+    "words": 86474,
+    "avg_chars_per_line": 291.446,
+    "avg_words_per_line": 46.819,
+    "avg_chars_per_word": 4.361
+  },
+  "seal": "∆7"
+}
