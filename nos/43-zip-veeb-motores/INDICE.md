@@ -1,0 +1,131 @@
+# Índice — giro M1–M4 zip + V.E.E.B de 2026-12-31
+
+- 1. `KOBLLUX_VERDADE_V3_E_O_CAMINHO.py` (zip) — 53 B, 1 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `5db1d5201af2…`, pacote `por_arquivo/001_KOBLLUX_VERDADE_V3_E_O_CAMINHO`
+- 2. `codex_vivo_codigo (1).py` (zip) — 4725 B, 43 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `90e9f67a527c…`, pacote `por_arquivo/002_codex_vivo_codigo_1`
+- 3. `kobllux_narrativo_geom (1) (1).py` (zip) — 20468 B, 491 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `5a49cd35e3e9…`, pacote `por_arquivo/003_kobllux_narrativo_geom_1_1`
+- 4. `kobllux_narrativo_geom (1).py` (zip) — 20468 B, 491 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `5a49cd35e3e9…`, pacote `por_arquivo/004_kobllux_narrativo_geom_1`
+- 5. `kobllux_narrativo_geom (10) (1).py` (zip) — 5847 B, 143 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4b302593bfb5…`, pacote `por_arquivo/005_kobllux_narrativo_geom_10_1`
+- 6. `kobllux_narrativo_geom (10).py` (zip) — 5847 B, 143 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4b302593bfb5…`, pacote `por_arquivo/006_kobllux_narrativo_geom_10`
+- 7. `kobllux_narrativo_geom (11).py` (zip) — 22328 B, 527 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cb3911ac9ec0…`, pacote `por_arquivo/007_kobllux_narrativo_geom_11`
+- 8. `kobllux_narrativo_geom (12).py` (zip) — 22328 B, 527 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cb3911ac9ec0…`, pacote `por_arquivo/008_kobllux_narrativo_geom_12`
+- 9. `kobllux_narrativo_geom (2) (1).py` (zip) — 11579 B, 250 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e169f62697a…`, pacote `por_arquivo/009_kobllux_narrativo_geom_2_1`
+- 10. `kobllux_narrativo_geom (2).py` (zip) — 11579 B, 250 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e169f62697a…`, pacote `por_arquivo/010_kobllux_narrativo_geom_2`
+- 11. `kobllux_narrativo_geom (3) (1).py` (zip) — 29744 B, 496 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `30e30920b3d6…`, pacote `por_arquivo/011_kobllux_narrativo_geom_3_1`
+- 12. `kobllux_narrativo_geom (3).py` (zip) — 29744 B, 496 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `30e30920b3d6…`, pacote `por_arquivo/012_kobllux_narrativo_geom_3`
+- 13. `kobllux_narrativo_geom (4) (1).py` (zip) — 10906 B, 259 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `30bb9089a782…`, pacote `por_arquivo/013_kobllux_narrativo_geom_4_1`
+- 14. `kobllux_narrativo_geom (4).py` (zip) — 10906 B, 259 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `30bb9089a782…`, pacote `por_arquivo/014_kobllux_narrativo_geom_4`
+- 15. `kobllux_narrativo_geom (5) (1).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/015_kobllux_narrativo_geom_5_1`
+- 16. `kobllux_narrativo_geom (5).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/016_kobllux_narrativo_geom_5`
+- 17. `kobllux_narrativo_geom (6) (1).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/017_kobllux_narrativo_geom_6_1`
+- 18. `kobllux_narrativo_geom (6).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/018_kobllux_narrativo_geom_6`
+- 19. `kobllux_narrativo_geom (7) (1).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/019_kobllux_narrativo_geom_7_1`
+- 20. `kobllux_narrativo_geom (7).py` (zip) — 9524 B, 198 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f1f0e604e51f…`, pacote `por_arquivo/020_kobllux_narrativo_geom_7`
+- 21. `kobllux_narrativo_geom (8) (1).py` (zip) — 8308 B, 211 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `eee959ce603e…`, pacote `por_arquivo/021_kobllux_narrativo_geom_8_1`
+- 22. `kobllux_narrativo_geom (8).py` (zip) — 8308 B, 211 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `eee959ce603e…`, pacote `por_arquivo/022_kobllux_narrativo_geom_8`
+- 23. `kobllux_narrativo_geom (9) (1).py` (zip) — 5847 B, 143 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4b302593bfb5…`, pacote `por_arquivo/023_kobllux_narrativo_geom_9_1`
+- 24. `kobllux_narrativo_geom (9).py` (zip) — 5847 B, 143 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4b302593bfb5…`, pacote `por_arquivo/024_kobllux_narrativo_geom_9`
+- 25. `kobllux_tetra_story (1) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/025_kobllux_tetra_story_1_1`
+- 26. `kobllux_tetra_story (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/026_kobllux_tetra_story_1`
+- 27. `kobllux_tetra_story (10) (1).py` (zip) — 18216 B, 415 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e59ff89c04de…`, pacote `por_arquivo/027_kobllux_tetra_story_10_1`
+- 28. `kobllux_tetra_story (10).py` (zip) — 18216 B, 415 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e59ff89c04de…`, pacote `por_arquivo/028_kobllux_tetra_story_10`
+- 29. `kobllux_tetra_story (11) (1).py` (zip) — 18962 B, 431 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `679b70b36774…`, pacote `por_arquivo/029_kobllux_tetra_story_11_1`
+- 30. `kobllux_tetra_story (11).py` (zip) — 18962 B, 431 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `679b70b36774…`, pacote `por_arquivo/030_kobllux_tetra_story_11`
+- 31. `kobllux_tetra_story (12) (1).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/031_kobllux_tetra_story_12_1`
+- 32. `kobllux_tetra_story (12).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/032_kobllux_tetra_story_12`
+- 33. `kobllux_tetra_story (13) (1).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/033_kobllux_tetra_story_13_1`
+- 34. `kobllux_tetra_story (13).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/034_kobllux_tetra_story_13`
+- 35. `kobllux_tetra_story (14) (1).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/035_kobllux_tetra_story_14_1`
+- 36. `kobllux_tetra_story (14).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/036_kobllux_tetra_story_14`
+- 37. `kobllux_tetra_story (15) (1).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/037_kobllux_tetra_story_15_1`
+- 38. `kobllux_tetra_story (15).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/038_kobllux_tetra_story_15`
+- 39. `kobllux_tetra_story (16) (1).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/039_kobllux_tetra_story_16_1`
+- 40. `kobllux_tetra_story (16).py` (zip) — 20389 B, 470 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6e53ff64a16d…`, pacote `por_arquivo/040_kobllux_tetra_story_16`
+- 41. `kobllux_tetra_story (17) (1).py` (zip) — 13770 B, 289 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `7c88ddadf24e…`, pacote `por_arquivo/041_kobllux_tetra_story_17_1`
+- 42. `kobllux_tetra_story (17).py` (zip) — 13770 B, 289 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `7c88ddadf24e…`, pacote `por_arquivo/042_kobllux_tetra_story_17`
+- 43. `kobllux_tetra_story (18) (1).py` (zip) — 12904 B, 260 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `072b3de36f32…`, pacote `por_arquivo/043_kobllux_tetra_story_18_1`
+- 44. `kobllux_tetra_story (18).py` (zip) — 12904 B, 260 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `072b3de36f32…`, pacote `por_arquivo/044_kobllux_tetra_story_18`
+- 45. `kobllux_tetra_story (19) (1).py` (zip) — 12904 B, 260 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `072b3de36f32…`, pacote `por_arquivo/045_kobllux_tetra_story_19_1`
+- 46. `kobllux_tetra_story (19).py` (zip) — 12904 B, 260 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `072b3de36f32…`, pacote `por_arquivo/046_kobllux_tetra_story_19`
+- 47. `kobllux_tetra_story (2) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/047_kobllux_tetra_story_2_1`
+- 48. `kobllux_tetra_story (2).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/048_kobllux_tetra_story_2`
+- 49. `kobllux_tetra_story (20).py` (zip) — 7926 B, 208 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `af07df90e96d…`, pacote `por_arquivo/049_kobllux_tetra_story_20`
+- 50. `kobllux_tetra_story (3) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/050_kobllux_tetra_story_3_1`
+- 51. `kobllux_tetra_story (3).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/051_kobllux_tetra_story_3`
+- 52. `kobllux_tetra_story (4) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/052_kobllux_tetra_story_4_1`
+- 53. `kobllux_tetra_story (4).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/053_kobllux_tetra_story_4`
+- 54. `kobllux_tetra_story (5) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/054_kobllux_tetra_story_5_1`
+- 55. `kobllux_tetra_story (5).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/055_kobllux_tetra_story_5`
+- 56. `kobllux_tetra_story (6) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/056_kobllux_tetra_story_6_1`
+- 57. `kobllux_tetra_story (6).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/057_kobllux_tetra_story_6`
+- 58. `kobllux_tetra_story (7) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/058_kobllux_tetra_story_7_1`
+- 59. `kobllux_tetra_story (7).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/059_kobllux_tetra_story_7`
+- 60. `kobllux_tetra_story (8) (1).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/060_kobllux_tetra_story_8_1`
+- 61. `kobllux_tetra_story (8).py` (zip) — 8433 B, 223 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3cb534405c68…`, pacote `por_arquivo/061_kobllux_tetra_story_8`
+- 62. `kobllux_tetra_story (9) (1).py` (zip) — 18216 B, 415 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e59ff89c04de…`, pacote `por_arquivo/062_kobllux_tetra_story_9_1`
+- 63. `kobllux_tetra_story (9).py` (zip) — 18216 B, 415 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e59ff89c04de…`, pacote `por_arquivo/063_kobllux_tetra_story_9`
+- 64. `kobllux_theme (1) (1).py` (zip) — 2259 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `484afd541a44…`, pacote `por_arquivo/064_kobllux_theme_1_1`
+- 65. `kobllux_theme (1).py` (zip) — 2259 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `484afd541a44…`, pacote `por_arquivo/065_kobllux_theme_1`
+- 66. `kobllux_theme (10).py` (zip) — 2983 B, 70 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `58b82ce0f33c…`, pacote `por_arquivo/066_kobllux_theme_10`
+- 67. `kobllux_theme (11).py` (zip) — 2983 B, 70 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `58b82ce0f33c…`, pacote `por_arquivo/067_kobllux_theme_11`
+- 68. `kobllux_theme (2) (1).py` (zip) — 1888 B, 41 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `118406a581e5…`, pacote `por_arquivo/068_kobllux_theme_2_1`
+- 69. `kobllux_theme (2).py` (zip) — 1888 B, 41 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `118406a581e5…`, pacote `por_arquivo/069_kobllux_theme_2`
+- 70. `kobllux_theme (3) (1).py` (zip) — 1871 B, 32 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e3f6d32dd70…`, pacote `por_arquivo/070_kobllux_theme_3_1`
+- 71. `kobllux_theme (3).py` (zip) — 1871 B, 32 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e3f6d32dd70…`, pacote `por_arquivo/071_kobllux_theme_3`
+- 72. `kobllux_theme (4) (1).py` (zip) — 1871 B, 32 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e3f6d32dd70…`, pacote `por_arquivo/072_kobllux_theme_4_1`
+- 73. `kobllux_theme (4).py` (zip) — 1871 B, 32 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `4e3f6d32dd70…`, pacote `por_arquivo/073_kobllux_theme_4`
+- 74. `kobllux_theme (5) (1).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/074_kobllux_theme_5_1`
+- 75. `kobllux_theme (5).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/075_kobllux_theme_5`
+- 76. `kobllux_theme (6) (1).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/076_kobllux_theme_6_1`
+- 77. `kobllux_theme (6).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/077_kobllux_theme_6`
+- 78. `kobllux_theme (7) (1).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/078_kobllux_theme_7_1`
+- 79. `kobllux_theme (7).py` (zip) — 1274 B, 48 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e836adf6dbb3…`, pacote `por_arquivo/079_kobllux_theme_7`
+- 80. `kobllux_theme (8) (1).py` (zip) — 9280 B, 221 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cd189dbe673f…`, pacote `por_arquivo/080_kobllux_theme_8_1`
+- 81. `kobllux_theme (8).py` (zip) — 9280 B, 221 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cd189dbe673f…`, pacote `por_arquivo/081_kobllux_theme_8`
+- 82. `kobllux_theme (9) (1).py` (zip) — 9280 B, 221 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cd189dbe673f…`, pacote `por_arquivo/082_kobllux_theme_9_1`
+- 83. `kobllux_theme (9).py` (zip) — 9280 B, 221 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cd189dbe673f…`, pacote `por_arquivo/083_kobllux_theme_9`
+- 84. `kobllux_veeb_story (1) (1).py` (zip) — 17672 B, 498 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f8aeebf603aa…`, pacote `por_arquivo/084_kobllux_veeb_story_1_1`
+- 85. `kobllux_veeb_story (1).py` (zip) — 17672 B, 498 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f8aeebf603aa…`, pacote `por_arquivo/085_kobllux_veeb_story_1`
+- 86. `kobllux_veeb_story (10) (1).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/086_kobllux_veeb_story_10_1`
+- 87. `kobllux_veeb_story (10).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/087_kobllux_veeb_story_10`
+- 88. `kobllux_veeb_story (11) (1).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/088_kobllux_veeb_story_11_1`
+- 89. `kobllux_veeb_story (11).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/089_kobllux_veeb_story_11`
+- 90. `kobllux_veeb_story (12) (1).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/090_kobllux_veeb_story_12_1`
+- 91. `kobllux_veeb_story (12).py` (zip) — 19085 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `a8fdfcea0baa…`, pacote `por_arquivo/091_kobllux_veeb_story_12`
+- 92. `kobllux_veeb_story (13) (1).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/092_kobllux_veeb_story_13_1`
+- 93. `kobllux_veeb_story (13).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/093_kobllux_veeb_story_13`
+- 94. `kobllux_veeb_story (14) (1).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/094_kobllux_veeb_story_14_1`
+- 95. `kobllux_veeb_story (14).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/095_kobllux_veeb_story_14`
+- 96. `kobllux_veeb_story (15) (1).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/096_kobllux_veeb_story_15_1`
+- 97. `kobllux_veeb_story (15).py` (zip) — 19717 B, 533 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `94ce36e6cde9…`, pacote `por_arquivo/097_kobllux_veeb_story_15`
+- 98. `kobllux_veeb_story (16) (1).py` (zip) — 5230 B, 115 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `0179710277f4…`, pacote `por_arquivo/098_kobllux_veeb_story_16_1`
+- 99. `kobllux_veeb_story (16).py` (zip) — 5230 B, 115 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `0179710277f4…`, pacote `por_arquivo/099_kobllux_veeb_story_16`
+- 100. `kobllux_veeb_story (17) (1).py` (zip) — 5230 B, 115 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `0179710277f4…`, pacote `por_arquivo/100_kobllux_veeb_story_17_1`
+- 101. `kobllux_veeb_story (17).py` (zip) — 5230 B, 115 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `0179710277f4…`, pacote `por_arquivo/101_kobllux_veeb_story_17`
+- 102. `kobllux_veeb_story (18) (1).py` (zip) — 4764 B, 105 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e703ab613ed7…`, pacote `por_arquivo/102_kobllux_veeb_story_18_1`
+- 103. `kobllux_veeb_story (18).py` (zip) — 4764 B, 105 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `e703ab613ed7…`, pacote `por_arquivo/103_kobllux_veeb_story_18`
+- 104. `kobllux_veeb_story (19).py` (zip) — 9107 B, 281 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `efaff64a683b…`, pacote `por_arquivo/104_kobllux_veeb_story_19`
+- 105. `kobllux_veeb_story (2) (1).py` (zip) — 9866 B, 303 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `652373b9642b…`, pacote `por_arquivo/105_kobllux_veeb_story_2_1`
+- 106. `kobllux_veeb_story (2).py` (zip) — 9866 B, 303 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `652373b9642b…`, pacote `por_arquivo/106_kobllux_veeb_story_2`
+- 107. `kobllux_veeb_story (3) (1).py` (zip) — 14163 B, 406 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f22320ffe6b6…`, pacote `por_arquivo/107_kobllux_veeb_story_3_1`
+- 108. `kobllux_veeb_story (3).py` (zip) — 14163 B, 406 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `f22320ffe6b6…`, pacote `por_arquivo/108_kobllux_veeb_story_3`
+- 109. `kobllux_veeb_story (4) (1).py` (zip) — 14414 B, 412 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `83907487a8ca…`, pacote `por_arquivo/109_kobllux_veeb_story_4_1`
+- 110. `kobllux_veeb_story (4).py` (zip) — 14414 B, 412 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `83907487a8ca…`, pacote `por_arquivo/110_kobllux_veeb_story_4`
+- 111. `kobllux_veeb_story (5) (1).py` (zip) — 15909 B, 465 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `dfdd8b0f7127…`, pacote `por_arquivo/111_kobllux_veeb_story_5_1`
+- 112. `kobllux_veeb_story (5).py` (zip) — 15909 B, 465 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `dfdd8b0f7127…`, pacote `por_arquivo/112_kobllux_veeb_story_5`
+- 113. `kobllux_veeb_story (6) (1).py` (zip) — 15909 B, 465 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `dfdd8b0f7127…`, pacote `por_arquivo/113_kobllux_veeb_story_6_1`
+- 114. `kobllux_veeb_story (6).py` (zip) — 15909 B, 465 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `dfdd8b0f7127…`, pacote `por_arquivo/114_kobllux_veeb_story_6`
+- 115. `kobllux_veeb_story (7) (1).py` (zip) — 18299 B, 515 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `32f0bc990f05…`, pacote `por_arquivo/115_kobllux_veeb_story_7_1`
+- 116. `kobllux_veeb_story (7).py` (zip) — 18299 B, 515 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `32f0bc990f05…`, pacote `por_arquivo/116_kobllux_veeb_story_7`
+- 117. `kobllux_veeb_story (8) (1).py` (zip) — 18508 B, 516 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `881cb3ff28bc…`, pacote `por_arquivo/117_kobllux_veeb_story_8_1`
+- 118. `kobllux_veeb_story (8) (2).py` (zip) — 18508 B, 516 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `881cb3ff28bc…`, pacote `por_arquivo/118_kobllux_veeb_story_8_2`
+- 119. `kobllux_veeb_story (8).py` (zip) — 18508 B, 516 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `881cb3ff28bc…`, pacote `por_arquivo/119_kobllux_veeb_story_8`
+- 120. `kobllux_veeb_story (9) (1).py` (zip) — 19059 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `2b90fc9c6e43…`, pacote `por_arquivo/120_kobllux_veeb_story_9_1`
+- 121. `kobllux_veeb_story (9).py` (zip) — 19059 B, 525 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `2b90fc9c6e43…`, pacote `por_arquivo/121_kobllux_veeb_story_9`
+- 122. `tetra_fractal (1).py` (zip) — 6168 B, 182 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `783926cb301f…`, pacote `por_arquivo/122_tetra_fractal_1`
+- 123. `veeb_model (1).py` (zip) — 6067 B, 191 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cadbd5750199…`, pacote `por_arquivo/123_veeb_model_1`
+- 124. `verbo_agua_codigo (1).py` (zip) — 15700 B, 166 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `3552f525d093…`, pacote `por_arquivo/124_verbo_agua_codigo_1`
+- 125. `≡ƒô£ python A Hist├│ria de V (1).docx` (zip) — 0 B, 0 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `cd372fb85148…`, pacote `por_arquivo/125_python_A_Hist_ria_de_V_1`
+- 126. `PYTHON_V.E.E.B_59_26_qrmz.txt` (txt_solto) — 82124 B, 2803 linhas, exit {'m1': 0, 'm2': 0, 'm3': 0, 'm4': 0}, chip `6974927b280e…`, pacote `por_arquivo/126_PYTHON_V_E_E_B_59_26_qrmz`
+
+Chip do conjunto: `0fb3eab371254bcfa11d7194cad515c104e21c21adbf529925e874750069783b`
+Total: 1583704 bytes em 126 arquivos

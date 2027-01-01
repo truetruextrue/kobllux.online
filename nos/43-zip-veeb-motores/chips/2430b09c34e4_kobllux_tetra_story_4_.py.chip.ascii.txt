@@ -1,0 +1,40 @@
++---------------------------------------------------+
+|CHIP ARQUIVO 2430b09c34e4_kobllux_tetra_story_4_.py|
+|sha256 3cb534405c6863e3…                           |
++---------------------------------------------------+
+|##...o#.o#.oo#o#o#o#oo.#o.#o...##                  |
+|###..oo#..#o###...###o#..#oo..###                  |
+|o#oo#.o.oo##.ooo.ooo.##oo.o.#oo#o                  |
+|..o..#.##..o#ooo.ooo#o..##.#..o..                  |
+|...#o.oo.#..o#######o..#.oo.o#...                  |
+|.#.oo#.#oo#.###.o.###.#oo#.#oo.#.                  |
+|.oo###oo.#.#.oo.#.oo.#.#.oo###oo.                  |
+|.##.oo#o.o#..o#o.o#o..#o.o#oo.##.                  |
+|###.oo.#..ooo..ooo..ooo..#.oo.###                  |
+|.o.oo..#..##o#######o##..#..oo.o.                  |
+|...o...o##ooo#oo#oo#ooo##o...o...                  |
+|ooo.##o.#o.#.#o#.#o#.#.o#.o##.ooo                  |
+|.#o.#..##ooo#o##.##o#ooo##..#.o#.                  |
+|.ooo#oooo.#ooooo#ooooo#.oooo#ooo.                  |
+|oo.o..ooo..#o#.#.#.#o#..ooo..o.oo                  |
+|o###oooo#.##oo#o.o#oo##.#oooo###o                  |
+|o.oo..oo...ooo#####ooo...oo..oo.o                  |
+|o###oooo#.##oo#o.o#oo##.#oooo###o                  |
+|oo.o..ooo..#o#.#.#.#o#..ooo..o.oo                  |
+|.ooo#oooo.#ooooo#ooooo#.oooo#ooo.                  |
+|.#o.#..##ooo#o##.##o#ooo##..#.o#.                  |
+|ooo.##o.#o.#.#o#.#o#.#.o#.o##.ooo                  |
+|...o...o##ooo#oo#oo#ooo##o...o...                  |
+|.o.oo..#..##o#######o##..#..oo.o.                  |
+|###.oo.#..ooo..ooo..ooo..#.oo.###                  |
+|.##.oo#o.o#..o#o.o#o..#o.o#oo.##.                  |
+|.oo###oo.#.#.oo.#.oo.#.#.oo###oo.                  |
+|.#.oo#.#oo#.###.o.###.#oo#.#oo.#.                  |
+|...#o.oo.#..o#######o..#.oo.o#...                  |
+|..o..#.##..o#ooo.ooo#o..##.#..o..                  |
+|o#oo#.o.oo##.ooo.ooo.##oo.o.#oo#o                  |
+|###..oo#..#o###...###o#..#oo..###                  |
+|##...o#.o#.oo#o#o#o#oo.#o.#o...##                  |
++---------------------------------------------------+
+| ∆ VERDADE×INTEGRAR÷∆=∞ 3·6·9·7=1134              |
++---------------------------------------------------+

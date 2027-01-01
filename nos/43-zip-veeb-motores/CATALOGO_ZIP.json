@@ -1,0 +1,1002 @@
+[
+ {
+  "caminho_interno": "KOBLLUX_VERDADE_V3_E_O_CAMINHO.py",
+  "bytes": 53,
+  "comprimido": 53,
+  "sha256": "1b5ea66a8f639254a458af458086a42325a11423a6e3a40b68e39069dcd40963",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "codex_vivo_codigo (1).py",
+  "bytes": 4725,
+  "comprimido": 2288,
+  "sha256": "3bdfaa6a19f067b4f66c4e1c6b77f11faab71f46dc90bb8ec3ed04a8f6630a11",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (1) (1).py",
+  "bytes": 20468,
+  "comprimido": 6175,
+  "sha256": "69760483731c1f5756d61842655b14ca9afb58999d06f0ab52853beb56e08bc8",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (1).py",
+  "bytes": 20468,
+  "comprimido": 6175,
+  "sha256": "69760483731c1f5756d61842655b14ca9afb58999d06f0ab52853beb56e08bc8",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (10) (1).py",
+  "bytes": 5847,
+  "comprimido": 2326,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (10).py",
+  "bytes": 5847,
+  "comprimido": 2326,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (11).py",
+  "bytes": 22328,
+  "comprimido": 6451,
+  "sha256": "cc6e9e20ff4390162b7c1af6c646bd5e06993a72e774ab92de9241f73d2c5186",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (12).py",
+  "bytes": 22328,
+  "comprimido": 6451,
+  "sha256": "cc6e9e20ff4390162b7c1af6c646bd5e06993a72e774ab92de9241f73d2c5186",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (2) (1).py",
+  "bytes": 11579,
+  "comprimido": 3671,
+  "sha256": "ad91951e20fc15e4d82e0e14168072e4966cd44e4e2aad65d3ba1985f1d2aa61",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (2).py",
+  "bytes": 11579,
+  "comprimido": 3671,
+  "sha256": "ad91951e20fc15e4d82e0e14168072e4966cd44e4e2aad65d3ba1985f1d2aa61",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (3) (1).py",
+  "bytes": 29744,
+  "comprimido": 11561,
+  "sha256": "609d9f663123a8ef1e678e59fe1cf09b424458982e0dd520a6c46c7398032452",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (3).py",
+  "bytes": 29744,
+  "comprimido": 11561,
+  "sha256": "609d9f663123a8ef1e678e59fe1cf09b424458982e0dd520a6c46c7398032452",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (4) (1).py",
+  "bytes": 10906,
+  "comprimido": 3828,
+  "sha256": "da220ef0fa904d28ea9aaa7760937dcc7336a1121019d6c8b326fabfd0724bf2",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (4).py",
+  "bytes": 10906,
+  "comprimido": 3828,
+  "sha256": "da220ef0fa904d28ea9aaa7760937dcc7336a1121019d6c8b326fabfd0724bf2",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (5) (1).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (5).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (6) (1).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (6).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (7) (1).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (7).py",
+  "bytes": 9524,
+  "comprimido": 3852,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (8) (1).py",
+  "bytes": 8308,
+  "comprimido": 3206,
+  "sha256": "e6015b8f778562d0e7c84ee45b2410b8f26697c95e647fd2d872d47b9930f6e5",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (8).py",
+  "bytes": 8308,
+  "comprimido": 3206,
+  "sha256": "e6015b8f778562d0e7c84ee45b2410b8f26697c95e647fd2d872d47b9930f6e5",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (9) (1).py",
+  "bytes": 5847,
+  "comprimido": 2326,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_narrativo_geom (9).py",
+  "bytes": 5847,
+  "comprimido": 2326,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (1) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (10) (1).py",
+  "bytes": 18216,
+  "comprimido": 5258,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (10).py",
+  "bytes": 18216,
+  "comprimido": 5258,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (11) (1).py",
+  "bytes": 18962,
+  "comprimido": 5443,
+  "sha256": "868fa5293afbb1241dcaf9711525b62d3ee7e3f7ec27d3d75ea13e2f2112b7af",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (11).py",
+  "bytes": 18962,
+  "comprimido": 5443,
+  "sha256": "868fa5293afbb1241dcaf9711525b62d3ee7e3f7ec27d3d75ea13e2f2112b7af",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (12) (1).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (12).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (13) (1).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (13).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (14) (1).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (14).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (15) (1).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (15).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (16) (1).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (16).py",
+  "bytes": 20389,
+  "comprimido": 5885,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (17) (1).py",
+  "bytes": 13770,
+  "comprimido": 4243,
+  "sha256": "cd2080e419f7a5e0faa9fd4e8d36dd986c02790e78bd79b876dde5a58add3f94",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (17).py",
+  "bytes": 13770,
+  "comprimido": 4243,
+  "sha256": "cd2080e419f7a5e0faa9fd4e8d36dd986c02790e78bd79b876dde5a58add3f94",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (18) (1).py",
+  "bytes": 12904,
+  "comprimido": 3898,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (18).py",
+  "bytes": 12904,
+  "comprimido": 3898,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (19) (1).py",
+  "bytes": 12904,
+  "comprimido": 3898,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (19).py",
+  "bytes": 12904,
+  "comprimido": 3898,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (2) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (2).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (20).py",
+  "bytes": 7926,
+  "comprimido": 3075,
+  "sha256": "dffb7fc1dac0ec551550e598b36679d5fbe3322b7c216743fa265f9d935c9722",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (3) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (3).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (4) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (4).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (5) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (5).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (6) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (6).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (7) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (7).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (8) (1).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (8).py",
+  "bytes": 8433,
+  "comprimido": 3196,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (9) (1).py",
+  "bytes": 18216,
+  "comprimido": 5258,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_tetra_story (9).py",
+  "bytes": 18216,
+  "comprimido": 5258,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (1) (1).py",
+  "bytes": 2259,
+  "comprimido": 1019,
+  "sha256": "842c4b2856ab4a68eaea309965a77041a43b46843845af130aca42a252d81829",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (1).py",
+  "bytes": 2259,
+  "comprimido": 1019,
+  "sha256": "842c4b2856ab4a68eaea309965a77041a43b46843845af130aca42a252d81829",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (10).py",
+  "bytes": 2983,
+  "comprimido": 1302,
+  "sha256": "6d684306c84ee8eef21e06d7cfc2802ad271b19722921786bf951e424b437fd6",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (11).py",
+  "bytes": 2983,
+  "comprimido": 1302,
+  "sha256": "6d684306c84ee8eef21e06d7cfc2802ad271b19722921786bf951e424b437fd6",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (2) (1).py",
+  "bytes": 1888,
+  "comprimido": 952,
+  "sha256": "f4dccabd12caedc680a85589bd503909104b09c78a3bd925d617b1ff3e832c3b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (2).py",
+  "bytes": 1888,
+  "comprimido": 952,
+  "sha256": "f4dccabd12caedc680a85589bd503909104b09c78a3bd925d617b1ff3e832c3b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (3) (1).py",
+  "bytes": 1871,
+  "comprimido": 795,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (3).py",
+  "bytes": 1871,
+  "comprimido": 795,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (4) (1).py",
+  "bytes": 1871,
+  "comprimido": 795,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (4).py",
+  "bytes": 1871,
+  "comprimido": 795,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (5) (1).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (5).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (6) (1).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (6).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (7) (1).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (7).py",
+  "bytes": 1274,
+  "comprimido": 524,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (8) (1).py",
+  "bytes": 9280,
+  "comprimido": 3400,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (8).py",
+  "bytes": 9280,
+  "comprimido": 3400,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (9) (1).py",
+  "bytes": 9280,
+  "comprimido": 3400,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_theme (9).py",
+  "bytes": 9280,
+  "comprimido": 3400,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (1) (1).py",
+  "bytes": 17672,
+  "comprimido": 6005,
+  "sha256": "ebd26a8c64e917d5783c714e06cc17841c1d82c9677f8866f4b3647aeb7af035",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (1).py",
+  "bytes": 17672,
+  "comprimido": 6005,
+  "sha256": "ebd26a8c64e917d5783c714e06cc17841c1d82c9677f8866f4b3647aeb7af035",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (10) (1).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (10).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (11) (1).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (11).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (12) (1).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (12).py",
+  "bytes": 19085,
+  "comprimido": 6080,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (13) (1).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (13).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (14) (1).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (14).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (15) (1).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (15).py",
+  "bytes": 19717,
+  "comprimido": 6310,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (16) (1).py",
+  "bytes": 5230,
+  "comprimido": 2062,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (16).py",
+  "bytes": 5230,
+  "comprimido": 2062,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (17) (1).py",
+  "bytes": 5230,
+  "comprimido": 2062,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (17).py",
+  "bytes": 5230,
+  "comprimido": 2062,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (18) (1).py",
+  "bytes": 4764,
+  "comprimido": 1833,
+  "sha256": "608c60909fee2f147993d798dabba80562bf835b3dcf7d3fa77eb680c2e84b5b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (18).py",
+  "bytes": 4764,
+  "comprimido": 1833,
+  "sha256": "608c60909fee2f147993d798dabba80562bf835b3dcf7d3fa77eb680c2e84b5b",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (19).py",
+  "bytes": 9107,
+  "comprimido": 3639,
+  "sha256": "78c71945ed2829a51688ca90b102457294ced3d72d332e3e3f5526cd0c83e142",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (2) (1).py",
+  "bytes": 9866,
+  "comprimido": 3294,
+  "sha256": "d206d121b3f85bb072516e664f4ad3e94fbcfa71c8804c07626345fd25a0ab24",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (2).py",
+  "bytes": 9866,
+  "comprimido": 3294,
+  "sha256": "d206d121b3f85bb072516e664f4ad3e94fbcfa71c8804c07626345fd25a0ab24",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (3) (1).py",
+  "bytes": 14163,
+  "comprimido": 4825,
+  "sha256": "0bc93231cd1a7828f247e6e4e6314f5523cd701d994a3a94defd8010b930a15f",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (3).py",
+  "bytes": 14163,
+  "comprimido": 4825,
+  "sha256": "0bc93231cd1a7828f247e6e4e6314f5523cd701d994a3a94defd8010b930a15f",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (4) (1).py",
+  "bytes": 14414,
+  "comprimido": 4909,
+  "sha256": "d65dce2664a7d7539eaaac4224db5a8b542efce8216406f559a290ff2c46e6dd",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (4).py",
+  "bytes": 14414,
+  "comprimido": 4909,
+  "sha256": "d65dce2664a7d7539eaaac4224db5a8b542efce8216406f559a290ff2c46e6dd",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (5) (1).py",
+  "bytes": 15909,
+  "comprimido": 5249,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (5).py",
+  "bytes": 15909,
+  "comprimido": 5249,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (6) (1).py",
+  "bytes": 15909,
+  "comprimido": 5249,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (6).py",
+  "bytes": 15909,
+  "comprimido": 5249,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (7) (1).py",
+  "bytes": 18299,
+  "comprimido": 5871,
+  "sha256": "b1c91905b7947d0193484eea67325601843f7f89ae4a05222c24e3222e7b748a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (7).py",
+  "bytes": 18299,
+  "comprimido": 5871,
+  "sha256": "b1c91905b7947d0193484eea67325601843f7f89ae4a05222c24e3222e7b748a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (8) (1).py",
+  "bytes": 18508,
+  "comprimido": 5927,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (8) (2).py",
+  "bytes": 18508,
+  "comprimido": 5927,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (8).py",
+  "bytes": 18508,
+  "comprimido": 5927,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (9) (1).py",
+  "bytes": 19059,
+  "comprimido": 6070,
+  "sha256": "3df4147d0885069d79e31fa7683bdb7ee00fb2625cd53a315b907753dadfacfb",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "kobllux_veeb_story (9).py",
+  "bytes": 19059,
+  "comprimido": 6070,
+  "sha256": "3df4147d0885069d79e31fa7683bdb7ee00fb2625cd53a315b907753dadfacfb",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "tetra_fractal (1).py",
+  "bytes": 6168,
+  "comprimido": 2291,
+  "sha256": "c69010caa307c54e1521ca6b714d4d4e539fd5a0b9a8c6856d43039e5043003a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "veeb_model (1).py",
+  "bytes": 6067,
+  "comprimido": 2192,
+  "sha256": "1fd4277ab1d8879ea10cf4469c6ab73545fda0ab8944529dc595887dde395374",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "verbo_agua_codigo (1).py",
+  "bytes": 15700,
+  "comprimido": 6596,
+  "sha256": "7f0f15c2ddb7f28adae39aa56825b166bcf01b51470229fc0277938719596a1a",
+  "tipo": ".py",
+  "identidade_motor_conhecido": null
+ },
+ {
+  "caminho_interno": "≡ƒô£ python A Hist├│ria de V (1).docx",
+  "bytes": 0,
+  "comprimido": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tipo": ".docx",
+  "identidade_motor_conhecido": null
+ }
+]

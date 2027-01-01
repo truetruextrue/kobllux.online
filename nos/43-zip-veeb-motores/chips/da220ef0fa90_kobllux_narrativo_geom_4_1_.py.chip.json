@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "da220ef0fa90_kobllux_narrativo_geom_4_1_.py",
+ "data": "2026-12-31T23:53:29.981266+00:00",
+ "sha256_chip": "30bb9089a782e00790039bb1636efdcfca2cf9e7c7840c4c56ede724ea267bd4",
+ "membros": [
+  "kobllux_narrativo_geom (4) (1).py"
+ ],
+ "n_membros": 1,
+ "bytes_total": 10906,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "kobllux_narrativo_geom (4) (1).py",
+ "origem": "zip",
+ "bytes": 10906,
+ "linhas": 259,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

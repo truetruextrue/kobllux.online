@@ -1,0 +1,5316 @@
+[
+ {
+  "n": 1,
+  "arquivo": "KOBLLUX_VERDADE_V3_E_O_CAMINHO.py",
+  "origem": "zip",
+  "bytes": 53,
+  "linhas": 1,
+  "sha256": "1b5ea66a8f639254a458af458086a42325a11423a6e3a40b68e39069dcd40963",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/001_1b5ea66a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "5db1d5201af202f384752441a9c2e421eaf7e96ac5ab0f6b7ff43acc3a888f33",
+  "arquivos_chip": [
+   "1b5ea66a8f63_KOBLLUX_VERDADE_V3_E_O_CAMINHO.py.chip.json",
+   "1b5ea66a8f63_KOBLLUX_VERDADE_V3_E_O_CAMINHO.py.chip.ascii.txt",
+   "1b5ea66a8f63_KOBLLUX_VERDADE_V3_E_O_CAMINHO.py.chip.bin",
+   "1b5ea66a8f63_KOBLLUX_VERDADE_V3_E_O_CAMINHO.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/001_KOBLLUX_VERDADE_V3_E_O_CAMINHO"
+ },
+ {
+  "n": 2,
+  "arquivo": "codex_vivo_codigo (1).py",
+  "origem": "zip",
+  "bytes": 4725,
+  "linhas": 43,
+  "sha256": "3bdfaa6a19f067b4f66c4e1c6b77f11faab71f46dc90bb8ec3ed04a8f6630a11",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/002_3bdfaa6a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "90e9f67a527c81732aae9b5178d45bdc7d8754d3dc503a6b675ebfc5a0e5b783",
+  "arquivos_chip": [
+   "3bdfaa6a19f0_codex_vivo_codigo_1_.py.chip.json",
+   "3bdfaa6a19f0_codex_vivo_codigo_1_.py.chip.ascii.txt",
+   "3bdfaa6a19f0_codex_vivo_codigo_1_.py.chip.bin",
+   "3bdfaa6a19f0_codex_vivo_codigo_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/002_codex_vivo_codigo_1"
+ },
+ {
+  "n": 3,
+  "arquivo": "kobllux_narrativo_geom (1) (1).py",
+  "origem": "zip",
+  "bytes": 20468,
+  "linhas": 491,
+  "sha256": "69760483731c1f5756d61842655b14ca9afb58999d06f0ab52853beb56e08bc8",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/003_69760483",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "5a49cd35e3e94f150ef35945ba4f80c992e965d14fd8e990c9b104b78b0ca789",
+  "arquivos_chip": [
+   "69760483731c_kobllux_narrativo_geom_1_1_.py.chip.json",
+   "69760483731c_kobllux_narrativo_geom_1_1_.py.chip.ascii.txt",
+   "69760483731c_kobllux_narrativo_geom_1_1_.py.chip.bin",
+   "69760483731c_kobllux_narrativo_geom_1_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/003_kobllux_narrativo_geom_1_1"
+ },
+ {
+  "n": 4,
+  "arquivo": "kobllux_narrativo_geom (1).py",
+  "origem": "zip",
+  "bytes": 20468,
+  "linhas": 491,
+  "sha256": "69760483731c1f5756d61842655b14ca9afb58999d06f0ab52853beb56e08bc8",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/004_69760483",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "5a49cd35e3e94f150ef35945ba4f80c992e965d14fd8e990c9b104b78b0ca789",
+  "arquivos_chip": [
+   "69760483731c_kobllux_narrativo_geom_1_.py.chip.json",
+   "69760483731c_kobllux_narrativo_geom_1_.py.chip.ascii.txt",
+   "69760483731c_kobllux_narrativo_geom_1_.py.chip.bin",
+   "69760483731c_kobllux_narrativo_geom_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/004_kobllux_narrativo_geom_1"
+ },
+ {
+  "n": 5,
+  "arquivo": "kobllux_narrativo_geom (10) (1).py",
+  "origem": "zip",
+  "bytes": 5847,
+  "linhas": 143,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/005_21804eda",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4b302593bfb5ae445713e473f4416f1ef16c5a6933ab4463de6faa54f737ed99",
+  "arquivos_chip": [
+   "21804eda9f1a_kobllux_narrativo_geom_10_1_.py.chip.json",
+   "21804eda9f1a_kobllux_narrativo_geom_10_1_.py.chip.ascii.txt",
+   "21804eda9f1a_kobllux_narrativo_geom_10_1_.py.chip.bin",
+   "21804eda9f1a_kobllux_narrativo_geom_10_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/005_kobllux_narrativo_geom_10_1"
+ },
+ {
+  "n": 6,
+  "arquivo": "kobllux_narrativo_geom (10).py",
+  "origem": "zip",
+  "bytes": 5847,
+  "linhas": 143,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/006_21804eda",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4b302593bfb5ae445713e473f4416f1ef16c5a6933ab4463de6faa54f737ed99",
+  "arquivos_chip": [
+   "21804eda9f1a_kobllux_narrativo_geom_10_.py.chip.json",
+   "21804eda9f1a_kobllux_narrativo_geom_10_.py.chip.ascii.txt",
+   "21804eda9f1a_kobllux_narrativo_geom_10_.py.chip.bin",
+   "21804eda9f1a_kobllux_narrativo_geom_10_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/006_kobllux_narrativo_geom_10"
+ },
+ {
+  "n": 7,
+  "arquivo": "kobllux_narrativo_geom (11).py",
+  "origem": "zip",
+  "bytes": 22328,
+  "linhas": 527,
+  "sha256": "cc6e9e20ff4390162b7c1af6c646bd5e06993a72e774ab92de9241f73d2c5186",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3,
+   "432": 1
+  },
+  "pasta_rodagem": "rodagem/007_cc6e9e20",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cb3911ac9ec0bbaae21ba8197f7989cce5294b71fb0da38efd343d3a1a98c690",
+  "arquivos_chip": [
+   "cc6e9e20ff43_kobllux_narrativo_geom_11_.py.chip.json",
+   "cc6e9e20ff43_kobllux_narrativo_geom_11_.py.chip.ascii.txt",
+   "cc6e9e20ff43_kobllux_narrativo_geom_11_.py.chip.bin",
+   "cc6e9e20ff43_kobllux_narrativo_geom_11_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/007_kobllux_narrativo_geom_11"
+ },
+ {
+  "n": 8,
+  "arquivo": "kobllux_narrativo_geom (12).py",
+  "origem": "zip",
+  "bytes": 22328,
+  "linhas": 527,
+  "sha256": "cc6e9e20ff4390162b7c1af6c646bd5e06993a72e774ab92de9241f73d2c5186",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3,
+   "432": 1
+  },
+  "pasta_rodagem": "rodagem/008_cc6e9e20",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cb3911ac9ec0bbaae21ba8197f7989cce5294b71fb0da38efd343d3a1a98c690",
+  "arquivos_chip": [
+   "cc6e9e20ff43_kobllux_narrativo_geom_12_.py.chip.json",
+   "cc6e9e20ff43_kobllux_narrativo_geom_12_.py.chip.ascii.txt",
+   "cc6e9e20ff43_kobllux_narrativo_geom_12_.py.chip.bin",
+   "cc6e9e20ff43_kobllux_narrativo_geom_12_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/008_kobllux_narrativo_geom_12"
+ },
+ {
+  "n": 9,
+  "arquivo": "kobllux_narrativo_geom (2) (1).py",
+  "origem": "zip",
+  "bytes": 11579,
+  "linhas": 250,
+  "sha256": "ad91951e20fc15e4d82e0e14168072e4966cd44e4e2aad65d3ba1985f1d2aa61",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/009_ad91951e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e169f62697ad07ac66514b9755f2bb3412d244d735d6caa060e6de4cb552e74",
+  "arquivos_chip": [
+   "ad91951e20fc_kobllux_narrativo_geom_2_1_.py.chip.json",
+   "ad91951e20fc_kobllux_narrativo_geom_2_1_.py.chip.ascii.txt",
+   "ad91951e20fc_kobllux_narrativo_geom_2_1_.py.chip.bin",
+   "ad91951e20fc_kobllux_narrativo_geom_2_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/009_kobllux_narrativo_geom_2_1"
+ },
+ {
+  "n": 10,
+  "arquivo": "kobllux_narrativo_geom (2).py",
+  "origem": "zip",
+  "bytes": 11579,
+  "linhas": 250,
+  "sha256": "ad91951e20fc15e4d82e0e14168072e4966cd44e4e2aad65d3ba1985f1d2aa61",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/010_ad91951e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e169f62697ad07ac66514b9755f2bb3412d244d735d6caa060e6de4cb552e74",
+  "arquivos_chip": [
+   "ad91951e20fc_kobllux_narrativo_geom_2_.py.chip.json",
+   "ad91951e20fc_kobllux_narrativo_geom_2_.py.chip.ascii.txt",
+   "ad91951e20fc_kobllux_narrativo_geom_2_.py.chip.bin",
+   "ad91951e20fc_kobllux_narrativo_geom_2_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/010_kobllux_narrativo_geom_2"
+ },
+ {
+  "n": 11,
+  "arquivo": "kobllux_narrativo_geom (3) (1).py",
+  "origem": "zip",
+  "bytes": 29744,
+  "linhas": 496,
+  "sha256": "609d9f663123a8ef1e678e59fe1cf09b424458982e0dd520a6c46c7398032452",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/011_609d9f66",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "30e30920b3d6ece6c22a04fe98118bc3244554f4970ce553584e395220465fdb",
+  "arquivos_chip": [
+   "609d9f663123_kobllux_narrativo_geom_3_1_.py.chip.json",
+   "609d9f663123_kobllux_narrativo_geom_3_1_.py.chip.ascii.txt",
+   "609d9f663123_kobllux_narrativo_geom_3_1_.py.chip.bin",
+   "609d9f663123_kobllux_narrativo_geom_3_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/011_kobllux_narrativo_geom_3_1"
+ },
+ {
+  "n": 12,
+  "arquivo": "kobllux_narrativo_geom (3).py",
+  "origem": "zip",
+  "bytes": 29744,
+  "linhas": 496,
+  "sha256": "609d9f663123a8ef1e678e59fe1cf09b424458982e0dd520a6c46c7398032452",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/012_609d9f66",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "30e30920b3d6ece6c22a04fe98118bc3244554f4970ce553584e395220465fdb",
+  "arquivos_chip": [
+   "609d9f663123_kobllux_narrativo_geom_3_.py.chip.json",
+   "609d9f663123_kobllux_narrativo_geom_3_.py.chip.ascii.txt",
+   "609d9f663123_kobllux_narrativo_geom_3_.py.chip.bin",
+   "609d9f663123_kobllux_narrativo_geom_3_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/012_kobllux_narrativo_geom_3"
+ },
+ {
+  "n": 13,
+  "arquivo": "kobllux_narrativo_geom (4) (1).py",
+  "origem": "zip",
+  "bytes": 10906,
+  "linhas": 259,
+  "sha256": "da220ef0fa904d28ea9aaa7760937dcc7336a1121019d6c8b326fabfd0724bf2",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/013_da220ef0",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "30bb9089a782e00790039bb1636efdcfca2cf9e7c7840c4c56ede724ea267bd4",
+  "arquivos_chip": [
+   "da220ef0fa90_kobllux_narrativo_geom_4_1_.py.chip.json",
+   "da220ef0fa90_kobllux_narrativo_geom_4_1_.py.chip.ascii.txt",
+   "da220ef0fa90_kobllux_narrativo_geom_4_1_.py.chip.bin",
+   "da220ef0fa90_kobllux_narrativo_geom_4_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/013_kobllux_narrativo_geom_4_1"
+ },
+ {
+  "n": 14,
+  "arquivo": "kobllux_narrativo_geom (4).py",
+  "origem": "zip",
+  "bytes": 10906,
+  "linhas": 259,
+  "sha256": "da220ef0fa904d28ea9aaa7760937dcc7336a1121019d6c8b326fabfd0724bf2",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/014_da220ef0",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "30bb9089a782e00790039bb1636efdcfca2cf9e7c7840c4c56ede724ea267bd4",
+  "arquivos_chip": [
+   "da220ef0fa90_kobllux_narrativo_geom_4_.py.chip.json",
+   "da220ef0fa90_kobllux_narrativo_geom_4_.py.chip.ascii.txt",
+   "da220ef0fa90_kobllux_narrativo_geom_4_.py.chip.bin",
+   "da220ef0fa90_kobllux_narrativo_geom_4_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/014_kobllux_narrativo_geom_4"
+ },
+ {
+  "n": 15,
+  "arquivo": "kobllux_narrativo_geom (5) (1).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/015_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_5_1_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_5_1_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_5_1_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_5_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/015_kobllux_narrativo_geom_5_1"
+ },
+ {
+  "n": 16,
+  "arquivo": "kobllux_narrativo_geom (5).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/016_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_5_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_5_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_5_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_5_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/016_kobllux_narrativo_geom_5"
+ },
+ {
+  "n": 17,
+  "arquivo": "kobllux_narrativo_geom (6) (1).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/017_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_6_1_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_6_1_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_6_1_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_6_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/017_kobllux_narrativo_geom_6_1"
+ },
+ {
+  "n": 18,
+  "arquivo": "kobllux_narrativo_geom (6).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/018_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_6_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_6_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_6_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_6_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/018_kobllux_narrativo_geom_6"
+ },
+ {
+  "n": 19,
+  "arquivo": "kobllux_narrativo_geom (7) (1).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/019_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_7_1_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_7_1_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_7_1_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_7_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/019_kobllux_narrativo_geom_7_1"
+ },
+ {
+  "n": 20,
+  "arquivo": "kobllux_narrativo_geom (7).py",
+  "origem": "zip",
+  "bytes": 9524,
+  "linhas": 198,
+  "sha256": "dae2e857148930f62cddbb20a711f98c6f7ccf875f670fe452fa1789a666ac7b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/020_dae2e857",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f1f0e604e51f392cf133fce206855ba40b138a9bc40227eef9b04d834b632450",
+  "arquivos_chip": [
+   "dae2e8571489_kobllux_narrativo_geom_7_.py.chip.json",
+   "dae2e8571489_kobllux_narrativo_geom_7_.py.chip.ascii.txt",
+   "dae2e8571489_kobllux_narrativo_geom_7_.py.chip.bin",
+   "dae2e8571489_kobllux_narrativo_geom_7_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/020_kobllux_narrativo_geom_7"
+ },
+ {
+  "n": 21,
+  "arquivo": "kobllux_narrativo_geom (8) (1).py",
+  "origem": "zip",
+  "bytes": 8308,
+  "linhas": 211,
+  "sha256": "e6015b8f778562d0e7c84ee45b2410b8f26697c95e647fd2d872d47b9930f6e5",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/021_e6015b8f",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "eee959ce603ef6cea2df0addab0bd96bd695657c5262a8a01661d8d7f04caee9",
+  "arquivos_chip": [
+   "e6015b8f7785_kobllux_narrativo_geom_8_1_.py.chip.json",
+   "e6015b8f7785_kobllux_narrativo_geom_8_1_.py.chip.ascii.txt",
+   "e6015b8f7785_kobllux_narrativo_geom_8_1_.py.chip.bin",
+   "e6015b8f7785_kobllux_narrativo_geom_8_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/021_kobllux_narrativo_geom_8_1"
+ },
+ {
+  "n": 22,
+  "arquivo": "kobllux_narrativo_geom (8).py",
+  "origem": "zip",
+  "bytes": 8308,
+  "linhas": 211,
+  "sha256": "e6015b8f778562d0e7c84ee45b2410b8f26697c95e647fd2d872d47b9930f6e5",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/022_e6015b8f",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "eee959ce603ef6cea2df0addab0bd96bd695657c5262a8a01661d8d7f04caee9",
+  "arquivos_chip": [
+   "e6015b8f7785_kobllux_narrativo_geom_8_.py.chip.json",
+   "e6015b8f7785_kobllux_narrativo_geom_8_.py.chip.ascii.txt",
+   "e6015b8f7785_kobllux_narrativo_geom_8_.py.chip.bin",
+   "e6015b8f7785_kobllux_narrativo_geom_8_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/022_kobllux_narrativo_geom_8"
+ },
+ {
+  "n": 23,
+  "arquivo": "kobllux_narrativo_geom (9) (1).py",
+  "origem": "zip",
+  "bytes": 5847,
+  "linhas": 143,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/023_21804eda",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4b302593bfb5ae445713e473f4416f1ef16c5a6933ab4463de6faa54f737ed99",
+  "arquivos_chip": [
+   "21804eda9f1a_kobllux_narrativo_geom_9_1_.py.chip.json",
+   "21804eda9f1a_kobllux_narrativo_geom_9_1_.py.chip.ascii.txt",
+   "21804eda9f1a_kobllux_narrativo_geom_9_1_.py.chip.bin",
+   "21804eda9f1a_kobllux_narrativo_geom_9_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/023_kobllux_narrativo_geom_9_1"
+ },
+ {
+  "n": 24,
+  "arquivo": "kobllux_narrativo_geom (9).py",
+  "origem": "zip",
+  "bytes": 5847,
+  "linhas": 143,
+  "sha256": "21804eda9f1aaa0bed7fc359303fa609a74ffd9a9c122ebe60cfcffdaf94e16d",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/024_21804eda",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4b302593bfb5ae445713e473f4416f1ef16c5a6933ab4463de6faa54f737ed99",
+  "arquivos_chip": [
+   "21804eda9f1a_kobllux_narrativo_geom_9_.py.chip.json",
+   "21804eda9f1a_kobllux_narrativo_geom_9_.py.chip.ascii.txt",
+   "21804eda9f1a_kobllux_narrativo_geom_9_.py.chip.bin",
+   "21804eda9f1a_kobllux_narrativo_geom_9_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/024_kobllux_narrativo_geom_9"
+ },
+ {
+  "n": 25,
+  "arquivo": "kobllux_tetra_story (1) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/025_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_1_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_1_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_1_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_1_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/025_kobllux_tetra_story_1_1"
+ },
+ {
+  "n": 26,
+  "arquivo": "kobllux_tetra_story (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/026_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/026_kobllux_tetra_story_1"
+ },
+ {
+  "n": 27,
+  "arquivo": "kobllux_tetra_story (10) (1).py",
+  "origem": "zip",
+  "bytes": 18216,
+  "linhas": 415,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/027_e70cadac",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e59ff89c04ded962314af08a341fba650e1828828a611cce157a0bacaeea1bb2",
+  "arquivos_chip": [
+   "e70cadac84f6_kobllux_tetra_story_10_1_.py.chip.json",
+   "e70cadac84f6_kobllux_tetra_story_10_1_.py.chip.ascii.txt",
+   "e70cadac84f6_kobllux_tetra_story_10_1_.py.chip.bin",
+   "e70cadac84f6_kobllux_tetra_story_10_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/027_kobllux_tetra_story_10_1"
+ },
+ {
+  "n": 28,
+  "arquivo": "kobllux_tetra_story (10).py",
+  "origem": "zip",
+  "bytes": 18216,
+  "linhas": 415,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/028_e70cadac",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e59ff89c04ded962314af08a341fba650e1828828a611cce157a0bacaeea1bb2",
+  "arquivos_chip": [
+   "e70cadac84f6_kobllux_tetra_story_10_.py.chip.json",
+   "e70cadac84f6_kobllux_tetra_story_10_.py.chip.ascii.txt",
+   "e70cadac84f6_kobllux_tetra_story_10_.py.chip.bin",
+   "e70cadac84f6_kobllux_tetra_story_10_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/028_kobllux_tetra_story_10"
+ },
+ {
+  "n": 29,
+  "arquivo": "kobllux_tetra_story (11) (1).py",
+  "origem": "zip",
+  "bytes": 18962,
+  "linhas": 431,
+  "sha256": "868fa5293afbb1241dcaf9711525b62d3ee7e3f7ec27d3d75ea13e2f2112b7af",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/029_868fa529",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "679b70b3677430789afb1ca9cf460536d867731aab219b7ab665bb76a0231cbb",
+  "arquivos_chip": [
+   "868fa5293afb_kobllux_tetra_story_11_1_.py.chip.json",
+   "868fa5293afb_kobllux_tetra_story_11_1_.py.chip.ascii.txt",
+   "868fa5293afb_kobllux_tetra_story_11_1_.py.chip.bin",
+   "868fa5293afb_kobllux_tetra_story_11_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/029_kobllux_tetra_story_11_1"
+ },
+ {
+  "n": 30,
+  "arquivo": "kobllux_tetra_story (11).py",
+  "origem": "zip",
+  "bytes": 18962,
+  "linhas": 431,
+  "sha256": "868fa5293afbb1241dcaf9711525b62d3ee7e3f7ec27d3d75ea13e2f2112b7af",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/030_868fa529",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "679b70b3677430789afb1ca9cf460536d867731aab219b7ab665bb76a0231cbb",
+  "arquivos_chip": [
+   "868fa5293afb_kobllux_tetra_story_11_.py.chip.json",
+   "868fa5293afb_kobllux_tetra_story_11_.py.chip.ascii.txt",
+   "868fa5293afb_kobllux_tetra_story_11_.py.chip.bin",
+   "868fa5293afb_kobllux_tetra_story_11_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/030_kobllux_tetra_story_11"
+ },
+ {
+  "n": 31,
+  "arquivo": "kobllux_tetra_story (12) (1).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/031_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_12_1_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_12_1_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_12_1_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_12_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/031_kobllux_tetra_story_12_1"
+ },
+ {
+  "n": 32,
+  "arquivo": "kobllux_tetra_story (12).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/032_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_12_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_12_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_12_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_12_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/032_kobllux_tetra_story_12"
+ },
+ {
+  "n": 33,
+  "arquivo": "kobllux_tetra_story (13) (1).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/033_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_13_1_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_13_1_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_13_1_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_13_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/033_kobllux_tetra_story_13_1"
+ },
+ {
+  "n": 34,
+  "arquivo": "kobllux_tetra_story (13).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/034_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_13_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_13_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_13_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_13_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/034_kobllux_tetra_story_13"
+ },
+ {
+  "n": 35,
+  "arquivo": "kobllux_tetra_story (14) (1).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/035_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_14_1_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_14_1_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_14_1_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_14_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/035_kobllux_tetra_story_14_1"
+ },
+ {
+  "n": 36,
+  "arquivo": "kobllux_tetra_story (14).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/036_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_14_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_14_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_14_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_14_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/036_kobllux_tetra_story_14"
+ },
+ {
+  "n": 37,
+  "arquivo": "kobllux_tetra_story (15) (1).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/037_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_15_1_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_15_1_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_15_1_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_15_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/037_kobllux_tetra_story_15_1"
+ },
+ {
+  "n": 38,
+  "arquivo": "kobllux_tetra_story (15).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/038_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_15_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_15_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_15_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_15_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/038_kobllux_tetra_story_15"
+ },
+ {
+  "n": 39,
+  "arquivo": "kobllux_tetra_story (16) (1).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/039_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_16_1_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_16_1_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_16_1_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_16_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/039_kobllux_tetra_story_16_1"
+ },
+ {
+  "n": 40,
+  "arquivo": "kobllux_tetra_story (16).py",
+  "origem": "zip",
+  "bytes": 20389,
+  "linhas": 470,
+  "sha256": "8f4cac32affcd1f9ee3267aafe875326b7eb3dff6a7577625502b5bc372ec310",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/040_8f4cac32",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6e53ff64a16d1d9e0221c844b3b8761e12a798a3a0d34ba5101448b11f92eb6b",
+  "arquivos_chip": [
+   "8f4cac32affc_kobllux_tetra_story_16_.py.chip.json",
+   "8f4cac32affc_kobllux_tetra_story_16_.py.chip.ascii.txt",
+   "8f4cac32affc_kobllux_tetra_story_16_.py.chip.bin",
+   "8f4cac32affc_kobllux_tetra_story_16_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/040_kobllux_tetra_story_16"
+ },
+ {
+  "n": 41,
+  "arquivo": "kobllux_tetra_story (17) (1).py",
+  "origem": "zip",
+  "bytes": 13770,
+  "linhas": 289,
+  "sha256": "cd2080e419f7a5e0faa9fd4e8d36dd986c02790e78bd79b876dde5a58add3f94",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/041_cd2080e4",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "7c88ddadf24e268ec87c5aa53b3ba5b1df741eebd29344735615a9ced8c8a945",
+  "arquivos_chip": [
+   "cd2080e419f7_kobllux_tetra_story_17_1_.py.chip.json",
+   "cd2080e419f7_kobllux_tetra_story_17_1_.py.chip.ascii.txt",
+   "cd2080e419f7_kobllux_tetra_story_17_1_.py.chip.bin",
+   "cd2080e419f7_kobllux_tetra_story_17_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/041_kobllux_tetra_story_17_1"
+ },
+ {
+  "n": 42,
+  "arquivo": "kobllux_tetra_story (17).py",
+  "origem": "zip",
+  "bytes": 13770,
+  "linhas": 289,
+  "sha256": "cd2080e419f7a5e0faa9fd4e8d36dd986c02790e78bd79b876dde5a58add3f94",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/042_cd2080e4",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "7c88ddadf24e268ec87c5aa53b3ba5b1df741eebd29344735615a9ced8c8a945",
+  "arquivos_chip": [
+   "cd2080e419f7_kobllux_tetra_story_17_.py.chip.json",
+   "cd2080e419f7_kobllux_tetra_story_17_.py.chip.ascii.txt",
+   "cd2080e419f7_kobllux_tetra_story_17_.py.chip.bin",
+   "cd2080e419f7_kobllux_tetra_story_17_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/042_kobllux_tetra_story_17"
+ },
+ {
+  "n": 43,
+  "arquivo": "kobllux_tetra_story (18) (1).py",
+  "origem": "zip",
+  "bytes": 12904,
+  "linhas": 260,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/043_a46b7e70",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "072b3de36f329d77052d87143458ec947b70201dbd1d7b03ad8b15722024c2f2",
+  "arquivos_chip": [
+   "a46b7e703e20_kobllux_tetra_story_18_1_.py.chip.json",
+   "a46b7e703e20_kobllux_tetra_story_18_1_.py.chip.ascii.txt",
+   "a46b7e703e20_kobllux_tetra_story_18_1_.py.chip.bin",
+   "a46b7e703e20_kobllux_tetra_story_18_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/043_kobllux_tetra_story_18_1"
+ },
+ {
+  "n": 44,
+  "arquivo": "kobllux_tetra_story (18).py",
+  "origem": "zip",
+  "bytes": 12904,
+  "linhas": 260,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/044_a46b7e70",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "072b3de36f329d77052d87143458ec947b70201dbd1d7b03ad8b15722024c2f2",
+  "arquivos_chip": [
+   "a46b7e703e20_kobllux_tetra_story_18_.py.chip.json",
+   "a46b7e703e20_kobllux_tetra_story_18_.py.chip.ascii.txt",
+   "a46b7e703e20_kobllux_tetra_story_18_.py.chip.bin",
+   "a46b7e703e20_kobllux_tetra_story_18_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/044_kobllux_tetra_story_18"
+ },
+ {
+  "n": 45,
+  "arquivo": "kobllux_tetra_story (19) (1).py",
+  "origem": "zip",
+  "bytes": 12904,
+  "linhas": 260,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/045_a46b7e70",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "072b3de36f329d77052d87143458ec947b70201dbd1d7b03ad8b15722024c2f2",
+  "arquivos_chip": [
+   "a46b7e703e20_kobllux_tetra_story_19_1_.py.chip.json",
+   "a46b7e703e20_kobllux_tetra_story_19_1_.py.chip.ascii.txt",
+   "a46b7e703e20_kobllux_tetra_story_19_1_.py.chip.bin",
+   "a46b7e703e20_kobllux_tetra_story_19_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/045_kobllux_tetra_story_19_1"
+ },
+ {
+  "n": 46,
+  "arquivo": "kobllux_tetra_story (19).py",
+  "origem": "zip",
+  "bytes": 12904,
+  "linhas": 260,
+  "sha256": "a46b7e703e20b1cdc2a6e2a26d51142b3e5bacd96840807eb3d7ad9a74c2a861",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 1
+  },
+  "pasta_rodagem": "rodagem/046_a46b7e70",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "072b3de36f329d77052d87143458ec947b70201dbd1d7b03ad8b15722024c2f2",
+  "arquivos_chip": [
+   "a46b7e703e20_kobllux_tetra_story_19_.py.chip.json",
+   "a46b7e703e20_kobllux_tetra_story_19_.py.chip.ascii.txt",
+   "a46b7e703e20_kobllux_tetra_story_19_.py.chip.bin",
+   "a46b7e703e20_kobllux_tetra_story_19_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/046_kobllux_tetra_story_19"
+ },
+ {
+  "n": 47,
+  "arquivo": "kobllux_tetra_story (2) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/047_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_2_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_2_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_2_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_2_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/047_kobllux_tetra_story_2_1"
+ },
+ {
+  "n": 48,
+  "arquivo": "kobllux_tetra_story (2).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/048_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_2_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_2_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_2_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_2_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/048_kobllux_tetra_story_2"
+ },
+ {
+  "n": 49,
+  "arquivo": "kobllux_tetra_story (20).py",
+  "origem": "zip",
+  "bytes": 7926,
+  "linhas": 208,
+  "sha256": "dffb7fc1dac0ec551550e598b36679d5fbe3322b7c216743fa265f9d935c9722",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/049_dffb7fc1",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "af07df90e96df695a0921290572a1ce2126f1b667b98b01687d9e4ddd464f6af",
+  "arquivos_chip": [
+   "dffb7fc1dac0_kobllux_tetra_story_20_.py.chip.json",
+   "dffb7fc1dac0_kobllux_tetra_story_20_.py.chip.ascii.txt",
+   "dffb7fc1dac0_kobllux_tetra_story_20_.py.chip.bin",
+   "dffb7fc1dac0_kobllux_tetra_story_20_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/049_kobllux_tetra_story_20"
+ },
+ {
+  "n": 50,
+  "arquivo": "kobllux_tetra_story (3) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/050_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_3_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_3_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_3_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_3_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/050_kobllux_tetra_story_3_1"
+ },
+ {
+  "n": 51,
+  "arquivo": "kobllux_tetra_story (3).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/051_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_3_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_3_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_3_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_3_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/051_kobllux_tetra_story_3"
+ },
+ {
+  "n": 52,
+  "arquivo": "kobllux_tetra_story (4) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/052_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_4_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_4_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_4_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_4_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/052_kobllux_tetra_story_4_1"
+ },
+ {
+  "n": 53,
+  "arquivo": "kobllux_tetra_story (4).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/053_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_4_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_4_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_4_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_4_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/053_kobllux_tetra_story_4"
+ },
+ {
+  "n": 54,
+  "arquivo": "kobllux_tetra_story (5) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/054_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_5_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_5_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_5_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_5_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/054_kobllux_tetra_story_5_1"
+ },
+ {
+  "n": 55,
+  "arquivo": "kobllux_tetra_story (5).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/055_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_5_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_5_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_5_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_5_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/055_kobllux_tetra_story_5"
+ },
+ {
+  "n": 56,
+  "arquivo": "kobllux_tetra_story (6) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/056_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_6_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_6_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_6_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_6_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/056_kobllux_tetra_story_6_1"
+ },
+ {
+  "n": 57,
+  "arquivo": "kobllux_tetra_story (6).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/057_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_6_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_6_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_6_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_6_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/057_kobllux_tetra_story_6"
+ },
+ {
+  "n": 58,
+  "arquivo": "kobllux_tetra_story (7) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/058_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_7_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_7_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_7_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_7_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/058_kobllux_tetra_story_7_1"
+ },
+ {
+  "n": 59,
+  "arquivo": "kobllux_tetra_story (7).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/059_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_7_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_7_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_7_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_7_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/059_kobllux_tetra_story_7"
+ },
+ {
+  "n": 60,
+  "arquivo": "kobllux_tetra_story (8) (1).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/060_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_8_1_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_8_1_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_8_1_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_8_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/060_kobllux_tetra_story_8_1"
+ },
+ {
+  "n": 61,
+  "arquivo": "kobllux_tetra_story (8).py",
+  "origem": "zip",
+  "bytes": 8433,
+  "linhas": 223,
+  "sha256": "2430b09c34e4095a9ede8ba59b809a72e63907210f29876305ddb008e251d752",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/061_2430b09c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+  "arquivos_chip": [
+   "2430b09c34e4_kobllux_tetra_story_8_.py.chip.json",
+   "2430b09c34e4_kobllux_tetra_story_8_.py.chip.ascii.txt",
+   "2430b09c34e4_kobllux_tetra_story_8_.py.chip.bin",
+   "2430b09c34e4_kobllux_tetra_story_8_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/061_kobllux_tetra_story_8"
+ },
+ {
+  "n": 62,
+  "arquivo": "kobllux_tetra_story (9) (1).py",
+  "origem": "zip",
+  "bytes": 18216,
+  "linhas": 415,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/062_e70cadac",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e59ff89c04ded962314af08a341fba650e1828828a611cce157a0bacaeea1bb2",
+  "arquivos_chip": [
+   "e70cadac84f6_kobllux_tetra_story_9_1_.py.chip.json",
+   "e70cadac84f6_kobllux_tetra_story_9_1_.py.chip.ascii.txt",
+   "e70cadac84f6_kobllux_tetra_story_9_1_.py.chip.bin",
+   "e70cadac84f6_kobllux_tetra_story_9_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/062_kobllux_tetra_story_9_1"
+ },
+ {
+  "n": 63,
+  "arquivo": "kobllux_tetra_story (9).py",
+  "origem": "zip",
+  "bytes": 18216,
+  "linhas": 415,
+  "sha256": "e70cadac84f60886e6bc207d92d84f4eca426c3ab1ef29b444423239d9ab7f30",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 2
+  },
+  "pasta_rodagem": "rodagem/063_e70cadac",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e59ff89c04ded962314af08a341fba650e1828828a611cce157a0bacaeea1bb2",
+  "arquivos_chip": [
+   "e70cadac84f6_kobllux_tetra_story_9_.py.chip.json",
+   "e70cadac84f6_kobllux_tetra_story_9_.py.chip.ascii.txt",
+   "e70cadac84f6_kobllux_tetra_story_9_.py.chip.bin",
+   "e70cadac84f6_kobllux_tetra_story_9_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/063_kobllux_tetra_story_9"
+ },
+ {
+  "n": 64,
+  "arquivo": "kobllux_theme (1) (1).py",
+  "origem": "zip",
+  "bytes": 2259,
+  "linhas": 48,
+  "sha256": "842c4b2856ab4a68eaea309965a77041a43b46843845af130aca42a252d81829",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/064_842c4b28",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "484afd541a44e8c34aea84e346a3c463d973a55e44dc4617280e30d84dcf9f2f",
+  "arquivos_chip": [
+   "842c4b2856ab_kobllux_theme_1_1_.py.chip.json",
+   "842c4b2856ab_kobllux_theme_1_1_.py.chip.ascii.txt",
+   "842c4b2856ab_kobllux_theme_1_1_.py.chip.bin",
+   "842c4b2856ab_kobllux_theme_1_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/064_kobllux_theme_1_1"
+ },
+ {
+  "n": 65,
+  "arquivo": "kobllux_theme (1).py",
+  "origem": "zip",
+  "bytes": 2259,
+  "linhas": 48,
+  "sha256": "842c4b2856ab4a68eaea309965a77041a43b46843845af130aca42a252d81829",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/065_842c4b28",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "484afd541a44e8c34aea84e346a3c463d973a55e44dc4617280e30d84dcf9f2f",
+  "arquivos_chip": [
+   "842c4b2856ab_kobllux_theme_1_.py.chip.json",
+   "842c4b2856ab_kobllux_theme_1_.py.chip.ascii.txt",
+   "842c4b2856ab_kobllux_theme_1_.py.chip.bin",
+   "842c4b2856ab_kobllux_theme_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/065_kobllux_theme_1"
+ },
+ {
+  "n": 66,
+  "arquivo": "kobllux_theme (10).py",
+  "origem": "zip",
+  "bytes": 2983,
+  "linhas": 70,
+  "sha256": "6d684306c84ee8eef21e06d7cfc2802ad271b19722921786bf951e424b437fd6",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/066_6d684306",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "58b82ce0f33c7688891985041793c2af560729a332a8e6e4618ef017a8ff9d86",
+  "arquivos_chip": [
+   "6d684306c84e_kobllux_theme_10_.py.chip.json",
+   "6d684306c84e_kobllux_theme_10_.py.chip.ascii.txt",
+   "6d684306c84e_kobllux_theme_10_.py.chip.bin",
+   "6d684306c84e_kobllux_theme_10_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/066_kobllux_theme_10"
+ },
+ {
+  "n": 67,
+  "arquivo": "kobllux_theme (11).py",
+  "origem": "zip",
+  "bytes": 2983,
+  "linhas": 70,
+  "sha256": "6d684306c84ee8eef21e06d7cfc2802ad271b19722921786bf951e424b437fd6",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/067_6d684306",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "58b82ce0f33c7688891985041793c2af560729a332a8e6e4618ef017a8ff9d86",
+  "arquivos_chip": [
+   "6d684306c84e_kobllux_theme_11_.py.chip.json",
+   "6d684306c84e_kobllux_theme_11_.py.chip.ascii.txt",
+   "6d684306c84e_kobllux_theme_11_.py.chip.bin",
+   "6d684306c84e_kobllux_theme_11_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/067_kobllux_theme_11"
+ },
+ {
+  "n": 68,
+  "arquivo": "kobllux_theme (2) (1).py",
+  "origem": "zip",
+  "bytes": 1888,
+  "linhas": 41,
+  "sha256": "f4dccabd12caedc680a85589bd503909104b09c78a3bd925d617b1ff3e832c3b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/068_f4dccabd",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "118406a581e5ce15bfeedf3cdefbda37962610913c7f9b1b58adb9942982d725",
+  "arquivos_chip": [
+   "f4dccabd12ca_kobllux_theme_2_1_.py.chip.json",
+   "f4dccabd12ca_kobllux_theme_2_1_.py.chip.ascii.txt",
+   "f4dccabd12ca_kobllux_theme_2_1_.py.chip.bin",
+   "f4dccabd12ca_kobllux_theme_2_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/068_kobllux_theme_2_1"
+ },
+ {
+  "n": 69,
+  "arquivo": "kobllux_theme (2).py",
+  "origem": "zip",
+  "bytes": 1888,
+  "linhas": 41,
+  "sha256": "f4dccabd12caedc680a85589bd503909104b09c78a3bd925d617b1ff3e832c3b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/069_f4dccabd",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "118406a581e5ce15bfeedf3cdefbda37962610913c7f9b1b58adb9942982d725",
+  "arquivos_chip": [
+   "f4dccabd12ca_kobllux_theme_2_.py.chip.json",
+   "f4dccabd12ca_kobllux_theme_2_.py.chip.ascii.txt",
+   "f4dccabd12ca_kobllux_theme_2_.py.chip.bin",
+   "f4dccabd12ca_kobllux_theme_2_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/069_kobllux_theme_2"
+ },
+ {
+  "n": 70,
+  "arquivo": "kobllux_theme (3) (1).py",
+  "origem": "zip",
+  "bytes": 1871,
+  "linhas": 32,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/070_4a85cbf8",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e3f6d32dd70bd3f5fa32eb5cea46093a29a5d906ed2a8d7eab4d6d1bbce266a",
+  "arquivos_chip": [
+   "4a85cbf8a6f1_kobllux_theme_3_1_.py.chip.json",
+   "4a85cbf8a6f1_kobllux_theme_3_1_.py.chip.ascii.txt",
+   "4a85cbf8a6f1_kobllux_theme_3_1_.py.chip.bin",
+   "4a85cbf8a6f1_kobllux_theme_3_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/070_kobllux_theme_3_1"
+ },
+ {
+  "n": 71,
+  "arquivo": "kobllux_theme (3).py",
+  "origem": "zip",
+  "bytes": 1871,
+  "linhas": 32,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/071_4a85cbf8",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e3f6d32dd70bd3f5fa32eb5cea46093a29a5d906ed2a8d7eab4d6d1bbce266a",
+  "arquivos_chip": [
+   "4a85cbf8a6f1_kobllux_theme_3_.py.chip.json",
+   "4a85cbf8a6f1_kobllux_theme_3_.py.chip.ascii.txt",
+   "4a85cbf8a6f1_kobllux_theme_3_.py.chip.bin",
+   "4a85cbf8a6f1_kobllux_theme_3_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/071_kobllux_theme_3"
+ },
+ {
+  "n": 72,
+  "arquivo": "kobllux_theme (4) (1).py",
+  "origem": "zip",
+  "bytes": 1871,
+  "linhas": 32,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/072_4a85cbf8",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e3f6d32dd70bd3f5fa32eb5cea46093a29a5d906ed2a8d7eab4d6d1bbce266a",
+  "arquivos_chip": [
+   "4a85cbf8a6f1_kobllux_theme_4_1_.py.chip.json",
+   "4a85cbf8a6f1_kobllux_theme_4_1_.py.chip.ascii.txt",
+   "4a85cbf8a6f1_kobllux_theme_4_1_.py.chip.bin",
+   "4a85cbf8a6f1_kobllux_theme_4_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/072_kobllux_theme_4_1"
+ },
+ {
+  "n": 73,
+  "arquivo": "kobllux_theme (4).py",
+  "origem": "zip",
+  "bytes": 1871,
+  "linhas": 32,
+  "sha256": "4a85cbf8a6f15721d7a2e4e65c607aa2941a86481ddc4d57151f21778372557a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/073_4a85cbf8",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "4e3f6d32dd70bd3f5fa32eb5cea46093a29a5d906ed2a8d7eab4d6d1bbce266a",
+  "arquivos_chip": [
+   "4a85cbf8a6f1_kobllux_theme_4_.py.chip.json",
+   "4a85cbf8a6f1_kobllux_theme_4_.py.chip.ascii.txt",
+   "4a85cbf8a6f1_kobllux_theme_4_.py.chip.bin",
+   "4a85cbf8a6f1_kobllux_theme_4_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/073_kobllux_theme_4"
+ },
+ {
+  "n": 74,
+  "arquivo": "kobllux_theme (5) (1).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/074_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_5_1_.py.chip.json",
+   "492293881cde_kobllux_theme_5_1_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_5_1_.py.chip.bin",
+   "492293881cde_kobllux_theme_5_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/074_kobllux_theme_5_1"
+ },
+ {
+  "n": 75,
+  "arquivo": "kobllux_theme (5).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/075_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_5_.py.chip.json",
+   "492293881cde_kobllux_theme_5_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_5_.py.chip.bin",
+   "492293881cde_kobllux_theme_5_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/075_kobllux_theme_5"
+ },
+ {
+  "n": 76,
+  "arquivo": "kobllux_theme (6) (1).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/076_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_6_1_.py.chip.json",
+   "492293881cde_kobllux_theme_6_1_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_6_1_.py.chip.bin",
+   "492293881cde_kobllux_theme_6_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/076_kobllux_theme_6_1"
+ },
+ {
+  "n": 77,
+  "arquivo": "kobllux_theme (6).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/077_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_6_.py.chip.json",
+   "492293881cde_kobllux_theme_6_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_6_.py.chip.bin",
+   "492293881cde_kobllux_theme_6_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/077_kobllux_theme_6"
+ },
+ {
+  "n": 78,
+  "arquivo": "kobllux_theme (7) (1).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/078_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_7_1_.py.chip.json",
+   "492293881cde_kobllux_theme_7_1_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_7_1_.py.chip.bin",
+   "492293881cde_kobllux_theme_7_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/078_kobllux_theme_7_1"
+ },
+ {
+  "n": 79,
+  "arquivo": "kobllux_theme (7).py",
+  "origem": "zip",
+  "bytes": 1274,
+  "linhas": 48,
+  "sha256": "492293881cdef6f09e544781290b53c89b05b2df66fdb3757927fba32fe9da8c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/079_49229388",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e836adf6dbb3a8a707cbc5e6a6129dd6c3bfe2a538212c0009f961496de484b4",
+  "arquivos_chip": [
+   "492293881cde_kobllux_theme_7_.py.chip.json",
+   "492293881cde_kobllux_theme_7_.py.chip.ascii.txt",
+   "492293881cde_kobllux_theme_7_.py.chip.bin",
+   "492293881cde_kobllux_theme_7_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/079_kobllux_theme_7"
+ },
+ {
+  "n": 80,
+  "arquivo": "kobllux_theme (8) (1).py",
+  "origem": "zip",
+  "bytes": 9280,
+  "linhas": 221,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/080_3682c91b",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cd189dbe673f4182695b68053c84df03e977c79ce9d5f79ce0b6c9d8df8f01a9",
+  "arquivos_chip": [
+   "3682c91b8fec_kobllux_theme_8_1_.py.chip.json",
+   "3682c91b8fec_kobllux_theme_8_1_.py.chip.ascii.txt",
+   "3682c91b8fec_kobllux_theme_8_1_.py.chip.bin",
+   "3682c91b8fec_kobllux_theme_8_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/080_kobllux_theme_8_1"
+ },
+ {
+  "n": 81,
+  "arquivo": "kobllux_theme (8).py",
+  "origem": "zip",
+  "bytes": 9280,
+  "linhas": 221,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/081_3682c91b",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cd189dbe673f4182695b68053c84df03e977c79ce9d5f79ce0b6c9d8df8f01a9",
+  "arquivos_chip": [
+   "3682c91b8fec_kobllux_theme_8_.py.chip.json",
+   "3682c91b8fec_kobllux_theme_8_.py.chip.ascii.txt",
+   "3682c91b8fec_kobllux_theme_8_.py.chip.bin",
+   "3682c91b8fec_kobllux_theme_8_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/081_kobllux_theme_8"
+ },
+ {
+  "n": 82,
+  "arquivo": "kobllux_theme (9) (1).py",
+  "origem": "zip",
+  "bytes": 9280,
+  "linhas": 221,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/082_3682c91b",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cd189dbe673f4182695b68053c84df03e977c79ce9d5f79ce0b6c9d8df8f01a9",
+  "arquivos_chip": [
+   "3682c91b8fec_kobllux_theme_9_1_.py.chip.json",
+   "3682c91b8fec_kobllux_theme_9_1_.py.chip.ascii.txt",
+   "3682c91b8fec_kobllux_theme_9_1_.py.chip.bin",
+   "3682c91b8fec_kobllux_theme_9_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/082_kobllux_theme_9_1"
+ },
+ {
+  "n": 83,
+  "arquivo": "kobllux_theme (9).py",
+  "origem": "zip",
+  "bytes": 9280,
+  "linhas": 221,
+  "sha256": "3682c91b8fec9d19aa3c9548333bd9078ec1142ce88f8dad6805055612e02b64",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/083_3682c91b",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cd189dbe673f4182695b68053c84df03e977c79ce9d5f79ce0b6c9d8df8f01a9",
+  "arquivos_chip": [
+   "3682c91b8fec_kobllux_theme_9_.py.chip.json",
+   "3682c91b8fec_kobllux_theme_9_.py.chip.ascii.txt",
+   "3682c91b8fec_kobllux_theme_9_.py.chip.bin",
+   "3682c91b8fec_kobllux_theme_9_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/083_kobllux_theme_9"
+ },
+ {
+  "n": 84,
+  "arquivo": "kobllux_veeb_story (1) (1).py",
+  "origem": "zip",
+  "bytes": 17672,
+  "linhas": 498,
+  "sha256": "ebd26a8c64e917d5783c714e06cc17841c1d82c9677f8866f4b3647aeb7af035",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/084_ebd26a8c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f8aeebf603aa7206fde466e1a05ce169c12964bee3ad799a841fbc636b76ef9a",
+  "arquivos_chip": [
+   "ebd26a8c64e9_kobllux_veeb_story_1_1_.py.chip.json",
+   "ebd26a8c64e9_kobllux_veeb_story_1_1_.py.chip.ascii.txt",
+   "ebd26a8c64e9_kobllux_veeb_story_1_1_.py.chip.bin",
+   "ebd26a8c64e9_kobllux_veeb_story_1_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/084_kobllux_veeb_story_1_1"
+ },
+ {
+  "n": 85,
+  "arquivo": "kobllux_veeb_story (1).py",
+  "origem": "zip",
+  "bytes": 17672,
+  "linhas": 498,
+  "sha256": "ebd26a8c64e917d5783c714e06cc17841c1d82c9677f8866f4b3647aeb7af035",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/085_ebd26a8c",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f8aeebf603aa7206fde466e1a05ce169c12964bee3ad799a841fbc636b76ef9a",
+  "arquivos_chip": [
+   "ebd26a8c64e9_kobllux_veeb_story_1_.py.chip.json",
+   "ebd26a8c64e9_kobllux_veeb_story_1_.py.chip.ascii.txt",
+   "ebd26a8c64e9_kobllux_veeb_story_1_.py.chip.bin",
+   "ebd26a8c64e9_kobllux_veeb_story_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/085_kobllux_veeb_story_1"
+ },
+ {
+  "n": 86,
+  "arquivo": "kobllux_veeb_story (10) (1).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/086_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_10_1_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_10_1_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_10_1_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_10_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/086_kobllux_veeb_story_10_1"
+ },
+ {
+  "n": 87,
+  "arquivo": "kobllux_veeb_story (10).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/087_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_10_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_10_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_10_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_10_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/087_kobllux_veeb_story_10"
+ },
+ {
+  "n": 88,
+  "arquivo": "kobllux_veeb_story (11) (1).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/088_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_11_1_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_11_1_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_11_1_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_11_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/088_kobllux_veeb_story_11_1"
+ },
+ {
+  "n": 89,
+  "arquivo": "kobllux_veeb_story (11).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/089_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_11_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_11_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_11_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_11_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/089_kobllux_veeb_story_11"
+ },
+ {
+  "n": 90,
+  "arquivo": "kobllux_veeb_story (12) (1).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/090_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_12_1_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_12_1_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_12_1_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_12_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/090_kobllux_veeb_story_12_1"
+ },
+ {
+  "n": 91,
+  "arquivo": "kobllux_veeb_story (12).py",
+  "origem": "zip",
+  "bytes": 19085,
+  "linhas": 525,
+  "sha256": "cb3c430a6d1583262d1f30e3e358774d95e209aad3eec648f0ce3c13cdba1aaf",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/091_cb3c430a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "a8fdfcea0baa5737acfc96ff3945ee6fdeedccaf66a2d3e1b0cd400e33d006ff",
+  "arquivos_chip": [
+   "cb3c430a6d15_kobllux_veeb_story_12_.py.chip.json",
+   "cb3c430a6d15_kobllux_veeb_story_12_.py.chip.ascii.txt",
+   "cb3c430a6d15_kobllux_veeb_story_12_.py.chip.bin",
+   "cb3c430a6d15_kobllux_veeb_story_12_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/091_kobllux_veeb_story_12"
+ },
+ {
+  "n": 92,
+  "arquivo": "kobllux_veeb_story (13) (1).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/092_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_13_1_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_13_1_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_13_1_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_13_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/092_kobllux_veeb_story_13_1"
+ },
+ {
+  "n": 93,
+  "arquivo": "kobllux_veeb_story (13).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/093_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_13_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_13_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_13_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_13_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/093_kobllux_veeb_story_13"
+ },
+ {
+  "n": 94,
+  "arquivo": "kobllux_veeb_story (14) (1).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/094_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_14_1_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_14_1_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_14_1_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_14_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/094_kobllux_veeb_story_14_1"
+ },
+ {
+  "n": 95,
+  "arquivo": "kobllux_veeb_story (14).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/095_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_14_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_14_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_14_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_14_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/095_kobllux_veeb_story_14"
+ },
+ {
+  "n": 96,
+  "arquivo": "kobllux_veeb_story (15) (1).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/096_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_15_1_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_15_1_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_15_1_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_15_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/096_kobllux_veeb_story_15_1"
+ },
+ {
+  "n": 97,
+  "arquivo": "kobllux_veeb_story (15).py",
+  "origem": "zip",
+  "bytes": 19717,
+  "linhas": 533,
+  "sha256": "ef7d4176a30d6d4f402b556c5b0e2e7eb35035d2aa2079aba5a5c0de30877717",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/097_ef7d4176",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "94ce36e6cde94d8a5dfac3c577847e1d3aadb57eecd883f4b78dc808c74a083e",
+  "arquivos_chip": [
+   "ef7d4176a30d_kobllux_veeb_story_15_.py.chip.json",
+   "ef7d4176a30d_kobllux_veeb_story_15_.py.chip.ascii.txt",
+   "ef7d4176a30d_kobllux_veeb_story_15_.py.chip.bin",
+   "ef7d4176a30d_kobllux_veeb_story_15_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/097_kobllux_veeb_story_15"
+ },
+ {
+  "n": 98,
+  "arquivo": "kobllux_veeb_story (16) (1).py",
+  "origem": "zip",
+  "bytes": 5230,
+  "linhas": 115,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/098_23614db5",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "0179710277f4e213e9ac1e0c3422c00bee76dc467ebed534df3f3a03f4d5b578",
+  "arquivos_chip": [
+   "23614db5e5a8_kobllux_veeb_story_16_1_.py.chip.json",
+   "23614db5e5a8_kobllux_veeb_story_16_1_.py.chip.ascii.txt",
+   "23614db5e5a8_kobllux_veeb_story_16_1_.py.chip.bin",
+   "23614db5e5a8_kobllux_veeb_story_16_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/098_kobllux_veeb_story_16_1"
+ },
+ {
+  "n": 99,
+  "arquivo": "kobllux_veeb_story (16).py",
+  "origem": "zip",
+  "bytes": 5230,
+  "linhas": 115,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/099_23614db5",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "0179710277f4e213e9ac1e0c3422c00bee76dc467ebed534df3f3a03f4d5b578",
+  "arquivos_chip": [
+   "23614db5e5a8_kobllux_veeb_story_16_.py.chip.json",
+   "23614db5e5a8_kobllux_veeb_story_16_.py.chip.ascii.txt",
+   "23614db5e5a8_kobllux_veeb_story_16_.py.chip.bin",
+   "23614db5e5a8_kobllux_veeb_story_16_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/099_kobllux_veeb_story_16"
+ },
+ {
+  "n": 100,
+  "arquivo": "kobllux_veeb_story (17) (1).py",
+  "origem": "zip",
+  "bytes": 5230,
+  "linhas": 115,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/100_23614db5",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "0179710277f4e213e9ac1e0c3422c00bee76dc467ebed534df3f3a03f4d5b578",
+  "arquivos_chip": [
+   "23614db5e5a8_kobllux_veeb_story_17_1_.py.chip.json",
+   "23614db5e5a8_kobllux_veeb_story_17_1_.py.chip.ascii.txt",
+   "23614db5e5a8_kobllux_veeb_story_17_1_.py.chip.bin",
+   "23614db5e5a8_kobllux_veeb_story_17_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/100_kobllux_veeb_story_17_1"
+ },
+ {
+  "n": 101,
+  "arquivo": "kobllux_veeb_story (17).py",
+  "origem": "zip",
+  "bytes": 5230,
+  "linhas": 115,
+  "sha256": "23614db5e5a89ffa3946957944b90ff86e48fe139db87ae0a2e29c92502fd721",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/101_23614db5",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "0179710277f4e213e9ac1e0c3422c00bee76dc467ebed534df3f3a03f4d5b578",
+  "arquivos_chip": [
+   "23614db5e5a8_kobllux_veeb_story_17_.py.chip.json",
+   "23614db5e5a8_kobllux_veeb_story_17_.py.chip.ascii.txt",
+   "23614db5e5a8_kobllux_veeb_story_17_.py.chip.bin",
+   "23614db5e5a8_kobllux_veeb_story_17_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/101_kobllux_veeb_story_17"
+ },
+ {
+  "n": 102,
+  "arquivo": "kobllux_veeb_story (18) (1).py",
+  "origem": "zip",
+  "bytes": 4764,
+  "linhas": 105,
+  "sha256": "608c60909fee2f147993d798dabba80562bf835b3dcf7d3fa77eb680c2e84b5b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/102_608c6090",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e703ab613ed7da933a76118321860efbcf627f2f3ba904d5dbdd6ae1376e3d48",
+  "arquivos_chip": [
+   "608c60909fee_kobllux_veeb_story_18_1_.py.chip.json",
+   "608c60909fee_kobllux_veeb_story_18_1_.py.chip.ascii.txt",
+   "608c60909fee_kobllux_veeb_story_18_1_.py.chip.bin",
+   "608c60909fee_kobllux_veeb_story_18_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/102_kobllux_veeb_story_18_1"
+ },
+ {
+  "n": 103,
+  "arquivo": "kobllux_veeb_story (18).py",
+  "origem": "zip",
+  "bytes": 4764,
+  "linhas": 105,
+  "sha256": "608c60909fee2f147993d798dabba80562bf835b3dcf7d3fa77eb680c2e84b5b",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/103_608c6090",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "e703ab613ed7da933a76118321860efbcf627f2f3ba904d5dbdd6ae1376e3d48",
+  "arquivos_chip": [
+   "608c60909fee_kobllux_veeb_story_18_.py.chip.json",
+   "608c60909fee_kobllux_veeb_story_18_.py.chip.ascii.txt",
+   "608c60909fee_kobllux_veeb_story_18_.py.chip.bin",
+   "608c60909fee_kobllux_veeb_story_18_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/103_kobllux_veeb_story_18"
+ },
+ {
+  "n": 104,
+  "arquivo": "kobllux_veeb_story (19).py",
+  "origem": "zip",
+  "bytes": 9107,
+  "linhas": 281,
+  "sha256": "78c71945ed2829a51688ca90b102457294ced3d72d332e3e3f5526cd0c83e142",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/104_78c71945",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "efaff64a683b174c37d78586e29aa598c7626263edcc423312d9cc50a2307125",
+  "arquivos_chip": [
+   "78c71945ed28_kobllux_veeb_story_19_.py.chip.json",
+   "78c71945ed28_kobllux_veeb_story_19_.py.chip.ascii.txt",
+   "78c71945ed28_kobllux_veeb_story_19_.py.chip.bin",
+   "78c71945ed28_kobllux_veeb_story_19_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/104_kobllux_veeb_story_19"
+ },
+ {
+  "n": 105,
+  "arquivo": "kobllux_veeb_story (2) (1).py",
+  "origem": "zip",
+  "bytes": 9866,
+  "linhas": 303,
+  "sha256": "d206d121b3f85bb072516e664f4ad3e94fbcfa71c8804c07626345fd25a0ab24",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/105_d206d121",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "652373b9642bef0a26a849d400b53f44e6edf3c69a2538e95141f919cd328ae3",
+  "arquivos_chip": [
+   "d206d121b3f8_kobllux_veeb_story_2_1_.py.chip.json",
+   "d206d121b3f8_kobllux_veeb_story_2_1_.py.chip.ascii.txt",
+   "d206d121b3f8_kobllux_veeb_story_2_1_.py.chip.bin",
+   "d206d121b3f8_kobllux_veeb_story_2_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/105_kobllux_veeb_story_2_1"
+ },
+ {
+  "n": 106,
+  "arquivo": "kobllux_veeb_story (2).py",
+  "origem": "zip",
+  "bytes": 9866,
+  "linhas": 303,
+  "sha256": "d206d121b3f85bb072516e664f4ad3e94fbcfa71c8804c07626345fd25a0ab24",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/106_d206d121",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "652373b9642bef0a26a849d400b53f44e6edf3c69a2538e95141f919cd328ae3",
+  "arquivos_chip": [
+   "d206d121b3f8_kobllux_veeb_story_2_.py.chip.json",
+   "d206d121b3f8_kobllux_veeb_story_2_.py.chip.ascii.txt",
+   "d206d121b3f8_kobllux_veeb_story_2_.py.chip.bin",
+   "d206d121b3f8_kobllux_veeb_story_2_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/106_kobllux_veeb_story_2"
+ },
+ {
+  "n": 107,
+  "arquivo": "kobllux_veeb_story (3) (1).py",
+  "origem": "zip",
+  "bytes": 14163,
+  "linhas": 406,
+  "sha256": "0bc93231cd1a7828f247e6e4e6314f5523cd701d994a3a94defd8010b930a15f",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/107_0bc93231",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f22320ffe6b6b23a2f0625425c5895d80507bd1b183732efc5914aa1e48b4d55",
+  "arquivos_chip": [
+   "0bc93231cd1a_kobllux_veeb_story_3_1_.py.chip.json",
+   "0bc93231cd1a_kobllux_veeb_story_3_1_.py.chip.ascii.txt",
+   "0bc93231cd1a_kobllux_veeb_story_3_1_.py.chip.bin",
+   "0bc93231cd1a_kobllux_veeb_story_3_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/107_kobllux_veeb_story_3_1"
+ },
+ {
+  "n": 108,
+  "arquivo": "kobllux_veeb_story (3).py",
+  "origem": "zip",
+  "bytes": 14163,
+  "linhas": 406,
+  "sha256": "0bc93231cd1a7828f247e6e4e6314f5523cd701d994a3a94defd8010b930a15f",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/108_0bc93231",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "f22320ffe6b6b23a2f0625425c5895d80507bd1b183732efc5914aa1e48b4d55",
+  "arquivos_chip": [
+   "0bc93231cd1a_kobllux_veeb_story_3_.py.chip.json",
+   "0bc93231cd1a_kobllux_veeb_story_3_.py.chip.ascii.txt",
+   "0bc93231cd1a_kobllux_veeb_story_3_.py.chip.bin",
+   "0bc93231cd1a_kobllux_veeb_story_3_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/108_kobllux_veeb_story_3"
+ },
+ {
+  "n": 109,
+  "arquivo": "kobllux_veeb_story (4) (1).py",
+  "origem": "zip",
+  "bytes": 14414,
+  "linhas": 412,
+  "sha256": "d65dce2664a7d7539eaaac4224db5a8b542efce8216406f559a290ff2c46e6dd",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/109_d65dce26",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "83907487a8ca300e8213748b2bb9276c66e0c8e039d249443e1178f97e3c1a8f",
+  "arquivos_chip": [
+   "d65dce2664a7_kobllux_veeb_story_4_1_.py.chip.json",
+   "d65dce2664a7_kobllux_veeb_story_4_1_.py.chip.ascii.txt",
+   "d65dce2664a7_kobllux_veeb_story_4_1_.py.chip.bin",
+   "d65dce2664a7_kobllux_veeb_story_4_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/109_kobllux_veeb_story_4_1"
+ },
+ {
+  "n": 110,
+  "arquivo": "kobllux_veeb_story (4).py",
+  "origem": "zip",
+  "bytes": 14414,
+  "linhas": 412,
+  "sha256": "d65dce2664a7d7539eaaac4224db5a8b542efce8216406f559a290ff2c46e6dd",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/110_d65dce26",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "83907487a8ca300e8213748b2bb9276c66e0c8e039d249443e1178f97e3c1a8f",
+  "arquivos_chip": [
+   "d65dce2664a7_kobllux_veeb_story_4_.py.chip.json",
+   "d65dce2664a7_kobllux_veeb_story_4_.py.chip.ascii.txt",
+   "d65dce2664a7_kobllux_veeb_story_4_.py.chip.bin",
+   "d65dce2664a7_kobllux_veeb_story_4_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/110_kobllux_veeb_story_4"
+ },
+ {
+  "n": 111,
+  "arquivo": "kobllux_veeb_story (5) (1).py",
+  "origem": "zip",
+  "bytes": 15909,
+  "linhas": 465,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/111_5462827e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "dfdd8b0f712772b9ac091e149a5175b918c4468badf89631916a9d22b1b31d6a",
+  "arquivos_chip": [
+   "5462827e94f6_kobllux_veeb_story_5_1_.py.chip.json",
+   "5462827e94f6_kobllux_veeb_story_5_1_.py.chip.ascii.txt",
+   "5462827e94f6_kobllux_veeb_story_5_1_.py.chip.bin",
+   "5462827e94f6_kobllux_veeb_story_5_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/111_kobllux_veeb_story_5_1"
+ },
+ {
+  "n": 112,
+  "arquivo": "kobllux_veeb_story (5).py",
+  "origem": "zip",
+  "bytes": 15909,
+  "linhas": 465,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/112_5462827e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "dfdd8b0f712772b9ac091e149a5175b918c4468badf89631916a9d22b1b31d6a",
+  "arquivos_chip": [
+   "5462827e94f6_kobllux_veeb_story_5_.py.chip.json",
+   "5462827e94f6_kobllux_veeb_story_5_.py.chip.ascii.txt",
+   "5462827e94f6_kobllux_veeb_story_5_.py.chip.bin",
+   "5462827e94f6_kobllux_veeb_story_5_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/112_kobllux_veeb_story_5"
+ },
+ {
+  "n": 113,
+  "arquivo": "kobllux_veeb_story (6) (1).py",
+  "origem": "zip",
+  "bytes": 15909,
+  "linhas": 465,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/113_5462827e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "dfdd8b0f712772b9ac091e149a5175b918c4468badf89631916a9d22b1b31d6a",
+  "arquivos_chip": [
+   "5462827e94f6_kobllux_veeb_story_6_1_.py.chip.json",
+   "5462827e94f6_kobllux_veeb_story_6_1_.py.chip.ascii.txt",
+   "5462827e94f6_kobllux_veeb_story_6_1_.py.chip.bin",
+   "5462827e94f6_kobllux_veeb_story_6_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/113_kobllux_veeb_story_6_1"
+ },
+ {
+  "n": 114,
+  "arquivo": "kobllux_veeb_story (6).py",
+  "origem": "zip",
+  "bytes": 15909,
+  "linhas": 465,
+  "sha256": "5462827e94f6f72e102793614deac2d3616548f93caaea28d425a082de37f5ce",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/114_5462827e",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "dfdd8b0f712772b9ac091e149a5175b918c4468badf89631916a9d22b1b31d6a",
+  "arquivos_chip": [
+   "5462827e94f6_kobllux_veeb_story_6_.py.chip.json",
+   "5462827e94f6_kobllux_veeb_story_6_.py.chip.ascii.txt",
+   "5462827e94f6_kobllux_veeb_story_6_.py.chip.bin",
+   "5462827e94f6_kobllux_veeb_story_6_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/114_kobllux_veeb_story_6"
+ },
+ {
+  "n": 115,
+  "arquivo": "kobllux_veeb_story (7) (1).py",
+  "origem": "zip",
+  "bytes": 18299,
+  "linhas": 515,
+  "sha256": "b1c91905b7947d0193484eea67325601843f7f89ae4a05222c24e3222e7b748a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/115_b1c91905",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "32f0bc990f05bc70d645a9d38a4c7cd57007b99b40b67d810b849a501667d475",
+  "arquivos_chip": [
+   "b1c91905b794_kobllux_veeb_story_7_1_.py.chip.json",
+   "b1c91905b794_kobllux_veeb_story_7_1_.py.chip.ascii.txt",
+   "b1c91905b794_kobllux_veeb_story_7_1_.py.chip.bin",
+   "b1c91905b794_kobllux_veeb_story_7_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/115_kobllux_veeb_story_7_1"
+ },
+ {
+  "n": 116,
+  "arquivo": "kobllux_veeb_story (7).py",
+  "origem": "zip",
+  "bytes": 18299,
+  "linhas": 515,
+  "sha256": "b1c91905b7947d0193484eea67325601843f7f89ae4a05222c24e3222e7b748a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/116_b1c91905",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "32f0bc990f05bc70d645a9d38a4c7cd57007b99b40b67d810b849a501667d475",
+  "arquivos_chip": [
+   "b1c91905b794_kobllux_veeb_story_7_.py.chip.json",
+   "b1c91905b794_kobllux_veeb_story_7_.py.chip.ascii.txt",
+   "b1c91905b794_kobllux_veeb_story_7_.py.chip.bin",
+   "b1c91905b794_kobllux_veeb_story_7_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/116_kobllux_veeb_story_7"
+ },
+ {
+  "n": 117,
+  "arquivo": "kobllux_veeb_story (8) (1).py",
+  "origem": "zip",
+  "bytes": 18508,
+  "linhas": 516,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/117_b74867b7",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "881cb3ff28bc37103a1357e0bd42cb5ee9160d1b93ad48782fa72e3e5a4b6e53",
+  "arquivos_chip": [
+   "b74867b73ff4_kobllux_veeb_story_8_1_.py.chip.json",
+   "b74867b73ff4_kobllux_veeb_story_8_1_.py.chip.ascii.txt",
+   "b74867b73ff4_kobllux_veeb_story_8_1_.py.chip.bin",
+   "b74867b73ff4_kobllux_veeb_story_8_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/117_kobllux_veeb_story_8_1"
+ },
+ {
+  "n": 118,
+  "arquivo": "kobllux_veeb_story (8) (2).py",
+  "origem": "zip",
+  "bytes": 18508,
+  "linhas": 516,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/118_b74867b7",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "881cb3ff28bc37103a1357e0bd42cb5ee9160d1b93ad48782fa72e3e5a4b6e53",
+  "arquivos_chip": [
+   "b74867b73ff4_kobllux_veeb_story_8_2_.py.chip.json",
+   "b74867b73ff4_kobllux_veeb_story_8_2_.py.chip.ascii.txt",
+   "b74867b73ff4_kobllux_veeb_story_8_2_.py.chip.bin",
+   "b74867b73ff4_kobllux_veeb_story_8_2_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/118_kobllux_veeb_story_8_2"
+ },
+ {
+  "n": 119,
+  "arquivo": "kobllux_veeb_story (8).py",
+  "origem": "zip",
+  "bytes": 18508,
+  "linhas": 516,
+  "sha256": "b74867b73ff4a29d2b62305e2cda31636a8235efdfeaf6457bddd43dcda0f16c",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/119_b74867b7",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "881cb3ff28bc37103a1357e0bd42cb5ee9160d1b93ad48782fa72e3e5a4b6e53",
+  "arquivos_chip": [
+   "b74867b73ff4_kobllux_veeb_story_8_.py.chip.json",
+   "b74867b73ff4_kobllux_veeb_story_8_.py.chip.ascii.txt",
+   "b74867b73ff4_kobllux_veeb_story_8_.py.chip.bin",
+   "b74867b73ff4_kobllux_veeb_story_8_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/119_kobllux_veeb_story_8"
+ },
+ {
+  "n": 120,
+  "arquivo": "kobllux_veeb_story (9) (1).py",
+  "origem": "zip",
+  "bytes": 19059,
+  "linhas": 525,
+  "sha256": "3df4147d0885069d79e31fa7683bdb7ee00fb2625cd53a315b907753dadfacfb",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/120_3df4147d",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "2b90fc9c6e43d8f44f374dadc9eaedb09261eaf156e1ba6f6d8be866a5b21d74",
+  "arquivos_chip": [
+   "3df4147d0885_kobllux_veeb_story_9_1_.py.chip.json",
+   "3df4147d0885_kobllux_veeb_story_9_1_.py.chip.ascii.txt",
+   "3df4147d0885_kobllux_veeb_story_9_1_.py.chip.bin",
+   "3df4147d0885_kobllux_veeb_story_9_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/120_kobllux_veeb_story_9_1"
+ },
+ {
+  "n": 121,
+  "arquivo": "kobllux_veeb_story (9).py",
+  "origem": "zip",
+  "bytes": 19059,
+  "linhas": 525,
+  "sha256": "3df4147d0885069d79e31fa7683bdb7ee00fb2625cd53a315b907753dadfacfb",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 3
+  },
+  "pasta_rodagem": "rodagem/121_3df4147d",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "2b90fc9c6e43d8f44f374dadc9eaedb09261eaf156e1ba6f6d8be866a5b21d74",
+  "arquivos_chip": [
+   "3df4147d0885_kobllux_veeb_story_9_.py.chip.json",
+   "3df4147d0885_kobllux_veeb_story_9_.py.chip.ascii.txt",
+   "3df4147d0885_kobllux_veeb_story_9_.py.chip.bin",
+   "3df4147d0885_kobllux_veeb_story_9_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/121_kobllux_veeb_story_9"
+ },
+ {
+  "n": 122,
+  "arquivo": "tetra_fractal (1).py",
+  "origem": "zip",
+  "bytes": 6168,
+  "linhas": 182,
+  "sha256": "c69010caa307c54e1521ca6b714d4d4e539fd5a0b9a8c6856d43039e5043003a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/122_c69010ca",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "783926cb301f4a6657e68168ad634ff573d0a8498f262c56e652d23dc4e99d9a",
+  "arquivos_chip": [
+   "c69010caa307_tetra_fractal_1_.py.chip.json",
+   "c69010caa307_tetra_fractal_1_.py.chip.ascii.txt",
+   "c69010caa307_tetra_fractal_1_.py.chip.bin",
+   "c69010caa307_tetra_fractal_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/122_tetra_fractal_1"
+ },
+ {
+  "n": 123,
+  "arquivo": "veeb_model (1).py",
+  "origem": "zip",
+  "bytes": 6067,
+  "linhas": 191,
+  "sha256": "1fd4277ab1d8879ea10cf4469c6ab73545fda0ab8944529dc595887dde395374",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/123_1fd4277a",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cadbd5750199c257f742ad53d9aa60e853ea553b1dab32d544a46e32a551cda6",
+  "arquivos_chip": [
+   "1fd4277ab1d8_veeb_model_1_.py.chip.json",
+   "1fd4277ab1d8_veeb_model_1_.py.chip.ascii.txt",
+   "1fd4277ab1d8_veeb_model_1_.py.chip.bin",
+   "1fd4277ab1d8_veeb_model_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/123_veeb_model_1"
+ },
+ {
+  "n": 124,
+  "arquivo": "verbo_agua_codigo (1).py",
+  "origem": "zip",
+  "bytes": 15700,
+  "linhas": 166,
+  "sha256": "7f0f15c2ddb7f28adae39aa56825b166bcf01b51470229fc0277938719596a1a",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/124_7f0f15c2",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "3552f525d093b52c8fcfcc0485d2f52456a5353630a8f0ff4cec95e565cae647",
+  "arquivos_chip": [
+   "7f0f15c2ddb7_verbo_agua_codigo_1_.py.chip.json",
+   "7f0f15c2ddb7_verbo_agua_codigo_1_.py.chip.ascii.txt",
+   "7f0f15c2ddb7_verbo_agua_codigo_1_.py.chip.bin",
+   "7f0f15c2ddb7_verbo_agua_codigo_1_.py.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/124_verbo_agua_codigo_1"
+ },
+ {
+  "n": 125,
+  "arquivo": "≡ƒô£ python A Hist├│ria de V (1).docx",
+  "origem": "zip",
+  "bytes": 0,
+  "linhas": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {},
+  "pasta_rodagem": "rodagem/125_e3b0c442",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6",
+  "arquivos_chip": [
+   "e3b0c44298fc__python_A_Hist_ria_de_V_1_.docx.chip.json",
+   "e3b0c44298fc__python_A_Hist_ria_de_V_1_.docx.chip.ascii.txt",
+   "e3b0c44298fc__python_A_Hist_ria_de_V_1_.docx.chip.bin",
+   "e3b0c44298fc__python_A_Hist_ria_de_V_1_.docx.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/125_python_A_Hist_ria_de_V_1"
+ },
+ {
+  "n": 126,
+  "arquivo": "PYTHON_V.E.E.B_59_26_qrmz.txt",
+  "origem": "txt_solto",
+  "bytes": 82124,
+  "linhas": 2803,
+  "sha256": "e1067500d09a7bbd65c03af0599c286d0761983871a58a3d3f919b4b1a6a1683",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "deltas": [],
+  "hz_no_documento": {
+   "7.83": 9
+  },
+  "pasta_rodagem": "rodagem/126_e1067500",
+  "identidade_motor_conhecido": null,
+  "chip_sha256": "6974927b280e96eb49abcfa3ddb45e48eb5a5a65318a956cf714baea38f4ed27",
+  "arquivos_chip": [
+   "e1067500d09a_PYTHON_V.E.E.B_59_26_qrmz.txt.chip.json",
+   "e1067500d09a_PYTHON_V.E.E.B_59_26_qrmz.txt.chip.ascii.txt",
+   "e1067500d09a_PYTHON_V.E.E.B_59_26_qrmz.txt.chip.bin",
+   "e1067500d09a_PYTHON_V.E.E.B_59_26_qrmz.txt.chip.bits.txt"
+  ],
+  "pacote": "por_arquivo/126_PYTHON_V_E_E_B_59_26_qrmz"
+ }
+]

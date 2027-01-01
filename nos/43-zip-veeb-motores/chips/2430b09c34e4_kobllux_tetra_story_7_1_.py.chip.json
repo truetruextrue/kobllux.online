@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "2430b09c34e4_kobllux_tetra_story_7_1_.py",
+ "data": "2026-12-31T23:53:38.980854+00:00",
+ "sha256_chip": "3cb534405c6863e391b6f5a3a4c1da7c33785d756b83bed9883f10a26376fbc1",
+ "membros": [
+  "kobllux_tetra_story (7) (1).py"
+ ],
+ "n_membros": 1,
+ "bytes_total": 8433,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "kobllux_tetra_story (7) (1).py",
+ "origem": "zip",
+ "bytes": 8433,
+ "linhas": 223,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}
