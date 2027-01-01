@@ -1,0 +1,31 @@
+{
+  "timestamp": "2027-01-01T00:00:56.167728",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/todo_junto",
+  "direct_file": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/todo_junto/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/todo_junto/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 40379,
+    "chars": 1580323,
+    "letters": 876559,
+    "digits": 35351,
+    "spaces": 376009,
+    "punct": 273871,
+    "words": 190795,
+    "avg_chars_per_line": 39.137,
+    "avg_words_per_line": 4.725,
+    "avg_chars_per_word": 4.877
+  },
+  "mirror": {
+    "lines": 40379,
+    "chars": 1580323,
+    "letters": 876559,
+    "digits": 35351,
+    "spaces": 376009,
+    "punct": 273871,
+    "words": 190795,
+    "avg_chars_per_line": 39.137,
+    "avg_words_per_line": 4.725,
+    "avg_chars_per_word": 4.877
+  },
+  "seal": "∆7"
+}

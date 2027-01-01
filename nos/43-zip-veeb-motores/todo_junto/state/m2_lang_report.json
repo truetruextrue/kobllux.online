@@ -1,0 +1,108 @@
+{
+  "timestamp": "2027-01-01T00:00:56.997989",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/todo_junto",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/todo_junto/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 10107,
+      "es": 4157,
+      "en": 11
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ifargs",
+        "count": 949
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 866
+      },
+      {
+        "ngram": "colorf",
+        "count": 794
+      },
+      {
+        "ngram": "printcolor",
+        "count": 595
+      },
+      {
+        "ngram": "argssilent",
+        "count": 556
+      },
+      {
+        "ngram": "selfgeneric_visit",
+        "count": 555
+      },
+      {
+        "ngram": "selfnode",
+        "count": 534
+      },
+      {
+        "ngram": "actionstore_true",
+        "count": 533
+      },
+      {
+        "ngram": "generic_visitnode",
+        "count": 531
+      },
+      {
+        "ngram": "nodedef",
+        "count": 514
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 10098,
+      "es": 4155,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "sgrafi",
+        "count": 948
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 866
+      },
+      {
+        "ngram": "froloc",
+        "count": 794
+      },
+      {
+        "ngram": "roloctnirp",
+        "count": 595
+      },
+      {
+        "ngram": "tnelissgra",
+        "count": 556
+      },
+      {
+        "ngram": "tisiv_cirenegfles",
+        "count": 555
+      },
+      {
+        "ngram": "flesedon",
+        "count": 551
+      },
+      {
+        "ngram": "edonfles",
+        "count": 534
+      },
+      {
+        "ngram": "eurt_erotsnoitca",
+        "count": 533
+      },
+      {
+        "ngram": "edontisiv_cireneg",
+        "count": 531
+      }
+    ]
+  },
+  "seal": "∆7"
+}
