@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:29.080276",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/011_609d9f66",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/011_609d9f66/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 850,
+      "es": 491,
+      "en": 6
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aágua",
+        "count": 96
+      },
+      {
+        "ngram": "eo",
+        "count": 33
+      },
+      {
+        "ngram": "overbo",
+        "count": 29
+      },
+      {
+        "ngram": "oque",
+        "count": 25
+      },
+      {
+        "ngram": "ea",
+        "count": 19
+      },
+      {
+        "ngram": "águacomo",
+        "count": 17
+      },
+      {
+        "ngram": "verboe",
+        "count": 15
+      },
+      {
+        "ngram": "nocorpo",
+        "count": 14
+      },
+      {
+        "ngram": "éo",
+        "count": 14
+      },
+      {
+        "ngram": "águaé",
+        "count": 14
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 838,
+      "es": 488,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "augáa",
+        "count": 96
+      },
+      {
+        "ngram": "oe",
+        "count": 33
+      },
+      {
+        "ngram": "obrevo",
+        "count": 29
+      },
+      {
+        "ngram": "euqo",
+        "count": 25
+      },
+      {
+        "ngram": "ae",
+        "count": 19
+      },
+      {
+        "ngram": "omocaugá",
+        "count": 17
+      },
+      {
+        "ngram": "eobrev",
+        "count": 15
+      },
+      {
+        "ngram": "oprocon",
+        "count": 14
+      },
+      {
+        "ngram": "oé",
+        "count": 14
+      },
+      {
+        "ngram": "éaugá",
+        "count": 14
+      }
+    ]
+  },
+  "seal": "∆7"
+}

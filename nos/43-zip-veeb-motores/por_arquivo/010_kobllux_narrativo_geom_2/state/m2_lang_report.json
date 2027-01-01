@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:28.907334",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/010_ad91951e",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/010_ad91951e/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 16,
+      "es": 7,
+      "en": 6
+    },
+    "top_bigrams": [
+      {
+        "ngram": "padd_argument",
+        "count": 15
+      },
+      {
+        "ngram": "ifargs",
+        "count": 15
+      },
+      {
+        "ngram": "fwrite",
+        "count": 9
+      },
+      {
+        "ngram": "originreason",
+        "count": 9
+      },
+      {
+        "ngram": "themeorigin",
+        "count": 8
+      },
+      {
+        "ngram": "argssilent",
+        "count": 8
+      },
+      {
+        "ngram": "ff",
+        "count": 7
+      },
+      {
+        "ngram": "writef",
+        "count": 7
+      },
+      {
+        "ngram": "actionstore_true",
+        "count": 7
+      },
+      {
+        "ngram": "orargs",
+        "count": 7
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 10,
+      "es": 6,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 15
+      },
+      {
+        "ngram": "sgrafi",
+        "count": 15
+      },
+      {
+        "ngram": "etirwf",
+        "count": 9
+      },
+      {
+        "ngram": "nosaernigiro",
+        "count": 9
+      },
+      {
+        "ngram": "nigiroemeht",
+        "count": 8
+      },
+      {
+        "ngram": "tnelissgra",
+        "count": 8
+      },
+      {
+        "ngram": "fetirw",
+        "count": 7
+      },
+      {
+        "ngram": "eurt_erotsnoitca",
+        "count": 7
+      },
+      {
+        "ngram": "sgraro",
+        "count": 7
+      },
+      {
+        "ngram": "artettsil",
+        "count": 6
+      }
+    ]
+  },
+  "seal": "∆7"
+}
