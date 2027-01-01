@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:27.688977",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/002_3bdfaa6a",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/002_3bdfaa6a/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 123,
+      "es": 55,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "secoesappend",
+        "count": 20
+      },
+      {
+        "ngram": "appendsecao",
+        "count": 20
+      },
+      {
+        "ngram": "éo",
+        "count": 7
+      },
+      {
+        "ngram": "ocorpo",
+        "count": 6
+      },
+      {
+        "ngram": "doverbo",
+        "count": 5
+      },
+      {
+        "ngram": "códicevivo",
+        "count": 3
+      },
+      {
+        "ngram": "listsecao",
+        "count": 3
+      },
+      {
+        "ngram": "ocódice",
+        "count": 3
+      },
+      {
+        "ngram": "fitlux",
+        "count": 3
+      },
+      {
+        "ngram": "dedeus",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 112,
+      "es": 53,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "oacesdneppa",
+        "count": 20
+      },
+      {
+        "ngram": "dneppaseoces",
+        "count": 20
+      },
+      {
+        "ngram": "oé",
+        "count": 7
+      },
+      {
+        "ngram": "oproco",
+        "count": 6
+      },
+      {
+        "ngram": "obrevod",
+        "count": 5
+      },
+      {
+        "ngram": "ovivecidóc",
+        "count": 3
+      },
+      {
+        "ngram": "oacestsil",
+        "count": 3
+      },
+      {
+        "ngram": "ecidóco",
+        "count": 3
+      },
+      {
+        "ngram": "sueded",
+        "count": 3
+      },
+      {
+        "ngram": "xultif",
+        "count": 3
+      }
+    ]
+  },
+  "seal": "∆7"
+}

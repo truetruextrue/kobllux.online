@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "c69010caa307_tetra_fractal_1_.py",
+ "data": "2026-12-31T23:53:50.923296+00:00",
+ "sha256_chip": "783926cb301f4a6657e68168ad634ff573d0a8498f262c56e652d23dc4e99d9a",
+ "membros": [
+  "tetra_fractal (1).py"
+ ],
+ "n_membros": 1,
+ "bytes_total": 6168,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "tetra_fractal (1).py",
+ "origem": "zip",
+ "bytes": 6168,
+ "linhas": 182,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

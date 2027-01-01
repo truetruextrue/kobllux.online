@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:46.776612",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/104_78c71945",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/104_78c71945/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 99,
+      "es": 34,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ve",
+        "count": 6
+      },
+      {
+        "ngram": "ee",
+        "count": 6
+      },
+      {
+        "ngram": "eb",
+        "count": 6
+      },
+      {
+        "ngram": "36",
+        "count": 5
+      },
+      {
+        "ngram": "69",
+        "count": 5
+      },
+      {
+        "ngram": "dictstr",
+        "count": 5
+      },
+      {
+        "ngram": "nomestr",
+        "count": 4
+      },
+      {
+        "ngram": "idadeint",
+        "count": 4
+      },
+      {
+        "ngram": "micromeso",
+        "count": 4
+      },
+      {
+        "ngram": "dataclassfrozen",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 88,
+      "es": 31,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "be",
+        "count": 6
+      },
+      {
+        "ngram": "ee",
+        "count": 6
+      },
+      {
+        "ngram": "ev",
+        "count": 6
+      },
+      {
+        "ngram": "96",
+        "count": 5
+      },
+      {
+        "ngram": "63",
+        "count": 5
+      },
+      {
+        "ngram": "rtstcid",
+        "count": 5
+      },
+      {
+        "ngram": "rtsemon",
+        "count": 4
+      },
+      {
+        "ngram": "tniedadi",
+        "count": 4
+      },
+      {
+        "ngram": "lifreplifrep",
+        "count": 4
+      },
+      {
+        "ngram": "rarranf",
+        "count": 4
+      }
+    ]
+  },
+  "seal": "∆7"
+}

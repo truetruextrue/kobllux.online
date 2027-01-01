@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T23:53:47.795070",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/112_5462827e",
+  "direct_file": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/112_5462827e/state/espelho_input.txt",
+  "mirror_file": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/112_5462827e/state/espelho_mirror.txt",
+  "direct": {
+    "lines": 465,
+    "chars": 15729,
+    "letters": 8463,
+    "digits": 273,
+    "spaces": 3827,
+    "punct": 3036,
+    "words": 1767,
+    "avg_chars_per_line": 33.826,
+    "avg_words_per_line": 3.8,
+    "avg_chars_per_word": 5.018
+  },
+  "mirror": {
+    "lines": 465,
+    "chars": 15728,
+    "letters": 8463,
+    "digits": 273,
+    "spaces": 3826,
+    "punct": 3036,
+    "words": 1767,
+    "avg_chars_per_line": 33.824,
+    "avg_words_per_line": 3.8,
+    "avg_chars_per_word": 5.018
+  },
+  "seal": "∆7"
+}

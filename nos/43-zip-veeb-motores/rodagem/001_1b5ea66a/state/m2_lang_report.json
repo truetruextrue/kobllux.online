@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-12-31T23:53:27.992909",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/001_1b5ea66a",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/001_1b5ea66a/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 2,
+      "es": 2,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "scriptprincipal",
+        "count": 1
+      },
+      {
+        "ngram": "principalcom",
+        "count": 1
+      },
+      {
+        "ngram": "comlógica",
+        "count": 1
+      },
+      {
+        "ngram": "lógicatrinitária",
+        "count": 1
+      },
+      {
+        "ngram": "trinitáriaintegrada",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 2,
+      "es": 2,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "adargetniairátinirt",
+        "count": 1
+      },
+      {
+        "ngram": "airátinirtacigól",
+        "count": 1
+      },
+      {
+        "ngram": "acigólmoc",
+        "count": 1
+      },
+      {
+        "ngram": "moclapicnirp",
+        "count": 1
+      },
+      {
+        "ngram": "lapicnirptpircs",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

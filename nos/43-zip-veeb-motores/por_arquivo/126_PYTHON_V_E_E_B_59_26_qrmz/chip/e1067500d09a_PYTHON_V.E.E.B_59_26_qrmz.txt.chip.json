@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "e1067500d09a_PYTHON_V.E.E.B_59_26_qrmz.txt",
+ "data": "2026-12-31T23:53:51.599951+00:00",
+ "sha256_chip": "6974927b280e96eb49abcfa3ddb45e48eb5a5a65318a956cf714baea38f4ed27",
+ "membros": [
+  "PYTHON_V.E.E.B_59_26_qrmz.txt"
+ ],
+ "n_membros": 1,
+ "bytes_total": 82124,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "PYTHON_V.E.E.B_59_26_qrmz.txt",
+ "origem": "txt_solto",
+ "bytes": 82124,
+ "linhas": 2803,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

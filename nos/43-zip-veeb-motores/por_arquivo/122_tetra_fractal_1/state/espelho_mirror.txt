@@ -1,0 +1,182 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+)ocinôtalP odilóS • ordearteT( anirT esaB edimâriP — LATCARF
+.)edadnirt( ralugnairt esab moc )latcarf edimârip( nordeharteT iksnipreiS o areG
+ordeartet 1 :0 levíN -
+)aruturtse an aoce 9-6-3 otnemahlepseotua( seronem sordeartet n^4 :n levíN -
+
+:sadíaS
+etnemadarapes odatropxe é ordeartet-bus adac :)odipár( ordeartet rop JBO )1
+apmil oãçazilausiv/oãsserpmi arap litú :)sadacifinu secaf( odalcsem JBO )2
+
+:)lanimret( osU
+jbo.3n_iksnipreis tuo-- 3 levin-- yp.latcarf_artet nohtyp    
+jbo.3n_hsem_iksnipreis hsem-tuo-- 3 levin-- yp.latcarf_artet nohtyp    
+
+.)1 ≈ atsera( sadazilamron e sadartnec sadanedrooc :oãçavresbO
+"""
+
+ssalcatad tropmi sessalcatad morf
+teS ,tciD ,elbaretI ,elpuT ,tsiL tropmi gnipyt morf
+esrapgra tropmi
+
+]taolf ,taolf ,taolf[elpuT = 3ceV
+solugnâirt #  ]tni ,tni ,tni[elpuT = ecaF
+
+----------------------------- #
+esaB ordearteT od airtemoeG #
+----------------------------- #
+1 ~ atsera ,)0,0,0( on odartnec raluger ordearteT #
+:raluger ordeartet mu ed secitrév ed ritrap a odíurtsnoC #
+.setnatsidiuqe secitrév 4 ed otnujnoc mu :aicnêrefeR #
+:]3ceV[tsiL >- )(esab_artet fed
+odartnec raluger ordeartet mu ed secitréV #    
+serap ertne laugi aicnâtsid moc acirtémis oãçiubirtsid :etnoF #    
+1~ atsera arap alacse #  0.2 / )0.2(trqs.htam = s    
+[ nruter    
+,)0.3/0.1- ,0.0  ,s (        
+,)0.3/0.1- ,0.0  ,s-(        
+,)0.3/0.2   ,s  ,0.0(        
+,)0.3/0.2   ,s- ,0.0(        
+]    
+
+[ = ARTET_SECAF
+,)2,1,0(    
+,)1,3,0(    
+,)2,3,1(    
+,)3,2,0(    
+]
+
+)eurT=nezorf(ssalcatad@
+:arteT ssalc
+3ceV :0v    
+3ceV :1v    
+3ceV :2v    
+3ceV :3v    
+
+:]3ceV[tsiL >- )fles(secitrev fed    
+]3v.fles ,2v.fles ,1v.fles ,0v.fles[ nruter        
+
+:]'arteT'[tsiL >- )fles(sartet_bus fed    
+ecitrév adac ed ritrap a sotnemges sod sedatem san edividbus :iksnipreiS #        
+)(secitrev.fles = v        
+repleh tniopdim #        
+:3ceV >- )3ceV :b ,3ceV :a(dim fed        
+)0.2/)]2[b+]2[a( ,0.2/)]1[b+]1[a( ,0.2/)]0[b+]0[a(( nruter            
+ordeartet od satsera sad stniopdim #        
+)]1[v ,]0[v(dim = 10m        
+)]2[v ,]0[v(dim = 20m        
+)]3[v ,]0[v(dim = 30m        
+)]2[v ,]1[v(dim = 21m        
+)]3[v ,]1[v(dim = 31m        
+)]3[v ,]2[v(dim = 32m        
+
+)iksnipreiS on odivomer é lartnec o( sotnac son sordeartet-bus 4 #        
+[ nruter        
+,)30m ,20m ,10m ,]0[v(arteT            
+,)31m ,21m ,]1[v ,10m(arteT            
+,)32m ,]2[v ,21m ,20m(arteT            
+,)]3[v ,32m ,31m ,30m(arteT            
+]        
+
+----------------------------- #
+avisrucer oãçareG #
+----------------------------- #
+:]arteT[tsiL >- )tni :levin(levin_iksnipreis_rareg fed
+)(esab_artet = v    
+)]3[v ,]2[v ,]1[v ,]0[v(arteT = toor    
+]toor[ = sartet    
+:)levin(egnar ni _ rof    
+][ = ]arteT[tsiL :xorp        
+:sartet ni t rof        
+))(sartet_bus.t(dnetxe.xorp            
+xorp = sartet        
+sartet nruter    
+
+----------------------------- #
+zev rop artet mu — )1( JBO tropxE #
+----------------------------- #
+:enoN >- )rts :htap ,]arteT[tsiL :sartet(artet_rop_jbo_tropxe fed
+:f sa )"8-ftu"=gnidocne ,"w" ,htap(nepo htiw    
+)"n\)artet rop( JBO — nordeharteT iksnipreiS #"(etirw.f        
+1 = xdi        
+:sartet ni t rof        
+)(secitrev.t = sv            
+:sv ni xv rof            
+)"n\}f6.:]2[xv{ }f6.:]1[xv{ }f6.:]0[xv{ v"f(etirw.f                
+lauta ocolb oa sovitaler secidní masu secaf #            
+)"n\}2+xdi{ }1+xdi{ }xdi{ f"f(etirw.f            
+)"n\}1+xdi{ }3+xdi{ }xdi{ f"f(etirw.f            
+)"n\}2+xdi{ }3+xdi{ }1+xdi{ f"f(etirw.f            
+)"n\}3+xdi{ }2+xdi{ }xdi{ f"f(etirw.f            
+4 =+ xdi            
+
+----------------------------- #
+)sadacifinu secaf( adalcsem ahlam — )2( JBO tropxE #
+----------------------------- #
+:enoN >- )rts :htap ,]arteT[tsiL :sartet(ahlam_jbo_tropxe fed
+olugnâirt rop secaf e adanedrooc rop secitrév racilpudeD #    
+}{ = ]tni ,3ceV[tciD :pam_trev    
+][ = ]3ceV[tsiL :strev    
+)(tes = ]]tni,tni,tni[elpuT[teS :secaf    
+
+:tni >- )3ceV :v(xetrev_dda fed    
+]v[pam_trev nruter :pam_trev ni v fi        
+1+)strev(nel = ]v[pam_trev        
+)v(dneppa.strev        
+]v[pam_trev nruter        
+
+:]tni,tni,tni[elpuT >- )tni :c ,tni :b ,tni :a(ecaf_lacinonac fed    
+)oãçatneiro arongi( satacilpud rative arap anedro #        
+)))c,b,a((detros(elput nruter        
+
+:sartet ni t rof    
+)(secitrev.t = sv        
+]sv ni xv rof )xv(xetrev_dda[ = sxdi        
+)acitámotua atacilpud ed oãçomer( secaf 4 sa ranoicida #        
+:ARTET_SECAF ni )k,j,i( rof        
+))]k[sxdi ,]j[sxdi ,]i[sxdi(ecaf_lacinonac(dda.secaf            
+
+:f sa )"8-ftu"=gnidocne ,"w" ,htap(nepo htiw    
+)"n\)adacifinu ahlam( JBO — nordeharteT iksnipreiS #"(etirw.f        
+:strev ni v rof        
+)"n\}f6.:]2[v{ }f6.:]1[v{ }f6.:]0[v{ v"f(etirw.f            
+:secaf ni )c,b,a( rof        
+)"n\}c{ }b{ }a{ f"f(etirw.f            
+
+----------------------------- #
+ILC #
+----------------------------- #
+:)(resrapgra_dliub fed
+)")iksnipreiS( ordearteT — latcarF edimâriP"=noitpircsed(resraPtnemugrA.esrapgra = p    
+)".)N..0( latcarf od levíN"=pleh ,2=tluafed ,tni=epyt ,"levin--"(tnemugra_dda.p    
+)"jbo.2n_iksnipreis :.xE .)artet rop( JBO ravlaS"=pleh ,"tuo--"(tnemugra_dda.p    
+)"jbo.2n_hsem_iksnipreis :.xE .)adacifinu ahlam( JBO ravlaS"=pleh ,"hsem-tuo--"(tnemugra_dda.p    
+p nruter    
+
+:tni >- )enoN=vgra(niam fed
+)vgra(sgra_esrap.)(resrapgra_dliub = sgra    
+:0 < levin.sgra fi    
+)"0 => res eved levin"(tixEmetsyS esiar        
+
+)levin.sgra(levin_iksnipreis_rareg = sartet    
+)".)}levin.sgra{=levín( sordeartet })sartet(nel{ sodareG ]KO["f(tnirp    
+
+:tuo.sgra fi    
+)tuo.sgra ,sartet(artet_rop_jbo_tropxe        
+)"}tuo.sgra{ :me ovlas )artet rop( JBO ]KO["f(tnirp        
+:hsem_tuo.sgra fi    
+)hsem_tuo.sgra ,sartet(ahlam_jbo_tropxe        
+)"}hsem_tuo.sgra{ :me ovlas )ahlam( JBO ]KO["f(tnirp        
+
+:hsem_tuo.sgra ton dna tuo.sgra ton fi    
+oãrdap rop ogla avlas :kcabllaf #        
+"jbo.}levin.sgra{n_iksnipreis"f = tluafed        
+)tluafed ,sartet(artet_rop_jbo_tropxe        
+)"}tluafed{ :me ovlas )artet rop( JBO ]KO["f(tnirp        
+0 nruter    
+
+:"__niam__" == __eman__ fi
+htam tropmi    
+))(niam(tixEmetsyS esiar    

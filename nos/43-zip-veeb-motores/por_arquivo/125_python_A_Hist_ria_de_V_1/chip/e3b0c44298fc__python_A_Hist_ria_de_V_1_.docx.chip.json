@@ -1,0 +1,33 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "e3b0c44298fc__python_A_Hist_ria_de_V_1_.docx",
+ "data": "2026-12-31T23:53:51.523287+00:00",
+ "sha256_chip": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6",
+ "membros": [
+  "≡ƒô£ python A Hist├│ria de V (1).docx"
+ ],
+ "n_membros": 1,
+ "bytes_total": 0,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "≡ƒô£ python A Hist├│ria de V (1).docx",
+ "origem": "zip",
+ "bytes": 0,
+ "linhas": 0,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

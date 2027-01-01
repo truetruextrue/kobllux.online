@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:27.784096",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/003_69760483",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/003_69760483/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 103,
+      "es": 49,
+      "en": 5
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ifargs",
+        "count": 15
+      },
+      {
+        "ngram": "argslevel",
+        "count": 14
+      },
+      {
+        "ngram": "padd_argument",
+        "count": 11
+      },
+      {
+        "ngram": "argsout",
+        "count": 11
+      },
+      {
+        "ngram": "argsout_mesh",
+        "count": 11
+      },
+      {
+        "ngram": "20",
+        "count": 9
+      },
+      {
+        "ngram": "fwrite",
+        "count": 9
+      },
+      {
+        "ngram": "printcolor",
+        "count": 8
+      },
+      {
+        "ngram": "orargs",
+        "count": 8
+      },
+      {
+        "ngram": "sierpinskitetrahedron",
+        "count": 7
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 93,
+      "es": 46,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "sgrafi",
+        "count": 15
+      },
+      {
+        "ngram": "levelsgra",
+        "count": 14
+      },
+      {
+        "ngram": "tnemugra_ddap",
+        "count": 11
+      },
+      {
+        "ngram": "hsem_tuosgra",
+        "count": 11
+      },
+      {
+        "ngram": "tuosgra",
+        "count": 11
+      },
+      {
+        "ngram": "02",
+        "count": 9
+      },
+      {
+        "ngram": "etirwf",
+        "count": 9
+      },
+      {
+        "ngram": "roloctnirp",
+        "count": 8
+      },
+      {
+        "ngram": "sgraro",
+        "count": 8
+      },
+      {
+        "ngram": "nordehartetiksnipreis",
+        "count": 7
+      }
+    ]
+  },
+  "seal": "∆7"
+}

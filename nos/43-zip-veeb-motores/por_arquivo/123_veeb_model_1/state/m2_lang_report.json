@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:50.982293",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/123_1fd4277a",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/123_1fd4277a/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 82,
+      "es": 23,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "printn",
+        "count": 7
+      },
+      {
+        "ngram": "printresultado",
+        "count": 5
+      },
+      {
+        "ngram": "substantivosadjetivos",
+        "count": 4
+      },
+      {
+        "ngram": "kv",
+        "count": 4
+      },
+      {
+        "ngram": "ve",
+        "count": 3
+      },
+      {
+        "ngram": "ee",
+        "count": 3
+      },
+      {
+        "ngram": "eb",
+        "count": 3
+      },
+      {
+        "ngram": "aatribuição",
+        "count": 3
+      },
+      {
+        "ngram": "eescolha",
+        "count": 3
+      },
+      {
+        "ngram": "iiteração",
+        "count": 3
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 74,
+      "es": 22,
+      "en": 1
+    },
+    "top_bigrams": [
+      {
+        "ngram": "ntnirp",
+        "count": 7
+      },
+      {
+        "ngram": "odatlusertnirp",
+        "count": 5
+      },
+      {
+        "ngram": "vk",
+        "count": 4
+      },
+      {
+        "ngram": "be",
+        "count": 3
+      },
+      {
+        "ngram": "ee",
+        "count": 3
+      },
+      {
+        "ngram": "ev",
+        "count": 3
+      },
+      {
+        "ngram": "sovitejdasovitnatsbus",
+        "count": 3
+      },
+      {
+        "ngram": "oãçiubirtaa",
+        "count": 3
+      },
+      {
+        "ngram": "ahlocsee",
+        "count": 3
+      },
+      {
+        "ngram": "oãçaretii",
+        "count": 3
+      }
+    ]
+  },
+  "seal": "∆7"
+}
