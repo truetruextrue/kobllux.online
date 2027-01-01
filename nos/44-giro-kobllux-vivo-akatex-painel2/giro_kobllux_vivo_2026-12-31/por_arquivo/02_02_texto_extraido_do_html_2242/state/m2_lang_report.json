@@ -1,0 +1,108 @@
+{
+  "timestamp": "2027-01-01T01:44:00.048101",
+  "root": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/02_497263e7",
+  "m1_report": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/02_497263e7/state/m1_chars_report.json",
+  "direct": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 4071,
+      "es": 1602,
+      "en": 11
+    },
+    "top_bigrams": [
+      {
+        "ngram": "éa",
+        "count": 83
+      },
+      {
+        "ngram": "ea",
+        "count": 74
+      },
+      {
+        "ngram": "éo",
+        "count": 68
+      },
+      {
+        "ngram": "linesappend",
+        "count": 50
+      },
+      {
+        "ngram": "oque",
+        "count": 39
+      },
+      {
+        "ngram": "eo",
+        "count": 36
+      },
+      {
+        "ngram": "rodaviva",
+        "count": 32
+      },
+      {
+        "ngram": "nn",
+        "count": 30
+      },
+      {
+        "ngram": "ospath",
+        "count": 30
+      },
+      {
+        "ngram": "argsout",
+        "count": 30
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+      "pt": 4064,
+      "es": 1600,
+      "en": 4
+    },
+    "top_bigrams": [
+      {
+        "ngram": "aé",
+        "count": 82
+      },
+      {
+        "ngram": "ae",
+        "count": 74
+      },
+      {
+        "ngram": "oé",
+        "count": 70
+      },
+      {
+        "ngram": "dneppasenil",
+        "count": 50
+      },
+      {
+        "ngram": "euqo",
+        "count": 39
+      },
+      {
+        "ngram": "oe",
+        "count": 36
+      },
+      {
+        "ngram": "avivador",
+        "count": 32
+      },
+      {
+        "ngram": "htapso",
+        "count": 30
+      },
+      {
+        "ngram": "tuosgra",
+        "count": 30
+      },
+      {
+        "ngram": "nn",
+        "count": 30
+      }
+    ]
+  },
+  "seal": "∆7"
+}
