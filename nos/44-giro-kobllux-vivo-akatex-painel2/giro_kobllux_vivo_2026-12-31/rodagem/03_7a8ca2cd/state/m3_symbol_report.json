@@ -1,0 +1,43 @@
+{
+  "timestamp": "2027-01-01T01:44:01.187371",
+  "root": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd",
+  "m1_report": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd/state/m1_chars_report.json",
+  "m2_report": "/home/hatch/workspace/your_files/giro_kobllux_vivo_2026-12-31/rodagem/03_7a8ca2cd/state/m2_lang_report.json",
+  "symbols": {
+    "direct": {
+      "math": 54528,
+      "seal": 156,
+      "arrows": 306,
+      "box": 4674,
+      "stars": 176
+    },
+    "mirror": {
+      "math": 54528,
+      "seal": 156,
+      "stars": 176,
+      "box": 4674,
+      "arrows": 306
+    }
+  },
+  "patterns": {
+    "direct": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+    },
+    "mirror": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": true
+    }
+  },
+  "seal": "∆7",
+  "synthesis": {
+    "law": "VERDADE × INTEGRAR ÷ Δ = ♾️",
+    "interdependence": [
+      "M1→M2→M3 selam ∆⁷"
+    ]
+  }
+}
