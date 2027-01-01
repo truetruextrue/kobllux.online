@@ -1,0 +1,347 @@
+{
+ "indice": [
+  {
+   "n": 1,
+   "arquivo": "01_KOBLLUX_VIVO.html",
+   "bytes": 393049,
+   "linhas": 13,
+   "sha256": "e152070597bc98f4217f4b2f5e7d0aff3aad90304d97c92e8c8bf455240b30fe",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "chip_sha256": "b467f4de411698288a6120457ba73cc6f2620920754dc3fe8b2d5405751181df",
+   "pacote": "por_arquivo/01_01_KOBLLUX_VIVO",
+   "destaques": {
+    "m1_direto": {
+     "lines": 13,
+     "chars": 372311,
+     "letters": 232493,
+     "digits": 25626,
+     "spaces": 32598,
+     "punct": 81048,
+     "words": 62581,
+     "avg_chars_per_line": 28639.308,
+     "avg_words_per_line": 4813.923,
+     "avg_chars_per_word": 4.133
+    },
+    "m2_direto": {
+     "script": "Greek",
+     "lang": "pt",
+     "scores": {
+      "pt": 4076,
+      "es": 1607,
+      "en": 11
+     },
+     "top_bigrams": [
+      {
+       "ngram": "whitespace",
+       "count": 2055
+      },
+      {
+       "ngram": "spacepre",
+       "count": 2051
+      },
+      {
+       "ngram": "stylewhite",
+       "count": 2048
+      },
+      {
+       "ngram": "prewrap",
+       "count": 1997
+      },
+      {
+       "ngram": "spanstyle",
+       "count": 1202
+      },
+      {
+       "ngram": "spandiv",
+       "count": 762
+      },
+      {
+       "ngram": "bstyle",
+       "count": 745
+      },
+      {
+       "ngram": "divdiv",
+       "count": 737
+      },
+      {
+       "ngram": "tddiv",
+       "count": 646
+      },
+      {
+       "ngram": "divtd",
+       "count": 646
+      }
+     ]
+    },
+    "m3_simbolos_direto": {
+     "math": 47472,
+     "seal": 77,
+     "arrows": 153,
+     "box": 2337,
+     "stars": 88
+    },
+    "m3_padroes_direto": {
+     "A": true,
+     "B": true,
+     "C": true,
+     "D": true
+    },
+    "m4_invariantes": {
+     "pal_h": true,
+     "pal_v": true,
+     "rot_180_ratio": 1.0
+    },
+    "m4_seed": 6240969022536163417
+   }
+  },
+  {
+   "n": 2,
+   "arquivo": "02_texto_extraido_do_html_2242.txt",
+   "bytes": 186689,
+   "linhas": 1827,
+   "sha256": "497263e785eb7a6bd268b3f694ee53b81221c21566f2634acd821e4203e98bb5",
+   "motores_exit": {
+    "m1": 0,
+    "m2": 0,
+    "m3": 0,
+    "m4": 0
+   },
+   "cards": [
+    "M1_CHARS_CARD.md",
+    "M2_LANG_CARD.md",
+    "M3_SYMBOL_CARD.md",
+    "M4_FRACTAL_CARD.md"
+   ],
+   "states": [
+    "m1_chars_report.json",
+    "m2_lang_report.json",
+    "m3_symbol_report.json",
+    "m4_fractal_report.json",
+    "m4_sci_art.pbm",
+    "m4_sci_art.tri.txt",
+    "m4_sci_art.txt"
+   ],
+   "chip_sha256": "07cb7b4ded5bf1c5f5b74a3cc0f09bc87da0e3b93cb1e901e089275bc0d4bbe4",
+   "pacote": "por_arquivo/02_02_texto_extraido_do_html_2242",
+   "destaques": {
+    "m1_direto": {
+     "lines": 1827,
+     "chars": 165732,
+     "letters": 113804,
+     "digits": 3924,
+     "spaces": 25955,
+     "punct": 21509,
+     "words": 23879,
+     "avg_chars_per_line": 90.713,
+     "avg_words_per_line": 13.07,
+     "avg_chars_per_word": 4.953
+    },
+    "m2_direto": {
+     "script": "Greek",
+     "lang": "pt",
+     "scores": {
+      "pt": 4071,
+      "es": 1602,
+      "en": 11
+     },
+     "top_bigrams": [
+      {
+       "ngram": "éa",
+       "count": 83
+      },
+      {
+       "ngram": "ea",
+       "count": 74
+      },
+      {
+       "ngram": "éo",
+       "count": 68
+      },
+      {
+       "ngram": "linesappend",
+       "count": 50
+      },
+      {
+       "ngram": "oque",
+       "count": 39
+      },
+      {
+       "ngram": "eo",
+       "count": 36
+      },
+      {
+       "ngram": "rodaviva",
+       "count": 32
+      },
+      {
+       "ngram": "nn",
+       "count": 30
+      },
+      {
+       "ngram": "ospath",
+       "count": 30
+      },
+      {
+       "ngram": "argsout",
+       "count": 30
+      }
+     ]
+    },
+    "m3_simbolos_direto": {
+     "math": 7038,
+     "seal": 77,
+     "arrows": 153,
+     "box": 2337,
+     "stars": 88
+    },
+    "m3_padroes_direto": {
+     "A": true,
+     "B": true,
+     "C": true,
+     "D": true
+    },
+    "m4_invariantes": {
+     "pal_h": true,
+     "pal_v": true,
+     "rot_180_ratio": 1.0
+    },
+    "m4_seed": 6179996062091943835
+   }
+  }
+ ],
+ "todo": {
+  "n": 3,
+  "arquivo": "TODO_JUNTO_KOBLLUX_VIVO.md",
+  "bytes": 580000,
+  "linhas": 1847,
+  "sha256": "7a8ca2cd22b48592675d7c0bf65075ffaa157171fdc0ccf21a93d7bd11d22605",
+  "motores_exit": {
+   "m1": 0,
+   "m2": 0,
+   "m3": 0,
+   "m4": 0
+  },
+  "cards": [
+   "M1_CHARS_CARD.md",
+   "M2_LANG_CARD.md",
+   "M3_SYMBOL_CARD.md",
+   "M4_FRACTAL_CARD.md"
+  ],
+  "states": [
+   "m1_chars_report.json",
+   "m2_lang_report.json",
+   "m3_symbol_report.json",
+   "m4_fractal_report.json",
+   "m4_sci_art.pbm",
+   "m4_sci_art.tri.txt",
+   "m4_sci_art.txt"
+  ],
+  "chip_sha256": "cd34b83a3732f95c7c99b0d8a28ac0cc0f71b833f7dc11ade77efcc37b91a204",
+  "pacote": "todo_junto_pacote/03_TODO_JUNTO_KOBLLUX_VIVO",
+  "destaques": {
+   "m1_direto": {
+    "lines": 1847,
+    "chars": 538301,
+    "letters": 346394,
+    "digits": 29664,
+    "spaces": 58571,
+    "punct": 102579,
+    "words": 86474,
+    "avg_chars_per_line": 291.446,
+    "avg_words_per_line": 46.819,
+    "avg_chars_per_word": 4.361
+   },
+   "m2_direto": {
+    "script": "Greek",
+    "lang": "pt",
+    "scores": {
+     "pt": 8134,
+     "es": 3203,
+     "en": 11
+    },
+    "top_bigrams": [
+     {
+      "ngram": "whitespace",
+      "count": 2055
+     },
+     {
+      "ngram": "spacepre",
+      "count": 2051
+     },
+     {
+      "ngram": "stylewhite",
+      "count": 2048
+     },
+     {
+      "ngram": "prewrap",
+      "count": 1997
+     },
+     {
+      "ngram": "spanstyle",
+      "count": 1202
+     },
+     {
+      "ngram": "spandiv",
+      "count": 762
+     },
+     {
+      "ngram": "bstyle",
+      "count": 745
+     },
+     {
+      "ngram": "divdiv",
+      "count": 737
+     },
+     {
+      "ngram": "tddiv",
+      "count": 646
+     },
+     {
+      "ngram": "divtd",
+      "count": 646
+     }
+    ]
+   },
+   "m3_simbolos_direto": {
+    "math": 54528,
+    "seal": 156,
+    "arrows": 306,
+    "box": 4674,
+    "stars": 176
+   },
+   "m3_padroes_direto": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true
+   },
+   "m4_invariantes": {
+    "pal_h": true,
+    "pal_v": true,
+    "rot_180_ratio": 1.0
+   },
+   "m4_seed": 8909752216965100669
+  }
+ },
+ "chip_conjunto": "493a78f31c6f4d003413502d7e43cba8d3f5c62d7bbca3761e19cf43c1ce1870"
+}

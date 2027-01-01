@@ -1,0 +1,32 @@
+{
+ "chip": "metalux",
+ "nivel": "arquivo",
+ "nome": "497263e785eb_02_texto_extraido_do_html_2242.txt",
+ "data": "2027-01-01T01:44:00.300793+00:00",
+ "sha256_chip": "07cb7b4ded5bf1c5f5b74a3cc0f09bc87da0e3b93cb1e901e089275bc0d4bbe4",
+ "membros": [
+  "02_texto_extraido_do_html_2242.txt"
+ ],
+ "n_membros": 1,
+ "bytes_total": 186689,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "arquivo": "02_texto_extraido_do_html_2242.txt",
+ "bytes": 186689,
+ "linhas": 1827,
+ "motores": {
+  "m1": 0,
+  "m2": 0,
+  "m3": 0,
+  "m4": 0
+ },
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}

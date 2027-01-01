@@ -1,0 +1,26 @@
+{
+ "chip": "metalux",
+ "nivel": "conjunto",
+ "nome": "giro_kobllux_vivo_2026-12-31_conjunto",
+ "data": "2027-01-01T01:44:01.355104+00:00",
+ "sha256_chip": "493a78f31c6f4d003413502d7e43cba8d3f5c62d7bbca3761e19cf43c1ce1870",
+ "membros": [
+  "01_KOBLLUX_VIVO.html",
+  "02_texto_extraido_do_html_2242.txt"
+ ],
+ "n_membros": 2,
+ "bytes_total": 579738,
+ "deltas": [],
+ "formula": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+ "reutilizavel_como": "metadado",
+ "append_only": true,
+ "n_arquivos": 2,
+ "nota": "KOBLLUX VIVO html + texto extraido 2026-12-31 22:43 -03",
+ "binario": {
+  "hash_bits": 256,
+  "grade_bits": 2178,
+  "total_bits": 2434,
+  "pad_bits": 6,
+  "bytes_packed": 305
+ }
+}
