@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:40.486867",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/073_4a85cbf8",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/073_4a85cbf8/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 11,
+      "es": 2,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "x1b38",
+        "count": 20
+      },
+      {
+        "ngram": "382",
+        "count": 20
+      },
+      {
+        "ngram": "xin",
+        "count": 6
+      },
+      {
+        "ngram": "titlex1b",
+        "count": 5
+      },
+      {
+        "ngram": "bluex1b",
+        "count": 5
+      },
+      {
+        "ngram": "greenx1b",
+        "count": 5
+      },
+      {
+        "ngram": "yellowx1b",
+        "count": 5
+      },
+      {
+        "ngram": "accentx1b",
+        "count": 5
+      },
+      {
+        "ngram": "intext",
+        "count": 5
+      },
+      {
+        "ngram": "36",
+        "count": 4
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 9,
+      "es": 1,
+      "en": 0
+    },
+    "top_bigrams": [
+      {
+        "ngram": "283",
+        "count": 20
+      },
+      {
+        "ngram": "83b1x",
+        "count": 20
+      },
+      {
+        "ngram": "nix",
+        "count": 6
+      },
+      {
+        "ngram": "b1xtnecca",
+        "count": 5
+      },
+      {
+        "ngram": "b1xwolley",
+        "count": 5
+      },
+      {
+        "ngram": "b1xneerg",
+        "count": 5
+      },
+      {
+        "ngram": "b1xeulb",
+        "count": 5
+      },
+      {
+        "ngram": "b1xeltit",
+        "count": 5
+      },
+      {
+        "ngram": "txetni",
+        "count": 5
+      },
+      {
+        "ngram": "96",
+        "count": 4
+      }
+    ]
+  },
+  "seal": "∆7"
+}

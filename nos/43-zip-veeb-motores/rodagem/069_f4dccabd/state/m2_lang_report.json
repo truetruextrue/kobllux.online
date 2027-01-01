@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-31T23:53:39.909067",
+  "root": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/069_f4dccabd",
+  "m1_report": "/home/hatch/workspace/your_files/giro_zip_veeb_2026-12-31/rodagem/069_f4dccabd/state/m1_chars_report.json",
+  "direct": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 14,
+      "es": 5,
+      "en": 3
+    },
+    "top_bigrams": [
+      {
+        "ngram": "inctx",
+        "count": 11
+      },
+      {
+        "ngram": "ctxor",
+        "count": 6
+      },
+      {
+        "ngram": "36",
+        "count": 5
+      },
+      {
+        "ngram": "69",
+        "count": 5
+      },
+      {
+        "ngram": "ctxreturn",
+        "count": 4
+      },
+      {
+        "ngram": "97",
+        "count": 2
+      },
+      {
+        "ngram": "or3",
+        "count": 2
+      },
+      {
+        "ngram": "9in",
+        "count": 2
+      },
+      {
+        "ngram": "ansireset",
+        "count": 2
+      },
+      {
+        "ngram": "codingutf",
+        "count": 1
+      }
+    ]
+  },
+  "mirror": {
+    "script": "Latin",
+    "lang": "pt",
+    "scores": {
+      "pt": 10,
+      "es": 4,
+      "en": 2
+    },
+    "top_bigrams": [
+      {
+        "ngram": "xtcni",
+        "count": 11
+      },
+      {
+        "ngram": "roxtc",
+        "count": 6
+      },
+      {
+        "ngram": "96",
+        "count": 5
+      },
+      {
+        "ngram": "63",
+        "count": 5
+      },
+      {
+        "ngram": "nruterxtc",
+        "count": 3
+      },
+      {
+        "ngram": "79",
+        "count": 2
+      },
+      {
+        "ngram": "ni9",
+        "count": 2
+      },
+      {
+        "ngram": "3ro",
+        "count": 2
+      },
+      {
+        "ngram": "8ftu",
+        "count": 1
+      },
+      {
+        "ngram": "ftugnidoc",
+        "count": 1
+      }
+    ]
+  },
+  "seal": "∆7"
+}

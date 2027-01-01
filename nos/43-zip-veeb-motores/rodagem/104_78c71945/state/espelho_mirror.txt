@@ -1,0 +1,281 @@
+
+-*- 8-ftu :gnidoc -*- #
+"""
+latcarF oãçazinagrO ed etnemeS tpmorP :XULLBOK
+siatcarf :airogetaC | 51-11-3202
+
+:siatnemadnuf soipícnirp sêrt a ecedebo )orcam → orcim( adamac adac edno levázinagrootua latcarf ametsis mu enigamI
+.)0-7 ,9-6-3 :.xe( salacse sa sadot me meteper es euq seõrdaP :ocitnâuQ otnemahlepseotuA .1
+.)airtemoeg ,zul ,mos( sotnitsid sievín mazinorcnis euq saicnêuqerF :acinômraH aicnânosseR .2
+.)️♾ → 7( olcic mu ratelpmoc sópa ele a manroter e )0( oizav od megrus euq saruturtsE :acilcíC aicnêgremE .3
+
+atucexe otnauqne ,alubáf omoc .B.E.E.V ogidóc od airótsih a arran yp. oviuqra etsE
+.elosnoc on avitarran a emirpmi e latcarf oãçalumis aneuqep amu
+"""
+
+tcidsa ,ssalcatad tropmi sessalcatad morf
+munE tropmi mune morf
+elbaretI ,ynA ,tciD ,tsiL tropmi gnipyt morf
+
+------------------------------ #
+esaB ,aruturtsE ,aigrenE ,oãçarbiV — B.E.E.V #
+------------------------------ #
+
+:)munE ,rts(oacacifissalC ssalc
+"edadi_ed_roiam" = ROIAM    
+"edadi_ed_ronem" = RONEM    
+
+)eurT=nezorf(ssalcatad@
+:lifreP ssalc
+rts :emon    
+tni :edadi    
+eurT = loob :ovita    
+"luza" = rts :roc    
+"oidém" = rts :ohnamat    
+
+)eurT=nezorf(ssalcatad@
+:ortsigeR ssalc
+tni :ossap    
+tni :aigrene    
+oacacifissalC :oacacifissalc    
+
+)eurT=nezorf(ssalcatad@
+:omuseR ssalc
+tni :sortsiger_dtq    
+tni :aigrene_amos    
+taolf :aigrene_aidem    
+
+------------------------------ #
+)setnaosnoC e siagoV( saigolanA #
+------------------------------ #
+
+{ = ]rts ,rts[tciD :SIAGOV
+,")sopit e sieváirav( oãçiubirtA" :"A"    
+,")esle/file/fi( ahlocsE" :"E"    
+,")elihw/rof( oãçaretI" :"I"    
+,")seõçnuf( razinagrO" :"O"    
+,")soiránoicid/satsil( rinU" :"U"    
+}
+
+{ = ]rts ,rts[tciD :SETNAOSNOC
+,")eslaF/eurT( sonaelooB" :"B"    
+,")seõçacilpxe #( soirátnemoC" :"C"    
+,")fed( seõçinifeD" :"D"    
+,")... ,nel ,tnirp( ni-tliub seõçnuF" :"F"    
+,")dleiy( serodareG" :"G"    
+,")OOP( açnareH" :"H"    
+,")sodad ed oãçazilaires( NOSJ" :"J"    
+,")sgrawk**( stnemugra drowyeK" :"K"    
+,")elihw ,rof( spooL" :"L"    
+,")... tropmi( soludóM" :"M"    
+,")olun rolav( enoN" :"N"    
+,")oãçnuf ed sadartne( sortemâraP" :"P"    
+,")alif( eueuQ" :"Q"    
+,")nruter( onroteR" :"R"    
+,")"\otxet"\( sgnirtS" :"S"    
+,")... rts ,loob ,taolf ,tni( sopiT" :"T"    
+,"sieváiraV" :"V"    
+,")oãçiteper ed oçal( elihW" :"W"    
+,")sodad( LMX" :"X"    
+,")serodareg( dleiY" :"Y"    
+,")satsil ed oãçagerga( piZ" :"Z"    
+}
+
+------------------------------ #
+airótsih a emirpmi :rodarraN #
+------------------------------ #
+
+:enoN >- )rts :otxet ,rts :olutit(rarran fed
+27 * "─" = arrab    
+)arrab + "n\"(tnirp    
+)olutit + " ✦"(tnirp    
+)arrab(tnirp    
+)"n\" + )(pirts.otxet(tnirp    
+
+------------------------------ #
+B.E.E.V ocitádid rotoM #
+------------------------------ #
+
+:enignEBEEV ssalc
+""".levátucexe ogidóc me alubáf a ranecne arap selpmis arutetiuqrA"""    
+
+riubirtA — A #    
+,tni :edadi ,rts :emon ,fles(riubirta_A fed    
+:lifreP >- )"oidém" = rts :ohnamat ,"luza" = rts :roc ,eurT = loob :ovita                   
+)ohnamat=ohnamat ,roc=roc ,ovita=ovita ,)edadi(tni=edadi ,)(pirts.emon=emon(lifreP nruter        
+
+rehlocsE — E #    
+:oacacifissalC >- )lifreP :lifrep ,fles(rehlocse_E fed    
+RONEM.oacacifissalC esle 81 => edadi.lifrep fi ROIAM.oacacifissalC nruter        
+
+)oãçarbiV( raretI — I #    
+:]tni[tsiL >- )tni :qerf ,fles(rareti_I fed    
+:0 =< qerf fi        
+)"avitisop res eved qerf"(rorrEeulaV esiar            
+))1 + qerf ,1(egnar(tsil nruter        
+
+)omuseR >- aruturtsE( razinagrO — O #    
+:omuseR >- )]ortsigeR[tsiL :sortsiger ,fles(razinagro_O fed    
+:sortsiger ton fi        
+)0.0 ,0 ,0(omuseR nruter            
+)sortsiger ni r rof aigrene.r(mus = amos        
+)sortsiger(nel / amos = aidem        
+)aidem ,amos ,)sortsiger(nel(omuseR nruter        
+
+)adadilosnoc esaB( rinU — U #    
+:]ynA ,rts[tciD >- )omuseR :omuser ,lifreP :lifrep ,fles(rinu_U fed    
+})omuser(tcidsa** ,)lifrep(tcidsa**{ nruter        
+
+atelpmoc oãçucexE #    
+:]ynA ,rts[tciD >- )4 = tni :qerf_oacarbiv ,tni :edadi ,rts :emon ,fles(ralumis fed    
+)edadi ,emon(riubirta_A.fles = lifrep        
+)lifrep(rehlocse_E.fles = oacacifissalc        
+)qerf_oacarbiv(rareti_I.fles = sossap        
+
+0 = aigrene        
+][ = ]ortsigeR[tsiL :sortsiger        
+:sossap ni ossap rof        
+ossap =+ aigrene            
+))oacacifissalc=oacacifissalc ,aigrene=aigrene ,ossap=ossap(ortsigeR(dneppa.sortsiger            
+
+)sortsiger(razinagro_O.fles = omuser        
+)omuser ,lifrep(rinu_U.fles = esab        
+
+{ nruter        
+,lifrep :"lifrep"            
+,oacacifissalc :"oacacifissalc"            
+,sossap :"sossap"            
+,sortsiger :"sortsiger"            
+,omuser :"omuser"            
+,esab :"esab"            
+}        
+
+------------------------------ #
+XULLBOK tpmorp on odaripsni latcarf ametsiS #
+------------------------------ #
+
+)9 → 6 → 3( otnemahlepseotuA #            ]9 ,6 ,3[ = ACIDAIRT
+∞ oa ocilóbmis onroter e )7 → 0( aicnêgremE #   ))8 ,0(egnar(tsil = 7_0_OLCIC
+acilóbmis aicnânosseR #                       { = SQERF
+mos #  ,234 :"orcim"    
+ainomrah #   ,825 :"osem"    
+oãçacifirup #  ,147 :"orcam"    
+}
+
+ssalcatad@
+:adamaC ssalc
+rts :emon    
+tni :alacse    
+tni :aicneuqerf    
+
+:]tni[tsiL >- )tni :ralacse ,]tni[elbaretI :oardap(otnemahlepseotua fed
+""".orcam→osem→orcim :alacse amu rop odnacilpitlum oãrdap mu etepeR"""    
+]oardap ni p rof ralacse * p[ nruter    
+
+:rts >- )adamaC :adamac(aicnanosser fed
+""".aicnêuqerf aiv sadamac ertne ainotnis ed acilóbmis megasneM"""    
+"}ACIDAIRT{ moc aosser — zH}aicneuqerf.adamac{≈f ]}emon.adamac{["f nruter    
+
+:]rts[tsiL >- )]tni[elbaretI :olcic(acilcic_aicnegreme fed
+""".)️♾( otinifni oa onroter o e 7 oa 0 od otnemigrus o acraM"""    
+]olcic ni c rof "}c{:ossap"f[ = ahlirt    
+)"️♾ :onroter"(dneppa.ahlirt    
+ahlirt nruter    
+
+:]ynA ,rts[tciD >- )(latcarf_ranecne fed
+)]"orcim"[SQERF=aicneuqerf ,1=alacse ,"orcim"(adamaC = orcim    
+)]"osem"[SQERF=aicneuqerf ,2=alacse  ,"osem"(adamaC =  osem    
+)]"orcam"[SQERF=aicneuqerf ,3=alacse ,"orcam"(adamaC = orcam    
+
+)alacse.orcim ,ACIDAIRT(otnemahlepseotua = orcim_ohlepse    
+)alacse.osem ,ACIDAIRT(otnemahlepseotua =  osem_ohlepse    
+)alacse.orcam ,ACIDAIRT(otnemahlepseotua = orcam_ohlepse    
+
+)7_0_OLCIC(acilcic_aicnegreme = greme_ahlirt    
+
+{ nruter    
+{ :"sohlepse"        
+,orcim_ohlepse :"orcim"            
+,osem_ohlepse  :"osem"            
+,orcam_ohlepse :"orcam"            
+,}        
+[ :"aicnanosser"        
+,)orcim(aicnanosser            
+,)osem(aicnanosser            
+,)orcam(aicnanosser            
+,]        
+,greme_ahlirt :"aicnegreme"        
+}    
+
+------------------------------ #
+elosnoc on asserpmi airótsiH #
+------------------------------ #
+
+:enoN >- )(airotsih_ratnoc fed
+,"nohtyP aiedlA A — ogolórP"(rarran    
+"""    
+:ohnimac od siatrop mare SIAGOV sa edno ,nohtyP adamahc aiedla amu aivaH    
+.)rinU( U ,)razinagrO( O ,)raretI( I ,)rehlocsE( E ,)riubirtA( A    
+.oicífo e atnemarref aus moc lauq adac ,sãsetra mare SETNAOSNOC sA    
+.sossaP ocniC ed adanroJ alep setnajaiv so avaiug BEEV otetiuqra o ,aiedla ad ortnec oN    
+)"""    
+
+,")B.E.E.V( sossaP ocniC ed adanroJ A"(rarran    
+"""    
+.)sotubirta( luza otnam e edadi ,emon ebecer etnajaiv o — riubirtA )1    
+.edadi ed ronem uo roiam :oles ues ediced latroP o —  rehlocsE )2    
+.apate adac a aigrene alumuca sossaP sod adartsE a —    raretI )3    
+.ohnimac od aiepope a emuser e atnoc acetoilbiB a — razinagrO )4    
+.aviv airómem = omuser + edaditnedi :odut artsiger esaB a —      rinU )5    
+)"""    
+
+,"aviV latcarF oãçazinagrO — XULLBOK"(rarran    
+"""    
+,)9-6-3( meteper es euq seõrdap :otnemivoM omseM o ,ragul odot mE    
+,)️♾→7→0( otinifni oa manroter e orez od megreme euq solcic    
+.)147/825/234( orcam e osem ,orcim mahnila euq saicnêuqerf e    
+.omsem is a es-ahlepse e aicnânosser me atnac ametsis O    
+)"""    
+
+:enoN >- )(ogidoc_rartsnomed fed
+B.E.E.V ranecnE #    
+)(enignEBEEV = enigne    
+)6=qerf_oacarbiv ,22=edadi ,"eullB"=emon(ralumis.enigne = mis    
+
+,"odatluseR — B.E.E.V oãçartsnomeD"(rarran    
+"""f    
+})]"lifrep"[mis(tcidsa{ :lifreP    
+}eulav.]"oacacifissalc"[mis{ :oãçacifissalC    
+}]"sossap"[mis{ :sossaP    
+})]"omuser"[mis(tcidsa{ :omuseR    
+}]"esab"[mis{   :esaB    
+)"""    
+
+XULLBOK latcarf o ranecnE #    
+)(latcarf_ranecne = latcarf    
+,"9 • 6 • 3 — otnemahlepseotuA"(rarran    
+"""f    
+}]"orcim"[]"sohlepse"[latcarf{ :orcim    
+}]"osem"[]"sohlepse"[latcarf{  :osem    
+}]"orcam"[]"sohlepse"[latcarf{ :orcam    
+)"""    
+
+,"147 • 825 • 234 — acinômraH aicnânosseR"(rarran    
+))]"aicnanosser"[latcarf(nioj."n\"    
+
+,"️♾ → 7 → 0 — acilcíC aicnêgremE"(rarran    
+"""f    
+}]"aicnegreme"[latcarf{ :ahlirt    
+)"""    
+
+:enoN >- )(otebafla_rartsom fed
+,"setnaosnoC & siagoV — ogidóC od otebaflA"(rarran    
+"""f    
+}SIAGOV{ :SIAGOV    
+}SETNAOSNOC{ :SETNAOSNOC    
+)"""    
+
+:"__niam__" == __eman__ fi
+)(airotsih_ratnoc    
+)(ogidoc_rartsnomed    
+)(otebafla_rartsom    
