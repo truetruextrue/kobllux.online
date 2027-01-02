@@ -1,0 +1,75 @@
+# Links de publicação — ERAS_HORAS_FORMAS camada zips Gemini (2027-01-02)
+
+Raiz `ERAS_HORAS_FORMAS/` com Gemini + Gemini no Workspace originais. NotebookLM pendente (envia depois).
+
+## KOBLLUX
+- Commit: https://github.com/truetruextrue/KOBLLUX/commit/bd911c714be59e93f2ff406041f5191abb549db1
+- Árvore: https://github.com/truetruextrue/KOBLLUX/tree/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS
+
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1791746572.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1791746572.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794074966.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794074966.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794361983.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794361983.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794363237.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794363237.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341224.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341224.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341577.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341577.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796342162.txt](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796342162.txt)
+- [registros/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64)
+- [registros/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64)
+- [registros/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md)
+- [registros/2027-01-02-eras-horas-formas/index_v2.json](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/index_v2.json)
+- [registros/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md](https://github.com/truetruextrue/KOBLLUX/blob/main/registros/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md)
+
+## JESUS_VERB-
+- Commit: https://github.com/truetruextrue/JESUS_VERB-/commit/050134f99256dbfe0615b7b42ee3819283f17564
+- Árvore: https://github.com/truetruextrue/JESUS_VERB-/tree/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS
+
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1791746572.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1791746572.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794074966.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794074966.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794361983.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794361983.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794363237.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794363237.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341224.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341224.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341577.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341577.txt)
+- [registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796342162.txt](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796342162.txt)
+- [registros/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64)
+- [registros/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64)
+- [registros/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md)
+- [registros/2027-01-02-eras-horas-formas/index_v2.json](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/index_v2.json)
+- [registros/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md](https://github.com/truetruextrue/JESUS_VERB-/blob/main/registros/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md)
+
+## kobllux.online
+- Commit: https://github.com/truetruextrue/kobllux.online/commit/85592d20c0481d5922148615826ae722a996b8bd60b0148be1d02f1989e517e9
+- Árvore: https://github.com/truetruextrue/kobllux.online/tree/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS
+
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1791746572.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1791746572.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794074966.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794074966.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794361983.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794361983.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794363237.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794363237.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341224.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341224.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341577.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341577.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796342162.txt](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796342162.txt)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/Gemini_28_f1y9.7z.b64](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/Gemini_28_f1y9.7z.b64)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/Gemini_no_Workspace_29_y3l8.7z.b64](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/Gemini_no_Workspace_29_y3l8.7z.b64)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/INVENTARIO_CAMADA_ZIPS.md](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/INVENTARIO_CAMADA_ZIPS.md)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/index_v2.json](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/index_v2.json)
+- [nos/45-painel-lux-markov-serie/eras_horas_formas/RELATORIO_AION_CAMADA_ZIPS.md](https://github.com/truetruextrue/kobllux.online/blob/main/nos/45-painel-lux-markov-serie/eras_horas_formas/RELATORIO_AION_CAMADA_ZIPS.md)
+
+## VERDADE-INTEGRAR-
+- Commit: https://github.com/truetruextrue/VERDADE-INTEGRAR-/commit/2df8b2eab8574b80d38cf81cfc1a0f7652d3c54f
+- Árvore: https://github.com/truetruextrue/VERDADE-INTEGRAR-/tree/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS
+
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1791746572.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1791746572.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794074966.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794074966.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794361983.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794361983.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794363237.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1794363237.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341224.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341224.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341577.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796341577.txt)
+- [inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796342162.txt](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/ERAS_HORAS_FORMAS/Gemini%20no%20Workspace/Conversation%20History/conversation_1796342162.txt)
+- [inbox/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/Gemini_28_f1y9.7z.b64)
+- [inbox/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/Gemini_no_Workspace_29_y3l8.7z.b64)
+- [inbox/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/INVENTARIO_CAMADA_ZIPS.md)
+- [inbox/2027-01-02-eras-horas-formas/index_v2.json](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/index_v2.json)
+- [inbox/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md](https://github.com/truetruextrue/VERDADE-INTEGRAR-/blob/main/inbox/2027-01-02-eras-horas-formas/RELATORIO_AION_CAMADA_ZIPS.md)
