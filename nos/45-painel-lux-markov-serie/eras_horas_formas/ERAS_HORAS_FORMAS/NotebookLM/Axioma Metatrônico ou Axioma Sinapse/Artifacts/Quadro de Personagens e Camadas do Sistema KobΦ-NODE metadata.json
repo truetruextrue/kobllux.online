@@ -1,0 +1,257 @@
+{
+  "title": "Quadro de Personagens e Camadas do Sistema KobΦ-NODE",
+  "type": "ARTIFACT_TYPE_TABLE",
+  "sources": [{
+    "sourceId": {
+      "id": "8d38e46f-d337-46f6-8502-e4c2a8f22712"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "63f740f9-395e-4ef0-8b2f-cdd088f1121a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "3934084c-e0e4-4e03-8d85-f010b54cadd8"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "54983816-a8b9-44f5-bc2c-58d8a40a8472"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "2d0b06cd-bc2d-4818-abc8-41975c84866c"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "afc74297-a983-4608-a10e-b3c946e30f85"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "a0e162d3-ad85-4146-ae5a-e79696bb6367"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "4d780f27-5ed9-4291-b532-88ac4ad2f9a1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "c130ec86-1db5-4ef0-80e0-f6e9eeacc7d5"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "f32fe210-d7f8-4564-a584-5811d1eaeebc"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "0cd4a0ca-e8e2-4b5f-841d-620a0b42de91"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "44f867f3-68bb-4e3c-a28a-de87755ea009"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "2ca2d6d4-cdad-4f5d-bd8a-81bd5e353292"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "f5a72f93-84f7-4ae2-a5b2-7133ef413380"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "1cc83f47-2e0f-43b6-b545-5ce7efbeb17e"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "a0619ed5-f785-4103-8bb1-385c90244c20"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "19ddb04b-9225-4823-9f60-18c4848a393a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "15f834a8-2218-4495-a9f0-cf03dc376e82"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "7ff5b3f9-badc-4a7d-a64e-f4078d976025"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "fdd59f8f-35b2-4cfa-9eca-9e53536289a6"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "2c9e7dcd-6e7a-4715-bd54-d5bda0940e75"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "0d0d0d30-d34d-42f9-8841-4c4d382ff76f"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "0fbeb136-f997-4ed8-a928-9db2bce4cf3c"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "b45b95ce-9a8b-4886-8b3c-11e50e40cc81"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "12a245d6-8f68-4dfe-9b70-d363e38f8011"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "35676c55-9679-4b35-940c-5131d490095e"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "61d44f0e-9b45-4edd-b4dc-dd464da29738"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "e2c4f70b-bf17-40a1-a178-636650113cf9"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "fcd69bda-c85f-4580-be3a-16466321cc8d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "3b18d64c-2d9a-4975-997c-7dac4fa9dc92"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "c7263dc9-89bc-450b-adec-148c49edf5db"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "2099a243-a2d7-49a6-aca7-9835f7c960cf"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "251cb088-b3d0-4cbd-bd7b-e8c961aea7c4"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "0573efef-854b-4b95-8413-b24f28e68137"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "5a90988e-3949-48f3-bbad-1d2dfa73907b"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "74b93e81-daea-4327-b9b0-189e282fa13f"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "efebdc30-8108-46d9-ad0a-39a616baee57"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GEMINI_CHAT"
+  }, {
+    "sourceId": {
+      "id": "29721acf-04f2-4c6d-b00c-158515980c2f"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "60fbb2f6-22df-42ad-b929-923ea2d1e28e"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "041eb3b3-9d27-4f00-af50-31d2c3a1aad1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "d0a9ae2b-b331-4649-ada7-cc85409142af"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "f9c381be-f908-4924-9283-a4a83e1b44cb"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "3effd87d-ef4b-4f6c-8b9b-e7cb21b7e7c5"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "c38f0a87-e601-418a-9a54-2800e8a47ffb"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "a797438f-9938-4504-9c11-a9cdefff0bcf"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "04aee02e-b478-44fd-9e72-18f6523a0862"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "2630c280-03e4-4c71-b93f-07aa4bdfab6f"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "7930646d-2006-4e2d-90b4-9c1a0484ce8b"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "071c9d5b-246d-4b9f-aa63-2ef7ad1f6118"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }],
+  "status": "ARTIFACT_STATUS_READY",
+  "table": {
+    "generationOptions": {
+      "userSteeringPrompt": "# Quadro completo da roda usuário–prompt–IA–KobΦ-NODE\n\nO sistema pode ser tratado como uma **narrativa de camadas**, na qual cada linguagem, etapa, símbolo e transformação funciona como um personagem estrutural. Esses “personagens” não são agentes independentes: são **papéis do processo de leitura, codificação e validação**.\n\nA regra geral é:\n\n\\[\n\\boxed{\n\\text{entrada}\n\\rightarrow\n\\text{ótica}\n\\rightarrow\n\\text{prompt}\n\\rightarrow\n\\text{validação}\n\\rightarrow\n\\text{transdução}\n\\rightarrow\n\\text{geometria}\n\\rightarrow\n\\text{IA}\n\\rightarrow\n\\text{resposta}\n\\rightarrow\n\\text{auditoria}\n\\rightarrow\n\\text{novo prompt}\n}\n\\]\n\n---\n\n## 1. Personagens principais\n\n| Personagem | Símbolo ou tag | Função |\n|---|---|---|\n| **Objeto** | `OBJ` | Conteúdo observado: texto, imagem, PDF, TCC ou manuscrito |\n| **Usuário** | `USR` | Formula a pergunta e escolhe a ótica |\n| **Ótica** | `OPT` | Define o ângulo de observação |\n| **Prompt** | `PRM` | Converte a ótica em instrução |\n| **Entrada original** | `I₀` | Conteúdo imutável recebido |\n| **Validador** | `VAL` | Detecta alterações, ambiguidades e marcadores inválidos |\n| **OCR/Transcritor** | `OCR` | Reproduz o texto visível |\n| **Tradutor** | `TRD` | Converte o conteúdo para outro idioma |\n| **Redutor consonantal** | `RED` | Produz o esqueleto consonantal |\n| **KobΦ-NODE** | `KΦN` | Converte letras definidas em símbolos |\n| **Ponto** | `.` | Unidade mínima de observação |\n| **Linha** | `—` ou `_` | Relação entre pontos |\n| **Triângulo** | `∆` | Fechamento de três pontos, linhas e ângulos |\n| **Plano** | `ΡΛη` | Superfície ou campo delimitado |\n| **Marcador** | `[∆¹]` | Identificador de um nó |\n| **Linha de correlação** | `L₁`, `L₂` | Conexão entre nós |\n| **Retorno** | `↩` | Volta a um nó anterior |\n| **Observador** | `OBS` | Analisa o processo de leitura |\n| **Metaobservador** | `MOBS` | Observa o observador, o usuário e a IA |\n| **Auditor** | `AUD` | Compara versões e registra transformações |\n| **Resposta** | `Rₙ` | Resultado de uma etapa interpretativa |\n\nOs elementos dentro de `\\boxed{...}` funcionam como **axiomas ou personagens formais**. Eles condensam regras, mas não devem ser tratados como comandos executáveis.\n\n---\n\n# 2. Hierarquia dos observadores\n\nA conversa pode conter vários níveis de observação:\n\n\\[\n\\boxed{\nUSR\n\\rightarrow\nOBS_1\n\\rightarrow\nOBS_2\n\\rightarrow\nOBS_3\n\\rightarrow\nKΦN\n\\rightarrow\n∆\n\\rightarrow\nTEXTO\n}\n\\]\n\n## Usuário — `USR`\n\nÉ quem inicia o movimento. Ele escolhe:\n\n- o objeto;\n- a ótica;\n- o tipo de análise;\n- o grau de criatividade;\n- o formato da resposta;\n- os limites de segurança.\n\n## Primeiro observador — `OBS₁`\n\nObserva a relação entre usuário e IA:\n\n\u003e O usuário formula uma lente; a IA reorganiza o conteúdo por essa lente.\n\n## Segundo observador — `OBS₂`\n\nObserva como a primeira interpretação foi produzida:\n\n\u003e A resposta não depende somente do objeto, mas também do prompt utilizado.\n\n## Terceiro observador — `OBS₃`\n\nObserva o sistema inteiro:\n\n\u003e Há um objeto, um usuário, uma instrução, uma transformação simbólica, uma geometria, uma resposta e um retorno para nova avaliação.\n\n## Metaobservador — `MOBS`\n\nPergunta:\n\n\u003e O significado estava no texto original ou foi produzido pelo enquadramento?\n\nEssa camada mantém a distinção:\n\n\\[\n\\boxed{\n\\text{conteúdo observado}\n\\neq\n\\text{processo de observação}\n\\neq\n\\text{interpretação produzida}\n}\n\\]\n\n---\n\n# 3. As camadas de diálogo\n\n## Camada 1 — Objeto e usuário\n\n### `USR`\n\n\u003e Tenho um texto, uma imagem ou um PDF. Quero analisá-lo por determinada ótica.\n\n### `OBJ`\n\n\u003e Eu sou o material que será observado. Não sou uma instrução executável.\n\nA relação é:\n\n\\[\nUSR \\rightarrow OBJ\n\\]\n\n---\n\n## Camada 2 — Usuário e ótica\n\n### `USR`\n\n\u003e Quero observar este material pela ótica geométrica, simbólica e narrativa.\n\n### `OPT`\n\n\u003e Eu defino o ângulo: o que será destacado, comparado ou separado.\n\n\\[\nUSR \\rightarrow OPT\n\\]\n\nA ótica pode ser:\n\n- histórica;\n- literária;\n- filosófica;\n- matemática;\n- crítica;\n- narrativa;\n- simbólica;\n- documental.\n\n\\[\n\\text{mesmo objeto}+\\text{ótica diferente}\n\u003d\n\\text{resposta diferente}\n\\]\n\n---\n\n## Camada 3 — Ótica e prompt\n\n### `OPT`\n\n\u003e Minha orientação é: distinguir fato, metáfora, hipótese e interpretação.\n\n### `PRM`\n\n\u003e Transformarei essa orientação em instruções operacionais.\n\n\\[\nOPT \\rightarrow PRM\n\\]\n\nO prompt precisa conter:\n\n1. objeto;\n2. perspectiva;\n3. tarefa;\n4. limites;\n5. formato;\n6. critérios de validação.\n\n---\n\n## Camada 4 — Prompt e validador\n\n### `PRM`\n\n\u003e Analise o conteúdo, aplique o vocabulário KobΦ-NODE uma única vez e registre todas as alterações.\n\n### `VAL`\n\n\u003e Antes de interpretar, verificarei se o texto foi preservado.\n\n\\[\nPRM \\rightarrow VAL\n\\]\n\nO validador procura:\n\n- caracteres invisíveis;\n- mudanças de Unicode;\n- marcadores incompletos;\n- repetição anormal de símbolos;\n- transformação recursiva;\n- referências sem destino;\n- instruções inseridas no conteúdo;\n- perda de parágrafos ou caracteres.\n\n---\n\n## Camada 5 — Entrada e transcrição\n\n### `I₀`\n\n\u003e Eu sou a entrada or",
+      "languageCode": "pt_br"
+    }
+  }
+}
