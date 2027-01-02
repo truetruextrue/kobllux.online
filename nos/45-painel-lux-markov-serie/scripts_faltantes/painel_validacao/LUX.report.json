@@ -1,0 +1,229 @@
+{
+  "report": "LUX.report.json",
+  "gerado_por": "veeb_lux.py (camada nova 2027-01-02, contrato do Painel LUX original)",
+  "ts": "2027-01-02T05:05:40.667036+00:00",
+  "lei": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "formulas": {
+    "entropy_bits": "H = -sum(p * log2(p + 1e-12)), p > 0",
+    "clarity": "1 - H / max(log2(max(2, n)), 1)",
+    "purity": "max da linha",
+    "lux": "clarity × purity"
+  },
+  "n_cols": 12,
+  "mean_entropy_bits": 3.5422831711684233,
+  "mean_clarity": 0.011905097903854588,
+  "top_rows_lux": [
+    {
+      "row": "AION|AION",
+      "clarity": 0.0217776071895438,
+      "purity": 0.13333333333333333,
+      "lux": 0.00290368095860584
+    },
+    {
+      "row": "ATLAS|ATLAS",
+      "clarity": 0.017663187378504475,
+      "purity": 0.14285714285714285,
+      "lux": 0.002523312482643496
+    },
+    {
+      "row": "AION|NOVA",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "NOVA|NOVA",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "NOVA|ATLAS",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "ATLAS|VITALIS",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "VITALIS|VITALIS",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "VITALIS|ATLAS",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "ATLAS|SERENA",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "SERENA|SERENA",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "SERENA|AION",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "AION|GENUS",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "GENUS|RHEA",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "RHEA|LUMINE",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    },
+    {
+      "row": "LUMINE|PULSE",
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806
+    }
+  ],
+  "rows_detail": [
+    {
+      "row": "AION|AION",
+      "entropy_bits": 3.506890595591206,
+      "clarity": 0.0217776071895438,
+      "purity": 0.13333333333333333,
+      "lux": 0.00290368095860584,
+      "top_col": "NOVA"
+    },
+    {
+      "row": "AION|NOVA",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "NOVA"
+    },
+    {
+      "row": "NOVA|NOVA",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "ATLAS"
+    },
+    {
+      "row": "NOVA|ATLAS",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "ATLAS"
+    },
+    {
+      "row": "ATLAS|ATLAS",
+      "entropy_bits": 3.521640636326006,
+      "clarity": 0.017663187378504475,
+      "purity": 0.14285714285714285,
+      "lux": 0.002523312482643496,
+      "top_col": "VITALIS"
+    },
+    {
+      "row": "ATLAS|VITALIS",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "VITALIS"
+    },
+    {
+      "row": "VITALIS|VITALIS",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "ATLAS"
+    },
+    {
+      "row": "VITALIS|ATLAS",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "ATLAS"
+    },
+    {
+      "row": "ATLAS|SERENA",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "SERENA"
+    },
+    {
+      "row": "SERENA|SERENA",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "AION"
+    },
+    {
+      "row": "SERENA|AION",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "AION"
+    },
+    {
+      "row": "AION|GENUS",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "RHEA"
+    },
+    {
+      "row": "GENUS|RHEA",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "LUMINE"
+    },
+    {
+      "row": "RHEA|LUMINE",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "PULSE"
+    },
+    {
+      "row": "LUMINE|PULSE",
+      "entropy_bits": 3.546593564277626,
+      "clarity": 0.010702744153059274,
+      "purity": 0.15384615384615385,
+      "lux": 0.0016465760235475806,
+      "top_col": "SOLUS"
+    }
+  ]
+}
