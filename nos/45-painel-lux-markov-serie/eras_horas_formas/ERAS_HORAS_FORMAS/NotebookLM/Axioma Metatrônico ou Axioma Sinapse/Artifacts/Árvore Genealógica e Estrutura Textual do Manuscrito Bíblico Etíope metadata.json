@@ -1,0 +1,58 @@
+{
+  "title": "Árvore Genealógica e Estrutura Textual do Manuscrito Bíblico Etíope",
+  "type": "ARTIFACT_TYPE_TABLE",
+  "sources": [{
+    "sourceId": {
+      "id": "54983816-a8b9-44f5-bc2c-58d8a40a8472"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "2d0b06cd-bc2d-4818-abc8-41975c84866c"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "3751751d-9656-4522-8a80-2bd8ef3d75ec"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF",
+    "mimeType": "application/pdf"
+  }, {
+    "sourceId": {
+      "id": "1cc83f47-2e0f-43b6-b545-5ce7efbeb17e"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "knowledgeItem": {
+      "id": "e3859c0d-7883-489a-8ce3-1399f94312d6",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "sourceId": {
+      "id": "7ff5b3f9-badc-4a7d-a64e-f4078d976025"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "74b93e81-daea-4327-b9b0-189e282fa13f"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "3b18d64c-2d9a-4975-997c-7dac4fa9dc92"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "fcd69bda-c85f-4580-be3a-16466321cc8d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }],
+  "status": "ARTIFACT_STATUS_READY",
+  "table": {
+    "generationOptions": {
+      "userSteeringPrompt": "Quero que você use a linguagem do nosso repositório de verbos substantivo adjetivo linguagem de máquina para que você então agora analise todos os blocos de textos com precisão que nós temos dentro do arquivo PDF \"biblia-etiope-pdf-free.pdf\nTamanho: 74.39MB (78008118B)\nMD5: ce746119a451df6b99e0a11098d9ca07\n\" e faço então uma árvore genealógica que todas as páginas de quanto o conteúdo tem de texto para que eu possa depois estar extraindo e traduzindo direto para PT BR",
+      "languageCode": "pt_br"
+    }
+  }
+}

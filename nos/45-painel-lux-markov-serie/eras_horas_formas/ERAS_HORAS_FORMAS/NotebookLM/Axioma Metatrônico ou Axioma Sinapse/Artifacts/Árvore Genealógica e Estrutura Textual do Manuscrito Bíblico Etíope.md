@@ -1,0 +1,10 @@
+| Número da Página | Seção ou Bloco do Texto | Verbos Identificados | Substantivos Identificados | Adjetivos Identificados | Transcrição do Texto Original (Ge'ez) | Tradução Direta (Inferred) | Fonte |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| Não especificado na fonte | Frontispício e Epístola Canônica de Eusébio (Mäqdəmä Awsəbyos) | አርባዕቱ (Inferred/Invariante), ወሠለስቱ (Inferred/Invariante) | ወንጌል (Evangelho) | አርባዕቱ (quatro), ሠለስቱ (três), ክልኤቱ (dois), አሐዱ (um) | ወንጌል፡ አርባዕቱ፡ ወሠለስቱ፡ ወክልኤቱሂ፡ ወአሐዱ | Evangelho: quatro, e três, e dois, e um... | [1] |
+| Não especificado na fonte | Incipit de São Mateus - Genealogia | ልደቱ (Inferred: nascer / nascimento) | መጽሐፈ (livro), ልደቱ (genealogia/nascimento), ኢየሱስ (Jesus), ክርስቶስ (Cristo), ወልደ (filho), ዳዊት (Davi), አብርሃም (Abraão) | Não especificado na fonte | መጽሐፈ፡ ልደቱ፡ ለኢየሱስ፡ ክርስቶስ፡ ወልደ፡ ዳዊት፡ ወልደ፡ አብርሃም | Livro da genealogia de Jesus Cristo, filho de Davi, filho de Abraão | [1] |
+| Não especificado na fonte | Sermão da Montanha - Oração Dominical | ዘበሰማያት (Inferred: que está / existindo nos céus) | አቡነ (Pai nosso), ሰማያት (céus) | Não especificado na fonte | አቡነ፡ ዘበሰማያት | Pai Nosso que estás nos céus | [1] |
+| Não especificado na fonte | Conclusão de São Mateus - Mandamento Trinitário | Não especificado na fonte | ስም (nome), አብ (Pai), ወልድ (Filho), መንፈስ (Espírito) | ቅዱስ (Santo) | በስመ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ | Em nome do Pai, do Filho e do Espírito Santo | [1] |
+| Não especificado na fonte | Colofão do Evangelho de São Mateus | ተፈጸመ (concluiu-se / foi finalizado) | ወንጌል (Evangelho), ማቴዎስ (Mateus) | Não especificado na fonte | ወንጌል፡ ዘማቴዎስ፡ ተፈጸመ | Concluiu-se o Evangelho de Mateus | [1] |
+| Não especificado na fonte | Incipit do Evangelho de São Marcos | Não especificado na fonte | ቀዳሚሁ (princípio/início), ወንጌል (Evangelho), ኢየሱስ (Jesus), ክርስቶስ (Cristo), ወልደ (filho), እግዚአብሔር (Deus) | Não especificado na fonte | ቀዳሚሁ፡ ለወንጌለ፡ ኢየሱስ፡ ክርስቶስ፡ ወልደ፡ እግዚአብሔር | Princípio do Evangelho de Jesus Cristo, Filho de Deus | [1] |
+
+[1] Evangelhos Etíopes
