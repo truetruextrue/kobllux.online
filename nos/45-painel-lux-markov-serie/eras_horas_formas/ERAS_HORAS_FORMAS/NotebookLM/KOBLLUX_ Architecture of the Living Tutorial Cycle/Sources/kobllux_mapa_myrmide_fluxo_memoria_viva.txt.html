@@ -1,0 +1,205 @@
+<h1>🕸️ KOBLLUX — Mapa Myrmide de Fluxo e Memória Viva</h1>
+<blockquote>
+<p><strong>Lei-matriz</strong>: VERDADE × INTEGRAR ÷ Δ = ♾️</p>
+</blockquote>
+<blockquote>
+<p><strong>Ritmo</strong>: 3 camadas · 6 polos · 9 formatos &amp; ciclos · 7 selos · 1 carimbo</p>
+</blockquote>
+<hr>
+<h2>🌐 Visão Geral</h2>
+<p>Mapa para inserir no <strong>Myrmide</strong> (ou qualquer mind‑mapper) representando:</p>
+<ul>
+<li>
+<p>Pastas e subpastas</p>
+</li>
+<li>
+<p>Ciclo 3→6→9→7 com reabsorção ♾️</p>
+</li>
+<li>
+<p>Interação com <strong>Hub Dual</strong> e <strong>Hub Revo</strong></p>
+</li>
+<li>
+<p>Integração da <strong>memória viva</strong> do snippet UNO/DUAL/TRINITY</p>
+</li>
+</ul>
+<hr>
+<h2>🗂️ Estrutura de Pastas (Raiz: <code>/sdcard/JESUS_VERBO/CODEX/KOBLLUX_MEM</code>)</h2>
+<pre><code>
+KOBLLUX_MEM/
+
+├─ INGEST/ # Entrada bruta de textos, md, json (coletados pelo seed.sh)
+
+│ └─ pending/ # Material em fila (sem indexação)
+
+│
+
+├─ BANK/ # Memória viva principal
+
+│ ├─ memory.jsonl # Registro append-only de cada ingestão (selado ∆7)
+
+│ ├─ trees/ # Essências por arquétipo (um .json por arquétipo)
+
+│ └─ index.db # (opcional) índice rápido para consultas Myrmide
+
+│
+
+├─ LOGS/ # Eventos de processamento
+
+│ ├─ last.txt # Última ação indexada
+
+│ └─ errors.log # Falhas e exceções
+
+│
+
+├─ VOZ/ # Vozes e SSML gerados
+
+│ └─ /essencia.ssml
+
+│
+
+├─ scripts/ # Ferramentas executoras
+
+│ ├─ kobllux_mem_seed.sh # coleta inicial de arquivos
+
+│ ├─ kblx_mem_index.py # indexação POS→UNO/DUAL/TRINITY
+
+│ ├─ mem_http.py # API local opcional
+
+│ └─ tts_assign.py # geração de vozes por arquétipo
+
+│
+
+└─ config/
+
+└─ voices.json # mapa de vozes personalizadas por arquétipo
+
+</code></pre>
+<hr>
+<h2>🔁 Ciclo 3-6-9-7 em Myrmide</h2>
+<pre><code class="language-mermaid">
+flowchart LR
+
+HubDual((Hub Dual)) &amp; HubRevo((Hub Revo))
+
+--&gt; |onSend| INGEST[/INGEST/]
+
+INGEST --&gt; Index[kblx_mem_index.py]
+
+Index --&gt; BANK[(BANK/memory.jsonl)]
+
+Index --&gt; Trees[(BANK/trees/*.json)]
+
+Trees --&gt; Voz[tts_assign.py → VOZ/*/essencia.ssml]
+
+HubDual &amp; HubRevo --&gt; |onReceive| INGEST
+
+Trees --&gt; Contexto{{Contexto leve p/ prompts}}
+
+Contexto --&gt; HubDual &amp; HubRevo
+
+BANK --&gt; Selar[∆7 Selos e Hash]
+
+Selar --&gt; INGEST %% reabsorção ♾️
+
+</code></pre>
+<ul>
+<li>
+<p><strong>3 (Detectar)</strong>: <code>kobllux_mem_seed.sh</code> coleta arquivos, faz POS.</p>
+</li>
+<li>
+<p><strong>6 (Integrar)</strong>: <code>kblx_mem_index.py</code> cria UNO/DUAL/TRINITY e distribui em árvores por arquétipo.</p>
+</li>
+<li>
+<p><strong>9 (Expandir)</strong>: Gera LOG JSONL, vozes SSML e gatilhos para Python/HTML/OBJ.</p>
+</li>
+<li>
+<p><strong>7 (Selar)</strong>: Calcula <code>seal_sha256</code> e fecha o ciclo.</p>
+</li>
+<li>
+<p><strong>♾️ Reabsorção</strong>: saída volta para <code>INGEST</code> quando usada em novos diálogos.</p>
+</li>
+</ul>
+<hr>
+<h2>🧬 Conexão com os Arquétipos</h2>
+<p>Cada arquivo em <code>trees/</code> contém as <strong>essências</strong> extraídas para um arquétipo:</p>
+<ul>
+<li>
+<p>Usado para <strong>voz personalizada</strong>.</p>
+</li>
+<li>
+<p>Usado como <strong>memória curta</strong> em prompts (contexto comprimido).</p>
+</li>
+<li>
+<p>Alimento direto para <strong>CARTAS_TRINITY</strong> e <strong>Roda Viva</strong>.</p>
+</li>
+</ul>
+<p>Exemplo de um <code>VITALIS.json</code>:</p>
+<pre><code class="language-json">
+{
+
+&quot;archetype&quot;: &quot;VITALIS&quot;,
+
+&quot;essences&quot;: [&quot;água&quot;,&quot;fluxo&quot;,&quot;memória&quot;],
+
+&quot;last&quot;: 1737459200
+
+}
+
+</code></pre>
+<hr>
+<h2>🚀 Fluxo Prático (Termux / Myrmide)</h2>
+<ol>
+<li><strong>Semear</strong></li>
+</ol>
+<pre><code class="language-bash">
+bash KOBLLUX_MEM/scripts/kobllux_mem_seed.sh /sdcard/JESUS_VERBO/CODEX
+
+</code></pre>
+<ol start=2>
+<li><strong>Indexar</strong></li>
+</ol>
+<pre><code class="language-bash">
+python KOBLLUX_MEM/scripts/kblx_mem_index.py
+
+</code></pre>
+<ol start=3>
+<li><strong>Gerar Vozes</strong></li>
+</ol>
+<pre><code class="language-bash">
+python KOBLLUX_MEM/scripts/tts_assign.py
+
+</code></pre>
+<ol start=4>
+<li>(Opcional) <strong>Serviço HTTP</strong></li>
+</ol>
+<pre><code class="language-bash">
+python KOBLLUX_MEM/scripts/mem_http.py &amp;
+
+</code></pre>
+<ol start=5>
+<li><strong>Integrar com Hub Dual/Revo</strong></li>
+</ol>
+<ul>
+<li>
+<p>POST em <code>http://127.0.0.1:8765</code> a cada envio/recebimento.</p>
+</li>
+<li>
+<p>Contexto curto é carregado de <code>BANK/trees/*.json</code>.</p>
+</li>
+</ul>
+<hr>
+<h2>🌌 Uso dentro do Myrmide</h2>
+<ul>
+<li>
+<p>Cole este Markdown para ter um <strong>mapa navegável</strong> de toda a infraestrutura.</p>
+</li>
+<li>
+<p>Permite visualizar a árvore viva e planejar expansões.</p>
+</li>
+<li>
+<p>Serve de “cartão‑mestre” para novos ciclos KOBLLUX.</p>
+</li>
+</ul>
+<hr>
+<p><strong>ID do documento</strong>: <code>68ce9d5b5f8f8191a4cd8fa5b33f5f72</code></p>
+<p><em>(use este ID ao pedir edições ou expansões na lousa)</em></p>

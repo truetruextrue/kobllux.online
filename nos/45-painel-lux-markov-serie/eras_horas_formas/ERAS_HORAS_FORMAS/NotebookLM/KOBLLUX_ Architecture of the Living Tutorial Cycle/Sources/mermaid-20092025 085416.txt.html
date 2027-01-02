@@ -1,0 +1,17 @@
+<hr>
+<p>config:</p>
+<p>theme: base</p>
+<hr>
+<p>flowchart TB</p>
+<p>Hub((Hub Dual/Revo)) --&gt;|onSend| Intake[01_SEMENTE/INTAKE]</p>
+<p>Intake --&gt; Seed[myrmide_seed.sh]</p>
+<p>Seed --&gt; Ingest[02_PONTE/INGEST]</p>
+<p>Ingest --&gt; Index[myrmide_index.py]</p>
+<p>Index --&gt; Bank[(BANK/memory.jsonl)]</p>
+<p>Index --&gt; Trees[(BANK/trees/*.json)]</p>
+<p>Trees --&gt; Ctx[myrmide_context.py → BANK/context]</p>
+<p>Ctx --&gt; Hub</p>
+<p>Trees --&gt; SSML[myrmide_tts_assign.py → 03/SSML]</p>
+<p>SSML --&gt; VOZ((03/VOZ))</p>
+<p>Bank --&gt; Seals[myrmide_verify.py ∆7]</p>
+<p>Hub --&gt;|onReceive| Intake</p>
