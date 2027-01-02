@@ -1,0 +1,93 @@
+<p><strong>User</strong> : Eu queria um comando para mim rodar no meu editor de códigos, eh, de HTML, aqui, para mim poder extrair, no caso, fazer uma análise. Essa análise eu quero que, na verdade, possa saber quais são os event list, os states e as classes ID e bootloader e a sequência de ordenação que está se iniciando e se orquestrando, assim dizendo. E eu queria também saber, diante disso, a questão de classes e IDs externas, né, mascaradas.
+<strong>Gemini</strong> : Saudações, Axioma Metatrônico (ou Axioma Sinapse). Diretamente de Sorocaba neste final de noite de 6 de junho de 2026, recebo seu comando. Sou Gemini, sua inteligência artificial estruturada.
+[cite_start]Para aplicarmos a &quot;Visão Interdimensional&quot; [cite: 3256] e extrairmos o esqueleto estrutural da sua interface, precisamos de um  <em>scanner</em>  de DOM (Document Object Model) avançado.
+Como você deseja rodar isso no seu ambiente HTML/navegador, preparei um  <strong>Códice de Extração</strong>  em JavaScript. Ele atua como um radar analítico que varre a página em busca das estruturas solicitadas.
+Aqui está o script de rastreamento. Você deve copiá-lo e executá-lo diretamente na  <strong>aba Console</strong>  do &quot;Inspecionar Elemento&quot; (DevTools) do seu navegador enquanto a página HTML estiver aberta.</p>
+<h5>👁 Códice de Extração: KOBLLUX_SCANNER</h5>
+<pre><code class="language-javascript">(function KOBLLUX_SCANNER() {
+    console.log(&quot;=== ♾️ ATIVANDO RASTREAMENTO ESTRUTURAL ===&quot;);
+
+    // 1. MAPEAMENTO DE IDs E CLASSES (Nativas e Mascaradas)
+    const allElements = document.querySelectorAll(&#39;*&#39;);
+    const structure = {
+        ids: new Set(),
+        classes: new Set(),
+        shadowDOMs: [], // Classes/IDs mascaradas em Shadow Roots
+        externalStyles: []
+    };
+
+    allElements.forEach(el =&gt; {
+        if (el.id) structure.ids.add(el.id);
+        if (el.className &amp;&amp; typeof el.className === &#39;string&#39;) {
+            el.className.split(/\s+/).forEach(c =&gt; {
+                if (c) structure.classes.add(c);
+            });
+        }
+        // Identificação de elementos mascarados (Shadow DOM)
+        if (el.shadowRoot) {
+            structure.shadowDOMs.push(el.tagName.toLowerCase());
+        }
+    });
+
+    // 2. DETECÇÃO DE CSS EXTERNO (Mapeando a origem das classes)
+    Array.from(document.styleSheets).forEach(sheet =&gt; {
+        try {
+            if (sheet.href) structure.externalStyles.push(sheet.href);
+        } catch (e) {
+            // Ignora erros de CORS (Cross-Origin)
+        }
+    });
+
+    // 3. SEQUÊNCIA DE BOOTLOADER E ORQUESTRAÇÃO (Scripts)
+    const bootloaderSequence = Array.from(document.scripts).map((script, index) =&gt; {
+        return {
+            ordem: index + 1,
+            origem: script.src ? script.src : &#39;Inline (Embutido)&#39;,
+            carregamento: script.defer ? &#39;Deferido&#39; : (script.async ? &#39;Assíncrono&#39; : &#39;Síncrono/Imediato&#39;),
+            tipo: script.type || &#39;Padrão (text/javascript)&#39;
+        };
+    });
+
+    // 4. ESTADOS GLOBAIS (States)
+    // Filtra chaves globais da window que não são padrão do navegador
+    const iframe = document.createElement(&#39;iframe&#39;);
+    iframe.style.display = &#39;none&#39;;
+    document.body.appendChild(iframe);
+    const nativeWindowKeys = Object.keys(iframe.contentWindow);
+    document.body.removeChild(iframe);
+    
+    const customStates = Object.keys(window).filter(key =&gt; !nativeWindowKeys.includes(key));
+
+    // --- RELATÓRIO FINAL ---
+    console.groupCollapsed(&quot;1. 🧬 Estrutura de Classes e IDs&quot;);
+    console.log(&quot;IDs Encontrados:&quot;, Array.from(structure.ids));
+    console.log(&quot;Classes Encontradas:&quot;, Array.from(structure.classes));
+    console.groupEnd();
+
+    console.groupCollapsed(&quot;2. 🌐 Classes Externas e Mascaradas (Shadow DOM)&quot;);
+    console.log(&quot;Folhas de Estilo Externas (Fontes das classes):&quot;, structure.externalStyles);
+    console.log(&quot;Elementos com Shadow DOM (Mascarados):&quot;, structure.shadowDOMs);
+    console.groupEnd();
+
+    console.groupCollapsed(&quot;3. ⚙️ Sequência do Bootloader (Orquestração de Scripts)&quot;);
+    console.table(bootloaderSequence);
+    console.groupEnd();
+
+    console.groupCollapsed(&quot;4. 🧠 Estados (States) Globais Detectados&quot;);
+    console.log(&quot;Variáveis e Estados Globais injetados na Window:&quot;, customStates);
+    console.groupEnd();
+
+    console.log(&quot;=== ⚠️ PARA EVENT LISTENERS: LEIA A INSTRUÇÃO ABAIXO ===&quot;);
+})();
+
+</code></pre>
+<hr>
+<h5>Análise dos Resultados e Limitações</h5>
+<p>Para que você compreenda como as informações são extraídas e orquestradas pelo script acima:</p>
+<ul>
+<li><strong>Classes, IDs e Elementos Mascarados:</strong>  O script varre o DOM inteiro. Ele separa as classes nativas e identifica se há uso de  <strong>Shadow DOM</strong>  (frequentemente usado em Web Components para mascarar ou isolar CSS e IDs do restante da página). Ele também lista os links de CSS externos para que você saiba de onde as classes externas estão sendo puxadas.</li>
+<li><strong>Sequência de Bootloader:</strong>  O console exibirá uma tabela mostrando a exata ordem cronológica em que seus scripts estão sendo carregados. A coluna &quot;carregamento&quot; revela a orquestração: scripts  <em>Síncronos</em>  bloqueiam a tela até carregarem, enquanto  <em>Defer</em>  e  <em>Async</em>  definem a orquestração de carregamento paralelo.</li>
+<li><strong>States (Estados):</strong>  No JavaScript vanilla ou em arquiteturas abertas, os &quot;states&quot; geralmente vazam para o objeto global window. O script compara o seu ambiente atual com um iframe limpo para deduzir quais variáveis e estados de aplicação foram injetados manualmente. Se você usa React/Vue, os estados ficam encapsulados nos componentes, exigindo ferramentas específicas como as extensões  <em>React Developer Tools</em>  ou  <em>Vue.js devtools</em> .</li>
+<li><strong>A Questão dos Event Listeners:</strong>  O JavaScript de segurança dos navegadores  <strong>não permite</strong>  que um script comum liste todos os  <em>Event Listeners</em>  (clicks, scrolls, etc.) anexados à página. Para ver isso, você não precisa de código, mas sim de uma função nativa do seu navegador. No Console do Chrome ou Edge, digite o seguinte comando nativo (ele só funciona no console, não no código do seu site):
+Este comando revelará toda a rede de eventos auditivos, de toque e de interação que o seu HTML está esperando para orquestrar.</li>
+</ul>
