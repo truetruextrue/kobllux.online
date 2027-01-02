@@ -1,0 +1,398 @@
+
+
+      
+  
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet">
+  
+  
+
+
+<div id="app">
+  <header>
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <div class="title">KOBLLUX MPC</div>
+        <div class="sub">VITALPAD v7</div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="status" id="status">OFF</div>
+      <div class="bpm-header" id="bpm-header">124 <span>BPM</span></div>
+      <button class="btn-play-head" id="btn-play-head">▶</button>
+    </div>
+  </header>
+  <main>
+    <section id="screen-mpc" class="screen active">
+      <div id="pad-grid"></div>
+    </section>
+<pre><code>&lt;section id=&#34;screen-sync&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;sync-controls&#34;&gt;
+    &lt;button class=&#34;btn-play-seq&#34; id=&#34;btn-play-seq&#34;&gt;▶&lt;/button&gt;
+    &lt;div class=&#34;bpm-ctrl&#34;&gt;
+      &lt;div class=&#34;row&#34;&gt;&lt;label&gt;BPM&lt;/label&gt;&lt;span class=&#34;val&#34; id=&#34;bpm-val&#34;&gt;124&lt;/span&gt;&lt;/div&gt;
+      &lt;input type=&#34;range&#34; id=&#34;bpm-slider&#34; min=&#34;60&#34; max=&#34;180&#34; step=&#34;1&#34; value=&#34;124&#34;&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;pattern-tabs&#34; id=&#34;pattern-tabs&#34;&gt;
+    &lt;button class=&#34;pattern-tab active&#34; data-pattern=&#34;A&#34;&gt;A&lt;/button&gt;
+    &lt;button class=&#34;pattern-tab&#34; data-pattern=&#34;B&#34;&gt;B&lt;/button&gt;
+    &lt;button class=&#34;pattern-tab&#34; data-pattern=&#34;C&#34;&gt;C&lt;/button&gt;
+    &lt;button class=&#34;pattern-tab&#34; data-pattern=&#34;D&#34;&gt;D&lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;mode-row&#34;&gt;
+    &lt;button class=&#34;mode-btn active&#34; id=&#34;mode-loop&#34;&gt;↻ LOOP (pattern)&lt;/button&gt;
+    &lt;button class=&#34;mode-btn&#34; id=&#34;mode-song&#34;&gt;🎼 MÚSICA (A·B·A·C)&lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;preset-row&#34;&gt;
+    &lt;button class=&#34;preset-btn&#34; data-preset=&#34;house&#34;&gt;HOUSE&lt;/button&gt;
+    &lt;button class=&#34;preset-btn&#34; data-preset=&#34;hiphop&#34;&gt;HIPHOP&lt;/button&gt;
+    &lt;button class=&#34;preset-btn&#34; data-preset=&#34;trap&#34;&gt;TRAP&lt;/button&gt;
+    &lt;button class=&#34;preset-btn&#34; data-preset=&#34;pop&#34;&gt;POP&lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;swing-ctrl&#34;&gt;
+    &lt;div class=&#34;row&#34;&gt;&lt;label&gt;Swing&lt;/label&gt;&lt;span class=&#34;val&#34; id=&#34;swing-val&#34;&gt;0%&lt;/span&gt;&lt;/div&gt;
+    &lt;input type=&#34;range&#34; id=&#34;swing-slider&#34; min=&#34;0&#34; max=&#34;100&#34; step=&#34;1&#34; value=&#34;0&#34;&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;fill-ctrl&#34;&gt;
+    &lt;div class=&#34;fill-row&#34;&gt;
+      &lt;select class=&#34;fill-select&#34; id=&#34;fill-track-select&#34;&gt;&lt;/select&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;fill-btns&#34;&gt;
+      &lt;button class=&#34;fill-btn&#34; data-fill=&#34;quarters&#34;&gt;4x4&lt;/button&gt;
+      &lt;button class=&#34;fill-btn&#34; data-fill=&#34;eighths&#34;&gt;8ths&lt;/button&gt;
+      &lt;button class=&#34;fill-btn&#34; data-fill=&#34;sixteenths&#34;&gt;16th&lt;/button&gt;
+      &lt;button class=&#34;fill-btn&#34; data-fill=&#34;offbeat&#34;&gt;Off&lt;/button&gt;
+      &lt;button class=&#34;fill-btn&#34; data-fill=&#34;dotted&#34;&gt;Pont&lt;/button&gt;
+      &lt;button class=&#34;fill-btn danger&#34; data-fill=&#34;clear&#34;&gt;Clr&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;seq-wrapper&#34;&gt;
+    &lt;div class=&#34;seq-grid&#34; id=&#34;seq-grid&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;compose-card&#34; id=&#34;compose-card&#34;&gt;
+    &lt;div class=&#34;compose-title&#34;&gt;🎼 COMPOSIÇÃO · PERGUNTA ⇄ RESPOSTA&lt;/div&gt;
+    &lt;div class=&#34;compose-hint&#34;&gt;
+      A = pergunta (kick + bass) · B = resposta 1 (+ hats) · C = resposta 2, fecha mais forte (+ snare/clap) · D = break (melodia + hat).
+      Frase quadrada: cada bloco dura 2 ou 4 compassos; 4 blocos de 2 = período de 8 compassos.
+    &lt;/div&gt;
+
+    &lt;div class=&#34;compose-label&#34;&gt;Formas&lt;/div&gt;
+    &lt;div class=&#34;form-chips&#34; id=&#34;form-chips&#34;&gt;&lt;/div&gt;
+
+    &lt;div class=&#34;compose-label&#34;&gt;Ordem da música &lt;span class=&#34;song-meta&#34; id=&#34;song-meta&#34;&gt;&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;song-strip&#34; id=&#34;song-strip&#34;&gt;&lt;/div&gt;
+
+    &lt;div class=&#34;reps-row&#34;&gt;
+      &lt;span class=&#34;compose-label&#34;&gt;Compassos por bloco&lt;/span&gt;
+      &lt;button class=&#34;reps-btn&#34; data-reps=&#34;1&#34;&gt;×1&lt;/button&gt;
+      &lt;button class=&#34;reps-btn&#34; data-reps=&#34;2&#34;&gt;×2&lt;/button&gt;
+      &lt;button class=&#34;reps-btn&#34; data-reps=&#34;4&#34;&gt;×4&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&#34;compose-actions&#34;&gt;
+      &lt;button class=&#34;c-btn violet&#34; id=&#34;btn-derive&#34;&gt;⚡ Gerar B·C·D do A&lt;/button&gt;
+      &lt;button class=&#34;c-btn primary&#34; id=&#34;btn-play-song&#34;&gt;▶ Tocar música&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&#34;render-box&#34;&gt;
+      &lt;div class=&#34;compose-label&#34;&gt;Render de áudio&lt;/div&gt;
+      &lt;div class=&#34;render-opts&#34;&gt;
+        &lt;select class=&#34;fill-select&#34; id=&#34;render-scope&#34;&gt;&lt;/select&gt;
+        &lt;label class=&#34;tail-toggle&#34;&gt;&lt;input type=&#34;checkbox&#34; id=&#34;render-tail&#34; checked=&#34;&#34;&gt; cauda FX&lt;/label&gt;
+      &lt;/div&gt;
+      &lt;div class=&#34;render-actions&#34;&gt;
+        &lt;button class=&#34;c-btn primary&#34; id=&#34;btn-render-wav&#34;&gt;⬇ WAV&lt;/button&gt;
+        &lt;button class=&#34;c-btn primary&#34; id=&#34;btn-render-mp3&#34;&gt;⬇ MP3&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&#34;render-status&#34; id=&#34;render-status&#34;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&#34;screen-mix&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;mixer-grid&#34; id=&#34;mixer-grid&#34;&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&#34;screen-fx&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;fx-section&#34;&gt;
+    &lt;div class=&#34;fx-header&#34;&gt;&lt;h3&gt;Distortion&lt;/h3&gt;&lt;button class=&#34;fx-toggle&#34; id=&#34;fx-drive-toggle&#34;&gt;OFF&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Drive&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-drive&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-drive-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;fx-section&#34;&gt;
+    &lt;div class=&#34;fx-header&#34;&gt;&lt;h3&gt;Chorus&lt;/h3&gt;&lt;button class=&#34;fx-toggle&#34; id=&#34;fx-chorus-toggle&#34;&gt;OFF&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Depth&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-chorus-wet&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-chorus-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;fx-section&#34;&gt;
+    &lt;div class=&#34;fx-header&#34;&gt;&lt;h3&gt;Delay&lt;/h3&gt;&lt;button class=&#34;fx-toggle&#34; id=&#34;fx-delay-toggle&#34;&gt;OFF&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Mix&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-delay-wet&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-delay-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Feedback&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-delay-fb&#34; min=&#34;0&#34; max=&#34;0.9&#34; step=&#34;0.01&#34; value=&#34;0.3&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-delay-fb-v&#34;&gt;0.30&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;fx-section&#34;&gt;
+    &lt;div class=&#34;fx-header&#34;&gt;&lt;h3&gt;Reverb&lt;/h3&gt;&lt;button class=&#34;fx-toggle&#34; id=&#34;fx-reverb-toggle&#34;&gt;OFF&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Mix&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-reverb-wet&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-reverb-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Decay&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fx-reverb-decay&#34; min=&#34;0.5&#34; max=&#34;10&#34; step=&#34;0.1&#34; value=&#34;2.5&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fx-reverb-decay-v&#34;&gt;2.5s&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;button class=&#34;fx-reset&#34; id=&#34;fx-reset&#34;&gt;🔄 Resetar todos os FX&lt;/button&gt;
+&lt;/section&gt;
+
+&lt;section id=&#34;screen-scale&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;scale-section&#34;&gt;
+    &lt;div class=&#34;scale-section-title&#34;&gt;Raiz&lt;/div&gt;
+    &lt;div class=&#34;root-btn-row&#34; id=&#34;root-btn-row&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;scale-section&#34;&gt;
+    &lt;div class=&#34;scale-section-title&#34;&gt;Escala&lt;/div&gt;
+    &lt;div class=&#34;scale-type-grid&#34; id=&#34;scale-type-grid&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;scale-preview-row&#34;&gt;
+    &lt;button class=&#34;scale-action-btn primary&#34; id=&#34;scale-preview-btn&#34;&gt;▶ Ouvir&lt;/button&gt;
+    &lt;button class=&#34;scale-action-btn&#34; id=&#34;scale-all-on&#34;&gt;Todos ON&lt;/button&gt;
+    &lt;button class=&#34;scale-action-btn&#34; id=&#34;scale-all-off&#34;&gt;Todos OFF&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;scale-section&#34;&gt;
+    &lt;div class=&#34;scale-section-title&#34;&gt;Pads que seguem a escala&lt;/div&gt;
+    &lt;div class=&#34;scale-pads-list&#34; id=&#34;scale-pads-list&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&#34;screen-live&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;live-section&#34;&gt;
+    &lt;div class=&#34;live-title&#34;&gt;Macros&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;
+      &lt;label&gt;Filtro&lt;/label&gt;
+      &lt;input type=&#34;range&#34; id=&#34;live-filter&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34; value=&#34;1000&#34;&gt;
+      &lt;span class=&#34;val&#34; id=&#34;live-filter-v&#34;&gt;20k&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;
+      &lt;label&gt;Drive&lt;/label&gt;
+      &lt;input type=&#34;range&#34; id=&#34;live-drive&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;
+      &lt;span class=&#34;val&#34; id=&#34;live-drive-v&#34;&gt;0&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;
+      &lt;label&gt;Rev Send&lt;/label&gt;
+      &lt;input type=&#34;range&#34; id=&#34;live-reverb&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;
+      &lt;span class=&#34;val&#34; id=&#34;live-reverb-v&#34;&gt;0&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;
+      &lt;label&gt;Delay Send&lt;/label&gt;
+      &lt;input type=&#34;range&#34; id=&#34;live-delay&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34; value=&#34;0&#34;&gt;
+      &lt;span class=&#34;val&#34; id=&#34;live-delay-v&#34;&gt;0&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;live-section&#34;&gt;
+    &lt;div class=&#34;live-title&#34;&gt;Efeitos Momentâneos (segure)&lt;/div&gt;
+    &lt;div class=&#34;live-momentary-grid&#34;&gt;
+      &lt;button class=&#34;momentary-btn&#34; id=&#34;live-beat-repeat&#34;&gt;BEAT REP&lt;/button&gt;
+      &lt;button class=&#34;momentary-btn&#34; id=&#34;live-tape-stop&#34;&gt;TAPE STOP&lt;/button&gt;
+      &lt;button class=&#34;momentary-btn&#34; id=&#34;live-filter-down&#34;&gt;FILT ↓&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;live-section&#34;&gt;
+    &lt;div class=&#34;live-title&#34;&gt;Mute Groups (segure)&lt;/div&gt;
+    &lt;div class=&#34;live-mute-grid&#34;&gt;
+      &lt;button class=&#34;mute-group-btn&#34; id=&#34;live-mute-drums&#34;&gt;DRUMS&lt;/button&gt;
+      &lt;button class=&#34;mute-group-btn&#34; id=&#34;live-mute-melodic&#34;&gt;MELODIC&lt;/button&gt;
+      &lt;button class=&#34;mute-group-btn&#34; id=&#34;live-mute-all&#34;&gt;ALL&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&#34;screen-kit&#34; class=&#34;screen&#34;&gt;
+  &lt;div class=&#34;kit-section&#34;&gt;
+    &lt;h3&gt;Estado&lt;/h3&gt;
+    &lt;button class=&#34;primary&#34; id=&#34;btn-export&#34;&gt;📥 Exportar JSON&lt;/button&gt;
+    &lt;button id=&#34;btn-import&#34;&gt;📤 Importar JSON&lt;/button&gt;
+    &lt;button class=&#34;primary&#34; id=&#34;btn-export-html&#34;&gt;🌐 Exportar HTML completo (com este estado)&lt;/button&gt;
+    &lt;button class=&#34;danger&#34; id=&#34;btn-reset&#34;&gt;🔄 Resetar para o kit base&lt;/button&gt;
+    &lt;input type=&#34;file&#34; id=&#34;file-import&#34; accept=&#34;.json&#34; hidden=&#34;&#34;&gt;
+    &lt;div class=&#34;kit-info&#34;&gt;
+      💾 &lt;b&gt;Auto-save:&lt;/b&gt; cada mudança é salva.&lt;br&gt;
+      📦 &lt;b&gt;Export JSON:&lt;/b&gt; pads + 4 patterns + ordem da música + escala + FX + volumes.&lt;br&gt;
+      🌐 &lt;b&gt;Export HTML:&lt;/b&gt; baixa este mesmo app com o estado atual embutido como kit base.
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;kit-section&#34;&gt;
+    &lt;h3&gt;Info&lt;/h3&gt;
+    &lt;div class=&#34;kit-info&#34; id=&#34;kit-info&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+</code></pre>
+  </main>
+  <nav class="bottom-nav">
+    <button class="nav-item active">
+      
+      <span>MPC</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>SYNC</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>MIX</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>FX</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>SCALE</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>LIVE</span>
+    </button>
+    <button class="nav-item">
+      
+      <span>KIT</span>
+    </button>
+  </nav>
+  <div id="overlay"></div>
+  <div id="sheet">
+    <div class="sheet-header">
+      <h2>
+        <span id="sheet-title">PAD 01: KICK</span>
+        <span class="badge" id="sheet-type">SUB</span>
+      </h2>
+      <button class="close-btn" id="sheet-close">×</button>
+    </div>
+    <div class="sheet-content">
+<pre><code>  &lt;div class=&#34;top-actions&#34;&gt;
+    &lt;button class=&#34;top-btn&#34; id=&#34;btn-copy-pad&#34;&gt;📋 Copiar Pad&lt;/button&gt;
+    &lt;button class=&#34;top-btn primary&#34; id=&#34;btn-paste-pad&#34; disabled=&#34;&#34;&gt;📥 Colar Pad&lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;auto-preview-bar&#34;&gt;
+    &lt;span&gt;🎧 Auto-Preview&lt;/span&gt;
+    &lt;div class=&#34;switch&#34; id=&#34;preview-switch&#34;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Motor de Síntese&lt;/div&gt;
+    &lt;div class=&#34;tabs&#34; id=&#34;type-tabs&#34;&gt;
+      &lt;button class=&#34;tab&#34; data-type=&#34;subtractive&#34;&gt;SUB&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-type=&#34;additive&#34;&gt;ADD&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-type=&#34;fm&#34;&gt;FM&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-type=&#34;noise&#34;&gt;NOISE&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34; id=&#34;sec-sub&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Forma de Onda&lt;/div&gt;
+    &lt;div class=&#34;wave-btns&#34; id=&#34;wave-btns&#34;&gt;
+      &lt;button class=&#34;wave-btn&#34; data-wave=&#34;sine&#34;&gt;Sine&lt;/button&gt;
+      &lt;button class=&#34;wave-btn&#34; data-wave=&#34;triangle&#34;&gt;Tri&lt;/button&gt;
+      &lt;button class=&#34;wave-btn&#34; data-wave=&#34;sawtooth&#34;&gt;Saw&lt;/button&gt;
+      &lt;button class=&#34;wave-btn&#34; data-wave=&#34;square&#34;&gt;Sqr&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34; id=&#34;sec-add&#34; style=&#34;display:none&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Harmônicos&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;H1&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;h1&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;h1-v&#34;&gt;1.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;H2&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;h2&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;h2-v&#34;&gt;0.50&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;H3&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;h3&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;h3-v&#34;&gt;0.30&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;H4&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;h4&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;h4-v&#34;&gt;0.20&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;H5&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;h5&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;h5-v&#34;&gt;0.10&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34; id=&#34;sec-fm&#34; style=&#34;display:none&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;FM&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Ratio&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fm-ratio&#34; min=&#34;0.5&#34; max=&#34;12&#34; step=&#34;0.1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fm-ratio-v&#34;&gt;2.0&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Index&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;fm-index&#34; min=&#34;0&#34; max=&#34;20&#34; step=&#34;0.5&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;fm-index-v&#34;&gt;5.0&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34; id=&#34;sec-noise&#34; style=&#34;display:none&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Tipo de Ruído&lt;/div&gt;
+    &lt;div class=&#34;wave-btns&#34; id=&#34;noise-btns&#34;&gt;
+      &lt;button class=&#34;wave-btn&#34; data-noise=&#34;white&#34;&gt;White&lt;/button&gt;
+      &lt;button class=&#34;wave-btn&#34; data-noise=&#34;pink&#34;&gt;Pink&lt;/button&gt;
+      &lt;button class=&#34;wave-btn&#34; data-noise=&#34;brown&#34;&gt;Brown&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Filtro&lt;/div&gt;
+    &lt;div class=&#34;tabs&#34; id=&#34;filter-tabs&#34;&gt;
+      &lt;button class=&#34;tab&#34; data-ftype=&#34;lowpass&#34;&gt;LP&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-ftype=&#34;highpass&#34;&gt;HP&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-ftype=&#34;bandpass&#34;&gt;BP&lt;/button&gt;
+      &lt;button class=&#34;tab&#34; data-ftype=&#34;notch&#34;&gt;NT&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;!-- CUTOFF LOG --&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Cutoff&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;f-cutoff&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;f-cutoff-v&#34;&gt;2.0k&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Res&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;f-res&#34; min=&#34;0.1&#34; max=&#34;20&#34; step=&#34;0.1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;f-res-v&#34;&gt;1.0&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Env Amt&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;f-envamt&#34; min=&#34;0&#34; max=&#34;12000&#34; step=&#34;50&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;f-envamt-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- AMP ENV com canvas arrastável --&gt;
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Amp Envelope &lt;span style=&#34;font-size:0.55rem;color:var(--dim);text-transform:none;font-weight:400;&#34;&gt;(arraste os pontos)&lt;/span&gt;&lt;/div&gt;
+    &lt;canvas class=&#34;adsr-canvas&#34; id=&#34;adsr-amp-canvas&#34;&gt;&lt;/canvas&gt;
+    &lt;div class=&#34;env-slider-grid&#34;&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;A&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;amp-a&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;amp-a-v&#34;&gt;0.01&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;D&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;amp-d&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;amp-d-v&#34;&gt;0.20&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;S&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;amp-s&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;amp-s-v&#34;&gt;0.00&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;R&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;amp-r&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;amp-r-v&#34;&gt;0.10&lt;/span&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- FILTER ENV --&gt;
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Filter Envelope &lt;span style=&#34;font-size:0.55rem;color:var(--dim);text-transform:none;font-weight:400;&#34;&gt;(arraste os pontos)&lt;/span&gt;&lt;/div&gt;
+    &lt;canvas class=&#34;adsr-canvas&#34; id=&#34;adsr-filt-canvas&#34;&gt;&lt;/canvas&gt;
+    &lt;div class=&#34;env-slider-grid&#34;&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;A&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;filt-a&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;filt-a-v&#34;&gt;0.01&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;D&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;filt-d&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;filt-d-v&#34;&gt;0.15&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;S&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;filt-s&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;filt-s-v&#34;&gt;0.00&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&#34;env-slider-cell&#34;&gt;&lt;label&gt;R&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;filt-r&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;filt-r-v&#34;&gt;0.10&lt;/span&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Pitch Envelope&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Amount&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;pitch-amt&#34; min=&#34;0&#34; max=&#34;36&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;pitch-amt-v&#34;&gt;0&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Time&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;pitch-time&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;pitch-time-v&#34;&gt;0.05&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Click Layer&lt;/div&gt;
+    &lt;div style=&#34;display:flex;align-items:center;justify-content:space-between&#34;&gt;
+      &lt;span style=&#34;font-size:0.7rem;color:var(--dim)&#34;&gt;Ativado&lt;/span&gt;
+      &lt;div class=&#34;switch&#34; id=&#34;click-switch&#34;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Level&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;click-level&#34; min=&#34;0&#34; max=&#34;1&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;click-level-v&#34;&gt;0.5&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Decay&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;click-decay&#34; min=&#34;0.005&#34; max=&#34;0.3&#34; step=&#34;0.001&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;click-decay-v&#34;&gt;0.015&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34;&gt;&lt;label&gt;Freq HP&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;click-freq&#34; min=&#34;0&#34; max=&#34;1000&#34; step=&#34;1&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;click-freq-v&#34;&gt;3.0k&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&#34;section&#34;&gt;
+    &lt;div class=&#34;section-title&#34;&gt;Nota / Pitch&lt;/div&gt;
+    &lt;div style=&#34;font-size:0.65rem; color:var(--dim); margin-bottom:4px;&#34; id=&#34;p-midi-v&#34;&gt;C2&lt;/div&gt;
+    &lt;div class=&#34;pitch-grid&#34; id=&#34;pitch-grid&#34;&gt;&lt;/div&gt;
+    &lt;div class=&#34;slider-row&#34; style=&#34;margin-top:8px&#34;&gt;&lt;label&gt;Gate&lt;/label&gt;&lt;input type=&#34;range&#34; id=&#34;p-gate&#34; min=&#34;0.05&#34; max=&#34;2&#34; step=&#34;0.01&#34;&gt;&lt;span class=&#34;val&#34; id=&#34;p-gate-v&#34;&gt;0.30&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;button id=&#34;btn-test&#34;&gt;▶ TESTAR SOM&lt;/button&gt;
+&lt;/div&gt;
+</code></pre>
+  </div>
+  <div id="toast"></div>
+</div>
+
+
+</div>
