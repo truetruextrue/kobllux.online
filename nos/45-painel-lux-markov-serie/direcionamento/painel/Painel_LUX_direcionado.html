@@ -1,0 +1,385 @@
+<!doctype html>
+
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KOBLLUX · Painel LUX (π · H · ∆7) — PWA copicola</title>
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230ea5e9'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='32' fill='white'%3E∆%3C/text%3E%3C/svg%3E" />
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Suaves micro-sombras e cantos arredondados */
+    .card { @apply bg-white/80 dark:bg-slate-900/70 backdrop-blur rounded-2xl shadow-lg border border-slate-200/60 dark:border-slate-700/60; }
+    .muted { @apply text-slate-500 dark:text-slate-400; }
+    .mono { font-variant-ligatures: none; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .badge { @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold; }
+    .badge-law { @apply bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200; }
+    .badge-cycle { @apply bg-violet-100 text-violet-800 dark:bg-violet-900/40 dark:text-violet-200; }
+    .badge-seal { @apply bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200; }
+    .spark svg { width: 100%; height: 100%; overflow: visible; }
+    .spark path { fill: none; stroke-width: 2; }
+    .spark .axis { stroke-width: 1; opacity: 0.25; }
+    .pill { @apply px-2 py-0.5 rounded-full text-xs font-medium; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-950 dark:to-slate-900 text-slate-900 dark:text-slate-100 min-h-screen">
+  <div class="max-w-7xl mx-auto p-4 md:p-8">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+      <div>
+        <h1 class="text-2xl md:text-3xl font-bold tracking-tight">KOBLLUX · Painel LUX</h1>
+        <p class="muted">π (respiração), H (nitidez), LUX (clareza × pureza) · PWA copicola</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          <span class="badge badge-law">Lei: VERDADE × INTEGRAR ÷ ∆ = ♾️</span>
+          <span class="badge badge-cycle">Pulso: 3-6-9-7</span>
+          <span id="sealBadge" class="badge badge-seal hidden">Selado: ∆7</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btnInstall" class="hidden px-3 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm">Instalar PWA</button>
+        <button id="btnReload" class="px-3 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-900 text-white text-sm">Recarregar</button>
+      </div>
+    </header><!-- Controls -->
+<section class="card p-4 md:p-5 mb-6">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+    <label class="block">
+      <span class="text-xs muted">Base URL (sirva o diretório raiz com http.server)</span>
+      <input id="baseUrl" class="mt-1 w-full card !rounded-xl px-3 py-2 mono" placeholder="http://127.0.0.1:8080/" value="./" />
+    </label>
+    <label class="block">
+      <span class="text-xs muted">Caminho P.json</span>
+      <input id="pathP" class="mt-1 w-full card !rounded-xl px-3 py-2 mono" value= "./P.json"/>
+    </label>
+    <label class="block">
+      <span class="text-xs muted">Caminho pi.json</span>
+      <input id="pathPi" class="mt-1 w-full card !rounded-xl px-3 py-2 mono" value="./pi.json"/>
+    </label>
+    <label class="block">
+      <span class="text-xs muted">Caminho LUX.report.json (opcional)</span>
+      <input id="pathLux" class="mt-1 w-full card !rounded-xl px-3 py-2 mono" value= "./LUX.report.json"/>
+    </label>
+    <label class="block">
+      <span class="text-xs muted">Caminho ∆7.report.json (opcional)</span>
+      <input id="pathSealRep" class="mt-1 w-full card !rounded-xl px-3 py-2 mono" value="./∆7.report.json"/>
+    </label>
+    <div class="flex items-end gap-2">
+      <button id="btnLoad" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm">Carregar</button>
+      <label class="flex items-center gap-2 text-sm"><input id="autoRefresh" type="checkbox" class="accent-emerald-600"/> Auto-refresh <span class="muted">(10s)</span></label>
+    </div>
+  </div>
+  <p class="mt-3 text-xs muted">Dica: no Termux, rode <span class="mono">cd /sdcard/JESUS_VERBO/CODEX && python -m http.server 8080</span> e acesse <span class="mono">http://127.0.0.1:8080/</span>.</p>
+</section>
+
+<!-- Summary cards -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+  <div class="card p-4">
+    <h3 class="font-semibold">Respiração (π) · top estados</h3>
+    <ol id="piList" class="mt-3 space-y-2"></ol>
+  </div>
+  <div class="card p-4">
+    <h3 class="font-semibold">Nitidez (H) · entropia média</h3>
+    <div class="mt-2 flex items-baseline gap-3">
+      <div class="text-3xl font-bold" id="avgH">—</div>
+      <div class="muted">bits</div>
+    </div>
+    <div class="mt-3 h-16 spark" id="sparkH"></div>
+    <p class="mt-2 text-xs muted">Menor H → gesto mais afiado. Sparkline: H por linha (par A|B).</p>
+  </div>
+  <div class="card p-4">
+    <h3 class="font-semibold">LUX (clareza × pureza)</h3>
+    <ol id="luxList" class="mt-3 space-y-2"></ol>
+  </div>
+</section>
+
+<!-- Details: Rows table -->
+<section class="card p-4">
+  <div class="flex items-center justify-between">
+    <h3 class="font-semibold">Linhas (A|B) · distribuição → sparkline</h3>
+    <div class="flex items-center gap-2">
+      <input id="filterRow" placeholder="filtrar A|B…" class="card !rounded-xl px-2 py-1 mono text-sm"/>
+      <button id="btnExport" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs">Exportar snapshot</button>
+    </div>
+  </div>
+  <div class="mt-3 overflow-auto">
+    <table class="w-full text-sm">
+      <thead class="text-xs muted">
+        <tr>
+          <th class="text-left py-2 pr-3">Row</th>
+          <th class="text-left py-2 pr-3">H (bits)</th>
+          <th class="text-left py-2 pr-3">Clareza</th>
+          <th class="text-left py-2 pr-3">Spark</th>
+        </tr>
+      </thead>
+      <tbody id="rowsTable"></tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="mt-8 text-center text-xs muted">KOBLLUX · UNO→DUO→TRINITY · ∆7 · PWA — painel copicola. </footer>
+
+  </div>  <script>
+  // ---------- Utils ----------
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const sum = arr => arr.reduce((a,b)=>a+b,0);
+  const log2 = x => Math.log(x)/Math.log(2);
+  function entropyBits(row){
+    const eps = 1e-12; return -row.reduce((acc,p)=> p>0 ? acc + p*Math.log(p+eps)/Math.log(2) : acc, 0);
+  }
+  function clarityFromRow(row, n){
+    const H = entropyBits(row);
+    return 1 - H / Math.max(log2(Math.max(2,n)), 1);
+  }
+  function sparklinePath(values, w=220, h=48, padX=4, padY=6){
+    if(!values || values.length===0) return '';
+    const n = values.length;
+    const min = Math.min(...values), max = Math.max(...values);
+    const sx = (w - 2*padX) / Math.max(1, n-1);
+    const scaleY = (v)=>{
+      const t = (max===min) ? 0.5 : (v - min) / (max - min);
+      return h - padY - t*(h - 2*padY);
+    };
+    let d = '';
+    for(let i=0;i<n;i++){
+      const x = padX + i*sx; const y = scaleY(values[i]);
+      d += (i===0 ? `M ${x} ${y}` : ` L ${x} ${y}`);
+    }
+    return d;
+  }
+  function createSpark(el, values, opts={}){
+    const w = opts.w||220, h=opts.h||48; const color = opts.color||'#0ea5e9';
+    el.innerHTML = '';
+    const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+    const axis = document.createElementNS(svg.namespaceURI,'path');
+    axis.setAttribute('d',`M 0 ${h-6} L ${w} ${h-6}`);
+    axis.setAttribute('stroke','currentColor');
+    axis.setAttribute('class','axis');
+    const path = document.createElementNS(svg.namespaceURI,'path');
+    path.setAttribute('d', sparklinePath(values, w, h));
+    path.setAttribute('stroke', color); path.setAttribute('fill','none'); path.setAttribute('vector-effect','non-scaling-stroke');
+    svg.appendChild(axis); svg.appendChild(path); el.appendChild(svg);
+  }
+
+  function fmt(x, k=6){
+    if(x===null||x===undefined||Number.isNaN(x)) return '—';
+    return (typeof x==='number') ? x.toFixed(k) : String(x);
+  }
+  function rankPairs(arr, key){ return [...arr].sort((a,b)=> (b[key]-a[key])); }
+
+  async function fetchJSON(url){
+    const res = await fetch(url, {cache:'no-store'});
+    if(!res.ok) throw new Error(`HTTP ${res.status} ao buscar ${url}`);
+    return await res.json();
+  }
+
+  function joinUrl(base, path){
+    if(!base) return path; if(base.endsWith('/') && path.startsWith('/')) return base+path.slice(1);
+    return base.endsWith('/') || path.startsWith('/') ? base+path : base+'/'+path;
+  }
+
+  function download(name, obj){
+    const blob = new Blob([JSON.stringify(obj,null,2)], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+  }
+
+  // ---------- App State ----------
+  let autoTimer = null;
+  const els = {
+    baseUrl: document.getElementById('baseUrl'),
+    pathP: document.getElementById('pathP'),
+    pathPi: document.getElementById('pathPi'),
+    pathLux: document.getElementById('pathLux'),
+    pathSealRep: document.getElementById('pathSealRep'),
+    btnLoad: document.getElementById('btnLoad'),
+    btnReload: document.getElementById('btnReload'),
+    autoRefresh: document.getElementById('autoRefresh'),
+    piList: document.getElementById('piList'),
+    avgH: document.getElementById('avgH'),
+    sparkH: document.getElementById('sparkH'),
+    luxList: document.getElementById('luxList'),
+    rowsTable: document.getElementById('rowsTable'),
+    filterRow: document.getElementById('filterRow'),
+    btnExport: document.getElementById('btnExport'),
+    sealBadge: document.getElementById('sealBadge'),
+  };
+
+  async function loadAll(){
+    const base = els.baseUrl.value.trim() || './';
+    const pP = joinUrl(base, els.pathP.value.trim());
+    const pPi = joinUrl(base, els.pathPi.value.trim());
+    const pLux = joinUrl(base, els.pathLux.value.trim());
+    const pSealR = joinUrl(base, els.pathSealRep.value.trim());
+
+    let P=null, PI=null, LUX=null, SEALR=null, err=[];
+    try { P = await fetchJSON(pP); } catch(e){ err.push(String(e)); }
+    try { PI = await fetchJSON(pPi);} catch(e){ err.push(String(e)); }
+    try { LUX = await fetchJSON(pLux);} catch(e){ /* opcional */ }
+    try { SEALR = await fetchJSON(pSealR);} catch(e){ /* opcional */ }
+
+    // ∆7
+    els.sealBadge.classList.toggle('hidden', !SEALR);
+
+    if(!P || !PI){ alert('Falha ao carregar P.json/pi.json.\\n'+err.join('\n')); return; }
+
+    renderPI(PI, P.cols);
+    renderEntropy(P);
+    renderLUX(LUX, P);
+    renderRows(P);
+  }
+
+  function renderPI(PI, cols){
+    els.piList.innerHTML = '';
+    let states=[], probs=[];
+    if(PI.states && PI.pi_states){ states=PI.states; probs=PI.pi_states; }
+    else if(PI.rows && PI.pi_rows){ states=PI.rows; probs=PI.pi_rows; }
+    else { return; }
+    // top 8
+    const pairs = states.map((s,i)=>({s, p: probs[i]||0}));
+    pairs.sort((a,b)=> b.p - a.p);
+    pairs.slice(0,8).forEach(({s,p})=>{
+      const li = document.createElement('li');
+      li.className='flex items-center justify-between';
+      const bar = Math.round(100*clamp(p,0,1));
+      li.innerHTML = `<span class='mono'>${s}</span><span class='mono text-slate-500'>${p.toFixed(6)}</span>`;
+      const bg = document.createElement('div');
+      bg.className='w-full h-2 bg-slate-200/60 dark:bg-slate-700/60 rounded-full overflow-hidden mt-1 col-span-2';
+      const fill = document.createElement('div');
+      fill.style.width = bar+'%'; fill.className='h-full bg-emerald-500';
+      const wrap = document.createElement('div'); wrap.className='w-full grid grid-cols-2 items-center gap-3';
+      wrap.appendChild(li.firstChild); wrap.appendChild(li.lastChild); li.innerHTML='';
+      li.appendChild(wrap); li.appendChild(bg); bg.appendChild(fill);
+      els.piList.appendChild(li);
+    });
+  }
+
+  function renderEntropy(P){
+    const rows = P.rows||[], cols = P.cols||[], M = P.P||[];
+    const Hs = M.map(r => entropyBits(r));
+    const avg = Hs.length ? (sum(Hs)/Hs.length) : 0;
+    els.avgH.textContent = (avg||0).toFixed(3);
+    createSpark(els.sparkH, Hs, {w:320, h:64, color:'#10b981'});
+  }
+
+  function renderLUX(LUX, P){
+    els.luxList.innerHTML = '';
+    if(!LUX || !LUX.top_rows_lux){
+      const li = document.createElement('li');
+      li.className='muted'; li.textContent='LUX.report.json não encontrado — rode veeb_lux.py';
+      els.luxList.appendChild(li); return;
+    }
+    LUX.top_rows_lux.slice(0,6).forEach(r=>{
+      const li = document.createElement('li');
+      li.className='p-2 rounded-xl border border-slate-200/60 dark:border-slate-700/60';
+      li.innerHTML = `<div class='flex items-center justify-between'><div class='mono'>${r.row}</div><div class='flex items-center gap-2'><span class='pill bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200'>C ${fmt(r.clarity,3)}</span><span class='pill bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200'>Π ${fmt(r.purity,3)}</span><span class='pill bg-violet-100 text-violet-800 dark:bg-violet-900/40 dark:text-violet-200'>LUX ${fmt(r.lux,3)}</span></div></div><div class='mt-2 h-12 spark'></div>`;
+      const idx = (P.rows||[]).indexOf(r.row);
+      const row = idx>=0 ? (P.P||[])[idx] : null;
+      const sparkEl = li.querySelector('.spark');
+      if(row){ createSpark(sparkEl, row, {w:260, h:48, color:'#6366f1'}); }
+      els.luxList.appendChild(li);
+    });
+  }
+
+  function renderRows(P){
+    const rows = P.rows||[], M = P.P||[]; const n = (P.cols||[]).length;
+    const records = rows.map((name,i)=>{
+      const row = M[i]||[]; const H = entropyBits(row); const C = 1 - H/Math.max(log2(Math.max(2,n)),1);
+      return { name, H, C, row };
+    });
+    const filter = (els.filterRow.value||'').trim().toUpperCase();
+    const list = filter ? records.filter(r=>r.name.toUpperCase().includes(filter)) : records;
+    list.sort((a,b)=> a.H - b.H); // mais nítido primeiro
+    els.rowsTable.innerHTML = '';
+    list.slice(0,64).forEach(r=>{
+      const tr = document.createElement('tr');
+      tr.className='border-t border-slate-200/50 dark:border-slate-700/50';
+      tr.innerHTML = `
+        <td class='py-2 pr-3 mono'>${r.name}</td>
+        <td class='py-2 pr-3 mono'>${r.H.toFixed(4)}</td>
+        <td class='py-2 pr-3'><div class='pill bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200'>${(r.C*100).toFixed(1)}%</div></td>
+        <td class='py-2 pr-3'><div class='h-12 w-[260px] spark'></div></td>`;
+      createSpark(tr.querySelector('.spark'), r.row, {w:260, h:48, color:'#0ea5e9'});
+      els.rowsTable.appendChild(tr);
+    });
+  }
+
+  // Export snapshot merging key pieces
+  function exportSnapshot(){
+    const base = els.baseUrl.value.trim()||'';
+    const cfg = {
+      base,
+      paths: {
+        P: els.pathP.value.trim(),
+        pi: els.pathPi.value.trim(),
+        lux: els.pathLux.value.trim(),
+        seal_report: els.pathSealRep.value.trim()
+      },
+      ts: new Date().toISOString()
+    };
+    download('PANEL_LUX.snapshot.json', cfg);
+  }
+
+  // Event wiring
+  els.btnLoad.addEventListener('click', loadAll);
+  els.btnReload.addEventListener('click', loadAll);
+  els.filterRow.addEventListener('input', ()=> renderRows(window.__P||{}));
+  els.btnExport.addEventListener('click', exportSnapshot);
+  els.autoRefresh.addEventListener('change', (e)=>{
+    if(e.target.checked){
+      autoTimer && clearInterval(autoTimer);
+      autoTimer = setInterval(loadAll, 10000);
+    } else { autoTimer && clearInterval(autoTimer); autoTimer=null; }
+  });
+
+  // Initial load
+  loadAll().catch(()=>{});
+
+  // ---------- PWA: Manifest & Service Worker ----------
+  // Create manifest dynamically so this file is standalone
+  const manifest = {
+    name: "KOBLLUX · Painel LUX",
+    short_name: "LUX Panel",
+    description: "π · H · ∆7 com sparklines — PWA copicola",
+    display: "standalone",
+    start_url: ".",
+    background_color: "#020617",
+    theme_color: "#0ea5e9",
+    icons: [
+      { src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230ea5e9'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='32' fill='white'%3E∆%3C/text%3E%3C/svg%3E", sizes: "64x64", type: "image/svg+xml" }
+    ]
+  };
+  const manifestBlob = new Blob([JSON.stringify(manifest)], {type:'application/json'});
+  const manifestUrl = URL.createObjectURL(manifestBlob);
+  const link = document.createElement('link'); link.rel = 'manifest'; link.href = manifestUrl; document.head.appendChild(link);
+
+  // SW inline registration
+  const swCode = `
+    const CACHE = 'lux-cache-v1';
+    self.addEventListener('install', e=>{ e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./'])) ); });
+    self.addEventListener('fetch', e=>{
+      const url = new URL(e.request.url);
+      // Cache-first for local assets; network-first for JSON
+      if(url.pathname.endsWith('.json')){
+        e.respondWith(
+          fetch(e.request).then(res=>{
+            const clone = res.clone(); caches.open(CACHE).then(c=>c.put(e.request, clone)); return res;
+          }).catch(()=> caches.match(e.request))
+        );
+      } else {
+        e.respondWith(caches.match(e.request).then(r=> r || fetch(e.request)));
+      }
+    });`;
+  const swBlob = new Blob([swCode], {type:'text/javascript'});
+  const swUrl = URL.createObjectURL(swBlob);
+  if('serviceWorker' in navigator){
+    navigator.serviceWorker.register(swUrl).catch(()=>{});
+  }
+
+  // Minimal install prompt
+  let deferredPrompt = null; const btnInstall = document.getElementById('btnInstall');
+  window.addEventListener('beforeinstallprompt', (e)=>{ e.preventDefault(); deferredPrompt = e; btnInstall.classList.remove('hidden'); });
+  btnInstall && btnInstall.addEventListener('click', async ()=>{ if(!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt=null; btnInstall.classList.add('hidden'); });
+  </script></body>
+</html> 

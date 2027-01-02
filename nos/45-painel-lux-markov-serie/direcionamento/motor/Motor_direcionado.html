@@ -1,0 +1,126 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>KOBLLUX · Núcleo 3-6-9-7 (mínimo)</title>
+
+<h1>KOBLLUX — Núcleo mínimo</h1>
+<textarea id="in" rows="6" cols="80" placeholder="Entrada direcionada: entrada/entrada.txt (texto/código/conceito)"></textarea><br>
+<button id="run">Rodar 3-6-9-7</button>
+<button id="seal">Selar ∆7</button>
+
+<h3>POS (3·Detectar)</h3>
+<pre id="pos">—</pre>
+
+<h3>UNO/DUAL/TRINITY (6·Integrar)</h3>
+<pre id="tri">—</pre>
+
+<h3>Saídas (9·Expandir)</h3>
+<p>HTML</p><pre id="out_html">—</pre>
+<p>Python</p><pre id="out_py">—</pre>
+<p>OBJ</p><pre id="out_obj">—</pre>
+<p>LOG</p><pre id="out_log">—</pre>
+
+<script>
+const $ = s => document.querySelector(s);
+const sha256Hex = async s => {
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map(b=>b.toString(16).padStart(2,'0')).join('');
+};
+
+// 3 — DETECTAR (heurístico PT-BR leve)
+function classifyText(s){
+  const t = (s.match(/[\p{L}\p{N}_-]+/gu)||[]);
+  const endsV = ['ar','er','ir']; const verbs=[],nouns=[],adjs=[],others=[];
+  for (const w0 of t){
+    const w = w0.toLowerCase();
+    if (w.endsWith('mente')) { adjs.push(w0); continue; }
+    if (endsV.some(e=>w.endsWith(e))) { verbs.push(w0); continue; }
+    if (w.endsWith('ção')||w.endsWith('são')||w.endsWith('dade')||w.endsWith('logia')) { nouns.push(w0); continue; }
+    if (w.endsWith('ico')||w.endsWith('ica')||w.endsWith('al')||w.endsWith('ual')) { adjs.push(w0); continue; }
+    if (/^[A-ZÁÂÃÀÉÊÍÓÔÕÚÜÇ]/.test(w0)) { nouns.push(w0); continue; }
+    if (/^\d+$/.test(w)) { nouns.push(w0); continue; }
+    others.push(w0);
+  }
+  return {tokens:t, verbs, nouns, adjs, others};
+}
+
+// 6 — INTEGRAR (mapa 3-∴-9)
+function mapTrinity(pos){
+  const UNO = pos.nouns[0] || pos.tokens[0] || 'NÚCLEO';
+  const DUAL = pos.verbs[0] || 'relaciona';
+  const TRINITY = pos.adjs[0] || 'integrado';
+  return {UNO, DUAL, TRINITY};
+}
+
+// 9 — EXPANDIR (quatro emissões mínimas)
+function emitHTML(view){
+  return `<!doctype html><meta charset="utf-8"><title>KOBLLUX View</title>
+<h1>UNO/DUAL/TRINITY</h1>
+<p>UNO: ${view.UNO}<br>DUAL: ${view.DUAL}<br>TRINITY: ${view.TRINITY}</p>
+<p>Paleta: #3300FF, #6600CC, #990099 · Símbolos: ♾️ ∆ ∴</p>`;
+}
+
+function emitPython(pos, tri){
+  return `# KOBLLUX · Núcleo mínimo (3-6-9-7)
+import json,hashlib,time,sys
+LAW="VERDADE×INTEGRAR÷Δ=∴"
+POS=${JSON.stringify({verbs:pos.verbs,nouns:pos.nouns,adjs:pos.adjs},null,0)}
+TRINITY=${JSON.stringify(tri,null,0)}
+LOG={"ts":time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),"law":LAW,"pos":POS,"trinity":TRINITY}
+raw=json.dumps(LOG,ensure_ascii=False)
+LOG["seal_sha256"]=hashlib.sha256(raw.encode()).hexdigest()
+print(json.dumps(LOG,ensure_ascii=False))`;
+}
+
+function emitOBJ(){
+  // Tetraedro semente (Sierpiński seed)
+  return `# tetra seed
+v 0 0 0
+v 1 0 0
+v 0.5 0.8660254038 0
+v 0.5 0.2886751346 0.8164965809
+f 1 2 3
+f 1 2 4
+f 2 3 4
+f 3 1 4`;
+}
+
+async function emitLOG(input, pos, tri){
+  return {
+    root: 'motor/saida',
+    ts: new Date().toISOString(),
+    law: 'VERDADE×INTEGRAR÷Δ=∴',
+    size: new Blob([input]).size,
+    seed: (await sha256Hex(input)).slice(0,16),
+    pipeline: 'VSICA-PSI',
+    pos, trinity: tri,
+    palette: ['#3300FF','#6600CC','#990099'],
+    symbols: ['♾️','∆','∴']
+  };
+}
+
+// 7 — SELAR (∆7) sobre o LOG mostrado
+$('#seal').onclick = async ()=>{
+  try{
+    const o = JSON.parse($('#out_log').textContent||'{}');
+    o.seal_sha256 = await sha256Hex(JSON.stringify(o));
+    o.seal_ts = new Date().toISOString();
+    $('#out_log').textContent = JSON.stringify(o, null, 2);
+  }catch(e){ alert('Nada para selar.'); }
+};
+
+// ciclo completo
+$('#run').onclick = async ()=>{
+  const s = $('#in').value.trim(); if(!s){ return; }
+  const pos = classifyText(s);
+  const tri = mapTrinity(pos);
+  $('#pos').textContent = JSON.stringify(pos, null, 2);
+  $('#tri').textContent = JSON.stringify(tri, null, 2);
+  $('#out_html').textContent = emitHTML(tri);
+  $('#out_py').textContent   = emitPython(pos, tri);
+  $('#out_obj').textContent  = emitOBJ();
+  $('#out_log').textContent  = JSON.stringify(await emitLOG(s, pos, tri), null, 2);
+};
+
+// bootstrap direcionado: entrada/entrada.txt → saida/ (view.html · log.py · semente.obj · log.json)
+$('#in').value = "Integrar 432Hz + tetraedros Sierpiński e narrar PT-BR (∆7).";
+</script>

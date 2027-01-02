@@ -1,0 +1,103 @@
+{
+ "data": "2027-01-02",
+ "repos_varridos": 41,
+ "arquivos_varridos": 19493,
+ "ausentes_nos_clones": [
+  "pasta MARKOV/Markov/Marco",
+  "Painel LUX (HTML)",
+  "veeb_lux.py",
+  "LUX.report.json",
+  "∆7.report.json",
+  "KOBLLUX/MARKOV/ (caminho padrão do painel)"
+ ],
+ "achados_reais": [
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/P.json",
+   "bytes": 5541,
+   "sha256": "638a07b30099fa80336a90dfc97b06fe1ed0063363fbc995a9f0920bec1a8f4b"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/pi.json",
+   "bytes": 644,
+   "sha256": "957c69cbf5fa7d2b3f6a887af10713297c93568b8548b0dcd402856d817b21e4"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/kobllux_markov_fit.py",
+   "bytes": 7408,
+   "sha256": "9679d32bb60ffc4dadcb5adff979f920da4dca9bfa0361eca7534256a2faa097"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/kobllux_markov_sample.py",
+   "bytes": 4338,
+   "sha256": "778575a9de98af715e01e4e998a2bd68340c99297475a8ba952dfea3dca8aca8"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/manifest.meta.json",
+   "bytes": 850,
+   "sha256": "09a0c09f4bad5d6de9e10cb0232dcaa0e247cf8fe7f517d6b84f29469c93b84e"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/README.md",
+   "bytes": 2141,
+   "sha256": "d622efeaf0ef6e10da86eb56e3890b82a4696db0c16a2d8d77e88596b5bd6edb"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/SEALS/items/kobllux_markov_fit.seal.json",
+   "bytes": 357,
+   "sha256": "8e16b8fcf7da3f766403b3c95ccb93ab2aa71f03002690dce7912a55b7a1adda"
+  },
+  {
+   "repo": "truetruextrue/JESUS_VERB-",
+   "caminho": "KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/SEALS/items/kobllux_markov_sample.seal.json",
+   "bytes": 363,
+   "sha256": "6cc7877a26b1568ef5beadc3dfb88bccdfe3953bf6c6b3bdda9be74097d20f82"
+  }
+ ],
+ "compatibilidade": {
+  "P.json": {
+   "esperado": "{rows, cols, P}",
+   "real": "{rows, cols, P, order:2}",
+   "casa": true,
+   "dimensao": "15 linhas A|B × 12 colunas arquétipos",
+   "soma_linhas": "1.0 (min 0.9999999999999999)"
+  },
+  "pi.json": {
+   "esperado": "{states, pi_states} ou {rows, pi_rows}",
+   "real": "{rows, pi}",
+   "casa": false,
+   "efeito": "renderPI() retorna vazio; card π fica em branco",
+   "soma_pi": 1.0,
+   "zeros": 3,
+   "top": "GENUS|PULSE 0.094293"
+  },
+  "LUX.report.json": {
+   "casa": false,
+   "efeito": "card LUX mostra aviso rode veeb_lux.py (ausente)"
+  },
+  "∆7.report.json": {
+   "casa": false,
+   "efeito": "badge Selado não aparece; selo real mora em manifest.meta.json seal_∆7 e SEALS/items/*.seal.json"
+  },
+  "caminhos_padrao_painel": {
+   "./P.js": "diverge (real: scripts/P.json)",
+   "./KOBLLUX/MARKOV/pi.json": "diverge (real: scripts/pi.json)",
+   "./KOBLLUX/MARKOV/LUX.report.json": "ausente",
+   "KOBLLUX/MARKOV/∆7.report.json": "ausente"
+  }
+ },
+ "proporcao": {
+  "H_medio_bits": 3.543181,
+  "H_min": 3.5277,
+  "H_max": 3.554,
+  "clareza_media_pct": 1.17,
+  "leitura": "matriz quase uniforme (alpha=1.0, poucos eventos): H perto do máximo log2(12)=3.585, clareza baixa; painel mostraria sistema difuso, não afiado"
+ },
+ "lacuna": "Pasta Markov local de Nephesh e imagem dos arquivos não chegaram aqui; conteúdo não inventado."
+}

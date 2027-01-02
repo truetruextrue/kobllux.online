@@ -1,0 +1,39 @@
+• MOTOR DE TOKENIZACAO — Nucleo minimo 3-6-9-7 (complementar do FitLux)
+|
++-- ENTRADA
+|   `-- textarea #in  (texto / codigo / conceito)
+|       `-- bootstrap: "Integrar 432Hz + tetraedros Sierpinski e narrar PT-BR (∆7)."
+|
++-- 3 DETECTAR · classifyText (heuristico PT-BR leve)
+|   |-- tokeniza: [\p{L}\p{N}_-]+
+|   |-- -mente .................. adjetivo
+|   |-- -ar / -er / -ir ......... verbo
+|   |-- -cao / -sao / -dade / -logia ... substantivo
+|   |-- -ico / -ica / -al / -ual  adjetivo
+|   |-- Maiuscula inicial / digito ..... substantivo
+|   `-- resto ................... others
+|
++-- 6 INTEGRAR · mapTrinity
+|   |-- UNO ..... 1o substantivo  (fallback: 1o token / NUCLEO)
+|   |-- DUAL .... 1o verbo        (fallback: relaciona)
+|   `-- TRINITY . 1o adjetivo     (fallback: integrado)
+|
++-- 9 EXPANDIR · 4 emissoes minimas
+|   |-- emitHTML ... view UNO/DUAL/TRINITY + paleta #3300FF #6600CC #990099
+|   |-- emitPython . log Python que se sela (sha256) — rodado, exit ok
+|   |-- emitOBJ .... tetraedro semente Sierpinski (4 vertices, 4 faces)
+|   `-- emitLOG .... JSON root KOBLLUX/TrinityCore/min, law VERDADE×INTEGRAR÷Δ=∴,
+|                    seed sha256[0:16], pipeline VSICA-PSI
+|
++-- 7 SELAR · botao Selar ∆7
+|   `-- sha256 sobre o LOG mostrado + seal_ts  (conferido em Node: confere)
+|
++-- RELACAO · complementar do FitLux / Markov / Painel LUX
+|   |-- este motor tokeniza e mede o codigo (POS, trinidade, seed, selo)
+|   |-- o fit (kobllux_markov_fit.py) mede transicao: LOG -> P.json / pi.json
+|   |-- o Painel LUX observa a resultante: pi respiro, H nitidez, LUX clareza
+|   `-- lacuna que ele ajuda a fechar: o LOG que alimenta o fit
+|       (emitLOG gera LOG JSON selado por entrada)
+|
+`-- △ COPA · classifica -> mapeia -> emite -> sela
+    VERDADE × INTEGRAR ÷ Δ = ∞

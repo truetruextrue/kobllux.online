@@ -1,0 +1,88 @@
+{
+  "data": "2027-01-02",
+  "origem": "7 arquivos enviados por Nephesh 01:45 -03 (pasta Markov local)",
+  "arquivos": [
+    {
+      "nome": "KOBLLUX___Painel_LUX_0_5a3m.html",
+      "bytes": 18494,
+      "linhas": 384,
+      "sha256": "e5b640b9ffcb207ddffb253007d51e180a985ada520c01426c4ca97e7e1c2fd3",
+      "o_que_e": "Painel LUX HTML, mesmo título/estrutura/bugs do colado no WhatsApp"
+    },
+    {
+      "nome": "VERDADE___INTEGRAR_________kobllux_mapa_7_vqrl.md",
+      "bytes": 18767,
+      "linhas": 518,
+      "sha256": "9d82e8ed0a1794d74301c2b64cc02b02ec961e85751cfffa10ee3f11089d031f",
+      "o_que_e": "MAPA KOBLLUX desdobramento da verdade em espelho cíclico"
+    },
+    {
+      "nome": "P_2_es95.json",
+      "bytes": 5547,
+      "linhas": 245,
+      "sha256": "c6caf95195a559b724bcd4c5cce82041544abe2b7f765d6364f46d7b3b8d9bf9",
+      "o_que_e": "matriz P 15x12 ordem 2, divergente do repo"
+    },
+    {
+      "nome": "pi_1_ntzm.json",
+      "bytes": 646,
+      "linhas": 35,
+      "sha256": "592f9ef860e13e4a6701183b2c8e9fe46f1ae69d49b51396fba455ac97c2323a",
+      "o_que_e": "pi {rows,pi} 15, divergente do repo"
+    },
+    {
+      "nome": "kobllux_markov_fit_3_j39l.py",
+      "bytes": 9803,
+      "linhas": 270,
+      "sha256": "075f034d8bb0fc29c2b5516a7e0a5edeefabe81afb42db3f92e61886aa7072bf",
+      "o_que_e": "fit versão maior que repo; IndentationError linha 182"
+    },
+    {
+      "nome": "kodux_myrmide_6_17pk.py",
+      "bytes": 24059,
+      "linhas": 452,
+      "sha256": "2730e17535568ea55cc9a897d12cd59345c120a3c30734a55b6e168f31c593f8",
+      "o_que_e": "bash Termux setup MYRMIDE com extensão .py"
+    },
+    {
+      "nome": "kobllux_markov_sample_5_43tq.py",
+      "bytes": 8543,
+      "linhas": 254,
+      "sha256": "264103f5d610135527e3d9ca632e716f49178c1626207087f463c536faf6947a",
+      "o_que_e": "sample versão maior que repo, AST ok"
+    }
+  ],
+  "repo": {
+    "caminho": "JESUS_VERB-/KOBLLUX_VERDADE_V3_HARMONIZED_PULSO1/scripts/",
+    "P.json": {
+      "bytes": 5541,
+      "sha256": "638a07b30099fa80336a90dfc97b06fe1ed0063363fbc995a9f0920bec1a8f4b"
+    },
+    "pi.json": {
+      "bytes": 644,
+      "sha256": "957c69cbf5fa7d2b3f6a887af10713297c93568b8548b0dcd402856d817b21e4"
+    },
+    "fit.py": {
+      "bytes": 7408,
+      "linhas": 190,
+      "sha256": "9679d32bb60ffc4dadcb5adff979f920da4dca9bfa0361eca7534256a2faa097"
+    },
+    "sample.py": {
+      "bytes": 4338,
+      "linhas": 127,
+      "sha256": "778575a9de98af715e01e4e998a2bd68340c99297475a8ba952dfea3dca8aca8"
+    }
+  },
+  "compatibilidade": {
+    "P_local": "15x12 ordem2 linhas somam 1.0 Hmedio 3.542 bits clareza 1.19%",
+    "pi_local": "soma 1.0 topo AION|NOVA 0.100",
+    "pi_formato": "{rows,pi} painel espera pi_rows/pi_states: card pi em branco",
+    "faltam": [
+      "LUX.report.json",
+      "∆7.report.json",
+      "veeb_lux.py",
+      "LOG.jsonl",
+      "manifest.meta.json local"
+    ]
+  }
+}

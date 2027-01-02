@@ -1,0 +1,51 @@
+{
+  "root": "motor/saida",
+  "ts": "2027-01-02T04:54:49.615Z",
+  "law": "VERDADE×INTEGRAR÷Δ=∴",
+  "size": 62,
+  "seed": "b5aad7fc36274d6f",
+  "pipeline": "VSICA-PSI",
+  "pos": {
+    "tokens": [
+      "Integrar",
+      "432Hz",
+      "tetraedros",
+      "Sierpiński",
+      "e",
+      "narrar",
+      "PT-BR",
+      "7"
+    ],
+    "verbs": [
+      "Integrar",
+      "narrar"
+    ],
+    "nouns": [
+      "Sierpiński",
+      "PT-BR",
+      "7"
+    ],
+    "adjs": [],
+    "others": [
+      "432Hz",
+      "tetraedros",
+      "e"
+    ]
+  },
+  "trinity": {
+    "UNO": "Sierpiński",
+    "DUAL": "Integrar",
+    "TRINITY": "integrado"
+  },
+  "palette": [
+    "#3300FF",
+    "#6600CC",
+    "#990099"
+  ],
+  "symbols": [
+    "♾️",
+    "∆",
+    "∴"
+  ],
+  "seal_sha256": "e1ad1f6d9412010ef449a8837dbe12dc173849fa72bfa470f8426e138fa02e0a"
+}
