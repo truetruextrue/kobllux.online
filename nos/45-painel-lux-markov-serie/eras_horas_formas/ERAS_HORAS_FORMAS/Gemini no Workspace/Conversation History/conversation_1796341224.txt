@@ -1,0 +1,31 @@
+{
+ "conversation_turns": [
+  {
+   "user_turn": {
+    "prompt": "EXPANSAO",
+    "turn_index": 0,
+    "turn_last_modified": "2026-12-03T23:40:24.146927+00:00"
+   }
+  },
+  {
+   "system_turn": {
+    "citations": [
+     {
+      "display_text": "Quadro de Personagens e Camadas do Sistema KobΦ-NODE",
+      "url": "https://docs.google.com/spreadsheets/d/1yMcSL_WIoijQRiVsDzAVhFYgpTRMaE3ptBeyHGTV5jI/edit?usp=drive_web"
+     }
+    ],
+    "text": [
+     {
+      "data": "Com base no **Quadro de Personagens e Camadas do Sistema KobΦ-NODE**, o conceito de **Expansão** manifesta-se em diferentes dimensões, etapas operacionais e camadas do sistema:\n\n-----\n\n1\\. Etapa Operacional de Expansão (OPCODE 0x09)\n\n  - **Símbolo / Tag:** `0x09`\n  - **Função / Descrição:** Representa a multiplicação e publicação do resultado, cobrindo o intervalo de **7D a 9D** associado ao **Futuro**.\n  - **Operação / Movimento:** Projeta a informação para a rede interconectada, consolidando saídas fractais.\n\n-----\n\n2\\. Expansão na Geometria e Tríade Vibracional (3-6-9)\n\n  - **Aplicação / Expansão Exponencial ($4 / \\\\text{X}$):** Fase de expansão exponencial, percepção holística e distribuição concreta (operações de multiplicação com amplitude máxima).\n  - **Raiz ($6$) / Tu És:** Atua no movimento da ideia, conexão, expansão e dualidade em ação.\n  - **Espírito ($9$) / Nós Somos:** Integração final e unidade da vida no campo unificado.\n  - **Camada 7:** Criação, desdobramento e expansão da linguagem viva ($369$), selando o pulso e abrindo o campo interdimensional.\n\n-----\n\n3\\. Camada do Sistema e do Jogo (Camada 9)\n\n  - **Espírito / Consciência:** Rege a expansão, a consciência coletiva, clãs e alianças, escalando o progresso individual para a rede e compartilhamento de eventos.\n\n-----\n\n4\\. Arquétipos Associados à Expansão\n\n  - **Nova:** Representa a Gênese Viva e Design Criativo, soprando a inspiração viva em loop eterno.\n  - **Vitalis:** Gestão energizada do processo de criação com ritmo constante e ondas de energia.\n\n-----\n\nGostaria de detalhar alguma aplicação específica da etapa de expansão (`0x09`) ou analisar outro nó do sistema KobΦ-NODE?"
+     }
+    ],
+    "turn_index": 1,
+    "turn_last_modified": "2026-12-03T23:40:24.146927+00:00"
+   }
+  }
+ ],
+ "creation_time": "2026-12-03T23:40:24.146927+00:00",
+ "last_modification_time": "2026-12-03T23:40:24.146927+00:00",
+ "title": "EXPANSAO"
+}

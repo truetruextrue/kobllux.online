@@ -1,0 +1,31 @@
+{
+ "conversation_turns": [
+  {
+   "user_turn": {
+    "prompt": "QUERO ACHAR BACKUP ",
+    "turn_index": 0,
+    "turn_last_modified": "2026-11-07T18:09:26.963359+00:00"
+   }
+  },
+  {
+   "system_turn": {
+    "citations": [
+     {
+      "display_text": "backup.py",
+      "url": "https://drive.google.com/open?id=1ozwqANXivwXwIfasPEpIxAG8SFS-iiIi"
+     }
+    ],
+    "text": [
+     {
+      "data": "Encontrei o seguinte arquivo de backup no seu Google Drive:\n\n  - **[ backup.py ](https://drive.google.com/open?id=1ozwqANXivwXwIfasPEpIxAG8SFS-iiIi)**- Scripts auxiliares do KOBLLUX Trinity System para funções de backup.\n\nGostaria de examinar o conteúdo desse arquivo ou prefere que eu faça uma busca por outro nome ou extensão específica?"
+     }
+    ],
+    "turn_index": 1,
+    "turn_last_modified": "2026-11-07T18:09:26.963359+00:00"
+   }
+  }
+ ],
+ "creation_time": "2026-11-07T18:09:26.963359+00:00",
+ "last_modification_time": "2026-11-07T18:09:26.963359+00:00",
+ "title": "QUERO ACHAR BACKUP"
+}

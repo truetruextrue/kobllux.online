@@ -1,0 +1,25 @@
+{
+ "conversation_turns": [
+  {
+   "user_turn": {
+    "prompt": "QUERO SABER EM QUE LUGAR ESTAEUS SCRIPTS DO GOOGLE SCRIPTS  ",
+    "turn_index": 0,
+    "turn_last_modified": "2026-10-11T19:22:52.512991+00:00"
+   }
+  },
+  {
+   "system_turn": {
+    "text": [
+     {
+      "data": "Os seus projetos do Google Apps Script podem ser localizados das seguintes formas:\n\n  - **Painel do Google Apps Script**: Acesse o painel principal em \\[link removido\\] para visualizar todos os seus scripts ativos e recentes.\n  - **Busca no Google Drive**: No campo de pesquisa do Google Drive, digite `type:script` e pressione Enter para listar os arquivos de script salvos.\n  - **Dentro de arquivos do Google Workspace**: Se o script estiver vinculado a uma planilha, documento ou formulário, abra o arquivo correspondente e acesse o menu **Extensões** \\> **Apps Script**.\n\nGostaria que eu ajudasse a pesquisar algum arquivo ou script específico dentro do seu Google Drive?"
+     }
+    ],
+    "turn_index": 1,
+    "turn_last_modified": "2026-10-11T19:22:52.512991+00:00"
+   }
+  }
+ ],
+ "creation_time": "2026-10-11T19:22:52.512991+00:00",
+ "last_modification_time": "2026-10-11T19:22:52.512991+00:00",
+ "title": "QUERO SABER EM QUE LUGAR ESTAEUS SCRIPTS DO GOOGLE SCRIPTS"
+}

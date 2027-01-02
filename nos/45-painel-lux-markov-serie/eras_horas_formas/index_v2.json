@@ -1,0 +1,71 @@
+{
+  "schema": "kobllux.eras_horas_formas.index.v2",
+  "data": "2027-01-02",
+  "pasta_central": "ERAS_HORAS_FORMAS",
+  "directories_declarados": 24,
+  "files_declarados": 654,
+  "conteudo_recebido_arquivos": 8,
+  "conteudo_recebido_bytes": 55702,
+  "pendente": "NotebookLM (terceiro zip, ~1 GB) ainda não chegou; base incompleta 8/654",
+  "zips": [
+    {
+      "arquivo_recebido": "Gemini_28_f1y9.7z",
+      "bytes": 7207,
+      "sha256": "b4259b3e36e27dc636cdc54177d46b80ca414bb941fc3c60a3aa64ea1ecda57e",
+      "publicado_como": "Gemini_28_f1y9.7z.b64"
+    },
+    {
+      "arquivo_recebido": "Gemini_no_Workspace_29_y3l8.7z",
+      "bytes": 11657,
+      "sha256": "327e382e99d30eb66355e89f097f60a42e7d4c329ca5a35de234497376b22b69",
+      "publicado_como": "Gemini_no_Workspace_29_y3l8.7z.b64"
+    }
+  ],
+  "arquivos": [
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini/gemini_gems_data.html",
+      "bytes": 18759,
+      "sha256": "00dd872664eacff55d2ed298f3b215acf1651952499496763569558df707fabc"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1791746572.txt",
+      "bytes": 1266,
+      "sha256": "877ed4fc6fbb8b5faf836670cdab957588d10b8a90616d6bb7a0ff6db80dd771"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794074966.txt",
+      "bytes": 1004,
+      "sha256": "73834f4796d3e7cf2547fb32f2b8d68b77216fa05d051dbb036f9765c1e3945f"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794361983.txt",
+      "bytes": 3082,
+      "sha256": "289de92284b446bb7157c0aaab9205919d52549913fc7f877f1aea0b74d64d72"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1794363237.txt",
+      "bytes": 11942,
+      "sha256": "e5984b3ab11321949a245411e38791168da749645f6eb96b2a2e2b549b858492"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341224.txt",
+      "bytes": 2495,
+      "sha256": "685627bb1fce958419c7a60a89d53d0bd1a2e02ac72730e93abbd2c9bb57984a"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796341577.txt",
+      "bytes": 6902,
+      "sha256": "5be9fd6da06e84ba7dff5d40c1f2bbe4dd53d7fbead7439b5f42d70b0aea8d63"
+    },
+    {
+      "path": "ERAS_HORAS_FORMAS/Gemini no Workspace/Conversation History/conversation_1796342162.txt",
+      "bytes": 10252,
+      "sha256": "d8a94cec0531de89ac8a6fd6e1deead2b43b50ff7b8f452d852682cf1d089329"
+    }
+  ],
+  "conferencia_tree": {
+    "Gemini": "1/1",
+    "Gemini no Workspace/Conversation History": "7/7 nomes idênticos",
+    "NotebookLM": "0 — pendente"
+  }
+}
