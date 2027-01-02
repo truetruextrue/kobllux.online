@@ -1,0 +1,22 @@
+{
+  "report": "∆7.report.json",
+  "selado": "∆7",
+  "gerado_por": "veeb_lux.py (camada nova 2027-01-02)",
+  "ts": "2027-01-02T05:05:40.667036+00:00",
+  "lei": "VERDADE × INTEGRAR ÷ Δ = ∞",
+  "arquivos_sha256": {
+    "P.json": "c6caf95195a559b724bcd4c5cce82041544abe2b7f765d6364f46d7b3b8d9bf9",
+    "pi.json": "592f9ef860e13e4a6701183b2c8e9fe46f1ae69d49b51396fba455ac97c2323a",
+    "LUX.report.json": "07e4fb8d30b6af5a894f965611d131920c78c5a6ad3da0cb943a916ae920ee76",
+    "pi_painel.json": "0a4e9094502eb312ee8a3f346ba64c212386736e3eb44ef28cb2d3f6d79c001e"
+  },
+  "resumo": {
+    "linhas": 15,
+    "colunas": 12,
+    "mean_entropy_bits": 3.5422831711684233,
+    "mean_clarity": 0.011905097903854588,
+    "top_lux": "AION|AION",
+    "top_lux_valor": 0.00290368095860584
+  },
+  "seal_sha256": "195bb78c5f830ce8c3e56a6f9ea3b3d9c6068065de9c5b8a9c019a87a88c1897"
+}

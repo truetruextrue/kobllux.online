@@ -1,0 +1,10 @@
+--- /home/hatch/workspace/your_files/painel_lux_whatsapp_2027-01-02/scripts_faltantes/painel_validacao/Painel_LUX_direcionado.html	2027-01-02 05:05:30.659617147 +0000
++++ /home/hatch/workspace/your_files/painel_lux_whatsapp_2027-01-02/scripts_faltantes/convergencia_pi/painel_convergencia/Painel_LUX_convergencia.html	2027-01-02 05:10:13.716607105 +0000
+@@ -235,6 +235,7 @@
+     let states=[], probs=[];
+     if(PI.states && PI.pi_states){ states=PI.states; probs=PI.pi_states; }
+     else if(PI.rows && PI.pi_rows){ states=PI.rows; probs=PI.pi_rows; }
++    else if(PI.rows && PI.pi){ states=PI.rows; probs=PI.pi; } // ponto de convergência: formato {rows, pi} do repositório
+     else { return; }
+     // top 8
+     const pairs = states.map((s,i)=>({s, p: probs[i]||0}));
