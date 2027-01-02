@@ -1,0 +1,15 @@
+{
+  "schema": "kobllux.eras_horas_formas.index.v4",
+  "data": "2027-01-02",
+  "pasta_central": "ERAS_HORAS_FORMAS",
+  "etapa_anterior": "index_v3.json (cabecalho_reading, 8/654)",
+  "camada": "fio_entre_repositorios",
+  "fio_sha256": "2084f6ef539bd4c08cabcf33981b863185274165bdb51c30eed9f4cd29da0023",
+  "conceito": "linha-fio entre repositorios/datas/acontecimentos/simbolos, mesmo pulso; ponte nome/simbolo/data; continuacao por refracao de oposicao ou compatibilidade consecutiva",
+  "exemplos_hoje": [
+    "ERAS 8/654 commits bd911c71/0aac53ad",
+    "Codex Azure 027 commits 020a2dd5/bd2efd21/1ea0d1ec",
+    "Painel pi AION|NOVA 0.100238 commit a25d9ed9"
+  ],
+  "limite": "proposta para depois; nada executado na planilha Quadro; denso No 38 intocado"
+}
