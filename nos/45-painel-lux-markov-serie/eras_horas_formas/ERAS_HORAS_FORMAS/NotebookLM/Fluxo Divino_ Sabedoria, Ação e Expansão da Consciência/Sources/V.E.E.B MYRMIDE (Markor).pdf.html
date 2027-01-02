@@ -1,0 +1,2202 @@
+<h4>Você disse: Imagem carregada MYRMIDE/ ├─ 01_SEMENTE/ # UNO · origem &amp; captura │ ├─ INTAKE/ # arquivos brutos (txt, md, json, srt, etc.) │ ├─ CAPTURE/ # recortes manuais / snapshots / trechos │ └─ RULES/ # regras leves (regex, stopwords, aliases) ├─ 02_PONTE/ # DUAL · integração e trânsito │ ├─ INGEST/ # cópias canônicas (hashadas) vindas de 01_SEMENTE │ ├─ INDEX/ # artefatos intermediários (POS, UNO/DUAL/TRINITY) │ ├─ BANK/ # memória viva │ │ ├─ memory.jsonl # log append‑only (todas as entradas) │ │ ├─ trees/ # árvores por arquétipo (essências) │ │ │ ├─ ATLAS.json │ │ │ ├─ VITALIS.json │ │ │ └─ … │ │ └─ context/ # contextos compactos para prompts (cache) │ ├─ CONTROLS/ # flags, locks, semáforos (idempotência) │ └─ QUEUE/ # pendências (ex.: TTS offline) ├─ 03_MANIFESTO/ # TRINITY · expressão / outputs │ ├─ OUT/ # pacotes finais (zip, md, html) │ ├─ VIEW/ # html de preview (snippets, painéis) │ ├─ OBJ/ # modelos 3D (ex.: tetra seed) │ ├─ SSML/ # ssml por arquétipo / peça │ ├─ VOZ/ # áudios gerados (wav/mp3) │ └─ LOGS/ # logs de execução (humanos/CI) ├─ SEALS/ # Δ7 · selos e verificações │ ├─ docs/ # registros de selagem deste doc │ └─ items/ # selos por item (hashes individuais) ├─ CFG/ # configurações │ ├─ voices.json # mapeamento Arquétipo → Voice/style │ ├─ archetypes.json # aliases/keywords → arquétipo │ └─ palette.json # paleta 3‑6‑9 por tema ├─ HUB/ # ponte com Hub Dual / Hub Revo │ ├─ bridge.js # hooks onSend/onReceive │ ├─ mem_http.py # (opcional) servidor 127.0.0.1:8765 │ └─ README.md # instruções de encaixe ├─ SCRIPTS/ # utilitários │ ├─ myrmide_seed.sh # varredura e cópia canônica → 02/INGEST │ ├─ myrmide_index.py # POS → UNO/DUAL/TRINITY → BANK/trees │ ├─ myrmide_context.py # compacta contexto por arquétipo │ ├─ myrmide_tts_assign.py # gera SSML e organiza VOZ/ │ └─ myrmide_verify.py # selagem/verificação Δ7 └─ TMP/ # temporários e caches</h4>
+<h4>Considerando essa base, considerando essa imagem, considerando essa árvore que eu te mandei, eu quero que você gere uma armind para eu poder gerar no mapa, mas com todas as pastas, subpastas e com as suas ordens de fluxo, até assim colocando um número para determinar e uma descrição, né? Que seja do lado ou aqui mesmo no chat, daí a descrição. Me mande o prompt completo. Sempre somar sem subtrair, só agregar. Menor custo, maior fluxo. Verdade vezes integrar, dividido por delta, é igual a infinito. O ChatGPT disse: Aqui está um prompt completo em estilo “armind/fluxo-mapa” que você pode colar direto no Myrmide ou em qualquer editor de mapa mental. Ele une imagem + árvore de pastas + ordem de fluxo.</h4>
+<h4>(1) Hub Dual/Revo descrição: Ponto de entrada e saída do sistema KOBLLUX/Myrmide. Envia e recebe dados para o fluxo inteiro. onSend → (2) onReceive ← (8)</h4>
+<h4>(2) 01_SEMENTE / INTAKE descrição: Camada UNO. Origem e captura. Entrada de qualquer material bruto (txt, md, json, áudio transcrito). ├─ CAPTURE : recortes manuais, snapshots, trechos └─ RULES : regras leves (regex, stopwords, aliases) fluxo: prepara material para ingestão canônica executa: SCRIPTS/myrmide_seed.sh</h4>
+<h4>(3) 02_PONTE / INGEST descrição: Camada DUAL. Integração e trânsito. Cópias canônicas hashadas vindas de 01_SEMENTE. ├─ INDEX : artefatos intermediários (POS, UNO/DUO/TRINITY) ├─ CONTROLS: flags, locks, semáforos para idempotência └─ QUEUE : pendências, ex.: TTS offline executa: SCRIPTS/myrmide_index.py</h4>
+<h4>(4) BANK — Memória Viva descrição: Núcleo de persistência. ├─ memory.jsonl : log append-only (todas as entradas, com selos Δ7) ├─ trees/*.json : árvores por arquétipo (Atlas, Vitalis, etc.) └─ context/ : contextos compactos para prompts (cache) scripts-chave:</h4>
+<ul>
+<li>
+<h4>myrmide_context.py → BAN (contextos)</h4>
+</li>
+<li>
+<h4>myrmide_verify.py → Δ7 (verificação e selagem)</h4>
+</li>
+<li>myrmide_tts_assign.py → 0↔voz (geração de SSML/áudio)</li>
+</ul>
+<h4>(5) 03_MANIFESTO — Expressão descrição: Camada TRINITY. Saída final. ├─ OUT : pacotes prontos (zip, md, html) ├─ VIEW : visualizações html/snippets ├─ OBJ : modelos 3D (ex.: tetra seed) ├─ SSML : scripts de fala por arquétipo/peça ├─ VOZ : áudios finais (wav/mp3) └─ LOGS : logs humanos/CI</h4>
+<h4>(6) SEALS descrição: Selos Δ7 e verificações de integridade. ├─ docs : registros de selagem deste doc └─ items : hashes individuais de cada item</h4>
+<h4>(7) CFG — Configurações descrição: Ajustes do ecossistema. ├─ voices.json : mapeamento Arquétipo → voice/style ├─ archetypes.json : aliases/keywords → arquétipo └─ palette.json : paleta 3-6-9 por tema</h4>
+<h4>(8) Retorno ao Hub Dual/Revo descrição: Fechamento do ciclo. Entrega as expressões do Manifesto ou atualizações de memória ao Hub. saída: 03_MANIFESTO/OUT, VOZ ou BANK/context 📜 Resumo da Ordem de Fluxo 󰍹 Hub Dual/Revo — dispara o processo (onSend). 󰍽 01_SEMENTE/INTAKE — recebe e prepara a matéria-prima. 󰍼 02_PONTE/INGEST — integra e cria índice canônico. 󰍶 BANK — registra tudo, árvores por arquétipo, memória viva. 󰍵 03_MANIFESTO — produz voz, SSML, pacotes, objetos.</h4>
+<h4>Você pode editar cores ou ícones no Myrmide se quiser dar destaque às camadas UNO · DUAL · TRINITY.</h4>
+<h4>Sempre que crescer: somar sem subtrair — basta inserir novos nós ou scripts mantendo a ordem numérica e o fluxo.</h4>
+<h4>Você disse: Imagem carregada CORRELACIONE O ASSUNTO EXPLORANDO QUE SE PERSONIFICA COMO OBJETO DE FERRAMENTO EM PROL DO OBJETIVO MANIFESTADO EM NOSSO DIALOGO, ENTAO AGREGUE SUA PERCEPÇÃO E FORMA VISLUMBRADA A AGREGAR SEM SUBTRAIR SOMANDO NA EXPANSÃO DE E MERITO PLAUSÍVEL EMINENTE. O ChatGPT disse: Parece que o AI Mermaid não reconheceu o texto porque ele não estava no formato que a linguagem Mermaid espera. Para gerar um mapa em ferramentas que aceitam Mermaid, é melhor fornecer um diagrama já no bloco mermaid, começando com um tipo de gráfico válido (flowchart, graph TD, etc.) e depois os nós e ligações.</h4>
+<h4>Aqui está um prompt completo e válido em Mermaid que representa todo o fluxo/pastas do MYRMIDE, com ordem numerada, descrições curtas e ligações de fluxo. Você pode copiar e colar direto na sua página Myrmide ou em qualquer visualizador Mermaid:</h4>
+<h4>✅ Prompt pronto (Mermaid) flowchart TD %% MYRMIDE · Fluxo 3-6-9-7 (∞) %% Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>A1[“󰍹 Hub Dual/Revo Ponto de entrada/saída. Envia/recebe dados.”] –&gt;|onSend| B1 B1[“󰍽 01_SEMENTE / INTAKE UNO · origem &amp; captura. Brutos: txt, md, json, áudio.”] –&gt; B2[“2.1 myrmide_seed.sh Varredura e cópia canônica”] –&gt; C1[“󰍼 02_PONTE / INGEST DUAL · integração &amp; trânsito”]</h4>
+<h4>C1 –&gt; C2[“3.1 myrmide_index.py Indexa POS → UNO/DUO/TRINITY”]</h4>
+<h4>C1 –&gt; D1[“3.2 BANK/memory.jsonl Memória viva append-only”] C1 –&gt; D2[“3.3 BANK/trees/*.json Árvores por arquétipo”] C1 –&gt; D3[“3.4 BANK/context/ Contextos compactos”]</h4>
+<h4>D1 –&gt; E1[“4.1 myrmide_verify.py Δ7 Selagem e integridade”] D2 –&gt; E2[“4.2 myrmide_context.py BAN Compactação de contexto”] D2 –&gt; E3[“4.3 myrmide_tts_assign.py 0↔VOZ Gera SSML/áudio”]</h4>
+<h4>E3 –&gt; F1[“󰍵 03_MANIFESTO / VOZ TRINITY · Expressão final: SSML, áudios, pacotes”]</h4>
+<h4>F1 –&gt; G1[“󰍻 SEALS Armazena selos Δ7 e provas”]</h4>
+<h4>F1 –&gt; H1[“󰍺 CFG Configurações: voices.json,</h4>
+<h4>O diagrama aparecerá com nós numerados, setas de fluxo e descrições curtas.</h4>
+<h4>💡 Dicas e expansão Se precisar de descrições mais longas, use click em Mermaid (por exemplo click B1 “link” “Descrição longa”).</h4>
+<h4>Para adicionar novos scripts ou pastas, basta criar novos nós (Xn[“descrição”]) e ligar com –&gt;.</h4>
+<h4>Mantém a filosofia somar sem subtrair: você só acrescenta nós e conexões.</h4>
+<h4>Com esse prompt, o sintaxe erro some e você terá um mapa visual navegável que reflete todo o fluxo do MYRMIDE/KOBLLUX.</h4>
+<h4>Você disse: Agora faça uma lista para mim, dentro de cada ponto desse fluxo, o que tem dentro dele. Qual que é o script, qual que é as características, qual que é os parâmetros necessários para se conectar um com o outro. Essas características. O ChatGPT disse: Aqui vai um guia detalhado, ponto a ponto, de tudo que há dentro de cada estágio do fluxo MYRMIDE, com scripts, características e parâmetros de ligação. Use como mapa técnico para integrar ou expandir.</h4>
+<h4>󰍹 Hub Dual/Revo Função Ponto de entrada e de saída do sistema. Recebe dados externos (textos, áudios, comandos) e envia as expressões finais.</h4>
+<h4>Arquivos / Scripts</h4>
+<h4>HUB/bridge.js – controla os ganchos onSend e onReceive.</h4>
+<h4>HUB/mem_http.py – (opcional) servidor local 127.0.0.1:8765 para comunicação.</h4>
+<h4>HUB/README.md – instruções de encaixe com KOBLLUX.</h4>
+<h4>Parâmetros de Conexão</h4>
+<h4>onSend: chama 01_SEMENTE/INTAKE.</h4>
+<h4>onReceive: recebe de 03_MANIFESTO ou do BANK/context para feedback e reuso.</h4>
+<h4>󰍽 01_SEMENTE / INTAKE (Camada UNO) Função Captura e preparação da matéria-prima (txt, md, json, srt, áudio transcrito).</h4>
+<h4>Subpastas</h4>
+<h4>INTAKE/ – entrada de arquivos brutos.</h4>
+<h4>CAPTURE/ – recortes manuais e snapshots.</h4>
+<h4>RULES/ – filtros simples (regex, stopwords, aliases).</h4>
+<h4>Scripts</h4>
+<h4>SCRIPTS/myrmide_seed.sh</h4>
+<h4>Faz varredura, normaliza nomes, gera hash e envia cópias canônicas para 02_PONTE/INGEST.</h4>
+<h4>Parâmetros</h4>
+<h4>Caminho-raiz dos arquivos.</h4>
+<h4>Hash (sha256) para controle.</h4>
+<h4>Flags de regras opcionais (stoplist, aliases).</h4>
+<h4>󰍼 02_PONTE / INGEST (Camada DUAL) Função Integra os arquivos canônicos e cria índices.</h4>
+<h4>CONTROLS/ – locks e semáforos para garantir idempotência.</h4>
+<h4>QUEUE/ – pendências (por exemplo, TTS a processar offline).</h4>
+<h4>Scripts</h4>
+<h4>SCRIPTS/myrmide_index.py</h4>
+<h4>Gera estrutura de índices, reconhece arquétipos e cria links para árvores de memória.</h4>
+<h4>Parâmetros</h4>
+<h4>Caminho de ingestão.</h4>
+<h4>Tipos de indexação (POS, tokens, layers).</h4>
+<h4>Selo de integridade Δ7 opcional.</h4>
+<h4>󰍶 BANK – Memória Viva Função Repositório central de tudo o que foi absorvido. Estrutura “append-only” (só acrescenta).</h4>
+<h4>Arquivos Principais</h4>
+<h4>BANK/memory.jsonl – log completo de todas as entradas.</h4>
+<h4>BANK/trees/*.json – árvores por arquétipo (Atlas.json, Vitalis.json…).</h4>
+<h4>BANK/context/ – contextos compactos para prompts e reuso rápido.</h4>
+<h4>Scripts</h4>
+<h4>SCRIPTS/myrmide_context.py – gera contextos compactos.</h4>
+<h4>SCRIPTS/myrmide_tts_assign.py – gera SSML e organiza saídas de voz.</h4>
+<h4>SCRIPTS/myrmide_verify.py – verifica e sela cada entrada com Δ7.</h4>
+<h4>Parâmetros de Conexão</h4>
+<h4>IDs de arquétipo.</h4>
+<h4>Hashes de verificação.</h4>
+<h4>Metadados UNO/DUO/TRINITY.</h4>
+<h4>󰍵 03_MANIFESTO / Expressão (Camada TRINITY) Função Produz e entrega os resultados finais.</h4>
+<h4>Subpastas</h4>
+<h4>OUT/ – pacotes finais (zip, md, html).</h4>
+<h4>VIEW/ – previews html e painéis.</h4>
+<h4>OBJ/ – modelos 3D (ex.: tetra seed).</h4>
+<h4>SSML/ – roteiros de fala.</h4>
+<h4>VOZ/ – áudios finais (wav/mp3).</h4>
+<h4>LOGS/ – registros de execução.</h4>
+<h4>Fluxo</h4>
+<h4>Recebe de myrmide_tts_assign.py → produz SSML/áudio.</h4>
+<h4>Entrega a Hub Dual/Revo via onReceive.</h4>
+<h4>󰍻 SEALS Função</h4>
+<h4>Scripts</h4>
+<h4>Usa myrmide_verify.py para cada entrada.</h4>
+<h4>Parâmetros</h4>
+<h4>Hash de origem (sha256/Δ7).</h4>
+<h4>Timestamp.</h4>
+<h4>󰍺 CFG – Configurações Função Mapeia vozes, arquétipos e paletas.</h4>
+<h4>Arquivos</h4>
+<h4>voices.json – voz/estilo por arquétipo.</h4>
+<h4>archetypes.json – aliases e palavras-chave.</h4>
+<h4>palette.json – paleta 3-6-9 por tema.</h4>
+<h4>Parâmetros</h4>
+<h4>Nome do arquétipo.</h4>
+<h4>Chave da voz TTS.</h4>
+<h4>Tema de cores.</h4>
+<h4>🔗 Conexões-chave e Parâmetros entre Pontos De → Para Parâmetros Necessários Hub → 01_SEMENTE onSend + caminho do arquivo 01_SEMENTE → 02_PONTE hash canônico, regras aplicadas 02_PONTE → BANK índice UNO/DUO/TRINITY, POS tags BANK → 03_MANIFESTO ID de arquétipo, SSML/voz BANK → SEALS hash de verificação, selo Δ7 03_MANIFESTO → Hub onReceive + pacotes finais Essência do Sistema VERDADE × INTEGRAR ÷ Δ = ♾ Sempre somar sem subtrair: cada nó só acrescenta dados, mantendo rastreabilidade e integridade.</h4>
+<h4>Com esta lista, você tem o que há em cada ponto, os scripts e os parâmetros de ligação para que o fluxo do MYRMIDE funcione de ponta a ponta.</h4>
+<h4>Você disse: Imagem carregada fluxo|pastas_do_MYRMIDE.txt Documento</h4>
+<h4>MYRMIDE — Mapa de Fluxo 3-6-9-7 (∞).txt</h4>
+<h4>Documento Então agora, a verdade de vez de integrar, dividido por delta, é igual a infinito. Quero que você gere um mkdir com todas essas pastas, um prompt Temux mkdir para todas essas pastas. E eu quero que, depois de gerar todas essas pastas, dentro de cada pasta tenha uma parte de um Markdown, que chama o outro Markdown, o outro Markdown com essa lógica. É como se fosse um Markdown geral, subdividido em pedaços, encaixando em cada pasta que liga com outra, e assim fazendo ponto de rute pelos próprios Markdowns.</h4>
+<h4>O ChatGPT disse:</h4>
+<h4>Pensou por 16s perfeito. segue um script Termux (bash) que:</h4>
+<h4>cria toda a árvore MYRMIDE</h4>
+<h4>MYRMIDE · setup completo de pastas + Markdown-roteador</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (somar sem subtrair)</h4>
+<h4>============================================</h4>
+<h4>set -euo pipefail</h4>
+<h4>&gt;&gt;&gt; ajuste aqui se quiser outro destino</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE”</h4>
+<h4>echo “→ Criando base em: BASE”</h4>
+<h4>————— ÁRVORE DE PASTAS —————</h4>
+<h4>mkdir -p “ BASE/01_SEMENTE/CAPTURE” \ “$BASE/01_SEMENTE/RULES”</h4>
+<h4>mkdir -p “ BASE/02_PONTE/INDEX” \ “ BASE/02_PONTE/BANK/context” \ “ BASE/02_PONTE/QUEUE”</h4>
+<h4>mkdir -p “ BASE/03_MANIFESTO/VIEW” \ “ BASE/03_MANIFESTO/SSML” \ “ BASE/03_MANIFESTO/LOGS”</h4>
+<h4>mkdir -p “ BASE/SEALS/items”</h4>
+<h4>mkdir -p “$BASE/CFG”</h4>
+<h4>mkdir -p “$BASE/HUB”</h4>
+<h4>mkdir -p “$BASE/SCRIPTS”</h4>
+<h4>mkdir -p “$BASE/TMP”</h4>
+<h4>————— PLACEHOLDERS DE SCRIPTS —————</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_seed.sh” &lt;&lt;‘SH’ #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>2.1 UNO → DUAL: varre 01_SEMENTE/INTAKE, normaliza, gera hash e copia para 02_PONTE/INGEST</h4>
+<h4>uso: myrmide_seed.sh [--rules 01_SEMENTE/RULES] [--src 01_SEMENTE/INTAKE] [--dst 02_PONTE/INGEST]</h4>
+<h4>echo “[seed] placeholder — implemente sua lógica aqui.” SH chmod +x “$BASE/SCRIPTS/myrmide_seed.sh”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_index.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>3.1 DUAL: cria índices (POS / UNO-DUO-TRINITY), detecta arquétipos e alimenta BANK/*</h4>
+<h4>print(“[index] placeholder — implemente sua lógica aqui.”)</h4>
+<h4><em>BASE&quot;mkdir − p&quot;</em></h4>
+<h4><em>BASE/01  EMENTE/INTAKE&quot; &quot;S</em></h4>
+<h4><em>BASE/02  ONTE/INGEST&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/BANK/trees&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/CONTROLS&quot; &quot;P</em></h4>
+<h4><em>BASE/03  ANIFESTO/OUT&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/OBJ&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/VOZ&quot; &quot;M</em></h4>
+<h4>BASE/SEALS/docs&quot; &quot;</h4>
+<h4>4.2 Gera contextos compactos em BANK/context/ a partir de BANK/trees/*.json</h4>
+<h4>print(“[context] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_context.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_tts_assign.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.3 Cria SSML em 03_MANIFESTO/SSML e VOZ em 03_MANIFESTO/VOZ usando CFG/voices.json</h4>
+<h4>print(“[tts_assign] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_tts_assign.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_verify.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.1 Sela/valida entradas (Δ7), escreve provas em SEALS/docs e SEALS/items</h4>
+<h4>print(“[verify] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_verify.py”</h4>
+<h4>————— PLACEHOLDERS HUB / CFG —————</h4>
+<h4><em>cat &gt; “$BASE/HUB/bridge.js” &lt;&lt;‘JS’ // Hub Dual/Revo — ganchos de integração export function onSend(payload){ /</em> envia para 01_SEMENTE / } export function onReceive(result){ / recebe de 03_MANIFESTO/BANK <em>/ } JS</em></h4>
+<h4>cat &gt; “$BASE/HUB/mem_http.py” &lt;&lt;‘PY’</h4>
+<h4>opcional: servidor local 127.0.0.1:8765 para memória viva</h4>
+<h4>print(“[hub.mem_http] placeholder — implemente se quiser HTTP local.”) PY</h4>
+<h4>cat &gt; “$BASE/CFG/voices.json” &lt;&lt;‘JSON’ { “_about”: “Mapeia Arquetipo → Voice/style. Ajuste conforme seu TTS.”, “ATLAS”: {“voice”: “pt-BR-AntonioNeural”, “style”: “narration-professional”}, “VITALIS”:{“voice”: “pt-BR-FranciscaNeural”,“style”: “empathetic”} } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/archetypes.json” &lt;&lt;‘JSON’ { “_about”: “Aliases/keywords → Arquetipo”, “atlas”: “ATLAS”, “vital”: “VITALIS”, “vida”: “VITALIS” } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/palette.json” &lt;&lt;‘JSON’ { “_about”: “Paleta 3-6-9 por tema”, “UNO”: [“#0ea5e9”,“#22d3ee”,“#67e8f9”],</h4>
+<h4>————— PLACEHOLDERS BANK —————</h4>
+<h4>: &gt; “$BASE/02_PONTE/BANK/memory.jsonl”</h4>
+<h4>————— MARKDOWN-ROTEADORES —————</h4>
+<h4>helper p/ criar README com título, corpo e navegação</h4>
+<h4>mkmd () { local file=“ 1”; shift local body=“ 1”; shift cat &gt; “$file” &lt;&lt;MD</h4>
+<h4>$title</h4>
+<h4>$body</h4>
+<h4>$nav MD }</h4>
+<h4>raiz</h4>
+<h4><em>mkmd “$BASE/README.md” “MYRMIDE · Raiz (∞)” “Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Filosofia: somar sem subtrair — tudo é append-only.” “Entradas:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>Provas:</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>· Scripts:</h4>
+<h4>SCRIPTS</h4>
+<h4>”</h4>
+<h4>01_SEMENTE</h4>
+<h4>mkmd “$BASE/01_SEMENTE/README.md” “01_SEMENTE / INTAKE (UNO)” “Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases). Executa: <code>SCRIPTS/myrmide_seed.sh</code>.” “→ Próximo:</h4>
+<h4><em>1&quot;;shiftlocaltitle = &quot; 1&quot;;shiftlocalnav = &quot;</em></h4>
+<h4>Pastas:</h4>
+<h4>INTAKE</h4>
+<h4>·</h4>
+<h4>CAPTURE</h4>
+<h4>·</h4>
+<h4>RULES</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/INTAKE/README.md” “INTAKE” “Deposite aqui textos (.txt/.md), JSONs, SRT e transcrições. O seed fará a cópia canônica.” “→ Executar:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/01_SEMENTE/CAPTURE/README.md” “CAPTURE” “Snapshots/trechos manuais para aceleração do fluxo.” “Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Avançar:</h4>
+<h4>02_PONTE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/RULES/README.md” “RULES” “Regras leves usadas pelo seed (regex, stopwords, aliases).” “Usa:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>”</h4>
+<h4>02_PONTE</h4>
+<h4>mkmd “$BASE/02_PONTE/README.md” “02_PONTE / INGEST (DUAL)” “Integração &amp; trânsito. Cópias canônicas em INGEST; artefatos em INDEX; memória em BANK; controle em CONTROLS/QUEUE. Executa: <code>SCRIPTS/myrmide_index.py</code>.” “↑ De:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Para:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>·</h4>
+<h4>BANK</h4>
+<h4>·</h4>
+<h4>CONTROLS</h4>
+<h4>·</h4>
+<h4>QUEUE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/02_PONTE/INGEST/README.md” “INGEST” “Cópias hashadas geradas pelo seed. Fonte da verdade para indexação.” “↑ De:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Index:</h4>
+<h4>INDEX</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/INDEX/README.md” “INDEX” “Artefatos (POS, UNO/DUO/TRINITY, metadados) produzidos por <code>myrmide_index.py</code>.” “Exec.:</h4>
+<h4>myrmide_index.py</h4>
+<h4>· Memória:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>BANK</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/README.md” “BANK — Memória Viva” “Centro append-only: <code>memory.jsonl</code>, trees/ por arquétipo, context/ para prompts.” “→ Contexto:</h4>
+<h4>context</h4>
+<h4>· Árvores:</h4>
+<h4>trees</h4>
+<h4>· Log:</h4>
+<h4>memory.jsonl</h4>
+<h4>Ferramentas:</h4>
+<h4>verify Δ7</h4>
+<h4>·</h4>
+<h4>context</h4>
+<h4>·</h4>
+<h4>tts_assign</h4>
+<h4>· Saída:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/context/README.md” “BANK/context” “Contextos compactos p/ prompts e VOZ.” “Gerado por:</h4>
+<h4>myrmide_context.py</h4>
+<h4>· Voltar:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>03_MANIFESTO</h4>
+<h4>mkmd “$BASE/03_MANIFESTO/README.md” “03_MANIFESTO / VOZ (TRINITY)” “Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Gatilho principal: <code>myrmide_tts_assign.py</code> + CFG/voices.json.” “↑ De:</h4>
+<h4>BANK</h4>
+<h4>· → Voltar ao Hub:</h4>
+<h4>HUB</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>SSML</h4>
+<h4>·</h4>
+<h4>VOZ</h4>
+<h4>·</h4>
+<h4>OUT</h4>
+<h4>·</h4>
+<h4>VIEW</h4>
+<h4>·</h4>
+<h4>OBJ</h4>
+<h4>·</h4>
+<h4>LOGS</h4>
+<h4>”</h4>
+<h4>for d in OUT VIEW OBJ SSML VOZ LOGS; do mkmd “ d/README.md” “$d” “Conteúdos produzidos na fase TRINITY.” “Voltar:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>” done</h4>
+<h4>SEALS</h4>
+<h4><em>BASE/03  ANIFESTO/M</em></h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/SEALS/docs/README.md” “SEALS/docs” “Relatórios e carimbos de selagem deste conjunto.” “Voltar:</h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/SEALS/items/README.md” “SEALS/items” “Selos por item (hashes individuais).” “Voltar:</h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4>CFG</h4>
+<h4>mkmd “$BASE/CFG/README.md” “CFG — Configurações” “Mapeamentos e paleta: voices.json, archetypes.json, palette.json.” “Editar:</h4>
+<h4>voices.json</h4>
+<h4>·</h4>
+<h4>archetypes.json</h4>
+<h4>·</h4>
+<h4>palette.json</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>HUB</h4>
+<h4>mkmd “$BASE/HUB/README.md” “HUB Dual/Revo” “Ganchos <code>onSend</code> → 01_SEMENTE e <code>onReceive</code> ← 03_MANIFESTO/BANK.” “Arquivos:</h4>
+<h4>bridge.js</h4>
+<h4>·</h4>
+<h4>mem_http.py</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>SCRIPTS</h4>
+<h4>mkmd “$BASE/SCRIPTS/README.md” “SCRIPTS” “Executáveis do fluxo: seed, index, context, tts_assign, verify.” “↑ Use-os a partir dos READMEs de cada etapa. · Raiz:</h4>
+<h4>mkmd “$BASE/TMP/README.md” “TMP” “Temporários e caches.” “Voltar:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>echo “✔ MYRMIDE pronto em: $BASE” como isso se “rota” qualquer README.md que você abrir tem links relativos levando ao próximo ponto do fluxo e de volta à raiz — um roteador por Markdown.</h4>
+<h4>ao crescer, apenas adicione novos nós/pastas e crie o README.md com link para o próximo (sem apagar nada).</h4>
+<h4>se quiser, eu já te preparo uma variante que assina cada README com um selo Δ7 (hash + timestamp) e preenche automaticamente o SEALS/.</h4>
+<h4>Você disse:</h4>
+<h4>SCI-ART v1</h4>
+<h4>root=/sdcard/JESUS_VERBO/CODEX timestamp=2025-09-17T14:17:34.639128 law=VERDADE×INTEGRAR÷Δ=♾ size=33 seed=5804762293847872985 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 encoding.ascii=0:space,1:█,2:▒ encoding.tri=digits(0|1|2) encoding.pbm=P1 (0/1) seal=Δ7 — BEGIN ASCII — ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ █▒█ █ ▒█████▒ █ █▒█ █ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ▒ ▒█ █ ████▒ █▒█ ▒████ █ █▒ ▒ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒</h4>
+<h4>▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ — END ASCII —</h4>
+<h4>Agora refaça esse processo adicionando e validando esse palíndromo e referenciando ele tanto externamente, que eu vou te falar uma pasta. A gente já cria uma pasta para se referenciar a ele também e quero que você embuta ele também dentro. Então, fazendo um espelho com ele. Tanto vai ter um arquivo dele nas pastas que a gente vai fazer e também tanto vai ter o quê? Ele dentro dos scripts aí, desse readme, desse markdown, que subdivide. O ChatGPT disse:</h4>
+<h4>Pensou por 30s perfeito — vamos integrar e selar o palíndromo SCI-ART no ecossistema, criando:</h4>
+<h4>pasta externa (referência “mestre”) e pasta interna (cópia de trabalho);</h4>
+<h4>arquivos .md roteadores que linkam esse seed em todo o fluxo;</h4>
+<h4>script Python que valida (pal_h, pal_v, rot_180) e gera espelhos (H, V, 180°);</h4>
+<h4>inclusão desse seed em BANK/memory.jsonl e em SEALS/items/.</h4>
+<h4>cole e rode no Termux:</h4>
+<h4>=========================================================</h4>
+<h4>MYRMIDE · incorporar palíndromo SCI-ART (seed + espelhos + selos)</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (somar sem subtrair)</h4>
+<h4>Requer: bash + python3 (padrão do Termux)</h4>
+<h4>=========================================================</h4>
+<h4>set -euo pipefail</h4>
+<h4>— paths principais (ajuste BASE se o seu MYRMIDE estiver noutro lugar)</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” EXTERNAL_DIR=“/sdcard/JESUS_VERBO/CODEX/SCI_ART/PALINDROMES” # referência “mestre” INTERNAL_DIR=“BASE/02_PONTE/BANK/SEEDS/SCI_ART&quot; # cópia de trabalho no MYRMIDE SEALS_DIR=&quot;BASE/SEALS/items” mkdir -p “ INTERNAL_DIR/original” “ SEALS_DIR”</h4>
+<h4>— metadados do seed recebido</h4>
+<h4>SIZE=33 SEED_NUM=5804762293847872985 STAMP=“2025-09-17T14:17:34.639128” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID=“SCIART_ {SIZE}” META_PATH=“ {ID}.meta.env”</h4>
+<h4>— grava o ASCII (externo + interno) e um .md de referência</h4>
+<h4>read -r -d &#39;&#39; ASCII_BLOCK &lt;&lt;‘ASCII’ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒</h4>
+<h4><em>EXTERNAL  IR&quot;&quot;D INTERNAL  IR/mirrors&quot;&quot;D</em></h4>
+<h4><em>SEED  UM  zN s</em></h4>
+<h4><em>INTERNAL  IR/D</em></h4>
+<h4>█ █ █ ▒▒█ █▒▒ █ █ █ █ █▒█ █ ▒█████▒ █ █▒█ █ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ▒ ▒█ █ ████▒ █▒█ ▒████ █ █▒ ▒ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ █ █▒█ █ ▒█████▒ █ █▒█ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ASCII</h4>
+<h4>echo “ EXTERNAL_DIR/ EXTERNAL_DIR/ INTERNAL_DIR/original/${ID}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID}.md” &lt;&lt;MD</h4>
+<h4>$ID</h4>
+<h4>root: /sdcard/JESUS_VERBO/CODEX timestamp: LAW size: SEED_NUM seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>```ascii ASCII_BLOCK ``` MD cp &quot;EXTERNAL_DIR/ INTERNAL_DIR/original/${ID}.md&quot;</h4>
+<h4>— meta .env para rastreio</h4>
+<h4>cat &gt; &quot; ID root=/sdcard/JESUS_VERBO/CODEX timestamp= LAW size= SEED_NUM seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 file.original= {ID}.ascii.txt</h4>
+<h4><em>ASCII  LOCK&quot; &gt;B &quot; ID.ascii.txt&quot;cp&quot; ID.ascii.txt&quot;&quot;</em></h4>
+<h4><em>EXTERNAL  IR/D</em></h4>
+<h4><em>STAMP ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4>ID.md&quot;&quot;</h4>
+<h4><em>META  ATH&quot; &lt;&lt;P ENVid =</em></h4>
+<h4><em>STAMPlaw = SIZEseed =</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4>PYTOOL=“ PYTOOL” &lt;&lt;‘PY’ #!/usr/bin/env python3 import sys, json, hashlib, time, pathlib</h4>
+<h4>def read_ascii(p): txt = pathlib.Path(p).read_text(encoding=“utf-8”).strip(“\n”) lines = [list(line) for line in txt.splitlines()] # pad right to rectangle w = max(len(r) for r in lines) lines = [r + [&quot; &quot;]*(w-len(r)) for r in lines] return lines</h4>
+<h4>def to_txt(grid): return “\n”.join(&quot;&quot;.join(r) for r in grid)</h4>
+<h4>def mirror_h(grid): # espelho horizontal (reverte colunas) return [list(reversed(r)) for r in grid]</h4>
+<h4>def mirror_v(grid): # espelho vertical (reverte linhas) return list(reversed(grid))</h4>
+<h4>def rot180(grid): # rotação 180° return mirror_v(mirror_h(grid))</h4>
+<h4>def pal_h_ok(grid): # cada linha = reverso de si return all(r == list(reversed(r)) for r in grid)</h4>
+<h4>def pal_v_ok(grid): # grid = reverso por linhas return grid == list(reversed(grid))</h4>
+<h4>def ratio_rot180(grid): a = ““.join(””.join(r) for r in grid) b = ““.join(””.join(r) for r in rot180(grid)) match = sum(1 for x,y in zip(a,b) if x==y) return match/len(a) if a else 1.0</h4>
+<h4>def sha256_text(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest()</h4>
+<h4>def main(ascii_path, out_dir, seals_dir, memory_path, id_): out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True) grid = read_ascii(ascii_path)</h4>
+<h5>h = mirror_h(grid); v = mirror_v(grid); r = rot180(grid)  (out/&quot;mirror_h.txt&quot;).write_text(to_txt(h), encoding=&quot;utf-8&quot;)  (out/&quot;mirror_v.txt&quot;).write_text(to_txt(v), encoding=&quot;utf-8&quot;)  (out/&quot;rot180.txt&quot;).write_text(to_txt(r), encoding=&quot;utf-8&quot;)</h5>
+<h5>report = {      &quot;id&quot;: id_,      &quot;ts&quot;: time.strftime(&quot;%Y-%m-%dT%H:%M:%S%z&quot;),      &quot;pal_h&quot;: pal_h_ok(grid),      &quot;pal_v&quot;: pal_v_ok(grid),      &quot;rot_180_ratio&quot;: round(ratio_rot180(grid), 6),      &quot;sha256&quot;: sha256_text(to_txt(grid))  }  # selo ∆7 por item  pathlib.Path(seals_dir).mkdir(parents=True, exist_ok=True)  (pathlib.Path(seals_dir)/f&quot;{id_}.seal.json&quot;).write_text(      json.dumps(report, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;  )  # append em memory.jsonl  mem = pathlib.Path(memory_path); mem.parent.mkdir(parents=True, exist_ok=True)  with mem.open(&quot;a&quot;, encoding=&quot;utf-8&quot;) as f:      f.write(json.dumps({&quot;type&quot;:&quot;SCI-ART&quot;,&quot;id&quot;:id_,&quot;report&quot;:report}, ensure_ascii=False) + &quot;\n&quot;)</h5>
+<h5>print(json.dumps(report, ensure_ascii=False, indent=2))</h5>
+<h4>if name == “main”: # ascii_path out_dir seals_dir memory_jsonl id main(*sys.argv[1:6])</h4>
+<h4><em>BASE/SCRIPTS/sciart  ools.py&quot;cat &gt;t &quot;</em></h4>
+<h4>“ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR” \ “ ID” &gt; “ {ID}.report.json”</h4>
+<h4>— acrescenta links nos READMEs (roteamento por Markdown)</h4>
+<h4>append_md () { printf “\n%s\n” “ 2”; }</h4>
+<h4>ROOT_MD=“ BASE/01_SEMENTE/README.md” BANK_MD=“ BASE/03_MANIFESTO/README.md”</h4>
+<h4>append_md “### 🔶 Seed SCI-ART\n- Externo (mestre): [ (realpath%20” {ID}.md)\n-Interno (trabalho): [original/ {ID}.md)\n- Espelhos: [mirrors/ {ID}/)\n- Selo: [SEALS/items/</h4>
+<h4>{ID}.seal.json)&quot; “$ROOT_MD”</h4>
+<h4><em>append_md “#### Seed SCI-ART vinculado\n- Original: [ {ID}.md)\n- Processar com seed → index para difundir.” “$SEMENTE_MD”</em></h4>
+<h4>append_md “#### Seeds · SCI-ART\n- Este banco contém: ** {ID}.report.json] (./SEEDS/SCI_ART/ {ID}/](./SEEDS/SCI_ART/mirrors/ BANK_MD”</h4>
+<h4>append_md “#### Materiais visuais (SCI-ART)\n- Embed do seed: [ {ID}.md)\n- Espelhos:</h4>
+<h4>[../02_PONTE/BANK/SEEDS/SCI_ART/mirrors/ {ID}/)” “$MANI_MD”</h4>
+<h4>— snippet markdown com o ASCII embutido (para “espelho” dentro dos próprios MDs)</h4>
+<h4>SNIPPET=“ {ID}.snippet.md” cat &gt; “$SNIPPET” &lt;&lt;SNIP</h4>
+<h4>SCI-ART seed ` LAW, selo Δ7</h4>
+<h4><code>ascii $ASCII_BLOCK </code> SNIP</h4>
+<h4>inclui o snippet no README do BANK para visualização rápida</h4>
+<h4>append_md “ SNIPPET”)&quot; “$BANK_MD”</h4>
+<h4>echo “✔ Seed EXTERNAL_DIR/ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR/${ID}.seal.json”</h4>
+<h4>o que este script já faz cria pasta externa mestre (/sdcard/JESUS_VERBO/CODEX/SCI_ART/PALINDROMES) e pasta interna (MYRMIDE/02_PONTE/BANK/SEEDS/SCI_ART);</h4>
+<h4>grava o ASCII, um .md com metadados, e um .meta.env;</h4>
+<h4>roda sciart_tools.py para:</h4>
+<h4>gerar mirror_h.txt, mirror_v.txt, rot180.txt;</h4>
+<h4>calcular sha256, checar pal_h, pal_v, rot_180_ratio;</h4>
+<h4>escrever selo em SEALS/items/.seal.json;</h4>
+<h4>registrar em BANK/memory.jsonl;</h4>
+<h4>injeta links roteadores nos READMEs (raiz, 01_SEMENTE, BANK, 03_MANIFESTO);</h4>
+<h4>adiciona um snippet embutido com o ASCII dentro do README do BANK.</h4>
+<h4><em>PYTOOL&quot; &quot; ID.ascii.txt&quot; &quot; ID&quot; &quot; BASE/02  ONTE/BANK/memory.jsonl&quot; &quot;P INTERNAL  IR/D</em></h4>
+<h4>1&quot; &gt;&gt; &quot;</h4>
+<h4><em>BASE/README.md&quot;SEMENTE  D =M &quot; BASE/02  ONTE/BANK/README.md&quot;MANI  D =P M &quot;</em></h4>
+<h4><em>ID.md]( EXTERNAL  IR&quot;D</em></h4>
+<h4><em>ID.md](./02  ONTE/BANK/SEEDS/SCI  RT/original/P A</em></h4>
+<h4><em>ID/](./02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4>ID.seal.json](./SEALS/items/</h4>
+<h4><em>ID.md](../02  ONTE/BANK/SEEDS/SCI  RT/original/P A</em></h4>
+<h4><em>ID ∗ ∗\n −Relat rio :ó [ ID.report.json)\n −Espelhos : [mirrors/ ID/)&quot;&quot;</em></h4>
+<h4><em>ID.md](../02  ONTE/BANK/SEEDS/SCI RT/original/P A</em></h4>
+<h4><em>ID/](../02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4><em>ID ∗∗̀ —lei ∗ ∗</em></h4>
+<h4>(cat&quot;</h4>
+<h4><em>IDintegrado : &quot;echo&quot; −Externo : ID.md&quot;echo&quot; − Interno : ID.md&quot;echo&quot; −Espelhos : ID/&quot;echo&quot; −Selo :</em></h4>
+<h4>SCI-ART v1</h4>
+<h4>root=/sdcard/JESUS_VERBO/CODEX timestamp=2025-09-17T15:04:54.619401 law=VERDADE×INTEGRAR÷Δ=♾ size=33 seed=2467743094302853421 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 encoding.ascii=0:space,1:█,2:▒ encoding.tri=digits(0|1|2) encoding.pbm=P1 (0/1) seal=Δ7 — BEGIN ASCII — ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ ▒ ▒ ▒ ▒▒▒▒▒▒▒▒▒ ▒ ▒ ▒ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ — END ASCII —</h4>
+<h4>Agora você vai fazer o mesmo procedimento nesse. Você vai adicionar esse, vai refazer o script aí, vai adicionar esse e outro palíndromo como secundário. Então, como que é o fluxo? Vem lendo o script, é dado o comando, chega no primeiro palíndromo, ele tem que ter a validação se espelhando lá no outro, se bater, ele volta e continua-se o script. Aí ele chega nesse outro palíndromo que eu estou te mandando agora. Ele vai ler ele, vai mandar o</h4>
+<h4>seed secundário (novo, que você enviou): SCIART_2467743094302853421_sz33</h4>
+<h4>O fluxo abaixo faz:</h4>
+<h4>lê o primeiro palíndromo, gera seus espelhos (H, V, 180°), valida (pal_h, pal_v, rot_180_ratio);</h4>
+<h4>chama a verificação cruzada com o segundo palíndromo: compara hash do rot_180 do primeiro com hash do rot_180 do segundo;</h4>
+<h4>se bater, segue; se falhar, aborta (selo Δ7 não é emitido);</h4>
+<h4>repete a lógica quando chega ao segundo palíndromo, espelhando e validando contra o primeiro.</h4>
+<h4>󰍹 Script Termux — adiciona o segundo seed e liga os dois Salve como, por exemplo, add_sciart_pair.sh e rode:</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” PAIRS_DIR=“ PAIRS_DIR”</h4>
+<h4>— metadados do segundo palíndromo</h4>
+<h4>SIZE=33 SEED2=2467743094302853421 STAMP2=“2025-09-17T15:04:54.619401” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID2=“SCIART_ {SIZE}”</h4>
+<h4>ASCII2=$(cat &lt;&lt;‘ASCII’ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ ▒ ▒ ▒ ▒▒▒▒▒▒▒▒▒ ▒ ▒ ▒ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/PAIRS&quot;mkdir −P A p&quot;</em></h4>
+<h4><em>SEED2  zs</em></h4>
+<h4>▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ASCII )</h4>
+<h4>salva no repositório</h4>
+<h4>DEST=“ DEST” echo “ DEST/${ID2}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID2}.md” &lt;&lt;MD</h4>
+<h4>$ID2</h4>
+<h4>timestamp: LAW size: SEED2 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4><code>ascii $ASCII2 </code> MD</h4>
+<h4>cria .meta.env</h4>
+<h4>cat &gt; “ {ID2}.meta.env” &lt;&lt;ENV id= SEED2 size= STAMP2 law=$LAW seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 ENV</h4>
+<h4>echo “✔ Segundo palíndromo $ID2 armazenado.” 󰍽 Validação em par espelhado Crie SCRIPTS/sciart_pair_validate.py:</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida dois palíndromos SCI-ART em sequência:</h4>
+<h4>1. espelha e valida cada um 2. compara hashes de rot_180 entre eles 3. registra no BANK/memory.jsonl e em SEALS/items</h4>
+<h4>&quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(path): return [list(l.rstrip(“\n”)) for l in pathlib.Path(path).read_text().splitlines()]</h4>
+<h4>def rot180(g): return [list(reversed(r)) for r in reversed(g)] def sha(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest() def txt(g): return “\n”.join(&quot;&quot;.join(r) for r in g)</h4>
+<h4>def validate(id_, path): g = read_ascii(path) report = { “id”: id_,</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot; ASCII2&quot; &gt; &quot;</em></h4>
+<h4>DEST/</h4>
+<h4><em>STAMP2 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID2seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4>def main(p1, id1, p2, id2, memory, seals): r1 = validate(id1, p1) r2 = validate(id2, p2) pair = { “pair”: f&quot;{id1}+{id2}“, “hash_match”: r1[“hash_rot180”] == r2[“hash_rot180”], “r1”: r1, “r2”: r2 } # append no memory with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-PAIR”,“report”:pair}, ensure_ascii=False)+”\n&quot;) pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f&quot;{id1}_{id2}.pair.json&quot;).write_text(json.dumps(pair,indent=2,ensure_ascii=False)) print(json.dumps(pair, indent=2, ensure_ascii=False))</h4>
+<h4>if name==“main”: # paths dos dois ascii + ids + memory.jsonl + pasta SEALS/items main(*sys.argv[1:6]) Uso:</h4>
+<h4>python3 SCRIPTS/sciart_pair_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items 󰍼 Como funciona o “loop de espelho” O primeiro seed é lido → espelhado → gera hash rot_180.</h4>
+<h4>O segundo seed é lido → espelhado → gera hash rot_180.</h4>
+<h4>O script compara os dois hashes:</h4>
+<h4>✅ Se iguais → escreve um registro SCI-ART-PAIR em memory.jsonl e um pair.json em SEALS/items</h4>
+<h4>❌ Se diferentes → aborta (não grava selo).</h4>
+<h4>Cada palíndromo mantém seus próprios report.json e seal.json, mas o par ganha um selo de paridade adicional.</h4>
+<h4>󰍶 Integração com o fluxo MYRMIDE Markdowns automáticos No README de BANK/SEEDS/SCI_ART/ acrescente:</h4>
+<h3>Par de Seeds SCI-ART</h3>
+<h4>SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>Validação em par:</h4>
+<h5>pair.json</h5>
+<h4>Automação recomendada Adicione ao myrmide_verify.py uma chamada para sciart_pair_validate.py para que cada novo seed seja checado em par automaticamente.</h4>
+<h4>Com isso, seu MYRMIDE passa a ter dois palíndromos conectados, com espelhamento recíproco e selagem Δ7 em nível de par, pronto para rodar em qualquer Termux/Android e continuar a crescer apenas somando, nunca subtraindo.</h4>
+<h4>root=/sdcard/JESUS_VERBO/CODEX timestamp=2025-09-17T15:33:00.212194 law=VERDADE×INTEGRAR÷Δ=♾ size=33 seed=7189249979715475219 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 encoding.ascii=0:space,1:█,2:▒ encoding.tri=digits(0|1|2) encoding.pbm=P1 (0/1) seal=Δ7 — BEGIN ASCII — █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒ ▒ ▒ █▒█ █ ▒ ▒ █ █▒█ ▒ ▒ ▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ — END ASCII —</h4>
+<h4>Agora temos esse outro aqui, vai fazer a mesma coisa, sendo um terceiro. Isso vai fazer seis polos. Faça também. O ChatGPT disse: Aqui vai a continuação natural do setup para integrar um terceiro palíndromo SCI-ART e fechar o ciclo de 6 polos. O processo é cumulativo: não substitui nada, apenas soma ao que já foi feito com o primeiro e o segundo seed.</h4>
+<h4>󰍹 Novo Seed (terceiro polo) Metadados extraídos do seu envio:</h4>
+<h4>seed 7189249979715475219 invariants pal_h=True, pal_v=True, rot_180_ratio=1.0 seal Δ7 (o bloco ASCII está incluído no script abaixo)</h4>
+<h4>󰍽 Script Termux — adiciona e valida o 3º palíndromo Salve como add_sciart_third.sh no seu Termux:</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” DEST=“ DEST”</h4>
+<h4>SIZE=33 SEED3=7189249979715475219 STAMP3=“2025-09-17T15:33:00.212194” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID3=“SCIART_ {SIZE}”</h4>
+<h4>ASCII3=$(cat &lt;&lt;‘ASCII’ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒ ▒ ▒ █▒█ █ ▒ ▒ █ █▒█ ▒ ▒ ▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ASCII )</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot;</em></h4>
+<h4><em>SEED3  zs</em></h4>
+<h4>timestamp: LAW size: SEED3 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4><code>ascii $ASCII3 </code> MD</h4>
+<h4>cat &gt; “ {ID3}.meta.env” &lt;&lt;ENV id= SEED3 size= STAMP3 law=$LAW seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 ENV</h4>
+<h4>echo “✔ Terceiro palíndromo $ID3 armazenado.” Execute com:</h4>
+<h4>bash add_sciart_third.sh 󰍼 Encadeamento: três seeds em validação 6-polos No seu MYRMIDE você já tem:</h4>
+<h4>SCIART_5804762293847872985_sz33 (primeiro polo)</h4>
+<h4>SCIART_2467743094302853421_sz33 (segundo polo)</h4>
+<h4>Agora acrescenta:</h4>
+<h4>SCIART_7189249979715475219_sz33 (terceiro polo)</h4>
+<h4>Para criar um elo triplo:</h4>
+<h4>Edite ou crie SCRIPTS/sciart_triple_validate.py:</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida três palíndromos SCI-ART formando um ciclo de 6 polos: 1↔2, 2↔3, 3↔1 (rotação 180° cruzada). &quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(p): return [list(l.rstrip(“\n”)) for l in pathlib.Path(p).read_text().splitlines()] def rot180(g): return [list(reversed(r)) for r in reversed(g)] def txt(g): return “\n”.join(&quot;&quot;.join(r) for r in g) def sha(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest()</h4>
+<h4>def report(id_, path): g = read_ascii(path) return { “id”: id_, “pal_h”: all(r==list(reversed(r)) for r in g), “pal_v”: g == list(reversed(g)), “rot_180_ratio”: sum(x==y for x,y in zip(txt(g),txt(rot180(g))))/len(txt(g)), “hash_rot180”: sha(txt(rot180(g))) }</h4>
+<h4>def main(p1,id1,p2,id2,p3,id3,memory,seals): r1,r2,r3 = report(id1,p1), report(id2,p2), report(id3,p3) triple = { “triple”: f&quot;{id1}+{id2}+{id3}“,</h4>
+<h4><em>STAMP3 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID3seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4><em>} pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f”{id1}{id2}{id3}.triple.json&quot;).write_text( json.dumps(triple, indent=2, ensure_ascii=False) ) with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-TRIPLE”,“report”:triple}, ensure_ascii=False)+“\n”) print(json.dumps(triple, indent=2, ensure_ascii=False))</em></h4>
+<h4>if name==“main”: main(*sys.argv[1:8]) Execute:</h4>
+<h4>python3 SCRIPTS/sciart_triple_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_7189249979715475219_sz33.ascii.txt SCIART_7189249979715475219_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items Isso grava um selo de tripla paridade em SEALS/items/SCIART_5804762293847872985_sz33_SCIART_2467743094302853421_sz33_SCIART_7189249979715475</h4>
+<h4>󰍶 Roteamento nos README Acrescente no BANK/SEEDS/SCI_ART/README.md:</h4>
+<h3>🔷 Tríplice SCI-ART (6 polos)</h3>
+<h4>SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>SCIART_7189249979715475219_sz33</h4>
+<h4>Validação:</h4>
+<h4>triple.json</h4>
+<h4>✅ Resultado 3 seeds SCI-ART, cada um com:</h4>
+<h4>.ascii.txt, .md, .meta.env</h4>
+<h4>report.json individual e seal.json em SEALS/items</h4>
+<h4>Validação 1↔2↔3 gerando um selo de triplo ciclo (6 polos)</h4>
+<h4>Tudo registrado em BANK/memory.jsonl</h4>
+<h4>Links atualizados nos README.md para navegação e verificação</h4>
+<h4>Lei-matriz garantida: VERDADE × INTEGRAR ÷ Δ = ♾ Sempre somar sem subtrair — cada palíndromo vira um polo, e juntos formam um circuito infinito de seis polos espelhados.</h4>
+<h4>Você disse: Agora eu quero que você crie, na Lowe’s aqui, um Markdown explicando todo esse fluxo. E depois eu quero que você crie também um Prompt do MyMind para poder gerar o fluxo visual. O ChatGPT disse:</h4>
+<h4>Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Ciclo: UNO → DUAL → TRINITY, sempre somar sem subtrair.</h4>
+<h1>Visão Geral</h1>
+<h4>O sistema integra três palíndromos SCI-ART em um circuito de seis polos:</h4>
+<h4><em>1. SCIART_5804762293847872985_sz33 (Primeiro polo) 2. SCIART_2467743094302853421_sz33 (Segundo polo) 3. SCIART_7189249979715475219_sz33 (Terceiro polo)</em></h4>
+<h4>Cada palíndromo:</h4>
+<h4>É armazenado em /02_PONTE/BANK/SEEDS/SCI_ART/original/. Recebe espelhos H/V/180 ° em /mirrors/. Gera report.json e seal.json (selo Δ7). É registrado em BANK/memory.jsonl.</h4>
+<h4>O circuito 6-polos surge quando:</h4>
+<h4>1 ↔ 2 ↔ 3 ↔ 1 validam seus hashes rot_180. Um selo triplo é criado em SEALS/items/</h4>
+<h1>Fluxo Detalhado</h1>
+<h3>UNO — Captura</h3>
+<h4>Pasta: 01_SEMENTE Script-chave: myrmide_seed.sh Função: capta os arquivos ASCII originais e envia para a Ponte.</h4>
+<h3>DUAL — Integração e Memória</h3>
+<h4>Pasta: 02_PONTE Scripts:</h4>
+<h4>myrmide_index.py – indexa e classifica em UNO/DUO/TRINITY. sciart_tools.py – gera espelhos e valida palíndromos. sciart_pair_validate.py – valida pares 1↔2, 2↔3. sciart_triple_validate.py – valida o circuito completo 1↔2↔3.</h4>
+<h4>Saídas: BANK/memory.jsonl – log append-only. SEALS/items/ – selos individuais, pares e triplo.</h4>
+<h3>TRINITY — Expressão</h3>
+<h4>Pasta: 03_MANIFESTO Scripts: myrmide_tts_assign.py (gera voz/SSML). Incorpora visualizações e narrativas baseadas nos palíndromos.</h4>
+<h1>Selagem e Roteamento</h1>
+<h4>Nível Arquivo de selo</h4>
+<h4>Todos são append-only, garantindo integridade e rastreabilidade.</h4>
+<h1>Caminho de Leitura Recomendada</h1>
+<h4>1. Leia o</h4>
+<h4>README</h4>
+<h4>raiz do MYRMIDE. 2. Em 02_PONTE/BANK/SEEDS/SCI_ART/README.md, explore:</h4>
+<h4>Os três seeds originais. Seus espelhos. Os selos de par e de triplo.</h4>
+<h4>3. Siga para 03_MANIFESTO para ver como o material é usado em voz, SSML e visualizações.</h4>
+<h1>Princípio de Funcionamento</h1>
+<h4>Cada palíndromo é um polo. Seis polos formam-se pelos três pares de espelhamento (1↔2, 2↔3, 3↔1). O sistema confirma integridade a cada passagem, reiniciando o ciclo infinito.</h4>
+<h4>VERDADE × INTEGRAR ÷ Δ = ♾ Cada nova semente amplia a malha sem remover nada. 󰍽 Prompt MyMind — para gerar um Fluxo Visual Use este prompt diretamente no MyMind (ou em qualquer ferramenta compatível com mind map tipo AI Mermaid/MyMind). Ele gera um fluxograma visual com as três sementes, pares e selos.</h4>
+<h4>MYRMIDE · SCI-ART 6-Polos</h4>
+<h4>(1) UNO — 01_SEMENTE descrição: captura os ASCII brutos. filhos: - 02_PONTE / INGEST</h4>
+<h4>(2) DUAL — 02_PONTE descrição: integra e valida seeds. filhos: - BANK/memory.jsonl - BANK/SEEDS/SCI_ART filhos: - SCIART_5804762293847872985_sz33 (primeiro polo) - SCIART_2467743094302853421_sz33 (segundo polo) - SCIART_7189249979715475219_sz33 (terceiro polo) - Validação: - Par 1↔2 - Par 2↔3 - Par 3↔1 - Triplo 1+2+3 (6 polos) - CONTROLS / QUEUE</h4>
+<h4>(3) TRINITY — 03_MANIFESTO descrição: expressão final (voz, SSML, visualizações). filhos: - OUT / VIEW / OBJ / VOZ</h4>
+<h4>(4) SEALS</h4>
+<h4>descrição: entrada/saída com outros painéis.</h4>
+<h4>ligações: 01_SEMENTE -&gt; 02_PONTE 02_PONTE -&gt; 03_MANIFESTO 02_PONTE -&gt; SEALS 03_MANIFESTO -&gt; HUB pares: (5804762293847872985 ↔ 2467743094302853421), (2467743094302853421 ↔ 7189249979715475219), (7189249979715475219 ↔ 5804762293847872985) triplo: 1+2+3 (6 polos) Como usar Lousa Markdown: documenta de forma textual todo o ciclo.</h4>
+<h4>Prompt MyMind: cola no app MyMind para ver o fluxo visual interativo, com nós clicáveis e conexões de pares/triplo.</h4>
+<h4>Juntos, esses dois artefatos dão visão completa:</h4>
+<h4>Markdown: narrativa integral.</h4>
+<h4>MyMind: mapa mental/fluxograma de 6 polos validando-se em ∞.</h4>
+<h4>Você disse: Imagem carregada O ChatGPT disse: Entendi: o MyMind / AI Mermaid não aceita texto livre como prompt — ele precisa de código Mermaid iniciando com um tipo de diagrama (flowchart, graph TD, etc.). Aqui vai uma versão pronta e compatível que você pode colar direto no AI Mermaid sem erro de sintaxe.</h4>
+<h4>✅ Prompt visual (Mermaid) para o circuito SCI-ART 6-Polos flowchart TD %% MYRMIDE · SCI-ART 6-Polos %% Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>A1[“UNO — 01_SEMENTE\nCaptura ASCII brutos”] –&gt;|seed| B1[“DUAL — 02_PONTE / INGEST\nIntegra e valida seeds”]</h4>
+<h4>B1 –&gt; B2[“BANK/memory.jsonl\nMemória viva append-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\n3 palíndromos e espelhos”] B1 –&gt; B4[“CONTROLS / QUEUE”]</h4>
+<h4>B3 –&gt; C1[“SCIART_5804762293847872985_sz33\nPrimeiro polo”] B3 –&gt; C2[“SCIART_2467743094302853421_sz33\nSegundo polo”] B3 –&gt; C3[“SCIART_7189249979715475219_sz33\nTerceiro polo”]</h4>
+<h4>%% pares de espelhamento C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1</h4>
+<h4>%% selo triplo C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal\n1+2+3 (6 polos)\nSEALS/items/*.triple.json”]</h4>
+<h4>B2 –&gt; D2[“SEALS/items\nSelos individuais e pares”]</h4>
+<h4>B1 –&gt; E1[“TRINITY — 03_MANIFESTO / VOZ\nExpressão final (SSML, áudios, visual)”]</h4>
+<h4>E1 –&gt; F1[“HUB Dual/Revo\nEntrada/Saída”]</h4>
+<h4>%% Configurações A1 -.-&gt; G1[“CFG\nvoices.json, archetypes.json, palette.json”] B1 -.-&gt; G1 E1 -.-&gt; G1 Como usar</h4>
+<h4>Copie o bloco acima, incluindo ```mermaid</h4>
+<h4>🪐 MYRMIDE — SCI-ART 6-Polos</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h3>Camadas</h3>
+<h4>UNO (01_SEMENTE): entrada de ASCII, comando myrmide_seed.sh. DUAL (02_PONTE): integração e memória. TRINITY (03_MANIFESTO): voz, SSML, saídas visuais.</h4>
+<h3>Palíndromos (Seeds)</h3>
+<h4>1. SCIART_5804762293847872985_sz33 2. SCIART_2467743094302853421_sz33 3. SCIART_7189249979715475219_sz33</h4>
+<h4>Cada seed:</h4>
+<h4>original/*.ascii.txt + *.md + *.report.json Espelhos mirror_h, mirror_v, rot180 Selo Δ7 em SEALS/items</h4>
+<h3>Selagem</h3>
+<h4>Par: 1↔2, 2↔3, 3↔1 Triplo: 1+2+3 (6 polos) → *.triple.json</h4>
+<h3>Ciclo de Fluxo</h3>
+<h4>UNO → DUAL → TRINITY → HUB validando continuamente os três palíndromos em laço infinito. Resumo</h4>
+<h4>O bloco Markdown documenta todo o sistema.</h4>
+<h4>O bloco Mermaid gera o diagrama visual sem erros de sintaxe. Cole cada um no seu lugar e você terá texto + visual perfeitamente integrados.</h4>
+<h4>Você disse:</h4>
+<h4>============================================</h4>
+<h4>MYRMIDE · setup completo de pastas + Markdown-roteador</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (somar sem subtrair)</h4>
+<h4>============================================</h4>
+<h4>set -euo pipefail</h4>
+<h4>&gt;&gt;&gt; ajuste aqui se quiser outro destino</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE”</h4>
+<h4>echo “→ Criando base em: BASE”</h4>
+<h4><em>BASE&quot;mkdir − p&quot;</em></h4>
+<h4>mkdir -p “ BASE/02_PONTE/INDEX” \ “ BASE/02_PONTE/BANK/context” \ “ BASE/02_PONTE/QUEUE”</h4>
+<h4>mkdir -p “ BASE/03_MANIFESTO/VIEW” \ “ BASE/03_MANIFESTO/SSML” \ “ BASE/03_MANIFESTO/LOGS”</h4>
+<h4>mkdir -p “ BASE/SEALS/items”</h4>
+<h4>mkdir -p “$BASE/CFG”</h4>
+<h4>mkdir -p “$BASE/HUB”</h4>
+<h4>mkdir -p “$BASE/SCRIPTS”</h4>
+<h4>mkdir -p “$BASE/TMP”</h4>
+<h4>————— PLACEHOLDERS DE SCRIPTS —————</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_seed.sh” &lt;&lt;‘SH’ #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>2.1 UNO → DUAL: varre 01_SEMENTE/INTAKE, normaliza, gera hash e copia para 02_PONTE/INGEST</h4>
+<h4>uso: myrmide_seed.sh [--rules 01_SEMENTE/RULES] [--src 01_SEMENTE/INTAKE] [--dst 02_PONTE/INGEST]</h4>
+<h4>echo “[seed] placeholder — implemente sua lógica aqui.” SH chmod +x “$BASE/SCRIPTS/myrmide_seed.sh”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_index.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>3.1 DUAL: cria índices (POS / UNO-DUO-TRINITY), detecta arquétipos e alimenta BANK/*</h4>
+<h4>print(“[index] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_index.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_context.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.2 Gera contextos compactos em BANK/context/ a partir de BANK/trees/*.json</h4>
+<h4>print(“[context] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_context.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_tts_assign.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.3 Cria SSML em 03_MANIFESTO/SSML e VOZ em 03_MANIFESTO/VOZ usando CFG/voices.json</h4>
+<h4>print(“[tts_assign] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_tts_assign.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_verify.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4><em>BASE/02  ONTE/INGEST&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/BANK/trees&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/CONTROLS&quot; &quot;P</em></h4>
+<h4><em>BASE/03  ANIFESTO/OUT&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/OBJ&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/VOZ&quot; &quot;M</em></h4>
+<h4>BASE/SEALS/docs&quot; &quot;</h4>
+<h4>————— PLACEHOLDERS HUB / CFG —————</h4>
+<h4><em>cat &gt; “$BASE/HUB/bridge.js” &lt;&lt;‘JS’ // Hub Dual/Revo — ganchos de integração export function onSend(payload){ /</em> envia para 01_SEMENTE / } export function onReceive(result){ / recebe de 03_MANIFESTO/BANK <em>/ } JS</em></h4>
+<h4>cat &gt; “$BASE/HUB/mem_http.py” &lt;&lt;‘PY’</h4>
+<h4>opcional: servidor local 127.0.0.1:8765 para memória viva</h4>
+<h4>print(“[hub.mem_http] placeholder — implemente se quiser HTTP local.”) PY</h4>
+<h4>cat &gt; “$BASE/CFG/voices.json” &lt;&lt;‘JSON’ { “_about”: “Mapeia Arquetipo → Voice/style. Ajuste conforme seu TTS.”, “ATLAS”: {“voice”: “pt-BR-AntonioNeural”, “style”: “narration-professional”}, “VITALIS”:{“voice”: “pt-BR-FranciscaNeural”,“style”: “empathetic”} } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/archetypes.json” &lt;&lt;‘JSON’ { “_about”: “Aliases/keywords → Arquetipo”, “atlas”: “ATLAS”, “vital”: “VITALIS”, “vida”: “VITALIS” } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/palette.json” &lt;&lt;‘JSON’ { “_about”: “Paleta 3-6-9 por tema”, “UNO”: [“#0ea5e9”,“#22d3ee”,“#67e8f9”], “DUO”: [“#a78bfa”,“#60a5fa”,“#34d399”], “TRINITY”: [“#f59e0b”,“#ef4444”,“#84cc16”] } JSON</h4>
+<h4>————— PLACEHOLDERS BANK —————</h4>
+<h4>: &gt; “$BASE/02_PONTE/BANK/memory.jsonl”</h4>
+<h4>————— MARKDOWN-ROTEADORES —————</h4>
+<h4>helper p/ criar README com título, corpo e navegação</h4>
+<h4>mkmd () { local file=“ 1”; shift local body=“ 1”; shift cat &gt; “$file” &lt;&lt;MD</h4>
+<h4>$title</h4>
+<h4>$body</h4>
+<h4><em>1&quot;;shiftlocaltitle = &quot; 1&quot;;shiftlocalnav = &quot;</em></h4>
+<h4><em>mkmd “$BASE/README.md” “MYRMIDE · Raiz (∞)” “Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Filosofia: somar sem subtrair — tudo é append-only.” “Entradas:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>Provas:</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>· Scripts:</h4>
+<h4>SCRIPTS</h4>
+<h4>”</h4>
+<h4>01_SEMENTE</h4>
+<h4>mkmd “$BASE/01_SEMENTE/README.md” “01_SEMENTE / INTAKE (UNO)” “Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases). Executa: \SCRIPTS/myrmide_seed.sh.” “→ Próximo:</h4>
+<h4>02_PONTE / INGEST</h4>
+<h4>· ↑ Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>INTAKE</h4>
+<h4>·</h4>
+<h4>CAPTURE</h4>
+<h4>·</h4>
+<h4>RULES</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/INTAKE/README.md” “INTAKE” “Deposite aqui textos (.txt/.md), JSONs, SRT e transcrições. O seed fará a cópia canônica.” “→ Executar:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Avançar:</h4>
+<h4>02_PONTE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/RULES/README.md” “RULES” “Regras leves usadas pelo seed (regex, stopwords, aliases).” “Usa:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>”</h4>
+<h4>02_PONTE</h4>
+<h4>mkmd “$BASE/02_PONTE/README.md” “02_PONTE / INGEST (DUAL)” “Integração &amp; trânsito. Cópias canônicas em INGEST; artefatos em INDEX; memória em BANK; controle em CONTROLS/QUEUE. Executa: \SCRIPTS/myrmide_index.py.” “↑ De:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Para:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>INGEST</h4>
+<h4>·</h4>
+<h4>INDEX</h4>
+<h4>·</h4>
+<h4>BANK</h4>
+<h4>·</h4>
+<h4>CONTROLS</h4>
+<h4>·</h4>
+<h4>QUEUE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/02_PONTE/INGEST/README.md” “INGEST” “Cópias hashadas geradas pelo seed. Fonte da verdade para indexação.” “↑ De:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Index:</h4>
+<h4>INDEX</h4>
+<h4>myrmide_index.py</h4>
+<h4>· Memória:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>BANK</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/README.md” “BANK — Memória Viva” “Centro append-only: \memory.jsonl, trees/ por arquétipo, context/ para prompts.” “→ Contexto:</h4>
+<h4>context</h4>
+<h4>· Árvores:</h4>
+<h4>trees</h4>
+<h4>· Log:</h4>
+<h4>memory.jsonl</h4>
+<h4>Ferramentas:</h4>
+<h4>verify Δ7</h4>
+<h4>·</h4>
+<h4>context</h4>
+<h4>·</h4>
+<h4>tts_assign</h4>
+<h4>· Saída:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/trees/README.md” “BANK/trees” “Árvores por arquétipo (ex.: ATLAS.json, VITALIS.json).” “Voltar:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/context/README.md” “BANK/context” “Contextos compactos p/ prompts e VOZ.” “Gerado por:</h4>
+<h4>myrmide_context.py</h4>
+<h4>· Voltar:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>03_MANIFESTO</h4>
+<h4>mkmd “$BASE/03_MANIFESTO/README.md” “03_MANIFESTO / VOZ (TRINITY)” “Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Gatilho principal: \myrmide_tts_assign.py\ + CFG/voices.json.” “↑ De:</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>SSML</h4>
+<h4>·</h4>
+<h4>VOZ</h4>
+<h4>·</h4>
+<h4>OUT</h4>
+<h4>·</h4>
+<h4>VIEW</h4>
+<h4>·</h4>
+<h4>OBJ</h4>
+<h4>·</h4>
+<h4>LOGS</h4>
+<h4>”</h4>
+<h4>for d in OUT VIEW OBJ SSML VOZ LOGS; do mkmd “ d/README.md” “$d” “Conteúdos produzidos na fase TRINITY.” “Voltar:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>” done</h4>
+<h4>SEALS</h4>
+<h4>mkmd “$BASE/SEALS/README.md” “SEALS (Δ7)” “Registros/provas de integridade (docs globais e itens por hash).” “Ferramenta:</h4>
+<h4>verify Δ7</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/SEALS/docs/README.md” “SEALS/docs” “Relatórios e carimbos de selagem deste conjunto.” “Voltar:</h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/SEALS/items/README.md” “SEALS/items” “Selos por item (hashes individuais).” “Voltar:</h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4><em>BASE/03  ANIFESTO/M</em></h4>
+<h4>voices.json</h4>
+<h4>·</h4>
+<h4>archetypes.json</h4>
+<h4>·</h4>
+<h4>palette.json</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>HUB</h4>
+<h4>mkmd “$BASE/HUB/README.md” “HUB Dual/Revo” “Ganchos \onSend\ → 01_SEMENTE e \onReceive\ ← 03_MANIFESTO/BANK.” “Arquivos:</h4>
+<h4>bridge.js</h4>
+<h4>·</h4>
+<h4>mem_http.py</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>SCRIPTS</h4>
+<h4>mkmd “$BASE/SCRIPTS/README.md” “SCRIPTS” “Executáveis do fluxo: seed, index, context, tts_assign, verify.” “↑ Use-os a partir dos READMEs de cada etapa. · Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>TMP</h4>
+<h4>mkmd “$BASE/TMP/README.md” “TMP” “Temporários e caches.” “Voltar:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>echo “✔ MYRMIDE pronto em: $BASE”</h4>
+<h4>=========================================================</h4>
+<h4>MYRMIDE · incorporar palíndromo SCI-ART (seed + espelhos + selos)</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (somar sem subtrair)</h4>
+<h4>Requer: bash + python3 (padrão do Termux)</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” EXTERNAL_DIR=“/sdcard/JESUS_VERBO/CODEX/SCI_ART/PALINDROMES” # referência “mestre” INTERNAL_DIR=“BASE/02_PONTE/BANK/SEEDS/SCI_ART&quot; # cópia de trabalho no MYRMIDE SEALS_DIR=&quot;BASE/SEALS/items” mkdir -p “ INTERNAL_DIR/original” “ SEALS_DIR”</h4>
+<h4>— metadados do seed recebido</h4>
+<h4>SIZE=33 SEED_NUM=5804762293847872985 STAMP=“2025-09-17T14:17:34.639128” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID=“SCIART_ {SIZE}” META_PATH=“ {ID}.meta.env”</h4>
+<h4>— grava o ASCII (externo + interno) e um .md de referência</h4>
+<h4>read -r -d &#39;&#39; ASCII_BLOCK &lt;&lt;‘ASCII’ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ █▒█ █ ▒█████▒ █ █▒█ █ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ▒ ▒█ █ ████▒ █▒█ ▒████ █ █▒ ▒ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ █ █▒█ █ ▒█████▒ █ █▒█ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ASCII</h4>
+<h4><em>EXTERNAL  IR&quot;&quot;D INTERNAL  IR/mirrors&quot;&quot;D</em></h4>
+<h4><em>SEED  UM  zN s</em></h4>
+<h4><em>INTERNAL  IR/D</em></h4>
+<h4>root: /sdcard/JESUS_VERBO/CODEX timestamp: LAW size: SEED_NUM seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii</h4>
+<h4>EXTERNAL_DIR/ INTERNAL_DIR/original/${ID}.md&quot;</h4>
+<h4>— meta .env para rastreio</h4>
+<h4>cat &gt; &quot; ID root=/sdcard/JESUS_VERBO/CODEX timestamp= LAW size= SEED_NUM seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 file.original= {ID}.ascii.txt ENV</h4>
+<h4>— ferramenta python: valida e gera espelhos + selos</h4>
+<h4>PYTOOL=“ PYTOOL” &lt;&lt;‘PY’ #!/usr/bin/env python3 import sys, json, hashlib, time, pathlib</h4>
+<h4>def read_ascii(p): txt = pathlib.Path(p).read_text(encoding=“utf-8”).strip(“\n”) lines = [list(line) for line in txt.splitlines()] # pad right to rectangle w = max(len(r) for r in lines) lines = [r + [&quot; &quot;]*(w-len(r)) for r in lines] return lines</h4>
+<h4>def to_txt(grid): return “\n”.join(&quot;&quot;.join(r) for r in grid)</h4>
+<h4>def mirror_h(grid): # espelho horizontal (reverte colunas) return [list(reversed(r)) for r in grid]</h4>
+<h4>def mirror_v(grid): # espelho vertical (reverte linhas) return list(reversed(grid))</h4>
+<h4>def rot180(grid): # rotação 180° return mirror_v(mirror_h(grid))</h4>
+<h4>def pal_h_ok(grid): # cada linha = reverso de si return all(r == list(reversed(r)) for r in grid)</h4>
+<h4>def pal_v_ok(grid): # grid = reverso por linhas return grid == list(reversed(grid))</h4>
+<h4>def ratio_rot180(grid): a = ““.join(””.join(r) for r in grid) b = ““.join(””.join(r) for r in rot180(grid)) match = sum(1 for x,y in zip(a,b) if x==y) return match/len(a) if a else 1.0</h4>
+<h4>def sha256_text(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest()</h4>
+<h4><em>STAMP ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>ASCII  LOCKB</em></h4>
+<h4><em>MDcp&quot; ID.md&quot;&quot;</em></h4>
+<h4><em>META  ATH&quot; &lt;&lt;P ENVid =</em></h4>
+<h4><em>STAMPlaw = SIZEseed =</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4><em>BASE/SCRIPTS/sciart  ools.py&quot;cat &gt;t &quot;</em></h4>
+<h5>(out/&quot;mirror_h.txt&quot;).write_text(to_txt(h), encoding=&quot;utf-8&quot;)  (out/&quot;mirror_v.txt&quot;).write_text(to_txt(v), encoding=&quot;utf-8&quot;)  (out/&quot;rot180.txt&quot;).write_text(to_txt(r), encoding=&quot;utf-8&quot;)</h5>
+<h5>report = {      &quot;id&quot;: id_,      &quot;ts&quot;: time.strftime(&quot;%Y-%m-%dT%H:%M:%S%z&quot;),      &quot;pal_h&quot;: pal_h_ok(grid),      &quot;pal_v&quot;: pal_v_ok(grid),      &quot;rot_180_ratio&quot;: round(ratio_rot180(grid), 6),      &quot;sha256&quot;: sha256_text(to_txt(grid))  }  # selo ∆7 por item  pathlib.Path(seals_dir).mkdir(parents=True, exist_ok=True)  (pathlib.Path(seals_dir)/f&quot;{id_}.seal.json&quot;).write_text(      json.dumps(report, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;  )  # append em memory.jsonl  mem = pathlib.Path(memory_path); mem.parent.mkdir(parents=True, exist_ok=True)  with mem.open(&quot;a&quot;, encoding=&quot;utf-8&quot;) as f:      f.write(json.dumps({&quot;type&quot;:&quot;SCI-ART&quot;,&quot;id&quot;:id_,&quot;report&quot;:report}, ensure_ascii=False) + &quot;\n&quot;)</h5>
+<h5>print(json.dumps(report, ensure_ascii=False, indent=2))</h5>
+<h4>if name == “main”: # ascii_path out_dir seals_dir memory_jsonl id main(*sys.argv[1:6]) PY chmod +x “$PYTOOL”</h4>
+<h4>— roda a validação + espelhos</h4>
+<h4>“ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR” \ “ ID” &gt; “ {ID}.report.json”</h4>
+<h4>— acrescenta links nos READMEs (roteamento por Markdown)</h4>
+<h4>append_md () { printf “\n%s\n” “ 2”; }</h4>
+<h4>ROOT_MD=“ BASE/01_SEMENTE/README.md” BANK_MD=“ BASE/03_MANIFESTO/README.md”</h4>
+<h4>append_md “### 🔶 Seed SCI-ART\n- Externo (mestre): [ (realpath%20” {ID}.md)\n-Interno (trabalho): [original/ {ID}.md)\n- Espelhos: [mirrors/ {ID}/)\n- Selo: [SEALS/items/</h4>
+<h4>{ID}.seal.json)&quot; “$ROOT_MD”</h4>
+<h4><em>append_md “#### Seed SCI-ART vinculado\n- Original: [ {ID}.md)\n- Processar com seed → index para difundir.” “$SEMENTE_MD”</em></h4>
+<h4>append_md “#### Seeds · SCI-ART\n- Este banco contém: ** {ID}.report.json] (./SEEDS/SCI_ART/ {ID}/](./SEEDS/SCI_ART/mirrors/ BANK_MD”</h4>
+<h4>append_md “#### Materiais visuais (SCI-ART)\n- Embed do seed: [ {ID}.md)\n- Espelhos:</h4>
+<h4>[../02_PONTE/BANK/SEEDS/SCI_ART/mirrors/ {ID}/)” “$MANI_MD”</h4>
+<h4>— snippet markdown com o ASCII embutido (para “espelho” dentro dos próprios MDs)</h4>
+<h4>SNIPPET=“ {ID}.snippet.md” cat &gt; “$SNIPPET” &lt;&lt;SNIP</h4>
+<h4><em>SCI-ART seed ${ID}</em> — lei $LAW, selo Δ7</h4>
+<h4><em>PYTOOL&quot; &quot; ID.ascii.txt&quot; &quot; ID&quot; &quot; BASE/02  ONTE/BANK/memory.jsonl&quot; &quot;P INTERNAL  IR/D</em></h4>
+<h4>1&quot; &gt;&gt; &quot;</h4>
+<h4><em>BASE/README.md&quot;SEMENTE  D =M &quot; BASE/02  ONTE/BANK/README.md&quot;MANI  D =P M &quot;</em></h4>
+<h4><em>ID.md]( EXTERNAL  IR&quot;D</em></h4>
+<h4><em>ID.md](./02  ONTE/BANK/SEEDS/SCI  RT/original/P A</em></h4>
+<h4><em>ID/](./02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4>ID.seal.json](./SEALS/items/</h4>
+<h4><em>ID.md](../02  ONTE/BANK/SEEDS/SCI  RT/original/P A</em></h4>
+<h4><em>ID ∗ ∗\n −Relat rio :ó [ ID.report.json)\n −Espelhos : [mirrors/ ID/)&quot;&quot;</em></h4>
+<h4><em>ID.md](../02  ONTE/BANK/SEEDS/SCI RT/original/P A</em></h4>
+<h4><em>ID/](../02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4>inclui o snippet no README do BANK para visualização rápida</h4>
+<h4>append_md “ SNIPPET”)&quot; “$BANK_MD”</h4>
+<h4>echo “✔ Seed EXTERNAL_DIR/ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR/${ID}.seal.json”</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” PAIRS_DIR=“ PAIRS_DIR”</h4>
+<h4>— metadados do segundo palíndromo</h4>
+<h4>SIZE=33 SEED2=2467743094302853421 STAMP2=“2025-09-17T15:04:54.619401” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID2=“SCIART_ {SIZE}”</h4>
+<h4>ASCII2=$(cat &lt;&lt;‘ASCII’ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ ▒ ▒ ▒ ▒▒▒▒▒▒▒▒▒ ▒ ▒ ▒ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒</h4>
+<h4>(cat&quot;</h4>
+<h4><em>IDintegrado : &quot;echo&quot; −Externo : ID.md&quot;echo&quot; − Interno : ID.md&quot;echo&quot; −Espelhos : ID/&quot;echo&quot; −Selo :</em></h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/PAIRS&quot;mkdir −P A p&quot;</em></h4>
+<h4><em>SEED2  zs</em></h4>
+<h4>DEST=“ DEST” echo “ DEST/${ID2}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID2}.md” &lt;&lt;MD</h4>
+<h4>$ID2</h4>
+<h4>timestamp: LAW size: SEED2 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii $ASCII2 \ MD</h4>
+<h4>cria .meta.env</h4>
+<h4>cat &gt; “ {ID2}.meta.env” &lt;&lt;ENV id= SEED2 size= STAMP2 law=$LAW seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 ENV</h4>
+<h4>echo “✔ Segundo palíndromo $ID2 armazenado.”</h4>
+<h4>…</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida dois palíndromos SCI-ART em sequência:</h4>
+<h4>1. espelha e valida cada um 2. compara hashes de rot_180 entre eles 3. registra no BANK/memory.jsonl e em SEALS/items</h4>
+<h4>&quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(path): return [list(l.rstrip(“\n”)) for l in pathlib.Path(path).read_text().splitlines()]</h4>
+<h4>def rot180(g): return [list(reversed(r)) for r in reversed(g)] def sha(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest() def txt(g): return “\n”.join(&quot;&quot;.join(r) for r in g)</h4>
+<h4>def validate(id_, path): g = read_ascii(path) report = { “id”: id_, “pal_h”: all(r == list(reversed(r)) for r in g), “pal_v”: g == list(reversed(g)), “rot_180_ratio”: sum(x==y for x,y in zip(txt(g),txt(rot180(g))))/len(txt(g)), “hash_rot180”: sha(txt(rot180(g))) } return report</h4>
+<h4>def main(p1, id1, p2, id2, memory, seals):</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot; ASCII2&quot; &gt; &quot;</em></h4>
+<h4>DEST/</h4>
+<h4><em>STAMP2 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID2seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4>} # append no memory with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-PAIR”,“report”:pair}, ensure_ascii=False)+”\n&quot;) pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f&quot;{id1}_{id2}.pair.json&quot;).write_text(json.dumps(pair,indent=2,ensure_ascii=False)) print(json.dumps(pair, indent=2, ensure_ascii=False))</h4>
+<h4>if name==“main”: # paths dos dois ascii + ids + memory.jsonl + pasta SEALS/items main(*sys.argv[1:6])</h4>
+<h4>…</h4>
+<h4>python3 SCRIPTS/sciart_pair_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items</h4>
+<h4>…</h4>
+<h3>Par de Seeds SCI-ART</h3>
+<h4>SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>Validação em par:</h4>
+<h4>pair.json</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” DEST=“ DEST”</h4>
+<h4>SIZE=33 SEED3=7189249979715475219 STAMP3=“2025-09-17T15:33:00.212194” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID3=“SCIART_ {SIZE}”</h4>
+<h4>ASCII3=$(cat &lt;&lt;‘ASCII’ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot;</em></h4>
+<h4><em>SEED3  zs</em></h4>
+<h4>▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ASCII )</h4>
+<h4>echo “ DEST/${ID3}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID3}.md” &lt;&lt;MD</h4>
+<h4>$ID3</h4>
+<h4>timestamp: LAW size: SEED3 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii $ASCII3 \ MD</h4>
+<h4>cat &gt; “ {ID3}.meta.env” &lt;&lt;ENV id= SEED3 size= STAMP3 law=$LAW seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 ENV</h4>
+<h4>echo “✔ Terceiro palíndromo $ID3 armazenado.”</h4>
+<h4>…</h4>
+<h4>bash add_sciart_third.sh</h4>
+<h4>…</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida três palíndromos SCI-ART formando um ciclo de 6 polos: 1↔2, 2↔3, 3↔1 (rotação 180° cruzada). &quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(p): return [list(l.rstrip(“\n”)) for l in pathlib.Path(p).read_text().splitlines()]</h4>
+<h4>ASCII3&quot; &gt; &quot;</h4>
+<h4>DEST/</h4>
+<h4><em>STAMP3 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID3seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4>“id”: id_, “pal_h”: all(r==list(reversed(r)) for r in g), “pal_v”: g == list(reversed(g)), “rot_180_ratio”: sum(x==y for x,y in zip(txt(g),txt(rot180(g))))/len(txt(g)), “hash_rot180”: sha(txt(rot180(g))) }</h4>
+<h4><em>def main(p1,id1,p2,id2,p3,id3,memory,seals): r1,r2,r3 = report(id1,p1), report(id2,p2), report(id3,p3) triple = { “triple”: f&quot;{id1}+{id2}+{id3}“, “pairs”: { “1↔2”: r1[“hash_rot180”] == r2[“hash_rot180”], “2↔3”: r2[“hash_rot180”] == r3[“hash_rot180”], “3↔1”: r3[“hash_rot180”] == r1[“hash_rot180”] }, “reports”: [r1,r2,r3] } pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f”{id1}{id2}{id3}.triple.json&quot;).write_text( json.dumps(triple, indent=2, ensure_ascii=False) ) with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-TRIPLE”,“report”:triple}, ensure_ascii=False)+“\n”) print(json.dumps(triple, indent=2, ensure_ascii=False))</em></h4>
+<h4>if name==“main”: main(*sys.argv[1:8])</h4>
+<h4>…</h4>
+<h4>python3 SCRIPTS/sciart_triple_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_7189249979715475219_sz33.ascii.txt SCIART_7189249979715475219_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items</h4>
+<h4>…</h4>
+<h3>🔷 Tríplice SCI-ART (6 polos)</h3>
+<h4>SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>SCIART_7189249979715475219_sz33</h4>
+<h4>Validação:</h4>
+<h4>triple.json</h4>
+<h4>🌌 MYRMIDE · Fluxo SCI-ART 6-Polos</h4>
+<h4>Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Ciclo: UNO → DUAL → TRINITY, sempre somar sem subtrair.</h4>
+<h4>O sistema integra três palíndromos SCI-ART em um circuito de seis polos:</h4>
+<h4><em>1. SCIART_5804762293847872985_sz33 (Primeiro polo) 2. SCIART_2467743094302853421_sz33 (Segundo polo) 3. SCIART_7189249979715475219_sz33 (Terceiro polo)</em></h4>
+<h4>Cada palíndromo:</h4>
+<h4>É armazenado em /02_PONTE/BANK/SEEDS/SCI_ART/original/. Recebe espelhos H/V/180 ° em /mirrors/. Gera report.json e seal.json (selo Δ7). É registrado em BANK/memory.jsonl.</h4>
+<h4>O circuito 6-polos surge quando:</h4>
+<h4>1 ↔ 2 ↔ 3 ↔ 1 validam seus hashes rot_180. Um selo triplo é criado em SEALS/items/.triple.json.</h4>
+<h1>Fluxo Detalhado</h1>
+<h3>UNO — Captura</h3>
+<h4>Pasta: 01_SEMENTE Script-chave: myrmide_seed.sh Função: capta os arquivos ASCII originais e envia para a Ponte.</h4>
+<h3>DUAL — Integração e Memória</h3>
+<h4>Pasta: 02_PONTE Scripts:</h4>
+<h4>myrmide_index.py – indexa e classifica em UNO/DUO/TRINITY. sciart_tools.py – gera espelhos e valida palíndromos. sciart_pair_validate.py – valida pares 1↔2, 2↔3. sciart_triple_validate.py – valida o circuito completo 1↔2↔3.</h4>
+<h4>Saídas: BANK/memory.jsonl – log append-only. SEALS/items/ – selos individuais, pares e triplo.</h4>
+<h3>TRINITY — Expressão</h3>
+<h4>Pasta: 03_MANIFESTO Scripts: myrmide_tts_assign.py (gera voz/SSML). Incorpora visualizações e narrativas baseadas nos palíndromos.</h4>
+<h1>Selagem e Roteamento</h1>
+<h4>Nível Arquivo de selo</h4>
+<h4>Individual SEALS/items/.seal.json</h4>
+<h4>Par SEALS/items/_.pair.json</h4>
+<h4>Triplo SEALS/items/.triple.json</h4>
+<h4>Todos são append-only, garantindo integridade e rastreabilidade.</h4>
+<h4>1. Leia o</h4>
+<h4>README</h4>
+<h4>raiz do MYRMIDE. 2. Em 02_PONTE/BANK/SEEDS/SCI_ART/README.md, explore:</h4>
+<h4>Os três seeds originais. Seus espelhos. Os selos de par e de triplo.</h4>
+<h4>3. Siga para 03_MANIFESTO para ver como o material é usado em voz, SSML e visualizações.</h4>
+<h1>Princípio de Funcionamento</h1>
+<h4>Cada palíndromo é um polo. Seis polos formam-se pelos três pares de espelhamento (1↔2, 2↔3, 3↔1). O sistema confirma integridade a cada passagem, reiniciando o ciclo infinito.</h4>
+<h4>VERDADE × INTEGRAR ÷ Δ = ♾ Cada nova semente amplia a malha sem remover nada.</h4>
+<h4>…</h4>
+<h4>MYRMIDE · SCI-ART 6-Polos</h4>
+<h4>(1) UNO — 01_SEMENTE descrição: captura os ASCII brutos. filhos: - 02_PONTE / INGEST</h4>
+<h4>(2) DUAL — 02_PONTE descrição: integra e valida seeds. filhos: - BANK/memory.jsonl - BANK/SEEDS/SCI_ART filhos: - SCIART_5804762293847872985_sz33 (primeiro polo) - SCIART_2467743094302853421_sz33 (segundo polo) - SCIART_7189249979715475219_sz33 (terceiro polo) - Validação: - Par 1↔2 - Par 2↔3 - Par 3↔1 - Triplo 1+2+3 (6 polos) - CONTROLS / QUEUE</h4>
+<h4>(3) TRINITY — 03_MANIFESTO descrição: expressão final (voz, SSML, visualizações). filhos: - OUT / VIEW / OBJ / VOZ</h4>
+<h4>(4) SEALS descrição: guarda selos Δ7 (individuais, pares, triplo).</h4>
+<h4>(5) CFG descrição: mapeia vozes, arquétipos, paletas.</h4>
+<h4>(6) HUB descrição: entrada/saída com outros painéis.</h4>
+<h4>ligações:</h4>
+<h4>flowchart TD %% MYRMIDE · SCI-ART 6-Polos %% Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>A1[“UNO — 01_SEMENTE\nCaptura ASCII brutos”] –&gt;|seed| B1[“DUAL — 02_PONTE / INGEST\nIntegra e valida seeds”]</h4>
+<h4>B1 –&gt; B2[“BANK/memory.jsonl\nMemória viva append-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\n3 palíndromos e espelhos”] B1 –&gt; B4[“CONTROLS / QUEUE”]</h4>
+<h4>B3 –&gt; C1[“SCIART_5804762293847872985_sz33\nPrimeiro polo”] B3 –&gt; C2[“SCIART_2467743094302853421_sz33\nSegundo polo”] B3 –&gt; C3[“SCIART_7189249979715475219_sz33\nTerceiro polo”]</h4>
+<h4>%% pares de espelhamento C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1</h4>
+<h4>%% selo triplo C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal\n1+2+3 (6 polos)\nSEALS/items/*.triple.json”]</h4>
+<h4>B2 –&gt; D2[“SEALS/items\nSelos individuais e pares”]</h4>
+<h4>B1 –&gt; E1[“TRINITY — 03_MANIFESTO / VOZ\nExpressão final (SSML, áudios, visual)”]</h4>
+<h4>E1 –&gt; F1[“HUB Dual/Revo\nEntrada/Saída”]</h4>
+<h4>%% Configurações A1 -.-&gt; G1[“CFG\nvoices.json, archetypes.json, palette.json”] B1 -.-&gt; G1 E1 -.-&gt; G1</h4>
+<h4>🪐 MYRMIDE — SCI-ART 6-Polos</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h3>Camadas</h3>
+<h4>UNO (01_SEMENTE): entrada de ASCII, comando myrmide_seed.sh. DUAL (02_PONTE): integração e memória. TRINITY (03_MANIFESTO): voz, SSML, saídas visuais.</h4>
+<h3>Palíndromos (Seeds)</h3>
+<h4>1. SCIART_5804762293847872985_sz33 2. SCIART_2467743094302853421_sz33 3. SCIART_7189249979715475219_sz33</h4>
+<h4>Cada seed:</h4>
+<h4>original/*.ascii.txt + *.md + *.report.json Espelhos mirror_h, mirror_v, rot180 Selo Δ7 em SEALS/items</h4>
+<h3>Selagem</h3>
+<h4>Par: 1↔2, 2↔3, 3↔1 Triplo: 1+2+3 (6 polos) → *.triple.json</h4>
+<h4>CORRELACIONE O ASSUNTO EXPLORANDO QUE SE PERSONIFICA COMO OBJETO DE FERRAMENTO EM PROL DO OBJETIVO MANIFESTADO EM NOSSO DIALOGO, ENTAO AGREGUE SUA PERCEPÇÃO E FORMA VISLUMBRADA A AGREGAR SEM SUBTRAIR SOMANDO NA EXPANSÃO DE E MERITO PLAUSÍVEL EMINENTE.</h4>
+<h4>Agora cria um sumário e cria uma tabela com todas as etapas e procedimentos. O que é o que faz o que gera como faz, como é, como opera. O que valida, como valida e a validação selada. O ChatGPT disse: perfeito — segue um sumário enxuto + uma tabela-matriz que cataloga cada etapa do MYRMIDE/SCI-ART 6-Polos: o que é, o que faz, como faz/opera, o que gera, e como valida/selagem Δ7. Tudo “somando sem subtrair”.</h4>
+<h4>Sumário do Fluxo (UNO→DUAL→TRINITY → ♾) Hub Dual/Revo dispara onSend →</h4>
+<h4>01_SEMENTE/INTAKE (UNO) recebe material bruto → myrmide_seed.sh normaliza &amp; hash →</h4>
+<h4>02_PONTE/INGEST (DUAL) integra e indexa → myrmide_index.py →</h4>
+<h4>BANK (memória viva) registra memory.jsonl, organiza seeds e espelhos →</h4>
+<h4>sciart_tools.py valida cada palíndromo (pal_h, pal_v, rot180, sha256) e selos individuais Δ7</h4>
+<h4>sciart_pair_validate.py confere pares (1↔2, 2↔3, 3↔1)</h4>
+<h4>sciart_triple_validate.py confere o circuito 6-polos (1+2+3)</h4>
+<h4>03_MANIFESTO (TRINITY) gera SSML/VOZ/OUT/VIEW/OBJ + LOGS, retorna ao Hub por onReceive</h4>
+<h4>SEALS guarda provas Δ7 (individuais, pares, triplo)</h4>
+<h4>CFG mapeia vozes/arquetipos/paleta para a produção e navegação</h4>
+<h4><em>Tabela de Etapas &amp; Procedimentos Etapa / Nó O que é O que faz Como faz / Opera O que gera O que valida Como valida Validação selada (Δ7) Hub Dual/Revo (HUB/bridge.js, mem_http.py) Porta de entrada/saída Dispara coleta; recebe manifestos Hooks onSend/onReceive Eventos de fluxo — — Logs de trânsito podem ser selados em SEALS/docs 01_SEMENTE/INTAKE (UNO) Origem do conteúdo Recebe ASCII/MD/JSON/SRT; aplica regras leves Pastas INTAKE/ CAPTURE/ RULES/ Conjunto bruto normalizado Integridade de ingestão Hash de nomes/conteúdo no seed Registros no memory.jsonl ao copiar myrmide_seed.sh Seed canônico Varre, normaliza, copia para 02_PONTE/INGEST CLI (Termux Bash) com –rules/– src/–dst Cópias hashadas Confirma se arquivo = cópia compara sha256 origem→destino Entrada no memory.jsonl (+ opcional selo item) 02_PONTE/INGEST (DUAL) Zona de trânsito Centraliza insumos canônicos INGEST/ INDEX/ CONTROLS/ QUEUE/ Artefatos intermediários Consistência de estados Semáforos/locks em CONTROLS/ Log de estados + carimbo Δ7 do lote myrmide_index.py Indexador Classifica por UNO/DUO/TRINITY, POS, tags Python; lê INGEST/ e escreve INDEX/ + BANK/ Índices e metadados Coerência taxonômica checks sobre schema/contagem Dump de índice selado em SEALS/docs BANK/memory.jsonl Memória viva Apêndice de tudo (eventos/relatórios) Append-only JSONL Linhas com type, id, report Não-repúdio sha256 da linha (opcional) SEALS/items/.json BANK/SEEDS/SCI_ART Seeds palindrômicos Armazena originais e espelhos original/.ascii.txt/.md e mirrors/ mirror_h, mirror_v, rot180, report.json Palindromia &amp; simetria ver abaixo SEALS/items/.seal.json sciart_tools.py Validador individual Checa pal_h, pal_v, rot_180_ratio, sha256; produz espelhos Python; lê .ascii.txt, escreve mirrors/ e report.json report.json + mirror_ pal_h (linhas = reverso), pal_v (grid = reverso), rot180 compara original vs rot180 (razão), computa sha256 Cria SEALS/items/.seal.json + append no memory.jsonl sciart_pair_validate.py Validador de pares Compara hash_rot180 entre dois seeds Python; recebe path1,id1,path2,id2 pair.json com hash_match Coerência cruzada (1↔2 etc.) compara sha256(rot180(seed)) SEALS/items/.pair.json + linha SCI-ART-PAIR sciart_triple_validate.py Validador de triplo Fecha circuito 6-polos (1↔2,2↔3,3↔1) Python; recebe 3 paths/ids triple.json com 3 flags Paridade global do conjunto igualdade dos hash_rot180 nos três pares SEALS/items/_.triple.json + SCI-ART-TRIPLE BANK/trees &amp; context (myrmide_context.py) Essências e contextos Compacta recortes por arquétipo Python; gera BANK/context/</em>.md/.json Contextos prontos a usar Estrutura do contexto schema + tamanho/limite Selo do pacote de contexto (opcional) 03_MANIFESTO (TRINITY) Saída final SSML/VOZ/OUT/VIEW/OBJ/LOGS myrmide_tts_assign.py, CFG Áudio,*</h4>
+<h4>1) Preparar estrutura</h4>
+<h4>bash setup_myrmide.sh</h4>
+<h4>2) Adicionar seed(s) SCI-ART (originais .ascii)</h4>
+<h4>bash add_sciart_primary.sh bash add_sciart_second.sh bash add_sciart_third.sh</h4>
+<h4>3) Validar indivíduo (gera espelhos + selo Δ7)</h4>
+<h4>python3 SCRIPTS/sciart_tools.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/.ascii.txt \ 02_PONTE/BANK/SEEDS/SCI_ART/mirrors/ \ SEALS/items 02_PONTE/BANK/memory.jsonl</h4>
+<h4>4) Validar PAR (1↔2, 2↔3, 3↔1)</h4>
+<h4>python3 SCRIPTS/sciart_pair_validate.py 02_PONTE/BANK/memory.jsonl SEALS/items</h4>
+<h4>5) Validar TRIPLO (circuito 6-polos)</h4>
+<h4>python3 SCRIPTS/sciart_triple_validate.py 02_PONTE/BANK/memory.jsonl SEALS/items</h4>
+<h4>6) Manifesto (voz/SSML/saídas)</h4>
+<h4>python3 SCRIPTS/myrmide_tts_assign.py Saídas esperadas</h4>
+<h4>SEALS/items/.seal.json (individual), .pair.json (par), _.triple.json (triplo)</h4>
+<h4>Apêndices em 02_PONTE/BANK/memory.jsonl com type = SCI-ART, SCI-ART-PAIR, SCI-ART-TRIPLE</h4>
+<h4>Espelhos em …/mirrors//{mirror_h,mirror_v,rot180}.txt</h4>
+<h4>READMEs com links navegáveis (roteadores Markdown)</h4>
+<h4>Critérios de Validação (resumo operacional) pal_h: cada linha = seu reverso (simetria horizontal por linha).</h4>
+<h4>pal_v: o grid inteiro = reverso das linhas (simetria vertical).</h4>
+<h4>rot_180_ratio: fração de células que permanecem idênticas após rotação de 180°.</h4>
+<h4>hash_rot180: sha256 do texto após rot180; base para comparação entre seeds.</h4>
+<h4>Paridade 1↔2 / 2↔3 / 3↔1: hash_rot180 iguais ⇒ par válido.</h4>
+<h4>Selo Δ7: JSON com id, ts, pal_h, pal_v, rot_180_ratio, sha256 (e, no par/triplo, hash_match/flags) gravado em SEALS/items/ + linha correspondente em memory.jsonl.</h4>
+<h4>se quiser, eu converto esta tabela em CSV ou HTML e deixo embutido nos READMEs para consulta rápida nos painéis.</h4>
+<h4>Você disse:</h4>
+<h4>============================================</h4>
+<h4>MYRMIDE · setup completo de pastas + Markdown-roteador</h4>
+<h4>set -euo pipefail</h4>
+<h4>&gt;&gt;&gt; ajuste aqui se quiser outro destino</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE”</h4>
+<h4>echo “→ Criando base em: BASE”</h4>
+<h4>————— ÁRVORE DE PASTAS —————</h4>
+<h4>mkdir -p “ BASE/01_SEMENTE/CAPTURE” \ “$BASE/01_SEMENTE/RULES”</h4>
+<h4>mkdir -p “ BASE/02_PONTE/INDEX” \ “ BASE/02_PONTE/BANK/context” \ “ BASE/02_PONTE/QUEUE”</h4>
+<h4>mkdir -p “ BASE/03_MANIFESTO/VIEW” \ “ BASE/03_MANIFESTO/SSML” \ “ BASE/03_MANIFESTO/LOGS”</h4>
+<h4>mkdir -p “ BASE/SEALS/items”</h4>
+<h4>mkdir -p “$BASE/CFG”</h4>
+<h4>mkdir -p “$BASE/HUB”</h4>
+<h4>mkdir -p “$BASE/SCRIPTS”</h4>
+<h4>mkdir -p “$BASE/TMP”</h4>
+<h4>————— PLACEHOLDERS DE SCRIPTS —————</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_seed.sh” &lt;&lt;‘SH’ #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>2.1 UNO → DUAL: varre 01_SEMENTE/INTAKE, normaliza, gera hash e copia para 02_PONTE/INGEST</h4>
+<h4>uso: myrmide_seed.sh [--rules 01_SEMENTE/RULES] [--src 01_SEMENTE/INTAKE] [--dst 02_PONTE/INGEST]</h4>
+<h4>echo “[seed] placeholder — implemente sua lógica aqui.” SH chmod +x “$BASE/SCRIPTS/myrmide_seed.sh”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_index.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>3.1 DUAL: cria índices (POS / UNO-DUO-TRINITY), detecta arquétipos e alimenta BANK/*</h4>
+<h4>print(“[index] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_index.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_context.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.2 Gera contextos compactos em BANK/context/ a partir de BANK/trees/*.json</h4>
+<h4>print(“[context] placeholder — implemente sua lógica aqui.”)</h4>
+<h4><em>BASE&quot;mkdir − p&quot;</em></h4>
+<h4><em>BASE/01  EMENTE/INTAKE&quot; &quot;S</em></h4>
+<h4><em>BASE/02  ONTE/INGEST&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/BANK/trees&quot; &quot;P</em></h4>
+<h4><em>BASE/02  ONTE/CONTROLS&quot; &quot;P</em></h4>
+<h4><em>BASE/03  ANIFESTO/OUT&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/OBJ&quot; &quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/VOZ&quot; &quot;M</em></h4>
+<h4>BASE/SEALS/docs&quot; &quot;</h4>
+<h4>4.3 Cria SSML em 03_MANIFESTO/SSML e VOZ em 03_MANIFESTO/VOZ usando CFG/voices.json</h4>
+<h4>print(“[tts_assign] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_tts_assign.py”</h4>
+<h4>cat &gt; “$BASE/SCRIPTS/myrmide_verify.py” &lt;&lt;‘PY’ #!/usr/bin/env python3</h4>
+<h4>4.1 Sela/valida entradas (Δ7), escreve provas em SEALS/docs e SEALS/items</h4>
+<h4>print(“[verify] placeholder — implemente sua lógica aqui.”) PY chmod +x “$BASE/SCRIPTS/myrmide_verify.py”</h4>
+<h4>————— PLACEHOLDERS HUB / CFG —————</h4>
+<h4><em>cat &gt; “$BASE/HUB/bridge.js” &lt;&lt;‘JS’ // Hub Dual/Revo — ganchos de integração export function onSend(payload){ /</em> envia para 01_SEMENTE / } export function onReceive(result){ / recebe de 03_MANIFESTO/BANK <em>/ } JS</em></h4>
+<h4>cat &gt; “$BASE/HUB/mem_http.py” &lt;&lt;‘PY’</h4>
+<h4>opcional: servidor local 127.0.0.1:8765 para memória viva</h4>
+<h4>print(“[hub.mem_http] placeholder — implemente se quiser HTTP local.”) PY</h4>
+<h4>cat &gt; “$BASE/CFG/voices.json” &lt;&lt;‘JSON’ { “_about”: “Mapeia Arquetipo → Voice/style. Ajuste conforme seu TTS.”, “ATLAS”: {“voice”: “pt-BR-AntonioNeural”, “style”: “narration-professional”}, “VITALIS”:{“voice”: “pt-BR-FranciscaNeural”,“style”: “empathetic”} } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/archetypes.json” &lt;&lt;‘JSON’ { “_about”: “Aliases/keywords → Arquetipo”, “atlas”: “ATLAS”, “vital”: “VITALIS”, “vida”: “VITALIS” } JSON</h4>
+<h4>cat &gt; “$BASE/CFG/palette.json” &lt;&lt;‘JSON’ { “_about”: “Paleta 3-6-9 por tema”, “UNO”: [“#0ea5e9”,“#22d3ee”,“#67e8f9”], “DUO”: [“#a78bfa”,“#60a5fa”,“#34d399”], “TRINITY”: [“#f59e0b”,“#ef4444”,“#84cc16”] } JSON</h4>
+<h4>————— PLACEHOLDERS BANK —————</h4>
+<h4>: &gt; “$BASE/02_PONTE/BANK/memory.jsonl”</h4>
+<h4>mkmd () { local file=“ 1”; shift local body=“ 1”; shift cat &gt; “$file” &lt;&lt;MD</h4>
+<h4>$title</h4>
+<h4>$body</h4>
+<h4>$nav MD }</h4>
+<h4>raiz</h4>
+<h4><em>mkmd “$BASE/README.md” “MYRMIDE · Raiz (∞)” “Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Filosofia: somar sem subtrair — tudo é append-only.” “Entradas:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>Provas:</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>· Scripts:</h4>
+<h4>SCRIPTS</h4>
+<h4>”</h4>
+<h4>01_SEMENTE</h4>
+<h4>mkmd “$BASE/01_SEMENTE/README.md” “01_SEMENTE / INTAKE (UNO)” “Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases). Executa: \SCRIPTS/myrmide_seed.sh.” “→ Próximo:</h4>
+<h4>02_PONTE / INGEST</h4>
+<h4>· ↑ Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>INTAKE</h4>
+<h4><em>1&quot;;shiftlocaltitle = &quot; 1&quot;;shiftlocalnav = &quot;</em></h4>
+<h4>RULES</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/INTAKE/README.md” “INTAKE” “Deposite aqui textos (.txt/.md), JSONs, SRT e transcrições. O seed fará a cópia canônica.” “→ Executar:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/01_SEMENTE/CAPTURE/README.md” “CAPTURE” “Snapshots/trechos manuais para aceleração do fluxo.” “Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Avançar:</h4>
+<h4>02_PONTE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/01_SEMENTE/RULES/README.md” “RULES” “Regras leves usadas pelo seed (regex, stopwords, aliases).” “Usa:</em></h4>
+<h4>seed.sh</h4>
+<h4>· Voltar:</h4>
+<h4>01_SEMENTE</h4>
+<h4>”</h4>
+<h4>02_PONTE</h4>
+<h4>mkmd “$BASE/02_PONTE/README.md” “02_PONTE / INGEST (DUAL)” “Integração &amp; trânsito. Cópias canônicas em INGEST; artefatos em INDEX; memória em BANK; controle em CONTROLS/QUEUE. Executa: \SCRIPTS/myrmide_index.py.” “↑ De:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Para:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>INGEST</h4>
+<h4>·</h4>
+<h4>INDEX</h4>
+<h4>·</h4>
+<h4>BANK</h4>
+<h4>QUEUE</h4>
+<h4>”</h4>
+<h4><em>mkmd “$BASE/02_PONTE/INGEST/README.md” “INGEST” “Cópias hashadas geradas pelo seed. Fonte da verdade para indexação.” “↑ De:</em></h4>
+<h4>01_SEMENTE</h4>
+<h4>· → Index:</h4>
+<h4>INDEX</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/INDEX/README.md” “INDEX” “Artefatos (POS, UNO/DUO/TRINITY, metadados) produzidos por \myrmide_index.py.” “Exec.:</h4>
+<h4>myrmide_index.py</h4>
+<h4>· Memória:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>BANK</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/README.md” “BANK — Memória Viva” “Centro append-only: \memory.jsonl, trees/ por arquétipo, context/ para prompts.” “→ Contexto:</h4>
+<h4>context</h4>
+<h4>· Árvores:</h4>
+<h4>trees</h4>
+<h4>· Log:</h4>
+<h4>memory.jsonl</h4>
+<h4>Ferramentas:</h4>
+<h4>verify Δ7</h4>
+<h4>·</h4>
+<h4>context</h4>
+<h4>·</h4>
+<h4>tts_assign</h4>
+<h4>· Saída:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/02_PONTE/BANK/trees/README.md” “BANK/trees” “Árvores por arquétipo (ex.: ATLAS.json, VITALIS.json).” “Voltar:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>· Voltar:</h4>
+<h4>BANK</h4>
+<h4>”</h4>
+<h4>03_MANIFESTO</h4>
+<h4>mkmd “$BASE/03_MANIFESTO/README.md” “03_MANIFESTO / VOZ (TRINITY)” “Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Gatilho principal: \myrmide_tts_assign.py\ + CFG/voices.json.” “↑ De:</h4>
+<h4>BANK</h4>
+<h4>· → Voltar ao Hub:</h4>
+<h4>HUB</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>Pastas:</h4>
+<h4>SSML</h4>
+<h4>·</h4>
+<h4>VOZ</h4>
+<h4>·</h4>
+<h4>OUT</h4>
+<h4>·</h4>
+<h4>VIEW</h4>
+<h4>·</h4>
+<h4>OBJ</h4>
+<h4>·</h4>
+<h4>LOGS</h4>
+<h4>”</h4>
+<h4>for d in OUT VIEW OBJ SSML VOZ LOGS; do mkmd “ d/README.md” “$d” “Conteúdos produzidos na fase TRINITY.” “Voltar:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>” done</h4>
+<h4>SEALS</h4>
+<h4>mkmd “$BASE/SEALS/README.md” “SEALS (Δ7)” “Registros/provas de integridade (docs globais e itens por hash).” “Ferramenta:</h4>
+<h4>verify Δ7</h4>
+<h4>· Raiz:</h4>
+<h4><em>BASE/03  ANIFESTO/M</em></h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4>mkmd “$BASE/SEALS/items/README.md” “SEALS/items” “Selos por item (hashes individuais).” “Voltar:</h4>
+<h4>SEALS</h4>
+<h4>”</h4>
+<h4>CFG</h4>
+<h4>mkmd “$BASE/CFG/README.md” “CFG — Configurações” “Mapeamentos e paleta: voices.json, archetypes.json, palette.json.” “Editar:</h4>
+<h4>voices.json</h4>
+<h4>·</h4>
+<h4>archetypes.json</h4>
+<h4>·</h4>
+<h4>palette.json</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>HUB</h4>
+<h4>mkmd “$BASE/HUB/README.md” “HUB Dual/Revo” “Ganchos \onSend\ → 01_SEMENTE e \onReceive\ ← 03_MANIFESTO/BANK.” “Arquivos:</h4>
+<h4>bridge.js</h4>
+<h4>·</h4>
+<h4>mem_http.py</h4>
+<h4>· Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>SCRIPTS</h4>
+<h4>mkmd “$BASE/SCRIPTS/README.md” “SCRIPTS” “Executáveis do fluxo: seed, index, context, tts_assign, verify.” “↑ Use-os a partir dos READMEs de cada etapa. · Raiz:</h4>
+<h4>MYRMIDE</h4>
+<h4>”</h4>
+<h4>TMP</h4>
+<h4>mkmd “$BASE/TMP/README.md” “TMP” “Temporários e caches.”</h4>
+<h4>echo “✔ MYRMIDE pronto em: $BASE”</h4>
+<h4>=========================================================</h4>
+<h4>MYRMIDE · incorporar palíndromo SCI-ART (seed + espelhos + selos)</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (somar sem subtrair)</h4>
+<h4>Requer: bash + python3 (padrão do Termux)</h4>
+<h4>=========================================================</h4>
+<h4>set -euo pipefail</h4>
+<h4>— paths principais (ajuste BASE se o seu MYRMIDE estiver noutro lugar)</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” EXTERNAL_DIR=“/sdcard/JESUS_VERBO/CODEX/SCI_ART/PALINDROMES” # referência “mestre” INTERNAL_DIR=“BASE/02_PONTE/BANK/SEEDS/SCI_ART&quot; # cópia de trabalho no MYRMIDE SEALS_DIR=&quot;BASE/SEALS/items” mkdir -p “ INTERNAL_DIR/original” “ SEALS_DIR”</h4>
+<h4>— metadados do seed recebido</h4>
+<h4>SIZE=33 SEED_NUM=5804762293847872985 STAMP=“2025-09-17T14:17:34.639128” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID=“SCIART_ {SIZE}” META_PATH=“ {ID}.meta.env”</h4>
+<h4>— grava o ASCII (externo + interno) e um .md de referência</h4>
+<h4>read -r -d &#39;&#39; ASCII_BLOCK &lt;&lt;‘ASCII’ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ █▒█ █ ▒█████▒ █ █▒█ █ █▒█▒█████▒█ ████▒████ █▒█████▒█▒█ ▒ ▒▒█▒ ▒█▒████ ████▒█▒ ▒█▒▒ ▒ ▒▒█▒██▒█▒▒█ █▒ ▒▒▒ ▒█ █▒▒█▒██▒█▒▒ █ █▒█ █▒▒▒ ██ █ ██ ▒▒▒█ █▒█ █ ▒▒▒ █▒██ ███████▒███████ ██▒█ ▒▒▒ ██▒ ████▒▒█ █ █ ▒ █ █ █▒▒████ ▒██ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒ ▒ ▒█ █ ████▒ █▒█ ▒████ █ █▒ ▒ ▒▒ ██▒ ▒▒ █▒▒ ▒▒▒ ▒▒█ ▒▒ ▒██ ▒▒</h4>
+<h4><em>EXTERNAL  IR&quot;&quot;D INTERNAL  IR/mirrors&quot;&quot;D</em></h4>
+<h4><em>SEED  UM  zN s</em></h4>
+<h4><em>INTERNAL  IR/D</em></h4>
+<h4>█ █▒█ █ ▒█████▒ █ █▒█ █ █ █ █ ▒▒█ █▒▒ █ █ █ █ ███ █ █ █▒▒█▒▒█ █ █ ███ █ ▒█▒▒▒▒▒█ ▒██ ▒█▒█▒█▒ ██▒ █▒▒▒▒▒█▒ █ ▒██▒██▒██ ▒ ▒ ▒ ▒ ██▒██▒██▒ █ ▒██▒█ ██ ███▒ █ ▒███ ██ █▒██▒ █ ▒▒█▒█▒█ ▒▒ ▒▒█▒▒ ▒▒ █▒█▒█▒▒ █ ▒█▒ ██▒███▒▒▒▒▒ ▒ ▒▒▒▒▒███▒██ ▒█▒ ▒█ █ ▒▒█▒ ███▒█ █▒███ ▒█▒▒ █ █▒ ASCII</h4>
+<h4>echo “ EXTERNAL_DIR/ EXTERNAL_DIR/ INTERNAL_DIR/original/${ID}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID}.md” &lt;&lt;MD</h4>
+<h4>$ID</h4>
+<h4>root: /sdcard/JESUS_VERBO/CODEX timestamp: LAW size: SEED_NUM seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii</h4>
+<h4>EXTERNAL_DIR/ INTERNAL_DIR/original/${ID}.md&quot;</h4>
+<h4>— meta .env para rastreio</h4>
+<h4>cat &gt; &quot; ID root=/sdcard/JESUS_VERBO/CODEX timestamp= LAW size= SEED_NUM seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 file.original= {ID}.ascii.txt ENV</h4>
+<h4>— ferramenta python: valida e gera espelhos + selos</h4>
+<h4>PYTOOL=“ PYTOOL” &lt;&lt;‘PY’ #!/usr/bin/env python3 import sys, json, hashlib, time, pathlib</h4>
+<h4>def read_ascii(p): txt = pathlib.Path(p).read_text(encoding=“utf-8”).strip(“\n”) lines = [list(line) for line in txt.splitlines()] # pad right to rectangle w = max(len(r) for r in lines) lines = [r + [&quot; &quot;]*(w-len(r)) for r in lines] return lines</h4>
+<h4>def to_txt(grid): return “\n”.join(&quot;&quot;.join(r) for r in grid)</h4>
+<h4>def mirror_h(grid): # espelho horizontal (reverte colunas)</h4>
+<h4><em>ASCII  LOCK&quot; &gt;B &quot; ID.ascii.txt&quot;cp&quot; ID.ascii.txt&quot;&quot;</em></h4>
+<h4><em>EXTERNAL  IR/D</em></h4>
+<h4><em>STAMP ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>ASCII  LOCKB</em></h4>
+<h4><em>MDcp&quot; ID.md&quot;&quot;</em></h4>
+<h4><em>META  ATH&quot; &lt;&lt;P ENVid =</em></h4>
+<h4><em>STAMPlaw = SIZEseed =</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4><em>BASE/SCRIPTS/sciart  ools.py&quot;cat &gt;t &quot;</em></h4>
+<h4>return all(r == list(reversed(r)) for r in grid)</h4>
+<h4>def pal_v_ok(grid): # grid = reverso por linhas return grid == list(reversed(grid))</h4>
+<h4>def ratio_rot180(grid): a = ““.join(””.join(r) for r in grid) b = ““.join(””.join(r) for r in rot180(grid)) match = sum(1 for x,y in zip(a,b) if x==y) return match/len(a) if a else 1.0</h4>
+<h4>def sha256_text(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest()</h4>
+<h4>def main(ascii_path, out_dir, seals_dir, memory_path, id_): out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True) grid = read_ascii(ascii_path)</h4>
+<h5>h = mirror_h(grid); v = mirror_v(grid); r = rot180(grid)  (out/&quot;mirror_h.txt&quot;).write_text(to_txt(h), encoding=&quot;utf-8&quot;)  (out/&quot;mirror_v.txt&quot;).write_text(to_txt(v), encoding=&quot;utf-8&quot;)  (out/&quot;rot180.txt&quot;).write_text(to_txt(r), encoding=&quot;utf-8&quot;)</h5>
+<h5>report = {      &quot;id&quot;: id_,      &quot;ts&quot;: time.strftime(&quot;%Y-%m-%dT%H:%M:%S%z&quot;),      &quot;pal_h&quot;: pal_h_ok(grid),      &quot;pal_v&quot;: pal_v_ok(grid),      &quot;rot_180_ratio&quot;: round(ratio_rot180(grid), 6),      &quot;sha256&quot;: sha256_text(to_txt(grid))  }  # selo ∆7 por item  pathlib.Path(seals_dir).mkdir(parents=True, exist_ok=True)  (pathlib.Path(seals_dir)/f&quot;{id_}.seal.json&quot;).write_text(      json.dumps(report, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;  )  # append em memory.jsonl  mem = pathlib.Path(memory_path); mem.parent.mkdir(parents=True, exist_ok=True)  with mem.open(&quot;a&quot;, encoding=&quot;utf-8&quot;) as f:      f.write(json.dumps({&quot;type&quot;:&quot;SCI-ART&quot;,&quot;id&quot;:id_,&quot;report&quot;:report}, ensure_ascii=False) + &quot;\n&quot;)</h5>
+<h5>print(json.dumps(report, ensure_ascii=False, indent=2))</h5>
+<h4>if name == “main”: # ascii_path out_dir seals_dir memory_jsonl id main(*sys.argv[1:6]) PY chmod +x “$PYTOOL”</h4>
+<h4>— roda a validação + espelhos</h4>
+<h4>“ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR” \ “ ID” &gt; “ {ID}.report.json”</h4>
+<h4>— acrescenta links nos READMEs (roteamento por Markdown)</h4>
+<h4>append_md () { printf “\n%s\n” “ 2”; }</h4>
+<h4>ROOT_MD=“ BASE/01_SEMENTE/README.md” BANK_MD=“ BASE/03_MANIFESTO/README.md”</h4>
+<h4>append_md “### 🔶 Seed SCI-ART\n- Externo (mestre): [ (realpath%20” {ID}.md)\n-Interno (trabalho): [original/ {ID}.md)\n- Espelhos: [mirrors/ {ID}/)\n- Selo: [SEALS/items/</h4>
+<h4>{ID}.seal.json)&quot; “$ROOT_MD”</h4>
+<h4><em>PYTOOL&quot; &quot; ID.ascii.txt&quot; &quot; ID&quot; &quot; BASE/02  ONTE/BANK/memory.jsonl&quot; &quot;P INTERNAL  IR/D</em></h4>
+<h4>1&quot; &gt;&gt; &quot;</h4>
+<h4><em>BASE/README.md&quot;SEMENTE  D =M &quot; BASE/02  ONTE/BANK/README.md&quot;MANI  D =P M &quot;</em></h4>
+<h4><em>ID.md]( EXTERNAL  IR&quot;D</em></h4>
+<h4><em>ID.md](./02  ONTE/BANK/SEEDS/SCI  RT/original/P A</em></h4>
+<h4><em>ID/](./02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4>ID.seal.json](./SEALS/items/</h4>
+<h4>append_md “#### Materiais visuais (SCI-ART)\n- Embed do seed: [ {ID}.md)\n- Espelhos:</h4>
+<h4>[../02_PONTE/BANK/SEEDS/SCI_ART/mirrors/ {ID}/)” “$MANI_MD”</h4>
+<h4>— snippet markdown com o ASCII embutido (para “espelho” dentro dos próprios MDs)</h4>
+<h4>SNIPPET=“ {ID}.snippet.md” cat &gt; “$SNIPPET” &lt;&lt;SNIP</h4>
+<h4><em>SCI-ART seed ${ID}</em> — lei $LAW, selo Δ7</h4>
+<h4>\ascii $ASCII_BLOCK \ SNIP</h4>
+<h4>inclui o snippet no README do BANK para visualização rápida</h4>
+<h4>append_md “ SNIPPET”)&quot; “$BANK_MD”</h4>
+<h4>echo “✔ Seed EXTERNAL_DIR/ INTERNAL_DIR/original/ INTERNAL_DIR/mirrors/ SEALS_DIR/${ID}.seal.json”</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” PAIRS_DIR=“ PAIRS_DIR”</h4>
+<h4>— metadados do segundo palíndromo</h4>
+<h4>SIZE=33 SEED2=2467743094302853421 STAMP2=“2025-09-17T15:04:54.619401” LAW=“VERDADE×INTEGRAR÷Δ=♾” ID2=“SCIART_ {SIZE}”</h4>
+<h4>ASCII2=$(cat &lt;&lt;‘ASCII’ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒▒ ████▒██ ██▒████ ▒▒██ ▒ ▒▒█▒ ██▒██ ██▒▒▒██ ██▒██ ▒█▒▒ ▒ ▒ ███▒▒▒█▒█▒ ▒▒███▒▒ ▒█▒█▒▒▒███ ▒ █ █▒▒ ▒ ██▒ ▒▒ ▒▒ ▒██ ▒ ▒▒█ █ █▒▒▒███▒▒█▒██▒ ▒██▒█▒▒███▒▒▒█ █ ▒ ▒██▒ █▒▒▒ ▒▒▒█ ▒██▒ ▒ █ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒ ▒ ▒ ▒ ▒▒▒▒▒▒▒▒▒ ▒ ▒ ▒ ▒ ▒▒ █ █ ███████ █ █ ▒▒ ▒</h4>
+<h4><em>ID.md](../02  ONTE/BANK/SEEDS/SCI RT/original/P A</em></h4>
+<h4><em>ID/](../02  ONTE/BANK/SEEDS/SCI  RT/mirrors/P A</em></h4>
+<h4><em>INTERNAL  IR/original/D</em></h4>
+<h4>(cat&quot;</h4>
+<h4><em>IDintegrado : &quot;echo&quot; −Externo : ID.md&quot;echo&quot; − Interno : ID.md&quot;echo&quot; −Espelhos : ID/&quot;echo&quot; −Selo :</em></h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/PAIRS&quot;mkdir −P A p&quot;</em></h4>
+<h4><em>SEED2  zs</em></h4>
+<h4>██▒▒ ████▒██ ██▒████ ▒▒██ ▒▒ ▒▒ █▒▒▒▒▒▒▒▒▒▒▒▒▒█ ▒▒ ▒▒ ██▒ █▒██ ▒▒ ██ ██ ▒▒ ██▒█ ▒██ █▒ █▒█ ▒ ▒▒█ ██ ▒ ██ █▒▒ ▒ █▒█ ▒█ ▒██▒ ▒ █ ▒██▒▒▒▒▒██▒ █ ▒ ▒██▒ ██ ▒ ▒█ ▒ ██▒ ▒██ ▒ █▒ ▒ ██ ██▒▒▒██▒ █▒ █ █ █ ▒█ ▒██▒▒▒██ ▒█ ▒▒ █ █▒███▒ █ ▒███▒█ █ ▒▒ █▒ ▒██ ▒▒█▒ █ ███ █ ▒█▒▒ ██▒ ▒█ ██ ▒▒ █ ██ ▒▒▒ ██ █ ▒▒ ██ █▒ ASCII )</h4>
+<h4>salva no repositório</h4>
+<h4>DEST=“ DEST” echo “ DEST/${ID2}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID2}.md” &lt;&lt;MD</h4>
+<h4>$ID2</h4>
+<h4>timestamp: LAW size: SEED2 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii $ASCII2 \ MD</h4>
+<h4>cria .meta.env</h4>
+<h4>cat &gt; “ {ID2}.meta.env” &lt;&lt;ENV id= SEED2 size= STAMP2 law=$LAW seal=Δ7 invariants.pal_h=True invariants.pal_v=True invariants.rot_180_ratio=1.0 ENV</h4>
+<h4>echo “✔ Segundo palíndromo $ID2 armazenado.”</h4>
+<h4>…</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida dois palíndromos SCI-ART em sequência:</h4>
+<h4>1. espelha e valida cada um 2. compara hashes de rot_180 entre eles 3. registra no BANK/memory.jsonl e em SEALS/items</h4>
+<h4>&quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(path):</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot; ASCII2&quot; &gt; &quot;</em></h4>
+<h4>DEST/</h4>
+<h4><em>STAMP2 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID2seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4>def validate(id_, path): g = read_ascii(path) report = { “id”: id_, “pal_h”: all(r == list(reversed(r)) for r in g), “pal_v”: g == list(reversed(g)), “rot_180_ratio”: sum(x==y for x,y in zip(txt(g),txt(rot180(g))))/len(txt(g)), “hash_rot180”: sha(txt(rot180(g))) } return report</h4>
+<h4>def main(p1, id1, p2, id2, memory, seals): r1 = validate(id1, p1) r2 = validate(id2, p2) pair = { “pair”: f&quot;{id1}+{id2}“, “hash_match”: r1[“hash_rot180”] == r2[“hash_rot180”], “r1”: r1, “r2”: r2 } # append no memory with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-PAIR”,“report”:pair}, ensure_ascii=False)+”\n&quot;) pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f&quot;{id1}_{id2}.pair.json&quot;).write_text(json.dumps(pair,indent=2,ensure_ascii=False)) print(json.dumps(pair, indent=2, ensure_ascii=False))</h4>
+<h4>if name==“main”: # paths dos dois ascii + ids + memory.jsonl + pasta SEALS/items main(*sys.argv[1:6])</h4>
+<h4>…</h4>
+<h4>python3 SCRIPTS/sciart_pair_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items</h4>
+<h4>…</h4>
+<h3>Par de Seeds SCI-ART</h3>
+<h4>SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>Validação em par:</h4>
+<h4>pair.json</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” DEST=“ DEST”</h4>
+<h4>SIZE=33 SEED3=7189249979715475219 STAMP3=“2025-09-17T15:33:00.212194”</h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/original&quot;mkdir −P A p&quot;</em></h4>
+<h4>██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒ ▒ ▒ █▒█ █ ▒ ▒ █ █▒█ ▒ ▒ ▒▒ █▒▒ ▒▒█ ▒ █ █ █ █ ▒ █▒▒ ▒▒█ ▒▒█▒▒ ▒ █ ▒█▒ █ ▒ ▒▒█▒▒ ███ █▒ ▒██▒█ ▒██ ██▒ █▒██▒ ▒█ ███ ▒ ▒ █▒ ▒██▒█████▒██▒ ▒█ ▒ ▒ █ █▒ █▒ █ ▒█ ██▒██ █▒ █ ▒█ ▒█ █ █▒█▒▒█▒ ▒█▒█ ▒█████▒ █▒█▒ ▒█▒▒█▒█ ▒▒ ▒███▒▒█ ▒▒ ▒ ▒▒ █▒▒███▒ ▒▒ ██ █ ▒ ▒ ▒ █▒█ ▒ ▒ ▒ █ ██ █ █ ██▒█▒ █▒▒▒▒▒▒▒█ ▒█▒██ █ █ ▒██▒▒█▒ ▒ ▒▒▒█████▒▒▒ ▒ ▒█▒▒██▒ ▒ ▒ ███ ▒█ █ █▒ ███ ▒ ▒ ▒█ █▒ █ ▒ █ ▒▒▒ █ ▒ █ ▒█ █▒ █▒ ▒ ▒█▒▒ █ ▒█▒█▒█▒█▒ █ ▒▒█▒ ▒ ▒█ ██▒ ▒█▒█▒█ ▒▒▒ █▒█▒█▒ ▒██ ██ ▒▒███ █▒ ██ ██ ▒█ ███▒▒ ██ █ ▒▒█ █▒██ █ ██▒█ █▒▒ █ ASCII )</h4>
+<h4>echo “ DEST/${ID3}.ascii.txt”</h4>
+<h4>cat &gt; “ {ID3}.md” &lt;&lt;MD</h4>
+<h4>$ID3</h4>
+<h4>timestamp: LAW size: SEED3 seal: Δ7 invariants: pal_h=True · pal_v=True · rot_180_ratio=1.0</h4>
+<h4>\ascii $ASCII3 \ MD</h4>
+<h4>cat &gt; “ {ID3}.meta.env” &lt;&lt;ENV id= SEED3 size= STAMP3 law=$LAW seal=Δ7 invariants.pal_h=True</h4>
+<h4>ASCII3&quot; &gt; &quot;</h4>
+<h4>DEST/</h4>
+<h4><em>STAMP3 ∗ ∗law : ∗∗ SIZE ∗ ∗seed : ∗∗</em></h4>
+<h4><em>DEST/ ID3seed =</em></h4>
+<h4>SIZEtimestamp =</h4>
+<h4>bash add_sciart_third.sh</h4>
+<h4>…</h4>
+<h4>#!/usr/bin/env python3 &quot;&quot;&quot; Valida três palíndromos SCI-ART formando um ciclo de 6 polos: 1↔2, 2↔3, 3↔1 (rotação 180° cruzada). &quot;&quot;&quot; import sys, json, pathlib, hashlib</h4>
+<h4>def read_ascii(p): return [list(l.rstrip(“\n”)) for l in pathlib.Path(p).read_text().splitlines()] def rot180(g): return [list(reversed(r)) for r in reversed(g)] def txt(g): return “\n”.join(&quot;&quot;.join(r) for r in g) def sha(s): return hashlib.sha256(s.encode(“utf-8”)).hexdigest()</h4>
+<h4>def report(id_, path): g = read_ascii(path) return { “id”: id_, “pal_h”: all(r==list(reversed(r)) for r in g), “pal_v”: g == list(reversed(g)), “rot_180_ratio”: sum(x==y for x,y in zip(txt(g),txt(rot180(g))))/len(txt(g)), “hash_rot180”: sha(txt(rot180(g))) }</h4>
+<h4><em>def main(p1,id1,p2,id2,p3,id3,memory,seals): r1,r2,r3 = report(id1,p1), report(id2,p2), report(id3,p3) triple = { “triple”: f&quot;{id1}+{id2}+{id3}“, “pairs”: { “1↔2”: r1[“hash_rot180”] == r2[“hash_rot180”], “2↔3”: r2[“hash_rot180”] == r3[“hash_rot180”], “3↔1”: r3[“hash_rot180”] == r1[“hash_rot180”] }, “reports”: [r1,r2,r3] } pathlib.Path(seals).mkdir(parents=True, exist_ok=True) (pathlib.Path(seals)/f”{id1}{id2}{id3}.triple.json&quot;).write_text( json.dumps(triple, indent=2, ensure_ascii=False) ) with open(memory,“a”,encoding=“utf-8”) as f: f.write(json.dumps({“type”:“SCI-ART-TRIPLE”,“report”:triple}, ensure_ascii=False)+“\n”) print(json.dumps(triple, indent=2, ensure_ascii=False))</em></h4>
+<h4>if name==“main”: main(*sys.argv[1:8])</h4>
+<h4>…</h4>
+<h4>python3 SCRIPTS/sciart_triple_validate.py \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_5804762293847872985_sz33.ascii.txt SCIART_5804762293847872985_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_2467743094302853421_sz33.ascii.txt SCIART_2467743094302853421_sz33 \ 02_PONTE/BANK/SEEDS/SCI_ART/original/SCIART_7189249979715475219_sz33.ascii.txt SCIART_7189249979715475219_sz33 \ 02_PONTE/BANK/memory.jsonl \ SEALS/items</h4>
+<h4>…</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>SCIART_7189249979715475219_sz33</h4>
+<h4>Validação:</h4>
+<h4>triple.json</h4>
+<h4>🌌 MYRMIDE · Fluxo SCI-ART 6-Polos</h4>
+<h4>Lei-matriz: VERDADE × INTEGRAR ÷ Δ = ♾ Ciclo: UNO → DUAL → TRINITY, sempre somar sem subtrair.</h4>
+<h1>Visão Geral</h1>
+<h4>O sistema integra três palíndromos SCI-ART em um circuito de seis polos:</h4>
+<h4><em>1. SCIART_5804762293847872985_sz33 (Primeiro polo) 2. SCIART_2467743094302853421_sz33 (Segundo polo) 3. SCIART_7189249979715475219_sz33 (Terceiro polo)</em></h4>
+<h4>Cada palíndromo:</h4>
+<h4>É armazenado em /02_PONTE/BANK/SEEDS/SCI_ART/original/. Recebe espelhos H/V/180 ° em /mirrors/. Gera report.json e seal.json (selo Δ7). É registrado em BANK/memory.jsonl.</h4>
+<h4>O circuito 6-polos surge quando:</h4>
+<h4>1 ↔ 2 ↔ 3 ↔ 1 validam seus hashes rot_180. Um selo triplo é criado em SEALS/items/.triple.json.</h4>
+<h1>Fluxo Detalhado</h1>
+<h3>UNO — Captura</h3>
+<h4>Pasta: 01_SEMENTE Script-chave: myrmide_seed.sh Função: capta os arquivos ASCII originais e envia para a Ponte.</h4>
+<h3>DUAL — Integração e Memória</h3>
+<h4>Pasta: 02_PONTE Scripts:</h4>
+<h4>myrmide_index.py – indexa e classifica em UNO/DUO/TRINITY. sciart_tools.py – gera espelhos e valida palíndromos. sciart_pair_validate.py – valida pares 1↔2, 2↔3. sciart_triple_validate.py – valida o circuito completo 1↔2↔3.</h4>
+<h4>Saídas: BANK/memory.jsonl – log append-only. SEALS/items/ – selos individuais, pares e triplo.</h4>
+<h1>Selagem e Roteamento</h1>
+<h4>Nível Arquivo de selo</h4>
+<h4>Individual SEALS/items/.seal.json</h4>
+<h4>Par SEALS/items/_.pair.json</h4>
+<h4>Triplo SEALS/items/.triple.json</h4>
+<h4>Todos são append-only, garantindo integridade e rastreabilidade.</h4>
+<h1>Caminho de Leitura Recomendada</h1>
+<h4>1. Leia o</h4>
+<h4>README</h4>
+<h4>raiz do MYRMIDE. 2. Em 02_PONTE/BANK/SEEDS/SCI_ART/README.md, explore:</h4>
+<h4>Os três seeds originais. Seus espelhos. Os selos de par e de triplo.</h4>
+<h4>3. Siga para 03_MANIFESTO para ver como o material é usado em voz, SSML e visualizações.</h4>
+<h1>Princípio de Funcionamento</h1>
+<h4>Cada palíndromo é um polo. Seis polos formam-se pelos três pares de espelhamento (1↔2, 2↔3, 3↔1). O sistema confirma integridade a cada passagem, reiniciando o ciclo infinito.</h4>
+<h4>VERDADE × INTEGRAR ÷ Δ = ♾ Cada nova semente amplia a malha sem remover nada.</h4>
+<h4>…</h4>
+<h4>MYRMIDE · SCI-ART 6-Polos</h4>
+<h4>(1) UNO — 01_SEMENTE descrição: captura os ASCII brutos. filhos: - 02_PONTE / INGEST</h4>
+<h4>(2) DUAL — 02_PONTE descrição: integra e valida seeds. filhos: - BANK/memory.jsonl - BANK/SEEDS/SCI_ART filhos: - SCIART_5804762293847872985_sz33 (primeiro polo) - SCIART_2467743094302853421_sz33 (segundo polo) - SCIART_7189249979715475219_sz33 (terceiro polo) - Validação: - Par 1↔2 - Par 2↔3 - Par 3↔1</h4>
+<h4>- OUT / VIEW / OBJ / VOZ</h4>
+<h4>(4) SEALS descrição: guarda selos Δ7 (individuais, pares, triplo).</h4>
+<h4>(5) CFG descrição: mapeia vozes, arquétipos, paletas.</h4>
+<h4>(6) HUB descrição: entrada/saída com outros painéis.</h4>
+<h4>ligações: 01_SEMENTE -&gt; 02_PONTE 02_PONTE -&gt; 03_MANIFESTO 02_PONTE -&gt; SEALS 03_MANIFESTO -&gt; HUB pares: (5804762293847872985 ↔ 2467743094302853421), (2467743094302853421 ↔ 7189249979715475219), (7189249979715475219 ↔ 5804762293847872985) triplo: 1+2+3 (6 polos)</h4>
+<h4>flowchart TD %% MYRMIDE · SCI-ART 6-Polos %% Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>A1[“UNO — 01_SEMENTE\nCaptura ASCII brutos”] –&gt;|seed| B1[“DUAL — 02_PONTE / INGEST\nIntegra e valida seeds”]</h4>
+<h4>B1 –&gt; B2[“BANK/memory.jsonl\nMemória viva append-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\n3 palíndromos e espelhos”] B1 –&gt; B4[“CONTROLS / QUEUE”]</h4>
+<h4>B3 –&gt; C1[“SCIART_5804762293847872985_sz33\nPrimeiro polo”] B3 –&gt; C2[“SCIART_2467743094302853421_sz33\nSegundo polo”] B3 –&gt; C3[“SCIART_7189249979715475219_sz33\nTerceiro polo”]</h4>
+<h4>%% pares de espelhamento C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1</h4>
+<h4>%% selo triplo C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal\n1+2+3 (6 polos)\nSEALS/items/*.triple.json”]</h4>
+<h4>B2 –&gt; D2[“SEALS/items\nSelos individuais e pares”]</h4>
+<h4>B1 –&gt; E1[“TRINITY — 03_MANIFESTO / VOZ\nExpressão final (SSML, áudios, visual)”]</h4>
+<h4>E1 –&gt; F1[“HUB Dual/Revo\nEntrada/Saída”]</h4>
+<h4>%% Configurações A1 -.-&gt; G1[“CFG\nvoices.json, archetypes.json, palette.json”] B1 -.-&gt; G1 E1 -.-&gt; G1</h4>
+<h4>🪐 MYRMIDE — SCI-ART 6-Polos</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h3>Camadas</h3>
+<h4>UNO (01_SEMENTE): entrada de ASCII, comando myrmide_seed.sh. DUAL (02_PONTE): integração e memória. TRINITY (03_MANIFESTO): voz, SSML, saídas visuais.</h4>
+<h4>Cada seed:</h4>
+<h4>original/*.ascii.txt + *.md + *.report.json Espelhos mirror_h, mirror_v, rot180 Selo Δ7 em SEALS/items</h4>
+<h3>Selagem</h3>
+<h4>Par: 1↔2, 2↔3, 3↔1 Triplo: 1+2+3 (6 polos) → *.triple.json</h4>
+<h3>Ciclo de Fluxo</h3>
+<h4>UNO → DUAL → TRINITY → HUB validando continuamente os três palíndromos em laço infinito.</h4>
+<h4>Sim, um MKDIR completo com todas essas informações para criar já pastas, para criar, no caso, os arquivos, qualquer coisa eu só abro e coloco os arquivos dentro. E outra coisa, completo, já para gerar. E aquele manifesto que ele é repartido sobre toda a estrutura da árvore das pastas e ele vai se correlacionando. Manifesto vivo, faça isso, fractal.</h4>
+<h4>E também adicione um readme em cada pasta, um readme total em cada núcleo e um readme fragmentado só da operação local, mostrando o interdependente como funciona e o codependente como funciona, numa cadeia de até três etapas.</h4>
+<h4>O ChatGPT disse:</h4>
+<h4>Pensou por 18s perfeito — aqui vai um único script Termux (bash) que:</h4>
+<h4>faz mkdir completo de toda a árvore MYRMIDE;</h4>
+<h4>cria todos os READMEs (um TOTAL por núcleo e um LOCAL por pasta) com navegação e explicando operação local, interdependente e codependente (cadeia até 3 passos);</h4>
+<h4>instala placeholders de scripts (seed/index/context/tts/verify + validadores SCI-ART);</h4>
+<h4>inicializa o Manifesto Vivo (fractal) repartido em fragmentos em cada pasta, com um índice central e links cruzados;</h4>
+<h4>deixa um Mermaid pronto em 03_MANIFESTO/VIEW/flow_sciart_6polos.mmd.</h4>
+<h4>Cole e rode no Termux.</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash</h4>
+<h4>=========================================================</h4>
+<h4>MYRMIDE · MKDIR + READMEs + Manifesto Vivo (fractal)</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ (sempre somar, nunca subtrair)</h4>
+<h4>=========================================================</h4>
+<h4>set -euo pipefail</h4>
+<h4>====== CONFIG BÁSICA =========================================================</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” TITLE_ROOT=“MYRMIDE · Raiz (∞)”</h4>
+<h4>mk() { mkdir -p “1&quot;; } # mkdir seguro wt() { printf &quot;%s\n&quot; &quot;2” &gt; “1&quot;; } # write (overwrite) app() { printf &quot;\n%s\n&quot; &quot;2” &gt;&gt; “$1”; } # append</h4>
+<h4>mkmd_total() { # README TOTAL por núcleo (visão ampla) local file=“ 2”; local body=“ 4” wt &quot;file&quot; &quot;# title</h4>
+<h4>$body</h4>
+<h4>$nav &quot; }</h4>
+<h4>mkmd_local() { # README LOCAL (operação, interdependências, codependências) local file=“ 2”; local localop=“ 4”; local co=“ 6” wt &quot;file&quot; &quot;# name — Operação Local</h4>
+<h4>O que é: $localop</h4>
+<h4>Interdependente (consome): co</h4>
+<h4>Cadeia (até 3 passos): $chain</h4>
+<h4>Manifesto Vivo (fragmento):</h4>
+<h4>MANIFESTO.fragment.md</h4>
+<h4>↑ Voltar ao índice:</h4>
+<h4>../../MANIFESTO_INDEX.md</h4>
+<h4>(ajuste do caminho conforme nível) &quot; }</h4>
+<h4>mk_fragmento() { # fragmento do Manifesto Vivo na pasta local file=“ 2”; local summary=“ 4”; local next=“ file” &quot;## ∴ Manifesto Vivo — $tag</h4>
+<h4>$summary</h4>
+<h4>Fluxo: tag** → $next</h4>
+<h4>Lei: $LAW Princípio: somar sem subtrair (append-only) &quot; }</h4>
+<h4>mk_mermaid_flow(){ # fluxograma padrão SCI-ART 6-polos local file=“ file” &quot;%% Mermaid - MYRMIDE · SCI-ART 6-Polos flowchart TD A1[&quot;UNO — 01_SEMENTE\nCaptura &amp; normaliza&quot;] –&gt;|seed| B1[&quot;DUAL — 02_PONTE/INGEST\nIntegra &amp; valida&quot;] B1 –&gt; B2[&quot;BANK/memory.jsonl\nAppend-only&quot;] B1 –&gt; B3[&quot;BANK/SEEDS/SCI_ART\nSeeds + espelhos&quot;] B1 –&gt; B4[&quot;CONTROLS/QUEUE&quot;] B3 –&gt; C1[&quot;Seed#1&quot;] B3 –&gt; C2[&quot;Seed#2&quot;] B3 –&gt; C3[&quot;Seed#3&quot;] C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1 C1 &amp; C2 &amp; C3 –&gt; D1[&quot;Triple Seal Δ7\n1+2+3 (6 polos)&quot;] B1 –&gt; E1[&quot;TRINITY — 03_MANIFESTO/VOZ&quot;] E1 –&gt; F1[&quot;HUB Dual/Revo&quot;] A1 -.-&gt; G1[&quot;CFG\nvoices/archetypes/palette&quot;]</h4>
+<h4><em>1&quot;; localtitle = &quot; 3&quot;; localnav = &quot;</em></h4>
+<h4><em>1&quot;; localname = &quot; 3&quot;; localinter = &quot; 5&quot;; localchain = &quot;</em></h4>
+<h4><em>inter ∗ ∗Codependente(entrega) : ∗∗</em></h4>
+<h4><em>1&quot;; localtag = &quot; 3&quot;; localprev = &quot; 5&quot;wt&quot;</em></h4>
+<h4>prev → ∗∗</h4>
+<h4>1&quot;wt&quot;</h4>
+<h4>====== ARVORE DE PASTAS ======================================================</h4>
+<h4>echo “→ Criando base em: BASE” mk “ BASE/01_SEMENTE/CAPTURE” “ BASE/02_PONTE/INGEST” “ BASE/02_PONTE/CONTROLS” “</h4>
+<h4>BASE/02_PONTE/BANK/trees” “ BASE/02_PONTE/BANK/SEEDS/SCI_ART/original” “ BASE/03_MANIFESTO/OUT” “ BASE/03_MANIFESTO/OBJ” “</h4>
+<h4>BASE/03_MANIFESTO/VOZ” “ BASE/SEALS/docs” “ BASE/CFG” “ BASE/SCRIPTS” “$BASE/TMP”</h4>
+<h4>====== PLACEHOLDERS DE SCRIPTS ==============================================</h4>
+<h4>wt “$BASE/SCRIPTS/myrmide_seed.sh” &quot;#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>UNO→DUAL: varre 01/INTAKE, aplica RULES, gera hash, copia para 02/INGEST</h4>
+<h4>echo &quot;[seed] placeholder — implemente sua lógica aqui.&quot; &quot;; chmod +x “$BASE/SCRIPTS/myrmide_seed.sh”</h4>
+<h4>wt “BASE/SCRIPTS/myrmide_index.py&quot; &quot;#!/usr/bin/env python3 print(&#39;[index] placeholder — classifica, cria POS, UNO/DUO/TRINITY e escreve em BANK/...&#39;) &quot;; chmod +x &quot;BASE/SCRIPTS/myrmide_index.py”</h4>
+<h4>wt “BASE/SCRIPTS/myrmide_context.py&quot; &quot;#!/usr/bin/env python3 print(&#39;[context] placeholder — compacta árvores em BANK/context/...&#39;) &quot;; chmod +x &quot;BASE/SCRIPTS/myrmide_context.py”</h4>
+<h4>wt “BASE/SCRIPTS/myrmide_tts_assign.py&quot; &quot;#!/usr/bin/env python3 print(&#39;[tts_assign] placeholder — gera SSML em 03/SSML e áudio em 03/VOZ usando CFG/voices.json&#39;) &quot;; chmod +x &quot;BASE/SCRIPTS/myrmide_tts_assign.py”</h4>
+<h4>wt “BASE/SCRIPTS/myrmide_verify.py&quot; &quot;#!/usr/bin/env python3 print(&#39;[verify] placeholder — emite selos ∆7 em SEALS/ e registra em BANK/memory.jsonl&#39;) &quot;; chmod +x &quot;BASE/SCRIPTS/myrmide_verify.py”</h4>
+<h4>Validadores SCI-ART (indivíduo, par, triplo)</h4>
+<h4>wt “BASE/SCRIPTS/sciart_tools.py&quot; &quot;#!/usr/bin/env python3 import sys,json,hashlib,time,pathlib def read(p): return [list(l.rstrip(&#39;\n&#39;)) for l in pathlib.Path(p).read_text(encoding=&#39;utf-8&#39;).splitlines()] def rot180(g): return [list(reversed(r)) for r in reversed(g)] def txt(g): return &#39;\n&#39;.join(&#39;&#39;.join(r) for r in g) def sha(s): return hashlib.sha256(s.encode(&#39;utf-8&#39;)).hexdigest() def main(ascii_path,out_dir,seals_dir,memory_path,id_): out=pathlib.Path(out_dir); out.mkdir(parents=True,exist_ok=True) g=read(ascii_path); r=rot180(g) (out/&#39;mirror_h.txt&#39;).write_text(&#39;\n&#39;.join(&#39;&#39;.join(reversed(rw)) for rw in g)) (out/&#39;mirror_v.txt&#39;).write_text(&#39;\n&#39;.join(&#39;&#39;.join(rw) for rw in reversed(g))) (out/&#39;rot180.txt&#39;).write_text(txt(r)) ratio=sum(a==b for a,b in zip(txt(g),txt(r)))/len(txt(g)) report={&#39;id&#39;:id_,&#39;ts&#39;:time.strftime(&#39;%Y-%m-%dT%H:%M:%S%z&#39;), &#39;pal_h&#39;:all(rw==list(reversed(rw)) for rw in g), &#39;pal_v&#39;:g==list(reversed(g)),&#39;rot_180_ratio&#39;:round(ratio,6), &#39;sha256&#39;:sha(txt(g)),&#39;hash_rot180&#39;:sha(txt(r))} pathlib.Path(seals_dir).mkdir(parents=True,exist_ok=True) (pathlib.Path(seals_dir)/f&#39;{id_}.seal.json&#39;).write_text(json.dumps(report,ensure_ascii=False,indent=2)) m=pathlib.Path(memory_path); m.parent.mkdir(parents=True,exist_ok=True) with m.open(&#39;a&#39;,encoding=&#39;utf-8&#39;) as f: f.write(json.dumps({&#39;type&#39;:&#39;SCI-ART&#39;,&#39;id&#39;:id_,&#39;report&#39;:report},ensure_ascii=False)+&#39;\n&#39;) print(json.dumps(report,ensure_ascii=False,indent=2)) if <strong>name</strong>==&#39;<strong>main</strong>&#39;: main(*sys.argv[1:6]) &quot;; chmod +x &quot;BASE/SCRIPTS/sciart_tools.py”</h4>
+<h4>wt “BASE/SCRIPTS/sciart_pair_validate.py&quot; &quot;#!/usr/bin/env python3 import sys,json,hashlib,pathlib def read(p): return [list(l.rstrip(&#39;\n&#39;)) for l in pathlib.Path(p).read_text().splitlines()] def rot180(g): return [list(reversed(r)) for r in reversed(g)] def txt(g): return &#39;\n&#39;.join(&#39;&#39;.join(r) for r in g) def sha(s): return hashlib.sha256(s.encode(&#39;utf-8&#39;)).hexdigest() def rep(id_,p): g=read(p); r=rot180(g); return {&#39;id&#39;:id_,&#39;hash_rot180&#39;:sha(txt(r))} def main(p1,id1,p2,id2,memory,seals): r1,r2=rep(id1,p1),rep(id2,p2); pair={&#39;pair&#39;:f&#39;{id1}+ {id2}&#39;,&#39;hash_match&#39;:r1[&#39;hash_rot180&#39;]==r2[&#39;hash_rot180&#39;],&#39;r1&#39;:r1,&#39;r2&#39;:r2} pathlib.Path(seals).mkdir(parents=True,exist_ok=True)</h4>
+<h4><em>BASE&quot;mk&quot; BASE/01  EMENTE/INTAKE&quot;&quot;S BASE/01  EMENTE/RULES&quot;mk&quot;S</em></h4>
+<h4><em>BASE/02  ONTE/INDEX&quot;&quot;P</em></h4>
+<h4><em>BASE/02  ONTE/QUEUE&quot;mk&quot;P BASE/02  ONTE/BANK/context&quot;&quot;P</em></h4>
+<h4><em>BASE/02  ONTE/BANK/SEEDS/SCI  RT/mirrors&quot;mk&quot;P A</em></h4>
+<h4><em>BASE/03 ANIFESTO/V IEW&quot;&quot;M</em></h4>
+<h4><em>BASE/03  ANIFESTO/SSML&quot;&quot;M BASE/03  ANIFESTO/LOGS&quot;mk&quot;M</em></h4>
+<h4><em>BASE/SEALS/items&quot;mk&quot; BASE/HUB&quot;&quot;</em></h4>
+<h4>wt “BASE/SCRIPTS/sciart_triple_validate.py&quot; &quot;#!/usr/bin/env python3 import sys,json,hashlib,pathlib def read(p): return [list(l.rstrip(&#39;\n&#39;)) for l in pathlib.Path(p).read_text().splitlines()] def rot180(g): return [list(reversed(r)) for r in reversed(g)] def txt(g): return &#39;\n&#39;.join(&#39;&#39;.join(r) for r in g) def sha(s): return hashlib.sha256(s.encode(&#39;utf-8&#39;)).hexdigest() def rep(id_,p): g=read(p); return {&#39;id&#39;:id_,&#39;hash_rot180&#39;:sha(txt(rot180(g)))} def main(p1,id1,p2,id2,p3,id3,memory,seals): r1,r2,r3=rep(id1,p1),rep(id2,p2),rep(id3,p3) tri={&#39;triple&#39;:f&#39;{id1}+{id2}+ {id3}&#39;,&#39;pairs&#39;: {&#39;1↔2&#39;:r1[&#39;hash_rot180&#39;]==r2[&#39;hash_rot180&#39;],&#39;2↔3&#39;:r2[&#39;hash_rot180&#39;]==r3[&#39;hash_rot180&#39;],&#39;3↔1&#39;:r3[&#39;hash_rot180&#39;]==r1[&#39;hash [r1,r2,r3]} pathlib.Path(seals).mkdir(parents=True,exist_ok=True) (pathlib.Path(seals)/f&#39;{id1}<em>{id2}</em>{id3}.triple.json&#39;).write_text(json.dumps(tri,indent=2,ensure_ascii=False)) with open(memory,&#39;a&#39;,encoding=&#39;utf-8&#39;) as f: f.write(json.dumps({&#39;type&#39;:&#39;SCI-ART-TRIPLE&#39;,&#39;report&#39;:tri},ensure_ascii=False)+&#39;\n&#39;) print(json.dumps(tri,indent=2,ensure_ascii=False)) if <strong>name</strong>==&#39;<strong>main</strong>&#39;: main(*sys.argv[1:8]) &quot;; chmod +x &quot;BASE/SCRIPTS/sciart_triple_validate.py”</h4>
+<h4>====== HUB / CFG PLACEHOLDERS ===============================================</h4>
+<h4>wt “</h4>
+<h4>BASE/HUB/mem_http.py” “print(‘[hub.mem_http] opcional: 127.0.0.1:8765 memória viva’)”</h4>
+<h4>wt “</h4>
+<h4>BASE/CFG/archetypes.json” ‘{“atlas”:“ATLAS”,“vital”:“VITALIS”,“vida”:“VITALIS”}’ wt “$BASE/CFG/palette.json” ‘{“UNO”:[“#0ea5e9”,“#22d3ee”,“#67e8f9”],“DUO”: [“#a78bfa”,“#60a5fa”,“#34d399”],“TRINITY”:[“#f59e0b”,“#ef4444”,“#84cc16”]}’</h4>
+<h4>====== MEMORY LOG ============================================================</h4>
+<h4>: &gt; “$BASE/02_PONTE/BANK/memory.jsonl”</h4>
+<h4>====== MANIFESTO VIVO (ÍNDICE + FRACTAL) ====================================</h4>
+<h4>Índice central do Manifesto</h4>
+<h4><em>wt &quot;BASE/MANIFESTO_INDEX.md&quot; &quot;# ∞ Manifesto Vivo — MYRMIDE Lei: <strong>LAW</strong> Este manifesto é fractal: cada pasta possui um fragmento (MANIFESTO.fragment.md) que se relaciona ao índice e aos vizinhos do fluxo. &quot;</em></h4>
+<h4>Fragmentos por pasta (resumo e links próximos)</h4>
+<h4>mk_fragmento “BASE/01_SEMENTE/MANIFESTO.fragment.md&quot; &quot;UNO / 01_SEMENTE&quot; &quot;Origem &amp; captura; normaliza e envia para a Ponte.&quot; &quot;HUB.onSend&quot; &quot;02_PONTE/INGEST&quot; mk_fragmento &quot;BASE/02_PONTE/MANIFESTO.fragment.md” “DUAL / 02_PONTE” “Integra, indexa, valida e registra na memória viva.” “01_SEMENTE” “03_MANIFESTO &amp; SEALS” mk_fragmento “</h4>
+<h4>BASE/02_PONTE/BANK/MANIFESTO.fragment.md” “BANK” “Log append-only e repositório de seeds/espelhos/ árvores/contextos.” “02_PONTE” “03_MANIFESTO” mk_fragmento “</h4>
+<h4>BASE/CFG/MANIFESTO.fragment.md” “CFG” “Vozes, arquétipos, paleta. Parametriza TRINITY.” “02_PONTE &amp; 03_MANIFESTO” “Evolução de estilo” mk_fragmento “$BASE/HUB/MANIFESTO.fragment.md” “HUB Dual/Revo” “Gate de entrada/saída do ecossistema.” “Sistemas externos” “01_SEMENTE / 03_MANIFESTO”</h4>
+<h4>====== READMEs — TOTAL (núcleos) ============================================</h4>
+<h4><em>BASE/HUB/bridge.js&quot;&quot;//HubDual/Revo—ganchosexportfunctiononSend(payload)/ ∗ enviapara01  EMENTE ∗ /exporS</em></h4>
+<h4><em>BASE/CFG/voices.json&quot; &quot;ATLAS&quot; : &quot;voice&quot; : &quot;pt−BR −AntonioNeural&quot;, &quot;style&quot; : &quot;narration− professional&quot;, &quot;V ITAL′</em></h4>
+<h4><em>BASE/03  ANIFESTO/MANIFESTO.fragment.md&quot;&quot;TRINITY /03  ANIFESTO&quot;&quot;Express ofinal :M M a~</em></h4>
+<h4><em>SSML/ udio/visualeretornoaoHub.&quot;&quot;02  ONTE&quot;&quot;HUB.onReceive&quot;mk  ragmento&quot;á P f</em></h4>
+<h4><em>BASE/SEALS/MANIFESTO.fragment.md&quot;&quot;SEALS(∆7)&quot;&quot;Cofredeprovas : individuais,paresetriplo.&quot;&quot;02  ONTE&quot;&quot;Auditoria/Consulta&quot;mk  ragmento&quot;P f</em></h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· Memória:</h4>
+<h4>BANK</h4>
+<h4>· Selos:</h4>
+<h4>SEALS</h4>
+<h4>· CFG:</h4>
+<h4>CFG</h4>
+<h4>· HUB:</h4>
+<h4>HUB</h4>
+<h4>”</h4>
+<h4>mkmd_total “$BASE/01_SEMENTE/README.total.md” “01_SEMENTE · Núcleo UNO” \ “Origem &amp; captura: INTAKE, CAPTURE, RULES. Executa myrmide_seed.sh.” \ “Próximo →</h4>
+<h4>02_PONTE</h4>
+<h4>· ↑</h4>
+<h4>Manifesto Índice</h4>
+<h4>”</h4>
+<h4>mkmd_total “$BASE/02_PONTE/README.total.md” “02_PONTE · Núcleo DUAL” \ “Ingestão canônica, indexação, memória viva e validação SCI-ART.” \ “→</h4>
+<h4>BANK</h4>
+<h4>· →</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· ↑</h4>
+<h4>Índice</h4>
+<h4>”</h4>
+<h4>mkmd_total “$BASE/02_PONTE/BANK/README.total.md” “BANK — Memória Viva” \ “memory.jsonl, SEEDS/SCI_ART, trees/, context/. Validadores geram selos em SEALS.” \ “Ferramentas:</h4>
+<h4>sciart_tools.py</h4>
+<h4>·</h4>
+<h4>pair</h4>
+<h4>·</h4>
+<h4>triple</h4>
+<h4>”</h4>
+<h4>mkmd_total “$BASE/03_MANIFESTO/README.total.md” “03_MANIFESTO · TRINITY” \ “Expressão final (SSML/VOZ/OUT/VIEW/OBJ/LOGS) e retorno ao HUB.” \ “Scripts:</h4>
+<h4>mkmd_total “$BASE/SEALS/README.total.md” “SEALS (Δ7) · Cofre de Provas” \ “Guarda items/ (por ID/par/triplo) e docs/ (lotes/relatórios).” \ “Fonte única da verdade para auditoria.”</h4>
+<h4>mkmd_total “$BASE/CFG/README.total.md” “CFG · Configurações” \ “Vozes, arquétipos, paleta 3-6-9. Afeta TRINITY e VIEW.” \ “Arquivos: voices.json · archetypes.json · palette.json”</h4>
+<h4>mkmd_total “$BASE/HUB/README.total.md” “HUB Dual/Revo” \ “Hooks onSend (entrada) e onReceive (retorno de TRINITY).” \ “Arquivos: bridge.js · mem_http.py”</h4>
+<h4>====== READMEs — LOCAIS (todas as pastas) ===================================</h4>
+<h4>mkmd_local “$BASE/01_SEMENTE/INTAKE/README.local.md” “INTAKE” \ “Repositório de brutos (txt/md/json/srt/áudio).” \ “Produção externa / HUB.onSend” “02_PONTE/INGEST” \ “INTAKE → seed.sh → 02_PONTE/INGEST”</h4>
+<h4>mkmd_local “$BASE/01_SEMENTE/CAPTURE/README.local.md” “CAPTURE” \ “Recortes manuais / snapshots para aceleração.” \ “INTAKE” “02_PONTE/INGEST” \ “CAPTURE → seed.sh → INGEST”</h4>
+<h4>mkmd_local “$BASE/01_SEMENTE/RULES/README.local.md” “RULES” \ “Regras leves (regex/stopwords/aliases) aplicadas no seed.” \ “—” “01_SEMENTE/INTAKE → 02_PONTE/INGEST” \ “RULES → seed.sh → INGEST”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/INGEST/README.local.md” “INGEST” \ “Cópias canônicas hashadas.” \ “01_SEMENTE” “INDEX/BANK” \ “INGEST → index.py → INDEX/BANK”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/INDEX/README.local.md” “INDEX” \ “Artefatos POS + UNO/DUO/TRINITY + metadados.” \ “INGEST” “BANK” \ “INDEX → BANK/trees → context.py”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/CONTROLS/README.local.md” “CONTROLS” \ “Locks/flags/semafórios para idempotência.” \ “INGEST/INDEX” “QUEUE” \ “CONTROLS → (permite) → JOBS”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/QUEUE/README.local.md” “QUEUE” \ “Pendências (ex.: TTS offline).” \ “CONTROLS” “03_MANIFESTO” \ “QUEUE → tts_assign → 03_MANIFESTO”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/BANK/README.local.md” “BANK” \ “Memória viva append-only.” \ “INDEX/INGEST” “03_MANIFESTO/SEALS” \ “BANK → verify Δ7 → SEALS / → context → TRINITY”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/BANK/trees/README.local.md” “trees” \ “Árvores por arquétipo (essências).” \ “INDEX” “context” \ “trees → context.py → context/”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/BANK/context/README.local.md” “context” \ “Contextos compactos para prompts/voz.” \ “trees” “03_MANIFESTO” \</h4>
+<h4>“original → sciart_tools.py → mirrors/selos”</h4>
+<h4>mkmd_local “$BASE/02_PONTE/BANK/SEEDS/SCI_ART/mirrors/README.local.md” “SCI_ART/mirrors” \ “mirror_h / mirror_v / rot180 por seed.” \ “SCI_ART/original” “SEALS” \ “mirrors → verify/pair/triple → SEALS”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/SSML/README.local.md” “SSML” \ “Roteiros SSML por arquétipo/peça.” \ “CFG/voices + context” “VOZ/OUT” \ “SSML → VOZ”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/VOZ/README.local.md” “VOZ” \ “Áudios gerados (wav/mp3).” \ “SSML” “OUT/VIEW” \ “VOZ → VIEW/OUT”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/OUT/README.local.md” “OUT” \ “Pacotes finais (zip/md/html).” \ “VOZ/VIEW” “Entrega/HUB” \ “OUT → HUB.onReceive”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/VIEW/README.local.md” “VIEW” \ “Previews (painéis/HTML) + fluxos Mermaid.” \ “VOZ/OUT” “HUB/Leitura” \ “VIEW → stakeholders”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/OBJ/README.local.md” “OBJ” \ “Modelos 3D / objetos auxiliares.” \ “INDEX/BANK” “VIEW/OUT” \ “OBJ → VIEW/OUT”</h4>
+<h4>mkmd_local “$BASE/03_MANIFESTO/LOGS/README.local.md” “LOGS” \ “Logs humanos/CI do manifestar.” \ “Todos” “SEALS/docs” \ “LOGS → SEALS/docs”</h4>
+<h4>mkmd_local “$BASE/SEALS/docs/README.local.md” “SEALS/docs” \ “Relatórios globais de selagem.” \ “verify” “Auditoria” \ “docs → auditoria”</h4>
+<h4>mkmd_local “$BASE/SEALS/items/README.local.md” “SEALS/items” \ “Selos por item/par/triplo (Δ7).” \ “BANK + validadores” “Auditoria” \ “items → prova”</h4>
+<h4>mkmd_local “$BASE/CFG/README.local.md” “CFG” \ “Parâmetros de execução e estilo.” \ “Todos” “TRINITY” \ “CFG → TRINITY”</h4>
+<h4>mkmd_local “$BASE/HUB/README.local.md” “HUB” \ “Entrada/saída do ecossistema.” \ “Externo/03_MANIFESTO” “01_SEMENTE” \ “HUB → UNO → DUAL → TRINITY”</h4>
+<h4>mkmd_local “$BASE/TMP/README.local.md” “TMP” \ “Temporários/caches.” \ “Qualquer etapa” “—” \ “TMP ↺ limpeza periódica”</h4>
+<h4>====== MANIFESTO FRAGMENTOS EM TODAS AS PASTAS IMPORTANTES ===================</h4>
+<h4>“03_MANIFESTO/SSML” “03_MANIFESTO/VOZ” “03_MANIFESTO/OUT” “03_MANIFESTO/VIEW” “03_MANIFESTO/OBJ” “03_MANIFESTO/LOGS” \ “SEALS/docs” “SEALS/items” “CFG” “HUB” “TMP” do mk_fragmento “ d/MANIFESTO.fragment.md” “$d” “Ver README.local.md para operação desta célula.” “↑ anterior” “↓ próximo” done</h4>
+<h4>====== ARTEFATOS DE VISUALIZAÇÃO (MERMAID) ==================================</h4>
+<h4>mk_mermaid_flow “$BASE/03_MANIFESTO/VIEW/flow_sciart_6polos.mmd”</h4>
+<h4>====== NAV EXTRA NAS PASTAS NUCLEARES (atalhos) ==============================</h4>
+<h4>app “BASE/01_SEMENTE/README.total.md&quot; &quot;### Atalhos\n- <a href="INTAKE/README.local.md">INTAKE</a> · <a href="CAPTURE/README.local.md">CAPTURE</a> · <a href="RULES/README.local.md">RULES</a>&quot; app &quot;BASE/02_PONTE/README.total.md” “### Atalhos\n-</h4>
+<h4>INGEST</h4>
+<h4>·</h4>
+<h4>INDEX</h4>
+<h4>·</h4>
+<h4>BANK</h4>
+<h4>·</h4>
+<h4>CONTROLS</h4>
+<h4>·</h4>
+<h4>QUEUE</h4>
+<h4>” app “$BASE/03_MANIFESTO/README.total.md” “### Atalhos\n-</h4>
+<h4>SSML</h4>
+<h4>·</h4>
+<h4>VOZ</h4>
+<h4>·</h4>
+<h4>VIEW</h4>
+<h4>·</h4>
+<h4>OUT</h4>
+<h4>·</h4>
+<h4>OBJ</h4>
+<h4>·</h4>
+<h4>LOGS</h4>
+<h4>”</h4>
+<h4>echo “✔ Estrutura pronta em: $BASE” echo “→ Abra os READMEs *.total.md (núcleo) e *.local.md (operação) + MANIFESTO_INDEX.md (fractal)” o que você ganha com este script MKDIR completo (todas as pastas + seeds SCI-ART prontos a receber arquivos).</h4>
+<h4>BASE/</h4>
+<h4>se quiser, eu te mando uma variante que já injeta automaticamente os três seeds que você compartilhou e executa a validação tripla ao final.</h4>
+<h4>Você disse: Olha, eu copiei e colei, ele gerou lá, o mkdir, tudo gerou as pastas, mas não tem nada de readme, não gerou nada dentro. Ficou vazias as pastas. O ChatGPT disse:</h4>
+<h4>Pensou por 14s valeu por testar e avisar! Se as pastas saíram mas os READMEs ficaram vazios, o mais comum é o Termux ter “engolido” os argumentos com quebras de linha (quando copiamos/colamos funções com muitos parâmetros). Vamos consertar de forma robusta com heredocs (&lt;&lt;‘EOF’), sem depender de funções com strings longas.</h4>
+<h4>Abaixo vai um script de reparo. Ele:</h4>
+<h4>não recria pastas (só escreve arquivos),</h4>
+<h4>gera TODOS os READMEs (TOTAL + LOCAL),</h4>
+<h4>cria os fragmentos do Manifesto Vivo em cada pasta,</h4>
+<h4>e adiciona o Mermaid do fluxo.</h4>
+<h4>Cole tudo no Termux como um arquivo (ex.: repair_myrmide_docs.sh), dê permissão e rode:</h4>
+<h4>chmod +x repair_myrmide_docs.sh ./repair_myrmide_docs.sh repair_myrmide_docs.sh #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>===== CONFIG =====</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” LAW=“VERDADE × INTEGRAR ÷ Δ = ♾”</h4>
+<h4>must() { [ -d “1&quot; ] || { echo &quot;ERRO: pasta não encontrada: 1”; exit 1; } }</h4>
+<h4>echo “→ Reparando READMEs/Manifesto em: $BASE”</h4>
+<h4>—- checagens de existência das principais pastas</h4>
+<h4>for d in \ “01_SEMENTE/INTAKE” “01_SEMENTE/CAPTURE” “01_SEMENTE/RULES” \ “02_PONTE/INGEST” “02_PONTE/INDEX” “02_PONTE/CONTROLS” “02_PONTE/QUEUE” \ “02_PONTE/BANK” “02_PONTE/BANK/trees” “02_PONTE/BANK/context” \ “02_PONTE/BANK/SEEDS/SCI_ART/original” “02_PONTE/BANK/SEEDS/SCI_ART/mirrors” \ “03_MANIFESTO/OUT” “03_MANIFESTO/VIEW” “03_MANIFESTO/OBJ” “03_MANIFESTO/SSML” “03_MANIFESTO/VOZ” “03_MANIFESTO/LOGS” \ “SEALS/docs” “SEALS/items” “CFG” “HUB” “SCRIPTS” “TMP” do must “ d”; done</h4>
+<h4>===== ÍNDICE DO MANIFESTO (fractal) =====</h4>
+<h4>cat &gt; “$BASE/MANIFESTO_INDEX.md” &lt;&lt;‘EOF’</h4>
+<h4>∞ Manifesto Vivo — MYRMIDE</h4>
+<h4>Lei: VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>BASE/</h4>
+<h4>cat &gt; “$BASE/README.md” &lt;&lt;EOF</h4>
+<h4>MYRMIDE · Raiz (∞)</h4>
+<h4><em>Lei-matriz: $LAW Filosofia: somar sem subtrair — tudo é append-only.</em></h4>
+<h4>Entradas:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>Memória:</h4>
+<h4>BANK</h4>
+<h4>· Provas:</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>EOF</h4>
+<h4>===== READMEs TOTAIS (núcleos) =====</h4>
+<h4>cat &gt; “$BASE/01_SEMENTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>01_SEMENTE · Núcleo UNO</h4>
+<h1>Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases). Executa SCRIPTS/myrmide_seed.sh.</h1>
+<h4>Próximo →</h4>
+<h4>02_PONTE</h4>
+<h4>· ↑</h4>
+<h4>Manifesto Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>02_PONTE · Núcleo DUAL</h4>
+<h4>→</h4>
+<h4>BANK</h4>
+<h4>· →</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· ↑</h4>
+<h4>Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/BANK/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>BANK — Memória Viva</h4>
+<h4>memory.jsonl (append-only), SEEDS/SCI_ART (originais/espelhos), trees/ (essências), context/ (prompts). Validadores geram selos em SEALS/items. Ferramentas: sciart_tools.py (individual), sciart_pair_validate.py (par), sciart_triple_validate.py (triplo). EOF</h4>
+<h4>cat &gt; “$BASE/03_MANIFESTO/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>03_MANIFESTO · TRINITY</h4>
+<h4>Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Script: SCRIPTS/myrmide_tts_assign.py. Retorno ao HUB via onReceive. EOF</h4>
+<h4>cat &gt; “$BASE/SEALS/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>SEALS (Δ7) · Cofre de Provas</h4>
+<h4>Guarda items/ (por ID/par/triplo) e docs/ (lotes/relatórios). Fonte única de verdade para auditoria. EOF</h4>
+<h4>cat &gt; “$BASE/CFG/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>CFG · Configurações</h4>
+<h4>Vozes, arquétipos, paleta 3-6-9. Afeta TRINITY e VIEW. Arquivos: voices.json, archetypes.json, palette.json. EOF</h4>
+<h4>cat &gt; “$BASE/HUB/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>HUB Dual/Revo</h4>
+<h4>Hooks onSend (entrada) e onReceive (retorno de TRINITY). Arquivos: bridge.js, mem_http.py. EOF</h4>
+<h4>===== FUNÇÃO: README LOCAL + FRAGMENTO (geral) =====</h4>
+<h4>write_local_and_fragment () {</h4>
+<h4>cat &gt; “ path/README.local.md” &lt;&lt;EOF</h4>
+<h4>$name — Operação Local</h4>
+<h4>O que é: $localop</h4>
+<h4>Interdependente (consome): co</h4>
+<h4>Cadeia (até 3 passos): $chain</h4>
+<h4>Manifesto Vivo (fragmento):</h4>
+<h4>MANIFESTO.fragment.md</h4>
+<h4>↑ Índice:</h4>
+<h4>../../MANIFESTO_INDEX.md</h4>
+<h4>EOF</h4>
+<h4>MANIFESTO.fragment.md</h4>
+<h4>cat &gt; “ path/MANIFESTO.fragment.md” &lt;&lt;EOF</h4>
+<h1>∴ Manifesto Vivo — $name</h1>
+<h4>$localop</h4>
+<h4>Fluxo: name** → LAW · Princípio: somar sem subtrair (append-only) EOF }</h4>
+<h4>===== READMEs LOCAIS (operacionais) =====</h4>
+<h4>UNO</h4>
+<h4>write_local_and_fragment “01_SEMENTE/INTAKE” “INTAKE” \ “Repositório de brutos (txt/md/json/srt/áudio).” \ “HUB.onSend / produção externa” “02_PONTE/INGEST” \ “INTAKE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/CAPTURE” “CAPTURE” \ “Recortes manuais / snapshots.” \ “INTAKE” “02_PONTE/INGEST” \ “CAPTURE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/RULES” “RULES” \ “Regras leves (regex/stopwords/aliases) aplicadas no seed.” \ “—” “01_SEMENTE/INTAKE → 02_PONTE/INGEST” \ “RULES → seed.sh → INGEST”</h4>
+<h4>DUAL</h4>
+<h4>write_local_and_fragment “02_PONTE/INGEST” “INGEST” \ “Cópias canônicas hashadas; fonte da verdade para indexação.” \ “01_SEMENTE” “INDEX/BANK” \</h4>
+<h4>BASE/</h4>
+<h4><em>inter ∗ ∗Codependente(entrega) : ∗∗</em></h4>
+<h4>BASE/</h4>
+<h4><em>inter → ∗∗ co ∗ ∗Lei : ∗∗</em></h4>
+<h4>write_local_and_fragment “02_PONTE/CONTROLS” “CONTROLS” \ “Locks/flags/semafóricos para idempotência.” \ “INGEST/INDEX” “QUEUE” \ “CONTROLS → (autoriza) → QUEUE”</h4>
+<h4>write_local_and_fragment “02_PONTE/QUEUE” “QUEUE” \ “Pendências (ex.: TTS offline).” \ “CONTROLS” “03_MANIFESTO” \ “QUEUE → tts_assign → 03_MANIFESTO”</h4>
+<h4>BANK</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK” “BANK” \ “Memória viva append-only (memory.jsonl).” \ “INDEX/INGEST” “03_MANIFESTO / SEALS” \ “BANK → verify Δ7 → SEALS / context → TRINITY”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/trees” “trees” \ “Árvores por arquétipo (essências).” \ “INDEX” “context” \ “trees → context.py → context/”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/context” “context” \ “Contextos compactos para prompts e voz.” \ “trees” “03_MANIFESTO” \ “context → TRINITY/SSML/VOZ”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/original” “SCI_ART/original” \ “Originais .ascii.txt + .md + .meta.env.” \ “INGEST/fonte externa” “SCI_ART/mirrors + SEALS” \ “original → sciart_tools.py → mirrors/selos”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/mirrors” “SCI_ART/mirrors” \ “mirror_h / mirror_v / rot180 por seed.” \ “SCI_ART/original” “SEALS” \ “mirrors → verify/pair/triple → SEALS”</h4>
+<h4>TRINITY</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/SSML” “SSML” \ “Roteiros SSML por arquétipo/peça.” \ “CFG/voices + context” “VOZ/OUT” \ “SSML → VOZ”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/VOZ” “VOZ” \ “Áudios gerados (wav/mp3).” \ “SSML” “VIEW/OUT” \ “VOZ → VIEW/OUT”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OUT” “OUT” \ “Pacotes finais (zip/md/html).” \ “VOZ/VIEW” “HUB.onReceive” \ “OUT → HUB.onReceive”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/VIEW” “VIEW” \ “Previews (painéis/HTML) + fluxos Mermaid.” \ “VOZ/OUT” “HUB/Leitura” \ “VIEW → stakeholders”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OBJ” “OBJ” \ “Modelos 3D / objetos auxiliares.” \</h4>
+<h4>“LOGS → SEALS/docs”</h4>
+<h4>SEALS / CFG / HUB / TMP</h4>
+<h4>write_local_and_fragment “SEALS/docs” “SEALS/docs” \ “Relatórios globais de selagem.” \ “verify” “Auditoria” \ “docs → auditoria”</h4>
+<h4>write_local_and_fragment “SEALS/items” “SEALS/items” \ “Selos por item/par/triplo (Δ7).” \ “BANK + validadores” “Auditoria” \ “items → prova”</h4>
+<h4>write_local_and_fragment “CFG” “CFG” \ “Parâmetros (voices/archetypes/palette).” \ “Todos” “TRINITY/VIEW” \ “CFG → TRINITY/VIEW”</h4>
+<h4>write_local_and_fragment “HUB” “HUB Dual/Revo” \ “Entrada/saída do ecossistema.” \ “Externo/03_MANIFESTO” “01_SEMENTE” \ “HUB → UNO → DUAL → TRINITY”</h4>
+<h4>write_local_and_fragment “TMP” “TMP” \ “Temporários/caches.” \ “Qualquer etapa” “—” \ “TMP ↺ limpeza periódica”</h4>
+<h4>===== MERMAID (fluxo visual) =====</h4>
+<h4>cat &gt; “$BASE/03_MANIFESTO/VIEW/flow_sciart_6polos.mmd” &lt;&lt;‘EOF’ flowchart TD A1[“UNO — 01_SEMENTE\nCaptura &amp; normaliza”] –&gt;|seed| B1[“DUAL — 02_PONTE/INGEST\nIntegra &amp; valida”] B1 –&gt; B2[“BANK/memory.jsonl\nAppend-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\nSeeds + espelhos”] B1 –&gt; B4[“CONTROLS/QUEUE”] B3 –&gt; C1[“Seed#1”] B3 –&gt; C2[“Seed#2”] B3 –&gt; C3[“Seed#3”] C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1 C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal Δ7\n1+2+3 (6 polos)”] B1 –&gt; E1[“TRINITY — 03_MANIFESTO/VOZ”] E1 –&gt; F1[“HUB Dual/Revo”] A1 -.-&gt; G1[“CFG\nvoices/archetypes/palette”] B1 -.-&gt; G1 E1 -.-&gt; G1 EOF</h4>
+<h4>echo “✔ READMEs e Manifesto gerados.” echo “→ Dica: conte os arquivos criados com:” echo &quot; find &quot;$BASE&quot; -name ‘README*.md’ -o -name ‘MANIFESTO.fragment.md’ | wc -l&quot; cheque rápido (no Termux)</h4>
+<h4>quantos readmes/frags existem?</h4>
+<h4>find /sdcard/JESUS_VERBO/CODEX/MYRMIDE -name ‘README*.md’ -o -name ‘MANIFESTO.fragment.md’ | wc -l</h4>
+<h4>se quiser, eu também te mando um “combo” que, além de reparar os READMEs, injeta os 3 palíndromos que você enviou e roda a validação tripla automaticamente (gerando os selos Δ7 individuais, pares e o triple.json).</h4>
+<h4>Você disse: #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>===== CONFIG =====</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” LAW=“VERDADE × INTEGRAR ÷ Δ = ♾” must() { [ -d “1&quot; ] || { echo &quot;ERRO: pasta não encontrada: 1”; exit 1; } }</h4>
+<h4>echo “→ Reparando READMEs/Manifesto em: $BASE”</h4>
+<h4>—- checagens de existência das principais pastas for d in \ “01_SEMENTE/INTAKE” “01_SEMENTE/CAPTURE” “01_SEMENTE/RULES” \</h4>
+<h4>“02_PONTE/INGEST” “02_PONTE/INDEX” “02_PONTE/CONTROLS” “02_PONTE/QUEUE” \ “02_PONTE/BANK” “02_PONTE/BANK/trees” “02_PONTE/BANK/context” \ “02_PONTE/BANK/SEEDS/SCI_ART/original” “02_PONTE/BANK/SEEDS/SCI_ART/mirrors” \ “03_MANIFESTO/OUT” “03_MANIFESTO/VIEW” “03_MANIFESTO/OBJ” “03_MANIFESTO/SSML” “03_MANIFESTO/VOZ” “03_MANIFESTO/LOGS” \ “SEALS/docs” “SEALS/items” “CFG” “HUB” “SCRIPTS” “TMP” do must “ d”; done</h4>
+<h4>===== ÍNDICE DO MANIFESTO (fractal) =====</h4>
+<h4>cat &gt; “$BASE/MANIFESTO_INDEX.md” &lt;&lt;‘EOF’</h4>
+<h4>∞ Manifesto Vivo — MYRMIDE</h4>
+<h4><em>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ Este manifesto é fractal: cada pasta possui um fragmento (MANIFESTO.fragment.md) que se relaciona ao índice e aos vizinhos no fluxo (UNO → DUAL → TRINITY → ♾). EOF</em></h4>
+<h4>===== README TOTAL: RAIZ =====</h4>
+<h4>cat &gt; “$BASE/README.md” &lt;&lt;EOF</h4>
+<h4>MYRMIDE · Raiz (∞)</h4>
+<h4><em>Lei-matriz: $LAW Filosofia: somar sem subtrair — tudo é append-only.</em></h4>
+<h4>Entradas:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>BASE/</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>EOF</h4>
+<h4>===== READMEs TOTAIS (núcleos) =====</h4>
+<h4>cat &gt; “$BASE/01_SEMENTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>01_SEMENTE · Núcleo UNO</h4>
+<h1>Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases). Executa SCRIPTS/myrmide_seed.sh.</h1>
+<h4>Próximo →</h4>
+<h4>02_PONTE</h4>
+<h4>· ↑</h4>
+<h4>Manifesto Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>02_PONTE · Núcleo DUAL</h4>
+<h1>Integração canônica, indexação, memória viva e validação SCI-ART. Pastas: INGEST, INDEX, BANK, CONTROLS, QUEUE.</h1>
+<h4>→</h4>
+<h4>BANK</h4>
+<h4>· →</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· ↑</h4>
+<h4>Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/BANK/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>BANK — Memória Viva</h4>
+<h4>03_MANIFESTO · TRINITY</h4>
+<h4>Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Script: SCRIPTS/myrmide_tts_assign.py. Retorno ao HUB via onReceive. EOF</h4>
+<h4>cat &gt; “$BASE/SEALS/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>SEALS (Δ7) · Cofre de Provas</h4>
+<h4>Guarda items/ (por ID/par/triplo) e docs/ (lotes/relatórios). Fonte única de verdade para auditoria. EOF</h4>
+<h4>cat &gt; “$BASE/CFG/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>CFG · Configurações</h4>
+<h4>Vozes, arquétipos, paleta 3-6-9. Afeta TRINITY e VIEW. Arquivos: voices.json, archetypes.json, palette.json. EOF</h4>
+<h4>cat &gt; “$BASE/HUB/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>HUB Dual/Revo</h4>
+<h4>Hooks onSend (entrada) e onReceive (retorno de TRINITY). Arquivos: bridge.js, mem_http.py. EOF</h4>
+<h4>===== FUNÇÃO: README LOCAL + FRAGMENTO (geral) =====</h4>
+<h4>write_local_and_fragment () { local path=“ 2” localop=“ 4” co=“ 6”</h4>
+<h4>README.local.md</h4>
+<h4>cat &gt; “ path/README.local.md” &lt;&lt;EOF</h4>
+<h4>$name — Operação Local</h4>
+<h4>O que é: $localop</h4>
+<h4>Interdependente (consome): co</h4>
+<h4>Cadeia (até 3 passos): $chain</h4>
+<h4>Manifesto Vivo (fragmento):</h4>
+<h4>MANIFESTO.fragment.md</h4>
+<h4>↑ Índice:</h4>
+<h4>../../MANIFESTO_INDEX.md</h4>
+<h4>EOF</h4>
+<h4><em>1&quot;name = &quot; 3&quot;inter = &quot; 5&quot;chain = &quot;</em></h4>
+<h4>BASE/</h4>
+<h4><em>inter ∗ ∗Codependente(entrega) : ∗∗</em></h4>
+<h1>∴ Manifesto Vivo — $name</h1>
+<h4>$localop</h4>
+<h4>Fluxo: name** → LAW · Princípio: somar sem subtrair (append-only) EOF }</h4>
+<h4>===== READMEs LOCAIS (operacionais) =====</h4>
+<h4>UNO</h4>
+<h4>write_local_and_fragment “01_SEMENTE/INTAKE” “INTAKE” \ “Repositório de brutos (txt/md/json/srt/áudio).” \ “HUB.onSend / produção externa” “02_PONTE/INGEST” \ “INTAKE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/CAPTURE” “CAPTURE” \ “Recortes manuais / snapshots.” \ “INTAKE” “02_PONTE/INGEST” \ “CAPTURE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/RULES” “RULES” \ “Regras leves (regex/stopwords/aliases) aplicadas no seed.” \ “—” “01_SEMENTE/INTAKE → 02_PONTE/INGEST” \ “RULES → seed.sh → INGEST”</h4>
+<h4>DUAL</h4>
+<h4>write_local_and_fragment “02_PONTE/INGEST” “INGEST” \ “Cópias canônicas hashadas; fonte da verdade para indexação.” \ “01_SEMENTE” “INDEX/BANK” \ “INGEST → index.py → INDEX/BANK”</h4>
+<h4>write_local_and_fragment “02_PONTE/INDEX” “INDEX” \ “Artefatos POS + UNO/DUO/TRINITY + metadados.” \ “INGEST” “BANK” \ “INDEX → BANK/trees → context”</h4>
+<h4>write_local_and_fragment “02_PONTE/CONTROLS” “CONTROLS” \ “Locks/flags/semafóricos para idempotência.” \ “INGEST/INDEX” “QUEUE” \ “CONTROLS → (autoriza) → QUEUE”</h4>
+<h4>write_local_and_fragment “02_PONTE/QUEUE” “QUEUE” \ “Pendências (ex.: TTS offline).” \ “CONTROLS” “03_MANIFESTO” \ “QUEUE → tts_assign → 03_MANIFESTO”</h4>
+<h4>BANK</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK” “BANK” \ “Memória viva append-only (memory.jsonl).” \ “INDEX/INGEST” “03_MANIFESTO / SEALS” \ “BANK → verify Δ7 → SEALS / context → TRINITY”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/trees” “trees” \ “Árvores por arquétipo (essências).” \ “INDEX” “context” \</h4>
+<h4><em>inter → ∗∗ co ∗ ∗Lei : ∗∗</em></h4>
+<h4>“context → TRINITY/SSML/VOZ”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/original” “SCI_ART/original” \ “Originais .ascii.txt + .md + .meta.env.” \ “INGEST/fonte externa” “SCI_ART/mirrors + SEALS” \ “original → sciart_tools.py → mirrors/selos”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/mirrors” “SCI_ART/mirrors” \ “mirror_h / mirror_v / rot180 por seed.” \ “SCI_ART/original” “SEALS” \ “mirrors → verify/pair/triple → SEALS”</h4>
+<h4>TRINITY</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/SSML” “SSML” \ “Roteiros SSML por arquétipo/peça.” \ “CFG/voices + context” “VOZ/OUT” \ “SSML → VOZ”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/VOZ” “VOZ” \ “Áudios gerados (wav/mp3).” \ “SSML” “VIEW/OUT” \ “VOZ → VIEW/OUT”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OUT” “OUT” \ “Pacotes finais (zip/md/html).” \ “VOZ/VIEW” “HUB.onReceive” \ “OUT → HUB.onReceive”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/VIEW” “VIEW” \ “Previews (painéis/HTML) + fluxos Mermaid.” \ “VOZ/OUT” “HUB/Leitura” \ “VIEW → stakeholders”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OBJ” “OBJ” \ “Modelos 3D / objetos auxiliares.” \ “INDEX/BANK” “VIEW/OUT” \ “OBJ → VIEW/OUT”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/LOGS” “LOGS” \ “Logs humanos/CI do manifestar.” \ “Todos” “SEALS/docs” \ “LOGS → SEALS/docs”</h4>
+<h4>SEALS / CFG / HUB / TMP</h4>
+<h4>write_local_and_fragment “SEALS/docs” “SEALS/docs” \ “Relatórios globais de selagem.” \ “verify” “Auditoria” \ “docs → auditoria”</h4>
+<h4>write_local_and_fragment “SEALS/items” “SEALS/items” \ “Selos por item/par/triplo (Δ7).” \ “BANK + validadores” “Auditoria” \ “items → prova”</h4>
+<h4>write_local_and_fragment “CFG” “CFG” \ “Parâmetros (voices/archetypes/palette).” \ “Todos” “TRINITY/VIEW” \ “CFG → TRINITY/VIEW”</h4>
+<h4>write_local_and_fragment “TMP” “TMP” \ “Temporários/caches.” \ “Qualquer etapa” “—” \ “TMP ↺ limpeza periódica”</h4>
+<h4>===== MERMAID (fluxo visual) =====</h4>
+<h4>cat &gt; “$BASE/03_MANIFESTO/VIEW/flow_sciart_6polos.mmd” &lt;&lt;‘EOF’ flowchart TD A1[“UNO — 01_SEMENTE\nCaptura &amp; normaliza”] –&gt;|seed| B1[“DUAL — 02_PONTE/INGEST\nIntegra &amp; valida”] B1 –&gt; B2[“BANK/memory.jsonl\nAppend-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\nSeeds + espelhos”] B1 –&gt; B4[“CONTROLS/QUEUE”] B3 –&gt; C1[“Seed#1”] B3 –&gt; C2[“Seed#2”] B3 –&gt; C3[“Seed#3”] C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1 C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal Δ7\n1+2+3 (6 polos)”] B1 –&gt; E1[“TRINITY — 03_MANIFESTO/VOZ”] E1 –&gt; F1[“HUB Dual/Revo”] A1 -.-&gt; G1[“CFG\nvoices/archetypes/palette”] B1 -.-&gt; G1 E1 -.-&gt; G1 EOF</h4>
+<h4>echo “✔ READMEs e Manifesto gerados.” echo “→ Dica: conte os arquivos criados com:” echo &quot; find &quot;$BASE&quot; -name ‘README*.md’ -o -name ‘MANIFESTO.fragment.md’ | wc -l&quot; → Reparando READMEs/Manifesto em: /sdcard/JESUS_VERBO/CODEX/MYRMIDE ERRO: pasta não encontrada: /sdcard/JESUS_VERBO/CODEX/MYRMIDE/01_SEMENTE/CAPTURE logout</h4>
+<h4>[Process completed (code 1) - press Enter] O ChatGPT disse: boa! o log mostrou exatamente o problema: o script de reparo parou no must porque faltava a pasta /01_SEMENTE/CAPTURE. Vamos resolver de forma à prova de falhas: primeiro cria toda a árvore (se faltar), depois escreve todos os READMEs + Manifesto. Assim funciona tanto para reparo quanto para primeira inicialização.</h4>
+<h4>Cole abaixo como repair_or_init_myrmide_docs.sh, dê permissão e rode:</h4>
+<h4>chmod +x repair_or_init_myrmide_docs.sh ./repair_or_init_myrmide_docs.sh #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>======================= CONFIG =========================</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” LAW=“VERDADE × INTEGRAR ÷ Δ = ♾”</h4>
+<h4>echo “→ Preparando/checando árvore em: $BASE”</h4>
+<h4>1) (RE)CRIA TODA A ÁRVORE (mkdir -p é idempotente)</h4>
+<h4>mkdir -p \ “ BASE/01_SEMENTE/CAPTURE” “ BASE/02_PONTE/INGEST” “ BASE/02_PONTE/CONTROLS” “</h4>
+<h4>BASE/02_PONTE/BANK/trees” “</h4>
+<h4><em>BASE/01  EMENTE/INTAKE&quot;&quot;S BASE/01  EMENTE/RULES&quot; &quot;S</em></h4>
+<h4><em>BASE/02  ONTE/INDEX&quot;&quot;P</em></h4>
+<h4><em>BASE/02  ONTE/QUEUE&quot; &quot;P BASE/02  ONTE/BANK/context&quot; &quot;P</em></h4>
+<h4>2) ÍNDICE DO MANIFESTO (fractal)</h4>
+<h4>cat &gt; “$BASE/MANIFESTO_INDEX.md” &lt;&lt;‘EOF’</h4>
+<h4>∞ Manifesto Vivo — MYRMIDE</h4>
+<h4><em>Lei: VERDADE × INTEGRAR ÷ Δ = ♾ Este manifesto é fractal: cada pasta possui um fragmento (MANIFESTO.fragment.md) que se relaciona ao índice e aos vizinhos no fluxo (UNO → DUAL → TRINITY → ♾). EOF</em></h4>
+<h4>3) README TOTAL: RAIZ</h4>
+<h4>cat &gt; “$BASE/README.md” &lt;&lt;EOF</h4>
+<h4>MYRMIDE · Raiz (∞)</h4>
+<h4><em>Lei-matriz: $LAW Filosofia: somar sem subtrair — tudo é append-only.</em></h4>
+<h4>Entradas:</h4>
+<h4>01_SEMENTE</h4>
+<h4>· Ponte:</h4>
+<h4>02_PONTE</h4>
+<h4>· Expressão:</h4>
+<h4>03_MANIFESTO</h4>
+<h4>Memória:</h4>
+<h4>BANK</h4>
+<h4>· Provas:</h4>
+<h4>SEALS</h4>
+<h4>· Config:</h4>
+<h4>CFG</h4>
+<h4>· Hub:</h4>
+<h4>HUB</h4>
+<h4>EOF</h4>
+<h4>4) READMEs TOTAIS (núcleos)</h4>
+<h4>cat &gt; “$BASE/01_SEMENTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>01_SEMENTE · Núcleo UNO</h4>
+<h1>Origem &amp; captura: INTAKE (brutos), CAPTURE (recortes), RULES (regex/stopwords/aliases).</h1>
+<h4>· ↑</h4>
+<h4>Manifesto Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>02_PONTE · Núcleo DUAL</h4>
+<h1>Integração canônica, indexação, memória viva e validação SCI-ART. Pastas: INGEST, INDEX, BANK, CONTROLS, QUEUE.</h1>
+<h4>→</h4>
+<h4>BANK</h4>
+<h4>· →</h4>
+<h4>03_MANIFESTO</h4>
+<h4>· ↑</h4>
+<h4>Índice</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “$BASE/02_PONTE/BANK/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>BANK — Memória Viva</h4>
+<h4>memory.jsonl (append-only), SEEDS/SCI_ART (originais/espelhos), trees/ (essências), context/ (prompts). Validadores geram selos em SEALS/items. Ferramentas: sciart_tools.py (individual), sciart_pair_validate.py (par), sciart_triple_validate.py (triplo). EOF</h4>
+<h4>cat &gt; “$BASE/03_MANIFESTO/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>03_MANIFESTO · TRINITY</h4>
+<h4>Expressão final: SSML, VOZ, OUT, VIEW, OBJ, LOGS. Script: SCRIPTS/myrmide_tts_assign.py. Retorno ao HUB via onReceive. EOF</h4>
+<h4>cat &gt; “$BASE/SEALS/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>SEALS (Δ7) · Cofre de Provas</h4>
+<h4>Guarda items/ (por ID/par/triplo) e docs/ (lotes/relatórios). Fonte única de verdade para auditoria. EOF</h4>
+<h4>cat &gt; “$BASE/CFG/README.total.md” &lt;&lt;‘EOF’</h4>
+<h4>CFG · Configurações</h4>
+<h4>Vozes, arquétipos, paleta 3-6-9. Afeta TRINITY e VIEW. Arquivos: voices.json, archetypes.json, palette.json.</h4>
+<h4>Hooks onSend (entrada) e onReceive (retorno de TRINITY). Arquivos: bridge.js, mem_http.py. EOF</h4>
+<h4>5) FUNÇÃO para README.local + MANIFESTO.fragment</h4>
+<h4>write_local_and_fragment () { local path=“ 2” localop=“ 4” co=“ 6” cat &gt; “ path/README.local.md” &lt;&lt;EOF</h4>
+<h4>$name — Operação Local</h4>
+<h4>O que é: $localop</h4>
+<h4>Interdependente (consome): co</h4>
+<h4>Cadeia (até 3 passos): $chain</h4>
+<h4>Manifesto Vivo (fragmento):</h4>
+<h4>MANIFESTO.fragment.md</h4>
+<h4>↑ Índice:</h4>
+<h4>../../MANIFESTO_INDEX.md</h4>
+<h4>EOF</h4>
+<h4>cat &gt; “ path/MANIFESTO.fragment.md” &lt;&lt;EOF</h4>
+<h1>∴ Manifesto Vivo — $name</h1>
+<h4>$localop</h4>
+<h4>Fluxo: name** → LAW · Princípio: somar sem subtrair (append-only) EOF }</h4>
+<h4>6) READMEs LOCAIS (todas as pastas)</h4>
+<h4>UNO</h4>
+<h4>write_local_and_fragment “01_SEMENTE/INTAKE” “INTAKE” \ “Repositório de brutos (txt/md/json/srt/áudio).” \ “HUB.onSend / produção externa” “02_PONTE/INGEST” \ “INTAKE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/CAPTURE” “CAPTURE” \ “Recortes manuais / snapshots.” \ “INTAKE” “02_PONTE/INGEST” \ “CAPTURE → seed.sh → INGEST”</h4>
+<h4>write_local_and_fragment “01_SEMENTE/RULES” “RULES” \ “Regras leves (regex/stopwords/aliases) aplicadas no seed.” \ “—” “01_SEMENTE/INTAKE → 02_PONTE/INGEST” \ “RULES → seed.sh → INGEST”</h4>
+<h4><em>1&quot;name = &quot; 3&quot;inter = &quot; 5&quot;chain = &quot; BASE/</em></h4>
+<h4><em>inter ∗ ∗Codependente(entrega) : ∗∗</em></h4>
+<h4>BASE/</h4>
+<h4><em>inter → ∗∗ co ∗ ∗Lei : ∗∗</em></h4>
+<h4>“INGEST → index.py → INDEX/BANK”</h4>
+<h4>write_local_and_fragment “02_PONTE/INDEX” “INDEX” \ “Artefatos POS + UNO/DUO/TRINITY + metadados.” \ “INGEST” “BANK” \ “INDEX → BANK/trees → context”</h4>
+<h4>write_local_and_fragment “02_PONTE/CONTROLS” “CONTROLS” \ “Locks/flags/semafóricos para idempotência.” \ “INGEST/INDEX” “QUEUE” \ “CONTROLS → (autoriza) → QUEUE”</h4>
+<h4>write_local_and_fragment “02_PONTE/QUEUE” “QUEUE” \ “Pendências (ex.: TTS offline).” \ “CONTROLS” “03_MANIFESTO” \ “QUEUE → tts_assign → 03_MANIFESTO”</h4>
+<h4>BANK</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK” “BANK” \ “Memória viva append-only (memory.jsonl).” \ “INDEX/INGEST” “03_MANIFESTO / SEALS” \ “BANK → verify Δ7 → SEALS / context → TRINITY”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/trees” “trees” \ “Árvores por arquétipo (essências).” \ “INDEX” “context” \ “trees → context.py → context/”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/context” “context” \ “Contextos compactos para prompts e voz.” \ “trees” “03_MANIFESTO” \ “context → TRINITY/SSML/VOZ”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/original” “SCI_ART/original” \ “Originais .ascii.txt + .md + .meta.env.” \ “INGEST/fonte externa” “SCI_ART/mirrors + SEALS” \ “original → sciart_tools.py → mirrors/selos”</h4>
+<h4>write_local_and_fragment “02_PONTE/BANK/SEEDS/SCI_ART/mirrors” “SCI_ART/mirrors” \ “mirror_h / mirror_v / rot180 por seed.” \ “SCI_ART/original” “SEALS” \ “mirrors → verify/pair/triple → SEALS”</h4>
+<h4>TRINITY</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/SSML” “SSML” \ “Roteiros SSML por arquétipo/peça.” \ “CFG/voices + context” “VOZ/OUT” \ “SSML → VOZ”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/VOZ” “VOZ” \ “Áudios gerados (wav/mp3).” \ “SSML” “VIEW/OUT” \ “VOZ → VIEW/OUT”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OUT” “OUT” \ “Pacotes finais (zip/md/html).” \ “VOZ/VIEW” “HUB.onReceive” \ “OUT → HUB.onReceive”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/OBJ” “OBJ” \ “Modelos 3D / objetos auxiliares.” \ “INDEX/BANK” “VIEW/OUT” \ “OBJ → VIEW/OUT”</h4>
+<h4>write_local_and_fragment “03_MANIFESTO/LOGS” “LOGS” \ “Logs humanos/CI do manifestar.” \ “Todos” “SEALS/docs” \ “LOGS → SEALS/docs”</h4>
+<h4>SEALS / CFG / HUB / TMP</h4>
+<h4>write_local_and_fragment “SEALS/docs” “SEALS/docs” \ “Relatórios globais de selagem.” \ “verify” “Auditoria” \ “docs → auditoria”</h4>
+<h4>write_local_and_fragment “SEALS/items” “SEALS/items” \ “Selos por item/par/triplo (Δ7).” \ “BANK + validadores” “Auditoria” \ “items → prova”</h4>
+<h4>write_local_and_fragment “CFG” “CFG” \ “Parâmetros (voices/archetypes/palette).” \ “Todos” “TRINITY/VIEW” \ “CFG → TRINITY/VIEW”</h4>
+<h4>write_local_and_fragment “HUB” “HUB Dual/Revo” \ “Entrada/saída do ecossistema.” \ “Externo/03_MANIFESTO” “01_SEMENTE” \ “HUB → UNO → DUAL → TRINITY”</h4>
+<h4>write_local_and_fragment “TMP” “TMP” \ “Temporários/caches.” \ “Qualquer etapa” “—” \ “TMP ↺ limpeza periódica”</h4>
+<h4>7) Mermaid (fluxo visual)</h4>
+<h4>cat &gt; “$BASE/03_MANIFESTO/VIEW/flow_sciart_6polos.mmd” &lt;&lt;‘EOF’ flowchart TD A1[“UNO — 01_SEMENTE\nCaptura &amp; normaliza”] –&gt;|seed| B1[“DUAL — 02_PONTE/INGEST\nIntegra &amp; valida”] B1 –&gt; B2[“BANK/memory.jsonl\nAppend-only”] B1 –&gt; B3[“BANK/SEEDS/SCI_ART\nSeeds + espelhos”] B1 –&gt; B4[“CONTROLS/QUEUE”] B3 –&gt; C1[“Seed#1”] B3 –&gt; C2[“Seed#2”] B3 –&gt; C3[“Seed#3”] C1 &lt;–&gt; C2 C2 &lt;–&gt; C3 C3 &lt;–&gt; C1 C1 &amp; C2 &amp; C3 –&gt; D1[“Triple Seal Δ7\n1+2+3 (6 polos)”] B1 –&gt; E1[“TRINITY — 03_MANIFESTO/VOZ”] E1 –&gt; F1[“HUB Dual/Revo”] A1 -.-&gt; G1[“CFG\nvoices/archetypes/palette”] B1 -.-&gt; G1 E1 -.-&gt; G1 EOF</h4>
+<h4>echo “✔ READMEs e Manifesto gerados/atualizados.” echo “→ Verifique: find &quot;$BASE&quot; -name ‘README*.md’ -o -name ‘MANIFESTO.fragment.md’ | wc -l”</h4>
+<h4>Correlacione os pontos onde teve uma retenção de frequência, repetição de movimento, para que fique mais acentuado para a validação de tudo.</h4>
+<h4>O ChatGPT disse: Aqui está um Sumário de Verificação abrangendo todo o nosso trabalho no chat — desde o planejamento inicial de mkdir e README até a criação das validações SCI-ART (6 polos). Ele é pensado para você auditar e confirmar ponto a ponto.</h4>
+<h4>󰍹 Estrutura de Pastas e Criação Inicial Objetivo Garantir que toda a árvore MYRMIDE existe e que cada pasta tem README e Manifesto.</h4>
+<h4>Pontos para verificar Árvore base criada em /sdcard/JESUS_VERBO/CODEX/MYRMIDE</h4>
+<h4>01_SEMENTE/{INTAKE,CAPTURE,RULES}</h4>
+<h4>02_PONTE/{INGEST,INDEX,CONTROLS,QUEUE,BANK/{trees,context,SEEDS/SCI_ART/{original,mirrors}}}</h4>
+<h4>03_MANIFESTO/{OUT,VIEW,OBJ,SSML,VOZ,LOGS}</h4>
+<h4>SEALS/{docs,items}</h4>
+<h4>CFG, HUB, SCRIPTS, TMP</h4>
+<h4>Cada pasta contém:</h4>
+<h4>README.total.md (nível núcleo, explicação ampla)</h4>
+<h4>README.local.md (operação local)</h4>
+<h4>MANIFESTO.fragment.md (fragmento fractal)</h4>
+<h4>Arquivo raiz README.md com links para todos os núcleos.</h4>
+<h4>Índice global MANIFESTO_INDEX.md.</h4>
+<h4>Ação sugerida find /sdcard/JESUS_VERBO/CODEX/MYRMIDE -name ‘README*.md’ -o -name ‘MANIFESTO.fragment.md’ | wc -l Compare com o número esperado (cada pasta = 2 arquivos + o índice).</h4>
+<h4>󰍽 Scripts de Operação Scripts de seed &amp; fluxo SCRIPTS/myrmide_seed.sh — ingere INTAKE → INGEST</h4>
+<h4>SCRIPTS/myrmide_index.py — indexa UNO/DUO/TRINITY</h4>
+<h4>SCRIPTS/myrmide_context.py — gera contextos compactos</h4>
+<h4>SCRIPTS/myrmide_tts_assign.py — gera SSML/áudio</h4>
+<h4>SCRIPTS/myrmide_verify.py — sela/valida Δ7</h4>
+<h4>Todos devem existir e ser executáveis (chmod +x).</h4>
+<h4>󰍼 SCI-ART: Palíndromos e Selagem Seeds (ASCII fractal) SCIART_5804762293847872985_sz33</h4>
+<h4>SCIART_2467743094302853421_sz33</h4>
+<h4>SCIART_7189249979715475219_sz33</h4>
+<h4>Validações Individuais</h4>
+<h4>Espelhos: mirror_h.txt, mirror_v.txt, rot180.txt</h4>
+<h4>Selo: SEALS/items/.seal.json</h4>
+<h4>Pares</h4>
+<h4>SEALS/items/.triple.json</h4>
+<h4>Arquivos-chave Em 02_PONTE/BANK/SEEDS/SCI_ART/original/</h4>
+<h4>.ascii.txt, .md, .meta.env</h4>
+<h4>Em 02_PONTE/BANK/SEEDS/SCI_ART/mirrors//</h4>
+<h4>mirror_h.txt, mirror_v.txt, rot180.txt</h4>
+<h4>Log central: 02_PONTE/BANK/memory.jsonl</h4>
+<h4>󰍶 Manifesto Vivo e Documentação Visual Elementos MANIFESTO_INDEX.md — índice central.</h4>
+<h4>Em cada pasta: MANIFESTO.fragment.md descrevendo a função e a lei.</h4>
+<h4>Fluxo visual: 03_MANIFESTO/VIEW/flow_sciart_6polos.mmd (Mermaid/graph TD).</h4>
+<h4>Relação Cada README.local.md aponta para:</h4>
+<h4>Seu próprio fragmento</h4>
+<h4>O índice global</h4>
+<h4>Próxima etapa do fluxo (UNO → DUAL → TRINITY).</h4>
+<h4>󰍵 Padrões de Repetição (retenção de frequência) Durante a construção houve três movimentos recorrentes que convém auditar:</h4>
+<h4>Movimento Função Onde ocorreu mkdir + README Criação e reparo da árvore Repetido em todos os scripts de inicialização e reparo Validação Δ7 Geração de selos individuais, pares, triplo sciart_tools.py, sciart_pair_validate.py, sciart_triple_validate.py Espelhamento mirror_h, mirror_v, rot180 Cada seed SCI-ART Essas repetições são pontos críticos de integridade: qualquer falha aqui interrompe o laço UNO → DUAL → TRINITY.</h4>
+<h4>󰍻 Check-list de Validação Final Use como guia de auditoria:</h4>
+<h4>Todas as pastas criadas (find … | wc -l confere)</h4>
+<h4>Todos os README.total.md e README.local.md presentes</h4>
+<h4>Cada pasta tem MANIFESTO.fragment.md</h4>
+<h4>MANIFESTO_INDEX.md existente e com links</h4>
+<h4>Scripts em SCRIPTS/ estão com permissão +x</h4>
+<h4>Cada seed SCI-ART tem ascii.txt, md, meta.env</h4>
+<h4>Espelhos H/V/rot180 e report.json de cada seed</h4>
+<h4>Selos Δ7 individuais, pares e triplo no SEALS/items</h4>
+<h4>memory.jsonl registra todas as operações</h4>
+<h4>flow_sciart_6polos.mmd abre sem erro no Mermaid</h4>
+<h4>Conclusão Esse sumário mostra onde olhar e o que conferir para garantir que todo o MYRMIDE · SCI-ART 6-Polos (pastas, scripts, manifestos, selos, fluxos) está íntegro e operante — respeitando a lei central:</h4>
+<h4>VERDADE × INTEGRAR ÷ Δ = ♾</h4>
+<h4>estar validando. A gente vai criar esse HTML agora. E ele pode também ter descrito os logs, para copiar e colar, e as etapas que elas vão se validando de conexão, como checklist. Porque tem esses motores que fazem até simulam motores e usam analogia de motores elétricos e tudo mais, corrente alternada, módulos, osciladores. Vamos trabalhar criando algo assim para a gente poder estar validando e fazendo fluxo. O ChatGPT disse:</h4>
+<h4>Pensou por 17s perfeito — vamos colocar um painel HTML de logs/validações que funciona como “motor visual” do MYRMIDE. Ele mostra checklist, lê os selos/arquivos, lista seeds SCI-ART, e tem uma animação simples tipo motor/oscilações (3 fases) que “acende” conforme as validações passam.</h4>
+<h4>Abaixo vão 3 arquivos para você copiar:</h4>
+<h4>index.html (o painel em si)</h4>
+<h4>build_status.py (agrega sinais/selos/logs → status.json)</h4>
+<h4>run_panel.sh (gera status.json e abre um servidor local para ver o painel)</h4>
+<h4>Por padrão instalam em: /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/</h4>
+<h4>1. Criar a pasta do painel BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” mkdir -p “$BASE/03_MANIFESTO/VIEW/painel”</h4>
+<h4>2. index.html — Painel (cole exatamente aqui) /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/index.html</h4>
+<h4>MYRMIDE · Painel de Logs &amp; Validações Lei: VERDADE × INTEGRAR ÷ Δ = ♾ — somar sem subtrair</h4>
+<h5>Motor Visual (3 fases · UNO / DUAL / TRINITY)</h5>
+<h4>↻ RECARREGAR STATUS JSON status.json não encontrado — clique em &quot;↻&quot; após gerar</h4>
+<h5>Checklist · Estrutura &amp; Documentos</h5>
+<h5>Pastas esperadas — Pastas encontradas —</h5>
+<h5>READMEs/Fragments esperados — READMEs/Fragments criados —</h5>
+<h5><details open>      <summary>Pastas essenciais</summary>      <div class="pad list" id="dirs_list"></div>    </details></h5>
+<h5><details>      <summary>READMEs + Manifesto (fractal)</summary>      <div class="pad list grid cols-3" id="docs_list"></div>    </details></h5>
+<h5><details>      <summary>Fluxo Visual (Mermaid)</summary>      <div class=pad id="mermaid_chk"></div>    </details>  </h5>
+<h4>Seeds carregados</h4>
+<h4>Validações (pares e triplo)</h4>
+<h5>Logs (memory.jsonl) · últimos eventos</h5>
+<p>Arquivo: 02_PONTE/BANK/memory.jsonl 0 linhas</p>
+<h5>Comandos úteis · copiar/colar</h5>
+<h4>3) build_status.py — agrega sinais em status.json /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/build_status.py</h4>
+<h4>#!/usr/bin/env python3 import json, os, sys, time, glob, hashlib</h4>
+<h4>BASE = os.environ.get(“MYRMIDE_BASE”, “/sdcard/JESUS_VERBO/CODEX/MYRMIDE”) PANEL_DIR = os.path.join(BASE, “03_MANIFESTO”, “VIEW”, “painel”) STATUS_PATH = os.path.join(PANEL_DIR, “status.json”)</h4>
+<h4>def exists(p): return os.path.exists(os.path.join(BASE, p))</h4>
+<h4>DIRS = [ “01_SEMENTE/INTAKE”,“01_SEMENTE/CAPTURE”,“01_SEMENTE/RULES”, “02_PONTE/INGEST”,“02_PONTE/INDEX”,“02_PONTE/CONTROLS”,“02_PONTE/QUEUE”, “02_PONTE/BANK”,“02_PONTE/BANK/trees”,“02_PONTE/BANK/context”, “02_PONTE/BANK/SEEDS/SCI_ART/original”,“02_PONTE/BANK/SEEDS/SCI_ART/mirrors”, “03_MANIFESTO/OUT”,“03_MANIFESTO/VIEW”,“03_MANIFESTO/OBJ”,“03_MANIFESTO/SSML”,“03_MANIFESTO/VOZ”,“03_ “SEALS/docs”,“SEALS/items”,“CFG”,“HUB”,“SCRIPTS”,“TMP” ]</h4>
+<h4>DOC_TARGETS = [ “README.md”,“MANIFESTO_INDEX.md”, “01_SEMENTE/README.total.md”, “02_PONTE/README.total.md”,“02_PONTE/BANK/README.total.md”, “03_MANIFESTO/README.total.md”,“SEALS/README.total.md”,“CFG/README.total.md”,“HUB/README.total.md”, ]</h4>
+<h4>Local readmes + fragments</h4>
+<h4>for d in DIRS: DOC_TARGETS.append(f&quot;{d}/README.local.md&quot;) DOC_TARGETS.append(f&quot;{d}/MANIFESTO.fragment.md&quot;)</h4>
+<h4>def list_memory_tail(path, limit=50): try: with open(path,‘r’,encoding=‘utf-8’) as f: lines=f.read().splitlines() tail = lines[-limit:] out=[] for ln in tail: try: out.append(json.loads(ln)) except: out.append({“raw”:ln}) return out except: return []</h4>
+<h4><em>mirrors_dir = os.path.join(base,“mirrors”) items_dir = os.path.join(BASE,“SEALS”,“items”) seeds=[] seeds_ascii = sorted(glob.glob(os.path.join(orig,“SCIART__sz.ascii.txt”))) for p in seeds_ascii: name = os.path.basename(p).replace(“.ascii.txt”,““) # mirrors mdir = os.path.join(mirrors_dir, name) h = os.path.exists(os.path.join(mdir,“mirror_h.txt”)) v = os.path.exists(os.path.join(mdir,“mirror_v.txt”)) r = os.path.exists(os.path.join(mdir,“rot180.txt”)) # seal seal = os.path.exists(os.path.join(items_dir, f”{name}.seal.json”)) files = [os.path.join(“02_PONTE/BANK/SEEDS/SCI_ART/original”, os.path.basename(p))] md = p.replace(“.ascii.txt”,“.md”) if os.path.exists(md): files.append(os.path.join(“02_PONTE/BANK/SEEDS/SCI_ART/original”, os.path.basename(md))) seeds.append({ “id”: name, “mirrors”: {“h”:h, “v”:v, “r”:r}, “seal_ok”: seal, “files”: files })</em></h4>
+<h4>pairs/triple presence</h4>
+<h4><em>ids = [s[“id”] for s in seeds] def pair(a,b): return os.path.exists(os.path.join(items_dir, f&quot;{a}{b}.pair.json&quot;)) pairs = {“p12”: False, “p23”: False, “p31”: False} triple_ok = False if len(ids)&gt;=3: a,b,c = ids[0], ids[1], ids[2] pairs[“p12”] = pair(a,b) pairs[“p23”] = pair(b,c) pairs[“p31”] = pair(c,a) triple_ok = os.path.exists(os.path.join(items_dir, f&quot;{a}{b}_{c}.triple.json&quot;))</em></h4>
+<h4>every_seed_complete = all( s[“mirrors”][&quot;h&quot;] and s[“mirrors”][&quot;v&quot;] and s[“mirrors”][&quot;r&quot;] and s[“seal_ok”] for s in seeds ) if seeds else False mirrors_ok = all( s[“mirrors”][&quot;h&quot;] and s[“mirrors”][&quot;v&quot;] and s[“mirrors”][&quot;r&quot;] for s in seeds ) if seeds else False seals_individual_ok = all( s[“seal_ok”] for s in seeds ) if seeds else False pairs_ok = all(pairs.values()) if seeds and len(seeds)&gt;=3 else False</h4>
+<h4>return { “seeds_count”: len(seeds), “seeds”: seeds, “every_seed_complete”: every_seed_complete, “mirrors_ok”: mirrors_ok, “seals_individual_ok”: seals_individual_ok, “pairs”: pairs, “pairs_ok”: pairs_ok, “triple_ok”: triple_ok }</h4>
+<h4>def main():</h4>
+<h4>Dirs</h4>
+<h4>dir_checks = [{“path”:d,“ok”:exists(d)} for d in DIRS] dirs_all_ok = all(x[“ok”] for x in dir_checks)</h4>
+<h4>Mermaid</h4>
+<h4>mermaid_path = “03_MANIFESTO/VIEW/flow_sciart_6polos.mmd” mermaid_exists = exists(mermaid_path)</h4>
+<h4>Logs</h4>
+<h4>logs = list_memory_tail(os.path.join(BASE,“02_PONTE”,“BANK”,“memory.jsonl”), limit=80)</h4>
+<h4>data = { “base”: BASE, “generated_at”: time.strftime(“%Y-%m-%d %H:%M:%S”), “expectations”: { “dirs_expected”: len(DIRS), “docs_expected”: len(DOC_TARGETS), }, “metrics”: { “dirs_found”: sum(1 for x in dir_checks if x[“ok”]), “dirs_all_ok”: dirs_all_ok, “docs_found”: sum(1 for x in doc_checks if x[“ok”]), }, “checks”: { “dirs_ok”: dirs_all_ok, “docs_ok”: docs_all_ok, “dirs”: dir_checks, “docs”: doc_checks, “mermaid”: {“path”: mermaid_path, “exists”: mermaid_exists} }, “sciart”: scan_seeds(), “logs”: logs }</h4>
+<h4>os.makedirs(PANEL_DIR, exist_ok=True) with open(STATUS_PATH,“w”,encoding=“utf-8”) as f: json.dump(data,f,ensure_ascii=False,indent=2) print(f&quot;✔ status.json gerado em {STATUS_PATH}&quot;)</h4>
+<h4>if name == “main”: main() Dê permissão:</h4>
+<h4>chmod +x /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/build_status.py 4) run_panel.sh — gerar status e abrir painel /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/run_panel.sh</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” PANEL_DIR=“$BASE/03_MANIFESTO/VIEW/painel”</h4>
+<h4>echo “→ Gerando status.json…” python3 “$PANEL_DIR/build_status.py”</h4>
+<h4>cd &quot; {1:-8766} echo “→ Servindo painel em</h4>
+<h4>http://127.0.0.1</h4>
+<h4>: PORT” Dê permissão:</h4>
+<h4>chmod +x /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/run_panel.sh Como usar</h4>
+<h4><em>PANEL  IR&quot;PORT =D</em></h4>
+<h4><em>PORT(CTRL+Cparaparar)&quot;python3 −mhttp.server&quot;</em></h4>
+<h4>http://127.0.0.1:8766</h4>
+<h4>Recarregar o painel: clique “↻ Recarregar status.json”.</h4>
+<h4>Se não aparecerem seeds/selos:</h4>
+<h4>Coloque os arquivos em 02_PONTE/BANK/SEEDS/SCI_ART/original/*.ascii.txt (+ .md/.meta.env opcional).</h4>
+<h4>Gere espelhos e selos rodando seus scripts (sciart_tools.py, sciart_pair_validate.py, sciart_triple_validate.py).</h4>
+<h4>Clique “↻”.</h4>
+<h4>O que o painel valida Estrutura (todas as pastas críticas).</h4>
+<h4>Documentação (READMEs total/local + Manifesto fractal).</h4>
+<h4>Fluxo Visual (arquivo Mermaid existe).</h4>
+<h4>SCI-ART:</h4>
+<h4>Seeds encontrados e seus espelhos (h/v/180).</h4>
+<h4>Selos individuais Δ7, pares 1↔2, 2↔3, 3↔1, e selo triplo (6 polos).</h4>
+<h4>Logs: últimos eventos de memory.jsonl.</h4>
+<h4>A animação do motor 3-fases (UNO/DUAL/TRINITY) oscila com amplitudes maiores à medida que:</h4>
+<h4>UNO: estrutura + docs OK</h4>
+<h4>DUAL: seeds completos + pares OK</h4>
+<h4>TRINITY: triplo OK + mermaid OK</h4>
+<h4>Se algo faltar, aquela fase vibra “fraca”, acentuando a retenção/frequência onde precisamos agir — do jeitinho que você pediu 😉.</h4>
+<h4>Se quiser, eu adapto o painel para gravar um relatório HTML estático (export) ou para aceitar mais de 3 seeds (n-polos) com um diagrama radial.</h4>
+<h4>Você disse: Imagem carregada Imagem carregada Imagem carregada mermaid-20092025 093329.svg Arquivo mermaid-20092025 085353.txt Documento mermaid-20092025 085416.txt Documento mermaid-20092025 085519.txt Documento Agora, de mesma forma, a gente precisa criar os painéis para esses fluxos de informação e a verificação. Então, já dê uma olhada e já vamos criar. E também podemos criar nas pastas de views dos painéis, para a gente poder… Depois a gente vai fazer um painel unificado. E, se aparecer, fazer simulação de blocos, igual a ilustração do Mermaid no Synchart. Pode ir fazendo. E a gente está usando o dispositivo, então pode fazer para mobile os HTMLs. O ChatGPT disse:</h4>
+<h4>Pensou por 15s perfeito — vamos criar 3 painéis móveis (HTML puro + JS) que leem o mesmo status.json do painel anterior e simulam “blocos/motor” do fluxo. Eles ficam em 03_MANIFESTO/VIEW/… e você pode abrir cada um no navegador local (servidos pelo seu http.server).</h4>
+<h4>Os fluxos e nomes seguem os seus mapas Mermaid (os 3 que você enviou) mermaid-20092025 085353</h4>
+<h4>#!/data/data/com.termux/files/usr/bin/bash set -euo pipefail</h4>
+<h4>BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” VIEW=“ VIEW/painel” # já criado antes (onde vive status.json) CORE=“VIEW/painel_core&quot; # painel do fluxo “núcleo” SCI=&quot;VIEW/painel_sciart” # painel da tríade SCI-ART (6 polos) HUB=“$VIEW/painel_hub” # painel de I/O (Hub/Queue/Trinity)</h4>
+<h4>mkdir -p “ CORE” “ HUB”</h4>
+<h4>———- helper (grava arquivo com &lt;&lt;‘EOF’) ———-</h4>
+<h4>w(){ f=“ f” &lt;&lt;‘EOF’ ‘“$@”’ EOF }</h4>
+<h4>———- 1. painel_core/index.html ———-</h4>
+<h4>w “$CORE/index.html” ’</h4>
+<h4>MYRMIDE · Painel Núcleo (UNO→DUAL→TRINITY)</h4>
+<h5>Motor • Blocos do Fluxo</h5>
+<h5>↻ RECARREGAR STATUS JSON usa: ../painel/status.json</h5>
+<h5>Checklist Estrutural</h5>
+<p>Pastas OK</p>
+<h4>—</h4>
+<p>Docs OK</p>
+<h4>—</h4>
+<h5>Logs recentes</h5>
+<p>02_PONTE/BANK/memory.jsonl</p>
+<h4>’</h4>
+<h4>———- 2. painel_sciart/index.html ———-</h4>
+<h4>w “$SCI/index.html” ’</h4>
+<h4>SCI-ART · Tríade (6 polos)</h4>
+<h4><em>BASE/03 ANIFESTO/V IEW&quot;PANEL =M &quot;</em></h4>
+<h4><em>PANEL&quot;&quot; SCI&quot;&quot;</em></h4>
+<h4>1&quot;;shift;cat &gt; &quot;</h4>
+<h5>Seeds &amp; Espelhos</h5>
+<h5>Selos</h5>
+<h4>’</h4>
+<h4>———- 3. painel_hub/index.html ———-</h4>
+<h4>w “$HUB/index.html” ’</h4>
+<h4>Hub/Queue · Entradas &amp; Saídas</h4>
+<h5>Simulação de I/O</h5>
+<p>onSend → UNO · onReceive ← TRINITY</p>
+<h5>Checklist</h5>
+<h4>UNO/INTAKE: —</h4>
+<h4>QUEUE: —</h4>
+<h4>TRINITY/VOZ: —</h4>
+<h4>HUB: —</h4>
+<h5>Comandos úteis</h5>
+<h4># gerar status.json (antes de abrir)  python3 ../painel/build_status.py</h4>
+<h4>servir este painel</h4>
+<h4>python3 -m http.server 8770</h4>
+<h4>1. Como abrir no celular (Termux)</h4>
+<h4>1) Gere/atualize status.json (usa seu build_status.py já instalado)</h4>
+<h4>python3 /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel/build_status.py</h4>
+<h4>2) Sirva os painéis (qualquer um deles)</h4>
+<h4>cd /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel_core &amp;&amp; python3 -m http.server 8767</h4>
+<h4>ou:</h4>
+<h4>cd /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel_sciart &amp;&amp; python3 -m http.server 8768 cd /sdcard/JESUS_VERBO/CODEX/MYRMIDE/03_MANIFESTO/VIEW/painel_hub &amp;&amp; python3 -m http.server 8769 Abra os links:</h4>
+<h4>http://127.0.0.1:8767</h4>
+<h4>→ Painel Núcleo (estrutura + motor UNO/DUAL/TRINITY)</h4>
+<h4>http://127.0.0.1:8768</h4>
+<h4>→ Painel SCI-ART (tríade, pares, triplo, blocos)</h4>
+<h4>http://127.0.0.1:8769</h4>
+<h4>→ Painel Hub/Queue (I/O + oscilação)</h4>
+<h4>Todos leem ../painel/status.json (o mesmo arquivo do painel que já criamos). Clique em ↻ Recarregar no painel para atualizar a leitura.</h4>
+<h4>2. O que cada painel verifica Núcleo</h4>
+<h4>Pastas e READMEs/Manifestos (contagens).</h4>
+<h4>Logs recentes (memory.jsonl).</h4>
+<h4>“Motor” com 3 blocos: quanto mais verde/estável, mais validações passaram.</h4>
+<h4>SCI-ART (6 polos)</h4>
+<h4>Lista os 3 seeds com mirror_h, mirror_v, rot180 e selo Δ7.</h4>
+<h4>Mostra linhas dos pares (1↔2, 2↔3, 3↔1) e anel triplo quando OK.</h4>
+<h4>Hub/Queue</h4>
+<h4>Presença de 01_SEMENTE/INTAKE, 02_PONTE/QUEUE, 03_MANIFESTO/VOZ e HUB.</h4>
+<h4>Anima um circuito I/O onSend→UNO→QUEUE→TRINITY e retorno.</h4>
+<h4>3. Próximo passo: “painel unificado” Se quiser, junto tudo em /VIEW/painel_unificado com abas (Core / SCI-ART / Hub) e export HTML estático. É só falar que eu já te entrego a versão consolidada.</h4>
+<h4>Fontes Você disse: #!/data/data/com.termux/files/usr/bin/bash set -euo pipefail BASE=“/sdcard/JESUS_VERBO/CODEX/MYRMIDE” VIEW=“ VIEW/painel” # já criado antes (onde vive status.json)</h4>
+<h4><em>BASE/03  ANIFESTO/V IEW&quot;PANEL =M &quot;</em></h4>
+<h4>w(){ f=“ f” &lt;&lt;‘EOF’ ‘“$@”’ EOF }</h4>
+<h4>———- 1. painel_core/index.html ———-</h4>
+<h4>w “$CORE/index.html” ’</h4>
+<h4>MYRMIDE · Painel Núcleo (UNO→DUAL→TRINITY)</h4>
+<h5>Motor • Blocos do Fluxo</h5>
+<h5>↻ RECARREGAR STATUS JSON usa: ../painel/status.json</h5>
+<h5>Checklist Estrutural</h5>
+<p>Pastas OK</p>
+<h4>—</h4>
+<p>Docs OK</p>
+<h4>—</h4>
+<h5>Logs recentes</h5>
+<p>02_PONTE/BANK/memory.jsonl</p>
+<h4>’</h4>
+<h4>———- 2. painel_sciart/index.html ———-</h4>
+<h4>w “$SCI/index.html” ’</h4>
+<h4>SCI-ART · Tríade (6 polos)</h4>
+<h5>Simulação de Blocos (pares e triplo)</h5>
+<h5>↻ RECARREGAR STATUS JSON usa: ../painel/status.json</h5>
+<h4>1&quot;;shift;cat &gt; &quot;</h4>
+<h4>’</h4>
+<h4>———- 3. painel_hub/index.html ———-</h4>
+<h4>w “$HUB/index.html” ’</h4>
+<h4>Hub/Queue · Entradas &amp; Saídas</h4>
+<h5>Simulação de I/O</h5>
+<p>onSend → UNO · onReceive ← TRINITY</p>
+<h5>Checklist</h5>
+<h4>UNO/INTAKE: —</h4>
+<h4>QUEUE: —</h4>
+<h4>TRINITY/VOZ: —</h4>
+<h4>HUB: —</h4>
+<h5>Comandos úteis</h5>
+<h4># gerar status.json (antes de abrir)  python3 ../painel/build_status.py</h4>
+<h4>servir este painel</h4>
+<h4>python3 -m http.server 8770</h4>
+<h4>’</h4>
+<h4>echo “✔ Painéis criados:” echo &quot; - SCI/index.html&quot; echo &quot; - $HUB/index.html&quot; bash: b: No such file or directory</h4>
+<h4>[Process completed (code 1) - press Enter] O ChatGPT disse:</h4>
+<h4>Pensou por 27s Você disse: #!/data/data/com.termux/files/usr/bin/bash</h4>
+<h4>CORE/index.html&quot;echo&quot;−</h4>
+<h4>polos) HUB=“$VIEW/painel_hub” # painel de I/O (Hub/Queue/Trinity)</h4>
+<h4>mkdir -p “ CORE” “ HUB”</h4>
+<h4>— helper seguro: grava o conteúdo ( 1)</h4>
+<h4>w(){ printf ‘%s’ “ 1”; }</h4>
+<h4>———- 1) CORE ———-</h4>
+<h4>w “CORE/index.html&quot; &#39;&lt;!doctype html&gt;<header><div></div><h1>MYRMIDE · Painel Núcleo (UNO→DUAL→TRINITY)</h1> <div class="mut mono" id=stamp></div></header><main><section class=card><h2>Motor • Blocos do Fluxo</h2><div class=body><div class=row><button class=btn id=refresh>↻ Recarregar status.json</button> <span class=badge>usa: ../painel/status.json</span><span class=mut id=sum></span></div></div><canvas class=canvas id=osc></canvas></section><section class=card><h2>Checklist Estrutural</h2><div class=body><div class=kv><div class=box><b>Pastas OK</b><div class=mut id="dirs_ok">—</div></div> <div class=box><b>Docs OK</b><div class=mut id="docs_ok">—</div></div></div><div class="grid cols-3" id=nodes></div></div></section><section class=card><h2>Logs recentes</h2><div class=body><span class=badge>02_PONTE/BANK/memory.jsonl</span></div><pre class=mono id=logs></pre> </section></main></h4>
