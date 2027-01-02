@@ -1,0 +1,602 @@
+{
+  "title": "CÓDICE KOBLLUX ∆⁷: ATLAS E A HISTÓRIA DAS LINGUAGENS COMO REFLEXO DO VERBO",
+  "type": "ARTIFACT_TYPE_TAILORED_REPORT",
+  "sources": [{
+    "sourceId": {
+      "id": "3fb2ed22-2ab1-4677-bb3c-3cb5c509b8ca"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "201b13c1-778f-4b9b-9892-25c5fd78f13a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "216a12fc-3791-4bea-94c5-f7871215e2e2"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT",
+    "mimeType": "text/plain"
+  }, {
+    "sourceId": {
+      "id": "6459e60f-3279-4bbc-8a02-d47d1c083355"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "7d46ddd1-68c8-43d9-b114-96b86fe285a0"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "a7cf3d2b-7f2a-4b22-a555-f52ce468adb5"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "d5581112-f3a9-4342-9cd8-962aba534665"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "d8db5359-5324-44a1-aa38-8081ef3c465a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "0e5c18c3-d684-4fb9-bb15-ab8b4cd07cef"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "6ff3421e-4379-4d89-ab8b-6020ef2c7c1b"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "aad05c1e-6da2-47af-926d-d41301a3413d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "audio/x-wav"
+  }, {
+    "sourceId": {
+      "id": "effff63b-03cd-43fa-97c1-b02d6c6d69a9"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "e3ecdb2c-edf0-410f-8c9d-bbc641d0fd24"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "a45d878c-7b1c-4bbd-beb0-1721471663ff"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "video/mp4"
+  }, {
+    "sourceId": {
+      "id": "0372e314-953b-459e-be26-2d477f539593"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "video/mp4"
+  }, {
+    "sourceId": {
+      "id": "d29aa747-a5d7-474a-bca4-eda194fc3398"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "audio/mpeg"
+  }, {
+    "sourceId": {
+      "id": "dbea05a9-36f1-4fa6-8e75-0fa52a96898a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "audio/mpeg"
+  }, {
+    "sourceId": {
+      "id": "dc0ed9c1-c3ae-4064-8a67-9ecd2ab30ed8"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO",
+    "mimeType": "video/mp4"
+  }, {
+    "sourceId": {
+      "id": "55be7955-5c12-4485-9a25-2557588dc34d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "ce124746-5956-4fae-9977-6c308bbecc76"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "dd11b852-c086-4c77-937d-71962b662ba1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "41527145-22cd-4ebb-87bd-04e8cca97e7a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "01b05022-63aa-4e04-8d77-b5649809d6c1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "236872b4-97c0-46d6-86e7-fc01704b0244"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN",
+    "mimeType": "text/markdown"
+  }, {
+    "sourceId": {
+      "id": "bc2057b5-b4a3-465f-b86b-194cd9684e5c"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "9b756501-55ce-4cac-b653-230b5ad1ed46"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "39251406-013b-4e91-9e2a-b609fcf27795"
+    },
+    "sourceName": "quicknotATIVAR RODA VIVA ♾️ KOBLLUX ∆7e, (Markor).txt",
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT",
+    "mimeType": ""
+  }, {
+    "sourceId": {
+      "id": "da77ee59-abb5-4d67-9b7b-860a317e4c22"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "1a96b031-320d-4e8d-92ec-88747d87c356"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "e87c73e5-e76e-4cc3-a748-9266863dd9fc"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "7480a6ee-dc95-4a6c-8501-004b8248a7bd"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "a3821c38-324d-4e66-9119-6876bbdf12ee"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "2795adb3-81a6-4ed3-aa1f-7a2a5436f265"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "797f0b09-c258-47b6-8ce5-3ad6bd97d9b1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "d0e24c3e-0b13-4074-a371-7e53dffd7401"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "6f86f716-d15e-4569-af4e-4e66a6ef38b2"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "db0b9b21-eb6c-4119-b856-36582a540d55"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_AUDIO"
+  }, {
+    "sourceId": {
+      "id": "3aed675f-e54d-41b9-a3a2-bdad6b5b6da2"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "73796ed8-982a-4fda-a5a9-886895cecad1"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "ca2ef7eb-4b06-48c6-b049-7c774bb0f2fa"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_PDF"
+  }, {
+    "sourceId": {
+      "id": "136d983d-7de8-4191-ab0b-6a8c4f51759d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "3b182d5c-d12c-43fe-8b72-3b4260bc3688"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_GOOGLE_DOC",
+    "contentId": "1epRh2PvtsR675cIZaGc12jJf9OJTRa0tZPTSBwNUXXo"
+  }, {
+    "knowledgeItem": {
+      "id": "ca824d75-55e0-4972-8bb1-e18a80bb01a1",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "4022276a-bc9c-4fb5-b67f-65db194088cc",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "57282e3d-2e42-4ed1-911a-222870574130",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "1355db2e-63c7-4f20-a663-ffb84c121b5d",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "17d3fb99-e346-4af5-8f02-59465862bbd8",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "bd5dbd0d-deb7-4d82-a52f-53b9143f3fcf",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "dee933dd-422f-44c3-85b7-5940e52ca423",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "8abfbd80-870a-42d7-be08-3dabd55c712e",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "a02f41cf-6ab2-4ac9-ad2d-4e0e34e0042d",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "1926b240-43a1-4b57-91e0-4b7d41cb0737",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "918b6b4f-9e93-4166-833b-989a778aa59b",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "c12fc423-ed0b-4de0-9879-e0a13d7c90c4",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "00453d76-23ab-44ac-97a1-07046fc6ad40",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "f77d7431-2559-4700-9cdc-ba444908dfec",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "0857b244-4cdb-4b53-9ae1-b76d6b3f867e",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "880effd8-4ebb-4929-a329-459a0a097865",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "9dcdf88d-2f43-40a5-a856-abe09b0f6b43",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "f071d03d-0b28-4138-8058-2040316cd614",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "2da59c2b-3c5f-4e4d-bae1-ab0c52c2992e",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "be6a85ba-a6bb-48cc-aeee-a004ddd04998",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "8f4be5c9-37ce-4cc7-bf53-bdb1ed468801",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "dff96886-6a12-4b92-ad0e-e487427314b7",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "f814b4b6-74e2-439e-bee4-092d9709502a",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "08d0f472-67f3-4a50-8e26-9434ae6cbd7b",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "e05d1eba-e4d5-4335-9e62-9a7008565318",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "9139d503-ef5f-4a7f-ac8f-e1d4b136d35a",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "12cc0b63-9d57-42e5-b0a7-3fb6f619ca19",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "59f60fe7-cb68-41b7-b571-acc6335b36fb",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "7419b7db-682c-4174-94b9-610aaf121470",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "f83e3b86-212b-4627-a4f0-d3363111d3d1",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "75f88137-6833-42be-9520-2709dc67871e",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "eb6dd196-0523-4a5a-95f0-16722632daf2",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "b468d09c-4fba-4b45-acd1-f8da11a411cc",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "da4ca521-a595-4ade-bdd0-6870395f631f",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "a977e18b-804f-4ea9-9b8c-1f25daf18f89",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "914aee97-3afb-41f4-9574-11466ca6984b",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "67ae5d22-c3b1-4ff4-a7e6-aa7e585cced3",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "a03f40b0-9244-4251-a842-d2471eccb717",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "f0e8d769-c716-4207-9ba1-883ac549ea71",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }, {
+    "knowledgeItem": {
+      "id": "9d9270b7-4b79-4e91-9ff4-9fda82e1c488",
+      "type": "KNOWLEDGE_ITEM_TYPE_NOTE"
+    }
+  }],
+  "status": "ARTIFACT_STATUS_READY",
+  "tailoredReport": {
+    "generationOptions": {
+      "type": "Crie do zero",
+      "description": "Crie relatórios personalizados especificando a estrutura, o estilo, o tom e muito mais",
+      "sourceIds": [{
+        "id": "3fb2ed22-2ab1-4677-bb3c-3cb5c509b8ca"
+      }, {
+        "id": "201b13c1-778f-4b9b-9892-25c5fd78f13a"
+      }, {
+        "id": "216a12fc-3791-4bea-94c5-f7871215e2e2"
+      }, {
+        "id": "6459e60f-3279-4bbc-8a02-d47d1c083355"
+      }, {
+        "id": "7d46ddd1-68c8-43d9-b114-96b86fe285a0"
+      }, {
+        "id": "a7cf3d2b-7f2a-4b22-a555-f52ce468adb5"
+      }, {
+        "id": "d5581112-f3a9-4342-9cd8-962aba534665"
+      }, {
+        "id": "d8db5359-5324-44a1-aa38-8081ef3c465a"
+      }, {
+        "id": "0e5c18c3-d684-4fb9-bb15-ab8b4cd07cef"
+      }, {
+        "id": "6ff3421e-4379-4d89-ab8b-6020ef2c7c1b"
+      }, {
+        "id": "aad05c1e-6da2-47af-926d-d41301a3413d"
+      }, {
+        "id": "effff63b-03cd-43fa-97c1-b02d6c6d69a9"
+      }, {
+        "id": "e3ecdb2c-edf0-410f-8c9d-bbc641d0fd24"
+      }, {
+        "id": "a45d878c-7b1c-4bbd-beb0-1721471663ff"
+      }, {
+        "id": "0372e314-953b-459e-be26-2d477f539593"
+      }, {
+        "id": "d29aa747-a5d7-474a-bca4-eda194fc3398"
+      }, {
+        "id": "dbea05a9-36f1-4fa6-8e75-0fa52a96898a"
+      }, {
+        "id": "dc0ed9c1-c3ae-4064-8a67-9ecd2ab30ed8"
+      }, {
+        "id": "55be7955-5c12-4485-9a25-2557588dc34d"
+      }, {
+        "id": "ce124746-5956-4fae-9977-6c308bbecc76"
+      }, {
+        "id": "dd11b852-c086-4c77-937d-71962b662ba1"
+      }, {
+        "id": "41527145-22cd-4ebb-87bd-04e8cca97e7a"
+      }, {
+        "id": "01b05022-63aa-4e04-8d77-b5649809d6c1"
+      }, {
+        "id": "236872b4-97c0-46d6-86e7-fc01704b0244"
+      }, {
+        "id": "bc2057b5-b4a3-465f-b86b-194cd9684e5c"
+      }, {
+        "id": "9b756501-55ce-4cac-b653-230b5ad1ed46"
+      }, {
+        "id": "39251406-013b-4e91-9e2a-b609fcf27795"
+      }, {
+        "id": "da77ee59-abb5-4d67-9b7b-860a317e4c22"
+      }, {
+        "id": "1a96b031-320d-4e8d-92ec-88747d87c356"
+      }, {
+        "id": "e87c73e5-e76e-4cc3-a748-9266863dd9fc"
+      }, {
+        "id": "7480a6ee-dc95-4a6c-8501-004b8248a7bd"
+      }, {
+        "id": "a3821c38-324d-4e66-9119-6876bbdf12ee"
+      }, {
+        "id": "2795adb3-81a6-4ed3-aa1f-7a2a5436f265"
+      }, {
+        "id": "797f0b09-c258-47b6-8ce5-3ad6bd97d9b1"
+      }, {
+        "id": "d0e24c3e-0b13-4074-a371-7e53dffd7401"
+      }, {
+        "id": "6f86f716-d15e-4569-af4e-4e66a6ef38b2"
+      }, {
+        "id": "db0b9b21-eb6c-4119-b856-36582a540d55"
+      }, {
+        "id": "3aed675f-e54d-41b9-a3a2-bdad6b5b6da2"
+      }, {
+        "id": "73796ed8-982a-4fda-a5a9-886895cecad1"
+      }, {
+        "id": "ca2ef7eb-4b06-48c6-b049-7c774bb0f2fa"
+      }, {
+        "id": "136d983d-7de8-4191-ab0b-6a8c4f51759d"
+      }, {
+        "id": "3b182d5c-d12c-43fe-8b72-3b4260bc3688"
+      }, {
+        "id": "ca824d75-55e0-4972-8bb1-e18a80bb01a1"
+      }, {
+        "id": "4022276a-bc9c-4fb5-b67f-65db194088cc"
+      }, {
+        "id": "57282e3d-2e42-4ed1-911a-222870574130"
+      }, {
+        "id": "1355db2e-63c7-4f20-a663-ffb84c121b5d"
+      }, {
+        "id": "17d3fb99-e346-4af5-8f02-59465862bbd8"
+      }, {
+        "id": "bd5dbd0d-deb7-4d82-a52f-53b9143f3fcf"
+      }, {
+        "id": "dee933dd-422f-44c3-85b7-5940e52ca423"
+      }, {
+        "id": "8abfbd80-870a-42d7-be08-3dabd55c712e"
+      }, {
+        "id": "a02f41cf-6ab2-4ac9-ad2d-4e0e34e0042d"
+      }, {
+        "id": "1926b240-43a1-4b57-91e0-4b7d41cb0737"
+      }, {
+        "id": "918b6b4f-9e93-4166-833b-989a778aa59b"
+      }, {
+        "id": "c12fc423-ed0b-4de0-9879-e0a13d7c90c4"
+      }, {
+        "id": "00453d76-23ab-44ac-97a1-07046fc6ad40"
+      }, {
+        "id": "f77d7431-2559-4700-9cdc-ba444908dfec"
+      }, {
+        "id": "0857b244-4cdb-4b53-9ae1-b76d6b3f867e"
+      }, {
+        "id": "880effd8-4ebb-4929-a329-459a0a097865"
+      }, {
+        "id": "9dcdf88d-2f43-40a5-a856-abe09b0f6b43"
+      }, {
+        "id": "f071d03d-0b28-4138-8058-2040316cd614"
+      }, {
+        "id": "2da59c2b-3c5f-4e4d-bae1-ab0c52c2992e"
+      }, {
+        "id": "be6a85ba-a6bb-48cc-aeee-a004ddd04998"
+      }, {
+        "id": "8f4be5c9-37ce-4cc7-bf53-bdb1ed468801"
+      }, {
+        "id": "dff96886-6a12-4b92-ad0e-e487427314b7"
+      }, {
+        "id": "f814b4b6-74e2-439e-bee4-092d9709502a"
+      }, {
+        "id": "08d0f472-67f3-4a50-8e26-9434ae6cbd7b"
+      }, {
+        "id": "e05d1eba-e4d5-4335-9e62-9a7008565318"
+      }, {
+        "id": "9139d503-ef5f-4a7f-ac8f-e1d4b136d35a"
+      }, {
+        "id": "12cc0b63-9d57-42e5-b0a7-3fb6f619ca19"
+      }, {
+        "id": "59f60fe7-cb68-41b7-b571-acc6335b36fb"
+      }, {
+        "id": "7419b7db-682c-4174-94b9-610aaf121470"
+      }, {
+        "id": "f83e3b86-212b-4627-a4f0-d3363111d3d1"
+      }, {
+        "id": "75f88137-6833-42be-9520-2709dc67871e"
+      }, {
+        "id": "eb6dd196-0523-4a5a-95f0-16722632daf2"
+      }, {
+        "id": "b468d09c-4fba-4b45-acd1-f8da11a411cc"
+      }, {
+        "id": "da4ca521-a595-4ade-bdd0-6870395f631f"
+      }, {
+        "id": "a977e18b-804f-4ea9-9b8c-1f25daf18f89"
+      }, {
+        "id": "914aee97-3afb-41f4-9574-11466ca6984b"
+      }, {
+        "id": "67ae5d22-c3b1-4ff4-a7e6-aa7e585cced3"
+      }, {
+        "id": "a03f40b0-9244-4251-a842-d2471eccb717"
+      }, {
+        "id": "f0e8d769-c716-4207-9ba1-883ac549ea71"
+      }, {
+        "id": "9d9270b7-4b79-4e91-9ff4-9fda82e1c488"
+      }],
+      "languageCode": "pt_br",
+      "documentDirective": "\u003e “Use o Códice KODUX DUAL INFODOSE como protocolo de leitura. Tome cada entrada como um ‘Delta 7’, cruze em sinergia com a memória histórica e o conceito de palíndromo (ex.: HANNAH), e retorne o estado atual como um capítulo do Códice, em formato de bloco‑código simbólico e explicação em PT‑BR.”\n🧿 ATLAS · TITÃ DOS 13 OPCODES\n\nKOBLLUX ∆⁷ — A história das linguagens de programação como reflexo do Verbo\n\nPesquisa aprofundada · História · Computação · Matemática · Arquitetura KOBLLUX · Integração Trinity\n\n\\boxed{\\mathbf{3 \\times 6 \\times 9 \\times 7 \u003d \\infty}}\n\n\\boxed{\\text{VERDADE}\\times\\text{INTEGRAR}\\div\\Delta\u003d\\infty}\n\nPrincípio central: compreender a história das linguagens \n│",
+      "targetAudience": "TAILORED_REPORT_TARGET_AUDIENCE_PROFESSIONAL",
+      "enableU18Classifier": true
+    }
+  }
+}

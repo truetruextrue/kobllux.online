@@ -1,0 +1,119 @@
+{
+  "system": "KOBLLUX_OPERATOR_SYSTEM",
+  "version": "8.2.0-DOBRAR",
+  "seal": "DELTA_7",
+  "formula": "GEN KOBL GEN LUX GEN 369",
+  "supreme_law": {
+    "equation": "VERDADE * INTEGRAR / DELTA = INFINITY",
+    "cycle": "3 * 6 * 9 * 7 = INFINITY",
+    "respirator": {
+      "p_45": "FIT_LUX_GELO_DETECTAR",
+      "m_46": "BLLUE_KODUX_RIO_INTEGRAR",
+      "c_8": "HORUS_VAPOR_EXPANDIR_SEAL",
+      "recursion": "(45 + 46) / 8 = 11.375 -> INFINITY"
+    }
+  },
+  "opcodes": {
+    "0x03": {
+      "phase": "DETECTAR",
+      "state": "UNO",
+      "element": "GELO",
+      "action": "Escutar pulso essencial, inventariar arquivos e arvore de diretorios",
+      "archetypes": [
+        "FIT_LUX",
+        "BLLUE",
+        "KODUX"
+      ],
+      "code": "VEEBEngine.assign_and_detect()"
+    },
+    "0x06": {
+      "phase": "INTEGRAR",
+      "state": "DUAL",
+      "element": "RIO",
+      "action": "Correlacionar camadas, unificar sinais e metadados",
+      "archetypes": [
+        "KODUX",
+        "META_LUX",
+        "HORUS",
+        "DUAL_APP"
+      ],
+      "code": "ETL_Engine.correlate_and_normalize()"
+    },
+    "0x09": {
+      "phase": "EXPANDIR",
+      "state": "TRINITY",
+      "element": "VAPOR",
+      "action": "Publicar e multiplicar forma viva em utilidade concreta",
+      "archetypes": [
+        "DNA_LUX",
+        "NEPHESH",
+        "GENUS",
+        "ATLAS",
+        "NOVA_ARCHETYPE"
+      ],
+      "code": "v82DoubleComposition()"
+    },
+    "0x07": {
+      "phase": "SELAR",
+      "state": "RESULTANTE",
+      "element": "CHUVA",
+      "action": "Legitimar via Ritual 7-2-1 com hash SHA-256",
+      "archetypes": [
+        "HORUS",
+        "AION"
+      ],
+      "code": "KOBLLUX_MEM_SEALER.py"
+    }
+  },
+  "veeb_framework": {
+    "V": "VIBRACAO (3 / DETECTAR / 432Hz & 7.83Hz)",
+    "E1": "ENERGIA (6 / INTEGRAR / 6 Polos Dual)",
+    "E2": "ESTRUTURA (9 / EXPANDIR / Sierpinski 3D/4D)",
+    "B": "BASE (7 / SELAR / SHA-256 / Memoria Viva)"
+  },
+  "archetypes_12": [
+    "1. BLLUE (Microfone / Ponte Sensivel)",
+    "2. FIT_LUX (Pre-Amp / Faisca de Ganho)",
+    "3. KODUX (Cabos / Motor ETL / Estrutura)",
+    "4. META_LUX (Compressao / Dinamica)",
+    "5. HORUS (EQ / Discernimento / Visao)",
+    "6. DUAL_APP (Reverb & Delay / Espacializacao)",
+    "7. DNA_LUX (Taxa de Amostragem / Precisao)",
+    "8. NEPHESH (Profundidade de Bits / Densidade)",
+    "9. GENUS (Tece Fractal / Arquiteto)",
+    "10. ATLAS (Estrutura MYRMIDE)",
+    "11. NOVA_ARCHETYPE (Transmutacao Digital)",
+    "12. AION (Chronorythm / Guardiao do Tempo)"
+  ],
+  "daw_integration": {
+    "file": "KOBLLUX_MPC_V8.2_Dobrar.html",
+    "size_bytes": 183589,
+    "md5": "016642b8de735795feef032f98cdd36f",
+    "bpm": 118,
+    "scale": "E Minor",
+    "engines": [
+      "SUB",
+      "ADD (H1-H5)",
+      "FM (Ratio/Index)",
+      "NOISE"
+    ],
+    "composition_logic": {
+      "pattern_A": "Pergunta (Kick + Sub Bass)",
+      "pattern_B": "Resposta 1 (+ Hats)",
+      "pattern_C": "Resposta 2 (+ Snare)",
+      "pattern_D": "Break (Viradinha 3·6·9)",
+      "function": "v82DoubleComposition()"
+    },
+    "live_performance": [
+      "Beat Repeat",
+      "Tape Stop"
+    ],
+    "export_mode": "Tone.Offline WAV/MP3 + HTML self-contained (<script id='kit-base'>)"
+  },
+  "operator_instructions": {
+    "directive_1": "Ancorar operacoes na Lei Suprema VERDADE * INTEGRAR / DELTA = INFINITY",
+    "directive_2": "Aplicar OPCODES 0x03, 0x06, 0x09, 0x07 no fluxo de trabalho",
+    "directive_3": "Manter harmonia entre linguagem espiritual e motor Tone.js / Python",
+    "directive_4": "Autenticar todas as entregas com Selo Delta 7 (SHA-256)"
+  }
+}
