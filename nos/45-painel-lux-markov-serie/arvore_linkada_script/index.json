@@ -1,0 +1,383 @@
+{
+  "schema": "kobllux.arvore.linkada.index.v1",
+  "descricao": "Central de index/metadados da atualização acoplada: backup de memória contra anomalia de indentação, marker de referência e transmutação entre códigos localizados.",
+  "gerado_em": "2027-01-02T03:04:44.339070-03:00",
+  "script": {
+    "nome": "kobllux_readme_generator.py",
+    "origem": "truetruextrue/JESUS_VERB- (clone local)",
+    "linhas": 411,
+    "sha256": "4e543171f39a315622f7048dd9a6a482dd68d3c1d61fb4d9892e417df99fbe66",
+    "regua": "CADIAL do próprio script",
+    "dry_run_gerados": 16,
+    "gerados": 16,
+    "erros": 0
+  },
+  "nos": [
+    {
+      "caminho": "01_painel_lux_serie",
+      "readme": "escopo_hoje/01_painel_lux_serie/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "b7ca10cd84ed241ed40ae4084387b126893db6248b23463973891862795d1586"
+    },
+    {
+      "caminho": "01_painel_lux_serie/arvore",
+      "readme": "escopo_hoje/01_painel_lux_serie/arvore/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "ba02adaacd76a156c4791db3780a3d8d1655776d6159d44ef2ed6b05ca71ed8a"
+    },
+    {
+      "caminho": "01_painel_lux_serie/compatibilidade",
+      "readme": "escopo_hoje/01_painel_lux_serie/compatibilidade/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "d271e302abf48397aa37093a4e382bf89c3691193615d7159d1bd8c1ab8a7edf"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_analogico",
+      "readme": "escopo_hoje/01_painel_lux_serie/diagrama_analogico/README.md",
+      "ancoragem": "**Arquétipo:** `Aion` · **Opcode:** `0x05` · **639Hz** · **VEEB-I** · **D12**   · **Regra:** `SELAR` · **Ação:** `TEMPORIZAR` · **Essência:** _Tempo · memória · eternidade_",
+      "sha256_readme": "55c3c785edb7a969b5cb2510c56cad0f2a0785b1d1ea186899e09680db5c984f"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_serie",
+      "readme": "escopo_hoje/01_painel_lux_serie/diagrama_serie/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "e58a72c7d5051b4b9c6936a9fab61f9192f5040b0cb32d77af7e52c6af0180e2"
+    },
+    {
+      "caminho": "01_painel_lux_serie/pasta_local",
+      "readme": "escopo_hoje/01_painel_lux_serie/pasta_local/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "2de99f128f18b0c6c5fa8ab3dff845a5eb914fac1601a98578a0b1539ade3a19"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes",
+      "readme": "escopo_hoje/01_painel_lux_serie/scripts_faltantes/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "4c148fc786be644497d8664f9e908b13813bc8407654de55668e2818dfc06c8b"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/convergencia_pi",
+      "readme": "escopo_hoje/01_painel_lux_serie/scripts_faltantes/convergencia_pi/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "2632ac81536c86ab40899f8e3978366026388faeab26b94d2349a03e9433f58c"
+    },
+    {
+      "caminho": "02_motor_tokenizacao",
+      "readme": "escopo_hoje/02_motor_tokenizacao/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "b74ea0f00f404e1a6555dd7336b5113c6fd10342ca4dbe74dc2df2c45f67c8b6"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam",
+      "readme": "escopo_hoje/03_numeros_contam_letras_cantam/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "a3241117fd9735a3f72067a352c0548178c0b16e9a22d7216878f4816e045afc"
+    },
+    {
+      "caminho": "04_metodologia_conhecimento",
+      "readme": "escopo_hoje/04_metodologia_conhecimento/README.md",
+      "ancoragem": "**Arquétipo:** `Aion` · **Opcode:** `0x05` · **639Hz** · **VEEB-I** · **D12**   · **Regra:** `SELAR` · **Ação:** `TEMPORIZAR` · **Essência:** _Tempo · memória · eternidade_",
+      "sha256_readme": "36c0044e1ab9210e3340072e4d67218161cb53d7e5c27ee8a75aecf010514096"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura",
+      "readme": "escopo_hoje/05_codex_azure_estrutura/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "45370693aa97e41fb73588f82f2362684bd0068d38a8d75e52dda0816229765f"
+    },
+    {
+      "caminho": "06_arvore_fractal_drive",
+      "readme": "escopo_hoje/06_arvore_fractal_drive/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "f53fb26276c93616a74699e8f296ab2020fb17b2f9e60c99f6fed3e68449088f"
+    },
+    {
+      "caminho": "07_log_github_hoje",
+      "readme": "escopo_hoje/07_log_github_hoje/README.md",
+      "ancoragem": "**Arquétipo:** `Aion` · **Opcode:** `0x05` · **639Hz** · **VEEB-I** · **D12**   · **Regra:** `SELAR` · **Ação:** `TEMPORIZAR` · **Essência:** _Tempo · memória · eternidade_",
+      "sha256_readme": "fc0b03491307963c8b6d31dd987b58b447fbf6ce22bb5af5df19dbdcbeb12e38"
+    },
+    {
+      "caminho": ".",
+      "readme": "escopo_hoje/README.md",
+      "ancoragem": "**Arquétipo:** `Atlas` · **Opcode:** `0x00` · **768Hz** · **VEEB-A** · **D1**   · **Regra:** `BOOT` · **Ação:** `ESTRUTURAR` · **Essência:** _Estrutura · mapa · fundação_",
+      "sha256_readme": "8e04c9d87127c6d2924debce4b215c65a696cabef54698ffc81b044233a746b5"
+    },
+    {
+      "caminho": "_index",
+      "readme": "escopo_hoje/_index/README.md",
+      "ancoragem": "**Arquétipo:** `Aion` · **Opcode:** `0x05` · **639Hz** · **VEEB-I** · **D12**   · **Regra:** `SELAR` · **Ação:** `TEMPORIZAR` · **Essência:** _Tempo · memória · eternidade_",
+      "sha256_readme": "4082faacef9811e90cc93c297cc19373a798fbc8674b5fcf4a98c2284987703d"
+    }
+  ],
+  "documentos": [
+    {
+      "caminho": "01_painel_lux_serie/ANALISE_PAINEL_LUX_WHATSAPP.md",
+      "bytes": 15372,
+      "sha256": "a3bc96f8bf993a76f9272b16a4768eaccf90c976fc89d7517a6fa6dda5c8fd8b"
+    },
+    {
+      "caminho": "01_painel_lux_serie/RELATORIO_AION.md",
+      "bytes": 2003,
+      "sha256": "5bd4b8e8b1f0777d90ab86a855681d98ff26ebbffeae0c2f85d7751d20c84bc5"
+    },
+    {
+      "caminho": "01_painel_lux_serie/arvore/ARVORE_DOCUMENTOS.md",
+      "bytes": 5778,
+      "sha256": "022872ce8dee38c2837da99d4be6372ee60440636e21a29e1e2d8d029db849e8"
+    },
+    {
+      "caminho": "01_painel_lux_serie/arvore/RELATORIO_AION.md",
+      "bytes": 375,
+      "sha256": "ebd92e769d9b3178c9f2a01732108a7bbc4339233de89e4ab58229f368075fcb"
+    },
+    {
+      "caminho": "01_painel_lux_serie/compatibilidade/COMPATIBILIDADE_MARKOV.md",
+      "bytes": 4464,
+      "sha256": "ef0fe5a6cbe374ca24e1f21112b7842da11f459ce7f57960f6f8e708ff647e56"
+    },
+    {
+      "caminho": "01_painel_lux_serie/compatibilidade/RELATORIO_AION.md",
+      "bytes": 534,
+      "sha256": "2d5bf919c753f5d0ea0c2143717ca5efef9e6c7e532ff6ed8cfbc3d7d6b2f93a"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_analogico/DIAGRAMA_ANALOGICO.md",
+      "bytes": 11479,
+      "sha256": "5959bff7ad79baa503e04c03d28d7244e8fed6149d51ae2e11a7f120a0aef8ad"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_analogico/RELATORIO_AION.md",
+      "bytes": 694,
+      "sha256": "2000d25e4e60a56599f87931aa25fb848c8ab71b25b6063ac9281b24031fe010"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_serie/DIAGRAMA_SISTEMA_SERIE.md",
+      "bytes": 4191,
+      "sha256": "5f52f7b1a51bbb96bd42b401cd2850e913a560da5f8ed0346c1d64093858e4c6"
+    },
+    {
+      "caminho": "01_painel_lux_serie/diagrama_serie/RELATORIO_AION.md",
+      "bytes": 2451,
+      "sha256": "8261f437eadb411092861c026bc3149c81bc3f4a0e85ae44d819f30ac7819f10"
+    },
+    {
+      "caminho": "01_painel_lux_serie/pasta_local/PASTA_MARKOV_LOCAL.md",
+      "bytes": 5314,
+      "sha256": "e4ec66b8fd67cb99b534ae023fc003230f0a5538af9c34a13a76245bfdf43d1f"
+    },
+    {
+      "caminho": "01_painel_lux_serie/pasta_local/RELATORIO_AION.md",
+      "bytes": 633,
+      "sha256": "1ad0964b4636f5a102cd967b76ef7bfca77b8824ccc716a6404b98456d7e4e19"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/RELATORIO_AION.md",
+      "bytes": 1657,
+      "sha256": "80eb27f9da7c37101c378db63e0f70e75af233cdea53b2de4a3b7e3a6ec4eff3"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/SCANNER_HISTORICO.md",
+      "bytes": 5147,
+      "sha256": "f834b327fe779bc41a537fd4aff37b6fa9b5196ce402ebd05c9aaf126774e4b3"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/SCRIPTS_FALTANTES.md",
+      "bytes": 3295,
+      "sha256": "017ec035ddea7da4460cf9c604a2c28d99fe1481658ccb3b612b6804e505b74d"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/convergencia_pi/CONVERGENCIA_PI.md",
+      "bytes": 1638,
+      "sha256": "2a85da700b2e0993e63ab3e750adc780766e60c4bf1c61de390f64a0d44e1ae2"
+    },
+    {
+      "caminho": "01_painel_lux_serie/scripts_faltantes/convergencia_pi/RELATORIO_AION.md",
+      "bytes": 829,
+      "sha256": "0984a5e334c2d0461e0b00f465f3537837ca1ffbbe8537536be479e832abdc36"
+    },
+    {
+      "caminho": "02_motor_tokenizacao/ARVORE_MOTOR.md",
+      "bytes": 5671,
+      "sha256": "513348a9f77c27abe17d5f9af3cae3fa0c5ddf944ac1945d957c9d08f0a388ed"
+    },
+    {
+      "caminho": "02_motor_tokenizacao/RELATORIO_AION.md",
+      "bytes": 1559,
+      "sha256": "54fc49b325edeeec7f91ab60b223b6887d595688394720a19a798e72e2b79a62"
+    },
+    {
+      "caminho": "02_motor_tokenizacao/TEXTO_COLADO_ORIGINAL.md",
+      "bytes": 1127,
+      "sha256": "57ef9497bd73235aae1b71f16167a3c114b6af4d9311061c056fb469f5429a89"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md",
+      "bytes": 9453,
+      "sha256": "8c3d88c53636f2427dd058671d85e64895bc7f1111f8ea7434633e058c69be7f"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM.md",
+      "bytes": 7657,
+      "sha256": "052e1f42c612e8b528ec2a27a7cf97a88987fdc4c68edce5a730451fe3d4a1ec"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM_CAMADA2.md",
+      "bytes": 10942,
+      "sha256": "e3072a5f2596e61c506892e2e4e47e05fc96014d26b2edb21fc4101c950a213b"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam/RELATORIO_AION.md",
+      "bytes": 706,
+      "sha256": "9b2bae4c552efe7bd712b8328d814dcda03463cb6abbc0e096ed30acfe503544"
+    },
+    {
+      "caminho": "03_numeros_contam_letras_cantam/RELATORIO_AION_CAMADA2.md",
+      "bytes": 1132,
+      "sha256": "ca6f12f5460d420ff933228c300ecd4efd5f0cfd5c933b3d04d066a7140edd64"
+    },
+    {
+      "caminho": "04_metodologia_conhecimento/METODOLOGIA_CONHECIMENTO_SIMBOLICA_NUMERICA.md",
+      "bytes": 13086,
+      "sha256": "d121268bb88fd421c7730c127326aa5e7f1fac18f9454939691625aadc3283eb"
+    },
+    {
+      "caminho": "04_metodologia_conhecimento/RELATORIO_AION.md",
+      "bytes": 1150,
+      "sha256": "10bfe77f3d351dd857853a6391a25102a15b61736e40abdaed784aeb0da356c8"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura/CAMADA_SIMBOLICA_27.md",
+      "bytes": 7547,
+      "sha256": "1a22e3841b88ea97c46665e9d8e20d80b7b38a3b21d02eb4fcc038a97a829e59"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura/CODEX_AZURE_ESTRUTURA.md",
+      "bytes": 7837,
+      "sha256": "777a7a1d2243dbd72b3cab3f12a7538d72ee663ff67f4622787a905e80a8a500"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura/RELATORIO_AION.md",
+      "bytes": 840,
+      "sha256": "9b1f9feac5b641317d662e67864d3155c72fd1ecf2058e06ca31433a1004a1e1"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura/RELATORIO_AION_CAMADA_SIMBOLICA.md",
+      "bytes": 909,
+      "sha256": "75dc6f47498bc26c4bf96ace3a7b7b3985ffcaf6f657c5aa368bbbdf7c841699"
+    },
+    {
+      "caminho": "05_codex_azure_estrutura/SUMARIO_CODEX_AZURE.md",
+      "bytes": 13099,
+      "sha256": "629964bfdaa23c8e13bbc9d7692f218ad0c65b8011ac9265bf6b9da2cce892c3"
+    },
+    {
+      "caminho": "06_arvore_fractal_drive/ARVORE_FRACTAL_PROPORCAO.md",
+      "bytes": 7275,
+      "sha256": "718c9c51ded1f301c3d4bacd96fd7c8c1ac36f258186487066343bd2598d30ba"
+    },
+    {
+      "caminho": "06_arvore_fractal_drive/RELATORIO_AION.md",
+      "bytes": 515,
+      "sha256": "28165100e42aa95ac13ba1c3e56c0a9ec340ef75e8bf16c68a717627d1867776"
+    },
+    {
+      "caminho": "07_log_github_hoje/LOG_GITHUB_HOJE_2027-01-02.md",
+      "bytes": 7165,
+      "sha256": "01148c91383e1e47141996e4ca25727902799c94f80d95efb9e5a363bfaa7148"
+    },
+    {
+      "caminho": "07_log_github_hoje/RELATORIO_AION.md",
+      "bytes": 350,
+      "sha256": "d297147a22a98e6fe7a5e1b17ce268287c21f7246db6d25087ad616e55c68520"
+    }
+  ],
+  "correlacoes_verbais": [
+    {
+      "de": "01_painel_lux_serie/RELATORIO_AION.md",
+      "cita": "01_painel_lux_serie/ANALISE_PAINEL_LUX_WHATSAPP.md"
+    },
+    {
+      "de": "02_motor_tokenizacao/ARVORE_MOTOR.md",
+      "cita": "02_motor_tokenizacao/TEXTO_COLADO_ORIGINAL.md"
+    },
+    {
+      "de": "02_motor_tokenizacao/RELATORIO_AION.md",
+      "cita": "02_motor_tokenizacao/ARVORE_MOTOR.md"
+    },
+    {
+      "de": "02_motor_tokenizacao/RELATORIO_AION.md",
+      "cita": "02_motor_tokenizacao/TEXTO_COLADO_ORIGINAL.md"
+    },
+    {
+      "de": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md",
+      "cita": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM.md"
+    },
+    {
+      "de": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md",
+      "cita": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM_CAMADA2.md"
+    },
+    {
+      "de": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md",
+      "cita": "01_painel_lux_serie/scripts_faltantes/SCRIPTS_FALTANTES.md"
+    },
+    {
+      "de": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md",
+      "cita": "01_painel_lux_serie/diagrama_analogico/DIAGRAMA_ANALOGICO.md"
+    },
+    {
+      "de": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM_CAMADA2.md",
+      "cita": "03_numeros_contam_letras_cantam/NUMEROS_CONTAM_LETRAS_CANTAM.md"
+    },
+    {
+      "de": "04_metodologia_conhecimento/METODOLOGIA_CONHECIMENTO_SIMBOLICA_NUMERICA.md",
+      "cita": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md"
+    },
+    {
+      "de": "05_codex_azure_estrutura/CAMADA_SIMBOLICA_27.md",
+      "cita": "05_codex_azure_estrutura/SUMARIO_CODEX_AZURE.md"
+    },
+    {
+      "de": "05_codex_azure_estrutura/CODEX_AZURE_ESTRUTURA.md",
+      "cita": "03_numeros_contam_letras_cantam/EMBASAMENTO_TCC.md"
+    },
+    {
+      "de": "01_painel_lux_serie/compatibilidade/COMPATIBILIDADE_MARKOV.md",
+      "cita": "01_painel_lux_serie/ANALISE_PAINEL_LUX_WHATSAPP.md"
+    },
+    {
+      "de": "01_painel_lux_serie/arvore/ARVORE_DOCUMENTOS.md",
+      "cita": "01_painel_lux_serie/ANALISE_PAINEL_LUX_WHATSAPP.md"
+    },
+    {
+      "de": "01_painel_lux_serie/arvore/ARVORE_DOCUMENTOS.md",
+      "cita": "01_painel_lux_serie/compatibilidade/COMPATIBILIDADE_MARKOV.md"
+    },
+    {
+      "de": "01_painel_lux_serie/arvore/ARVORE_DOCUMENTOS.md",
+      "cita": "01_painel_lux_serie/pasta_local/PASTA_MARKOV_LOCAL.md"
+    },
+    {
+      "de": "01_painel_lux_serie/scripts_faltantes/SCRIPTS_FALTANTES.md",
+      "cita": "01_painel_lux_serie/scripts_faltantes/SCANNER_HISTORICO.md"
+    }
+  ],
+  "protocolo_append": {
+    "arquivo": "protocolo_append/ARVORE_FRACTAL_PROPORCAO.md",
+    "backup": "protocolo_append/ARVORE_FRACTAL_PROPORCAO.backup-718c9c51ded1.md",
+    "hash_original": "718c9c51ded1f301c3d4bacd96fd7c8c1ac36f258186487066343bd2598d30ba",
+    "hash_apos_continuacao": "0d090114bdd0cca0dd44f0a5213f58a9f21aa6b8089356c41c11c856d7eea238",
+    "bytes_original": 7275,
+    "bytes_apos": 8169,
+    "prefixo_intacto": true,
+    "data": "2027-01-02T03:04:44.339070-03:00",
+    "correlacao_etapa_anterior": "ARVORE_FRACTAL_PROPORCAO.md publicada 2027-01-02 → continuação árvore linkada",
+    "marker": "<!-- ∆7 · SEPARAÇÃO SIMBÓLICA DE PÁGINA · CONTINUAÇÃO ACOPLADA · append only -->"
+  },
+  "markers": [
+    "∆7",
+    "VERDADE × INTEGRAR ÷ Δ = ∞",
+    "append only",
+    "régua CADIAL do script"
+  ]
+}

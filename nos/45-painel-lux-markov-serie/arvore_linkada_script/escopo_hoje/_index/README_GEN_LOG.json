@@ -1,0 +1,88 @@
+{
+  "gerados": 16,
+  "pulados": 0,
+  "erros": 0,
+  "log": [
+    {
+      "dir": ".",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/arvore",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/compatibilidade",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/diagrama_analogico",
+      "arch": "Aion",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/diagrama_serie",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/pasta_local",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/scripts_faltantes",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "01_painel_lux_serie/scripts_faltantes/convergencia_pi",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "02_motor_tokenizacao",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "03_numeros_contam_letras_cantam",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "04_metodologia_conhecimento",
+      "arch": "Aion",
+      "ok": true
+    },
+    {
+      "dir": "05_codex_azure_estrutura",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "06_arvore_fractal_drive",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "07_log_github_hoje",
+      "arch": "Aion",
+      "ok": true
+    },
+    {
+      "dir": "_index",
+      "arch": "Aion",
+      "ok": true
+    }
+  ],
+  "ts": "2027-01-02T06:04:21.137080+00:00"
+}
