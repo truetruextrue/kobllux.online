@@ -1,0 +1,82 @@
+{
+  "schema": "kobllux.eras_horas_formas.index.v1",
+  "origem": "/storage/emulated/0/ERAS_HORAS_FORMAS",
+  "data": "2027-01-02",
+  "directories_declarados": 24,
+  "files_declarados": 654,
+  "conteudo_recebido": false,
+  "lacuna": "só a tree chegou; Drive 0 resultados ERAS_HORAS/NotebookLM; workspace sem a pasta",
+  "contagens_medidas": {
+    "metadata_json": 208,
+    "html_ocorrencias": 361,
+    "wav_ocorrencias": 26,
+    "mp4_ocorrencias": 10,
+    "gemini_conversations_txt": 7,
+    "chat_sessions": 3
+  },
+  "nos": [
+    {
+      "path": "Gemini",
+      "tipo": "pasta"
+    },
+    {
+      "path": "Gemini no Workspace/Conversation History",
+      "tipo": "pasta",
+      "files": 7
+    },
+    {
+      "path": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse",
+      "tipo": "notebook",
+      "sub": [
+        "Artifacts",
+        "Chat History",
+        "Notes",
+        "Sources"
+      ]
+    },
+    {
+      "path": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência",
+      "tipo": "notebook",
+      "sub": [
+        "Artifacts",
+        "Chat History",
+        "Notes",
+        "Sources"
+      ]
+    },
+    {
+      "path": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle",
+      "tipo": "notebook",
+      "sub": [
+        "Artifacts",
+        "Chat History",
+        "Discovered Sources",
+        "Notes",
+        "Sources"
+      ]
+    },
+    {
+      "path": "NotebookLM/Meu notebook",
+      "tipo": "notebook"
+    },
+    {
+      "path": "NotebookLM/Meu notebook(1)",
+      "tipo": "notebook"
+    }
+  ],
+  "opcodes_nos_nomes": [
+    "0x03 DETECTAR",
+    "0x06 INTEGRAR",
+    "0x07 SELAR",
+    "0x09 EXPANDIR",
+    "∆³",
+    "∆⁷",
+    "3x6x9x7"
+  ],
+  "correlacoes": [
+    "CÓDEX AZURE ABERTO ↔ codex_azure_estrutura_2027-01-02",
+    "Chat Session a1383fd9 ↔ scan_chat_session_2027-01-01",
+    "KOBLLUX_MARKOV_QUICKSTART ↔ painel LUX/Markov",
+    "kobllux_arvore_fractal_3_6_9_7 ↔ arvore_fractal_drive_2027-01-02"
+  ]
+}
