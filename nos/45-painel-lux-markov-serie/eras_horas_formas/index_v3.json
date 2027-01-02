@@ -1,0 +1,14 @@
+{
+  "schema": "kobllux.eras_horas_formas.index.v3",
+  "data": "2027-01-02",
+  "pasta_central": "ERAS_HORAS_FORMAS",
+  "etapa_anterior": "index_v2.json (camada zips, 8/654)",
+  "camada": "cabecalho_reading",
+  "cabecalho_reading_sha256": "e9ac7d1e9bcef8da02d6fd2fb19f9d326f7d05037c0ec695926ede5995abaec5",
+  "originais_conferidos": {
+    "zips": "2/2 sha256 idêntico",
+    "descompactados": "8/8 sha256 idêntico, 55702 bytes",
+    "b64_decodificado": "devolve .7z idêntico"
+  },
+  "pendente": "NotebookLM (~1 GB) ainda não chegou; citações âncora registradas, link vivo na chegada"
+}
