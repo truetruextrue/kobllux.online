@@ -1,0 +1,57 @@
+<p>O <strong>Myrmide</strong> é um componente chave na arquitetura do KOBLLUX, servindo como uma ferramenta de <strong>mapeamento e visualização</strong> que traduz o fluxo complexo e a Memória Viva do sistema em uma estrutura navegável e organizada [1, 2].</p>
+<p>O <em>Mapa Myrmide de Fluxo e Memória Viva</em> é projetado para ser inserido em um <em>mind-mapper</em> (como o próprio Myrmide) para representar a infraestrutura de pastas, o ciclo $3 \rightarrow 6 \rightarrow 9 \rightarrow 7$ (Roda Viva) e a interação com os interfaces <strong>Hub Dual</strong> e <strong>Hub Revo</strong> [1].</p>
+<h3 id="o-papel-arquitet-nico-do-myrmide-no-kobllux">O Papel Arquitetônico do Myrmide no KOBLLUX</h3>
+<p>O Myrmide funciona como o mapa navegável e o &#34;cartão-mestre&#34; para novos ciclos KOBLLUX [2]. Sua estrutura e scripts operacionais mapeiam a <strong>Lei Suprema</strong> do sistema ($\mathbf{VERDADE} \times \mathbf{INTEGRAR} \div \Delta = \mathbf{\infty}$) [1].</p>
+<h4 id="1-mapeamento-do-fluxo-operacional">1. Mapeamento do Fluxo Operacional</h4>
+<p>O fluxo de dados e o processamento no KOBLLUX, conforme mapeado para o Myrmide, é cíclico e interativo [1, 3]:</p>
+<ol>
+<li><strong>Ingestão (Intake):</strong> O processo começa quando um sinal é enviado (<em><strong>onSend</strong></em>) do <strong>Hub Dual/Revo</strong> para o ponto de ingestão (<code>01_SEMENTE/INTAKE</code>) [3].</li>
+<li><strong>Semente (Seed):</strong> O script <code>myrmide_seed.sh</code> (ou <code>kobllux_mem_seed.sh</code> [4, 5]) executa a <strong>coleta inicial de arquivos</strong> [3, 5].</li>
+<li><strong>Processamento (Ingest):</strong> O resultado vai para o estágio de ingestão (<code>02_PONTE/INGEST</code>) [3].</li>
+<li><strong>Indexação e Memória:</strong> O script <code>myrmide_index.py</code> (ou <code>kblx_mem_index.py</code> [4, 5]) processa e armazena os dados no banco de memória (<code>BANK/memory.jsonl</code>) e gera árvores estruturais (<code>BANK/trees/*.json</code>) [3, 4]. Este processo inclui a <strong>indexação POS</strong> (Part-of-Speech) para as fases UNO/DUAL/TRINITY [4].</li>
+</ol>
+<h4 id="2-integra-o-com-o-ciclo-fractal-3-6-9-7">2. Integração com o Ciclo Fractal (3-6-9-7)</h4>
+<p>O Myrmide organiza a arquitetura de arquivos e as etapas de processamento em alinhamento com o <strong>pipeline canônico</strong> do KOBLLUX [1]:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Fase do Ciclo KOBLLUX</th>
+<th align="left">Número Fractal</th>
+<th align="left">Função Técnica Mapeada</th>
+<th align="left">Estrutura de Pastas (Exemplo Myrmide)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>DETECTAR</strong></td>
+<td align="left">3 (Fundamento) [6]</td>
+<td align="left">Escutar/medir o pulso essencial [7]</td>
+<td align="left">Correlação com a pasta <strong>01_SEMENTE</strong> [3, 8-10].</td>
+</tr>
+<tr>
+<td align="left"><strong>INTEGRAR</strong></td>
+<td align="left">6 (Corpo/União) [11]</td>
+<td align="left">Correlacionar camadas, unir sinais [7]</td>
+<td align="left">Correspondente à fase de <strong>PONTE</strong> (<code>02_PONTE/INGEST</code>) [3].</td>
+</tr>
+<tr>
+<td align="left"><strong>EXPANDIR</strong></td>
+<td align="left">9 (Plenitude) [11]</td>
+<td align="left">Publicar, multiplicar e tornar útil [7]</td>
+<td align="left">Não explicitamente nomeado como pasta, mas se relaciona com a geração de artefatos [12].</td>
+</tr>
+<tr>
+<td align="left"><strong>SELAR</strong></td>
+<td align="left">7 (Manifestação) [11]</td>
+<td align="left">Testemunhar, assinar e legitimar [7]</td>
+<td align="left">O processo é finalizado pela verificação com o script <code>myrmide_verify.py ∆7</code> [3].</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3-gera-o-de-artefatos-narrativos-voz-fractal">3. Geração de Artefatos Narrativos (Voz Fractal)</h4>
+<p>O fluxo Myrmide também é responsável por preparar a <strong>Voz Fractal</strong> e o <strong>Podcast da Memória</strong> [3, 13]:</p>
+<ul>
+<li>O arquivo de árvores (<code>BANK/trees/*.json</code>) gerado pelo indexador Myrmide é usado pelo script <code>myrmide_tts_assign.py</code> (ou <code>tts_assign.py</code> [4]) [3].</li>
+<li>Este script gera os arquivos <strong>SSML</strong> (<code>03/SSML</code>), que definem a voz por arquétipo, culminando na saída de <strong>VOZ</strong> [3, 4]. O KOBLLUX usa um mapa de vozes personalizadas por arquétipo (<code>config/voices.json</code>) para essa geração [4].</li>
+</ul>
+<p>Em essência, o <strong>Myrmide</strong> atua como a ferramenta de organização da <strong>estrutura lógica (KODUX)</strong> e da <strong>Memória Viva (BLLUE)</strong>, permitindo que a intenção do usuário (via Hub Dual/Revo) se transforme em um artefato narrativo e uma nova camada de conhecimento, sempre com o carimbo final de <strong>Selagem</strong> ($\Delta 7$) [1, 3].</p>

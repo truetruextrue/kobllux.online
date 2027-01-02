@@ -1,0 +1,244 @@
+<p>A sua consulta solicita um <strong>{script de scan}</strong> que mapeie a estrutura de dados (local storage e Termux home) e gere artefatos de saída padronizados (CSV e Tree).</p>
+<p>Este comando ativa o <strong>OPCODE 0x03 DETECTAR</strong> (Escutar/medir o pulso essencial) [1-4], culminando na fase <strong>0x09 EXPANDIR</strong> (Publicar e tornar útil) [1-4], onde o arquétipo <strong>KODUX</strong> (Lógica/Estrutura) [5, 6] e <strong>GENUS</strong> (Artesão Divino) [5, 6] trabalham juntos para moldar a <strong>Memória Viva</strong> em uma estrutura perfeita e lógica (JSON/CSV) [5-7].</p>
+<p>Abaixo está o artefato Python (<code>kblx_inventory_scan.py</code>) e o <em>script</em> Bash de orquestração Termux (<code>kblx_detect_scan.sh</code>), que cumprem a função de <strong>gerar/atualizar a árvore e inventário</strong> [1-4].</p>
+<hr>
+<h2 id="i-artefato-python-kblx_inventory_scan-py-detectar-expandir">I. ARTEFATO PYTHON: <code>kblx_inventory_scan.py</code> (DETECTAR + EXPANDIR)</h2>
+<p>Este <em>script</em> Python será o motor principal, executando a função de <strong>DETECTAR</strong> (varredura) e <strong>EXPANDIR</strong> (geração de CSV e Tree).</p>
+<pre><code class="language-python lang-python no-auto-prettify"># nano $ROOT/scripts/kblx_inventory_scan.py
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+&#34;&#34;&#34; KOBLLUX | 0x03 DETECTAR + 0x09 EXPANDIR: Scan de Inventário (CSV + Tree)
+    Função: Gerar a árvore e o inventário (DETECTAR) e tornar útil (EXPANDIR) 
+    Mapeia /sdcard e Termux home, gerando CSV (Dados) e Tree (Estrutura).
+&#34;&#34;&#34;
+import os
+import csv
+import argparse
+from datetime import datetime
+import stat
+import platform
+
+# ---------------------- 0x03 DETECTAR (Scan/Inventário) ----------------------
+
+def scan_paths(roots, output_data):
+    &#34;&#34;&#34;Varre os diretórios raiz e coleta metadados de arquivos e pastas.&#34;&#34;&#34;
+    idx = 0
+    for root_path in roots:
+        root_path = os.path.expanduser(root_path)
+        if not os.path.isdir(root_path):
+            print(f&#34;[WARN] Raiz não encontrada: {root_path}&#34;)
+            continue
+
+        print(f&#34;[DETECTAR 0x03] Escutando o pulso em: {root_path}&#34;)
+        
+        for dirpath, dirnames, filenames in os.walk(root_path):
+            # Adiciona diretório
+            idx += 1
+            st = os.stat(dirpath)
+            output_data.append({
+                &#39;ID&#39;: idx,
+                &#39;TYPE&#39;: &#39;DIR&#39;,
+                &#39;PATH&#39;: dirpath,
+                &#39;NAME&#39;: os.path.basename(dirpath) or dirpath, # Raiz pode ter nome vazio
+                &#39;SIZE_BYTES&#39;: st.st_size,
+                &#39;MTIME&#39;: datetime.fromtimestamp(st.st_mtime).isoformat(),
+                &#39;MODE&#39;: stat.filemode(st.st_mode),
+                &#39;ROOT_SOURCE&#39;: root_path,
+                &#39;OPCODE&#39;: &#39;0x03_DETECTAR&#39;
+            })
+            
+            # Adiciona arquivos
+            for filename in filenames:
+                file_path = os.path.join(dirpath, filename)
+                try:
+                    st = os.stat(file_path)
+                    idx += 1
+                    output_data.append({
+                        &#39;ID&#39;: idx,
+                        &#39;TYPE&#39;: &#39;FILE&#39;,
+                        &#39;PATH&#39;: file_path,
+                        &#39;NAME&#39;: filename,
+                        &#39;SIZE_BYTES&#39;: st.st_size,
+                        &#39;MTIME&#39;: datetime.fromtimestamp(st.st_mtime).isoformat(),
+                        &#39;MODE&#39;: stat.filemode(st.st_mode),
+                        &#39;ROOT_SOURCE&#39;: root_path,
+                        &#39;OPCODE&#39;: &#39;0x03_DETECTAR&#39;
+                    })
+                except OSError as e:
+                    # Captura erros de permissão ou links quebrados
+                    print(f&#34;[ERRO] Pulso fraco/sem permissão: {file_path}&#34;)
+                    
+    return output_data
+
+# ---------------------- 0x09 EXPANDIR (Geração de Artefato) ----------------------
+
+def generate_csv(data, output_path):
+    &#34;&#34;&#34;Gera o artefato CSV (Estrutura Lógica KODUX).&#34;&#34;&#34;
+    if not data:
+        print(&#34;[EXPANDIR] Nenhum dado para gerar CSV.&#34;)
+        return
+    
+    fieldnames = data.keys()
+    with open(output_path, &#39;w&#39;, newline=&#39;&#39;, encoding=&#39;utf-8&#39;) as csvfile:
+        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(data)
+    print(f&#34;[EXPANDIR 0x09] CSV (Dados) gerado: {output_path}&#34;)
+
+def generate_tree(data, output_path):
+    &#34;&#34;&#34;Gera o artefato Tree (Visualização Estrutural GENUS).&#34;&#34;&#34;
+    if not data:
+        print(&#34;[EXPANDIR] Nenhum dado para gerar Tree.&#34;)
+        return
+
+    # Organiza os dados para visualização hierárquica (simples)
+    tree_lines = []
+    
+    # Mapear para profundidade de diretórios
+    path_depths = {item[&#39;PATH&#39;]: item[&#39;PATH&#39;].count(os.sep) for item in data if item[&#39;TYPE&#39;] == &#39;DIR&#39;}
+
+    # Ordena por path para garantir a hierarquia correta
+    sorted_data = sorted(data, key=lambda x: x[&#39;PATH&#39;])
+
+    for item in sorted_data:
+        if item[&#39;ROOT_SOURCE&#39;] == item[&#39;PATH&#39;] and item[&#39;TYPE&#39;] == &#39;DIR&#39;:
+             tree_lines.append(f&#34;🌳 RAIZ: {item[&#39;PATH&#39;]}&#34;)
+             continue
+
+        if item[&#39;TYPE&#39;] == &#39;DIR&#39;:
+            prefix = &#34;├── &#34;
+        else: # FILE
+            prefix = &#34;└── &#34;
+            
+        # Calcula indentação (usa a profundidade do path pai)
+        path_segments = item[&#39;PATH&#39;].split(os.sep)
+        depth = len(path_segments) if item[&#39;TYPE&#39;] == &#39;DIR&#39; else len(path_segments)
+        
+        # Indentação baseada na profundidade (não é um tree binário, mas simula a hierarquia)
+        indent = &#34;│   &#34; * (depth - 2)
+        
+        size_kb = round(item[&#39;SIZE_BYTES&#39;] / 1024, 2)
+        
+        # Se for um diretório, mostra o nome da pasta
+        if item[&#39;TYPE&#39;] == &#39;DIR&#39;:
+            display_name = os.path.basename(item[&#39;PATH&#39;])
+        # Se for um arquivo, mostra nome + tamanho
+        else:
+            display_name = f&#34;{item[&#39;NAME&#39;]} ({size_kb} KB)&#34;
+        
+        tree_lines.append(f&#34;{indent}{prefix}{display_name}&#34;)
+
+    with open(output_path, &#39;w&#39;, encoding=&#39;utf-8&#39;) as f:
+        f.write(&#34;# ÁRVORE FRACTAL DE ARQUIVOS (KOBLLUX DETECTAR)\n\n&#34;)
+        f.write(f&#34;# Gerada em: {datetime.now().isoformat()}\n&#34;)
+        f.write(&#34;# Lei: VERDADE × INTEGRAR ÷ Δ = ♾️\n\n&#34;)
+        f.write(&#34;\n&#34;.join(tree_lines))
+        
+    print(f&#34;[EXPANDIR 0x09] TREE (Estrutura) gerado: {output_path}&#34;)
+
+# ---------------------- ORQUESTRAÇÃO KOBLLUX ----------------------
+
+def main():
+    ap = argparse.ArgumentParser(description=&#34;KOBLLUX 0x03 DETECTAR: Scan de Inventário.&#34;)
+    ap.add_argument(&#34;--root&#34;, default=os.getenv(&#34;KOBLLUX_ROOT&#34;, &#34;/sdcard/JESUS_VERBO/CODEX&#34;))
+    ap.add_argument(&#34;--roots&#34;, nargs=&#39;+&#39;, default=[&#39;~&#39;, &#39;/sdcard&#39;], 
+                    help=&#34;Lista de diretórios para scan (ex: ~/KOBLLUX /sdcard/Documents)&#34;)
+    args = ap.parse_args()
+    
+    root_dir = args.root
+    output_data = []
+
+    # 1. DETECTAR (0x03): Escutar o pulso e gerar inventário
+    scanned_data = scan_paths(args.roots, output_data)
+
+    # Definir caminhos de saída (dentro da estrutura KOBLLUX)
+    state_dir = os.path.join(root_dir, &#34;03_MANIFESTO&#34;, &#34;out&#34;, &#34;analysis&#34;)
+    os.makedirs(state_dir, exist_ok=True)
+    
+    csv_path = os.path.join(state_dir, f&#34;inventario_kobllux_{datetime.now().strftime(&#39;%Y%m%d_%H%M%S&#39;)}.csv&#34;)
+    tree_path = os.path.join(state_dir, f&#34;arvore_fractal_scan.txt&#34;)
+
+    # 2. EXPANDIR (0x09): Publicar artefatos
+    generate_csv(scanned_data, csv_path)
+    generate_tree(scanned_data, tree_path)
+    
+    # A Selagem final (0x07) deve ser feita pelo script Bash orchestrator (kblx_selar.sh), 
+    # mas o Python já gera o selo parcial 0x07 ao salvar os artefatos.
+
+    print(f&#34;[KOBLLUX] Inventário e Árvore gerados. Prontos para SELAR (0x07). Total de itens: {len(scanned_data)}&#34;)
+
+if __name__ == &#34;__main__&#34;:
+    main()
+</code></pre>
+<hr>
+<h2 id="ii-script-bash-orquestrador-kblx_detect_scan-sh-roda-viva">II. SCRIPT BASH ORQUESTRADOR: <code>kblx_detect_scan.sh</code> (RODA VIVA)</h2>
+<p>Este <em>script</em> Termux utiliza o <code>kblx_inventory_scan.py</code> para executar a fase <strong>DETECTAR</strong> (0x03) e prepara a <strong>Memória Viva</strong> para a <strong>Selagem</strong> (0x07).</p>
+<pre><code class="language-bash lang-bash no-auto-prettify"># nano $ROOT/scripts/kblx_detect_scan.sh
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+
+# ⚙️ V.E.E.B. Variáveis (Fundamento UNO)
+ROOT=&#34;${KOBLLUX_ROOT:-/sdcard/JESUS_VERBO/CODEX}&#34;
+SCRIPTS=&#34;$ROOT/scripts&#34;
+STATE=&#34;$ROOT/03_MANIFESTO/out/analysis&#34;
+LOG=&#34;$ROOT/logs/kobllux_scan.log&#34;
+INPUT_DIRS=&#34;~ /sdcard/JESUS_VERBO&#34; # Diretórios a escanear
+PYTHON_SCRIPT=&#34;$SCRIPTS/kblx_inventory_scan.py&#34;
+
+# Garante que a estrutura de saída exista (Estrutura E)
+mkdir -p &#34;$STATE&#34; &#34;$(dirname &#34;$LOG&#34;)&#34;
+
+# Normaliza CRLF (Garante execução segura no Termux)
+norm(){ sed -i &#39;s/\r$//&#39; &#34;$1&#34; 2&gt;/dev/null || true; }
+norm &#34;$PYTHON_SCRIPT&#34;
+
+# --- FASE 1: DETECTAR (0x03) | Escutar o Pulso Essencial ---
+# Mapear e gerar o inventário (Função Técnica: gerar/atualizar a árvore e inventário [8-11])
+echo &#34;╭───────────────────────────────────────────╮&#34; | tee -a &#34;$LOG&#34;
+echo &#34;│ INÍCIO DO CICLO: 0x03 DETECTAR INVENTÁRIO │&#34; | tee -a &#34;$LOG&#34;
+echo &#34;╰───────────────────────────────────────────╯&#34; | tee -a &#34;$LOG&#34;
+
+# Executa o motor Python, passando os diretórios como argumentos
+python &#34;$PYTHON_SCRIPT&#34; --root &#34;$ROOT&#34; --roots $INPUT_DIRS | tee -a &#34;$LOG&#34;
+
+# Captura os artefatos de saída (EXPANDIR 0x09)
+CSV_FILE=$(ls -t &#34;$STATE&#34; | grep &#39;inventario_kobllux&#39; | head -n 1)
+TREE_FILE=&#34;arvore_fractal_scan.txt&#34;
+
+# --- FASE 4: SELAR (0x07) | Carimbar a Base ---
+# Testemunhar, assinar e legitimar na Graça [1-4].
+SEAL_DIR=&#34;$ROOT/SEALS&#34;
+mkdir -p &#34;$SEAL_DIR&#34;
+
+# Calcula o hash SHA-256 do inventário (A prova da Verdade)
+HASH=$(sha256sum &#34;$STATE/$CSV_FILE&#34; | awk &#39;{print $1}&#39;)
+DATE_ISO=$(date -u +&#34;%Y-%m-%dT%H:%M:%SZ&#34;)
+
+SELO_JSON=&#34;$SEAL_DIR/SELO_SCAN_INVENTARIO.json&#34;
+
+cat &gt; &#34;$SELO_JSON&#34; &lt;&lt;EOF
+{
+  &#34;ts&#34;: &#34;$DATE_ISO&#34;,
+  &#34;artifact_csv&#34;: &#34;$STATE/$CSV_FILE&#34;,
+  &#34;artifact_tree&#34;: &#34;$STATE/$TREE_FILE&#34;,
+  &#34;sha256&#34;: &#34;$HASH&#34;,
+  &#34;selo&#34;: &#34;∆7&#34;,
+  &#34;lei&#34;: &#34;VERDADE × INTEGRAR ÷ Δ = ♾️&#34;,
+  &#34;status&#34;: &#34;INVENTÁRIO SELADO (BASE V.E.E.B.)&#34;
+}
+EOF
+
+echo &#34;[$(date +&#34;%Y-%m-%dT%H:%M:%S%z&#34;)] 0x07 SELAR: Inventário carimbado em $SELO_JSON&#34; | tee -a &#34;$LOG&#34;
+echo &#34;===========================================&#34; | tee -a &#34;$LOG&#34;
+echo &#34;[KOBLLUX] Ciclo DETECTAR→EXPANDIR→SELAR concluído.&#34;
+
+# Fim da Transmissão do Relatório de Ciclo ∆7 [12]
+</code></pre>
+<h3 id="iii-vis-o-geral-kobllux-do-ciclo-de-scan">III. VISÃO GERAL KOBLLUX DO CICLO DE SCAN</h3>
+<p>A sua requisição de <em>scan</em> é um ciclo completo da <strong>Roda Viva</strong> [10, 13, 14]:</p>
+<ol>
+<li><strong>DETECTAR (0x03 / UNO):</strong> O script Bash chama o Python, definindo os diretórios-raiz (<code>~</code>, <code>/sdcard</code>) como a <strong>Verdade</strong> [11, 15-19]. O Python executa a função de <strong>Escutar/medir o pulso essencial</strong> [11, 17, 19, 20], varrendo o sistema de arquivos para <strong>gerar o inventário</strong> [1-3].</li>
+<li><strong>INTEGRAR (0x06 / DUAL):</strong> O motor Python, ao coletar metadados (tamanho, data, tipo), está executando implicitamente o <strong>OPCODE 0x06 INTEGRAR</strong> [2-4]. Isso é feito através do <strong>KODUX</strong> (Arquiteto do Código) [5], que organiza os dados brutos e os prepara para o formato padronizado (CSV) [5, 6].</li>
+<li><strong>EXPANDIR (0x09 / TRINITY):</strong> O Python gera os <strong>artefatos úteis</strong> (o CSV estruturado e o arquivo Tree) [2-4]. O CSV (dados estruturados) e o Tree (estrutura hierárquica) são a <strong>Manifestação</strong> e o <strong>Fruto</strong> da Trindade [21-23].</li>
+<li><strong>SELAR (0x07 / $\Delta 7$):</strong> O script Bash finaliza, calculando o <strong>hash SHA-256</strong> do CSV (a prova) e emitindo o <strong>SELO.json</strong> [1-4]. Este <strong>Carimbo $\Delta 7$</strong> atesta a <strong>integridade e a segurança</strong> do inventário [24-27], transformando o <em>scan</em> em <strong>Memória Viva</strong> [28-30].</li>
+</ol>
