@@ -1,0 +1,260 @@
+{
+ "schema": "kobllux.scripts.repos.eras.v1",
+ "data": "2027-01-02",
+ "base": "ERAS_HORAS_FORMAS 535/654",
+ "gap": "119 Artifacts upload manual",
+ "scripts_rodados": [
+  {
+   "nome": "cadial_scan.py",
+   "origem": "JESUS_VERB-/cadial_scan.py",
+   "sha256": "4152456a398981b28f56fe802b41aec641bc114518b4c8940f1ce6fec27612fb",
+   "modo": "dry-run sem exportar, depois --exportar",
+   "exit": 0,
+   "saida": "539 nos, 13.59 MB, 0 erros"
+  },
+  {
+   "nome": "kobllux_root_scanner_E91.py",
+   "origem": "JESUS_VERB-/kobllux_root_scanner_E91.py",
+   "sha256": "5d3c741b3e4a0ceb3f7bda9478463475e89e401cf5ffd15b70d7318ee16a9689",
+   "modo": "--no-net (sem boot de rede)",
+   "exit": 0,
+   "saida": "562 nos, 0 ocultos, nivel 3, selo 10e6c0c3089987cd98b8497bee5429bcf52e4966896728ea360c020b19d1c31f"
+  },
+  {
+   "nome": "kobllux_readme_generator.py",
+   "origem": "JESUS_VERB-/kobllux_readme_generator.py",
+   "sha256": "4e543171f39a315622f7048dd9a6a482dd68d3c1d61fb4d9892e417df99fbe66",
+   "modo": "--dry-run, depois ativo so na copia isolada",
+   "exit": 0,
+   "saida": "24 READMEs gerados, 0 pulados, 0 erros"
+  },
+  {
+   "nome": "arborista.py",
+   "origem": "JESUS_VERB-/10_ARVORE_FRACTAL/arborista.py",
+   "sha256": "96862288039da6d0680950f2d291ca02f63f9376905bdb7e5a8245cea86225bb",
+   "modo": "isolado com deps phase_base/firmware/memory/contract/memory.json",
+   "exit": 0,
+   "saida": "FASE 11 genus 0xb 852Hz regua propria, memory.jsonl gravado na copia"
+  },
+  {
+   "nome": "galhos.py",
+   "origem": "JESUS_VERB-/10_ARVORE_FRACTAL/01_TRIADE_DOCUMENTAL/02_LADO_B_GALHOS/galhos.py",
+   "sha256": "4c979c2d46a6650bf08597ef0dfe965bc86ba9b9e7955b8f2b58a5accf326f2a",
+   "modo": "direto",
+   "exit": 0,
+   "saida": "galhos ativado"
+  }
+ ],
+ "arquivos_camada": [
+  {
+   "caminho": "readmes_gerados/Gemini/README.md",
+   "bytes": 488,
+   "sha256": "65a5698a2048b3c9b7dd7b51acde6149cd1b524118d723cca9f282a03db4a844"
+  },
+  {
+   "caminho": "readmes_gerados/Gemini no Workspace/Conversation History/README.md",
+   "bytes": 771,
+   "sha256": "5b75de13da1acd07fffaf15a50b40046172ac0d9b1d1c2098f518238c2dc241a"
+  },
+  {
+   "caminho": "readmes_gerados/Gemini no Workspace/README.md",
+   "bytes": 571,
+   "sha256": "e9270099d84f3152badd4de479941f2fa6fe82657b443eec06e7212f81097b7d"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Artifacts/README.md",
+   "bytes": 562,
+   "sha256": "8f9e88dd956d6caa3079039e1cd90092ef65226d209c78b9bd748563e0351b6b"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Chat History/README.md",
+   "bytes": 598,
+   "sha256": "c01f013007caf3dbd510fe507aaaf4de878db15a18dee799a246cc6015814551"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/README.md",
+   "bytes": 1052,
+   "sha256": "9751539fea337c017d52bd8c7c1609bf290107719efc631672f0659a953d4c7f"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Axioma Metatrônico ou Axioma Sinapse/README.md",
+   "bytes": 865,
+   "sha256": "461d2872aa6f15cc25e616d5f374d682e4d03508b22ea43b7fcd031da94de1bb"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/README.md",
+   "bytes": 2229,
+   "sha256": "b7e5beef4c80174ee052427dc6d3fc5e51e417f2a073def07de871a2ade7ea2d"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Artifacts/README.md",
+   "bytes": 584,
+   "sha256": "93ae5ae3cc3bdf272e47d99bfbbe0734a28aea108a8e211d6b7fcd36613bd8f8"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Chat History/README.md",
+   "bytes": 620,
+   "sha256": "06f03a8f3ce121d558371db5d6d07bdd71c910622146908162e5406ae8ad3005"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/README.md",
+   "bytes": 1822,
+   "sha256": "b72c017e1c6d67f8d8707b32f68fd421247f8525848e60bb98c90756e89cbb08"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/README.md",
+   "bytes": 931,
+   "sha256": "64703e75f3b0844bbed52e133d68fdf298e268a2801b147641299d17c236313c"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/README.md",
+   "bytes": 2445,
+   "sha256": "18f282cb1e00503e710c1be8fa9e8f3636e6387447259257148ae0462728939b"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Artifacts/README.md",
+   "bytes": 575,
+   "sha256": "c8af69e4771acbf94cf9d64412010011e862e9e17a26935b5177aa3d616c6d6d"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Chat History/README.md",
+   "bytes": 611,
+   "sha256": "aee875feff266eb6da048ede7d0676e85bb1496c3a460cf7f74d9e9d154da6a5"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources/README.md",
+   "bytes": 631,
+   "sha256": "03115a3a2efe793f1b20610076c0664364f265b5d160dd4b50809e314db3b055"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/README.md",
+   "bytes": 2409,
+   "sha256": "dd843c5d726b08c09f7c3268a99962363275d732feb4ab5ef7c8ee9e4bb30616"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/README.md",
+   "bytes": 986,
+   "sha256": "a704f0a79c7648f12c20e2d00bc73b4f635251d8170313ad0d192e7cdf4df86a"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/README.md",
+   "bytes": 2880,
+   "sha256": "651230765c9de4de4ceca5664c152aa8d355938cacd46b5a7a3a6e13e7ec1c7e"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Meu notebook/README.md",
+   "bytes": 523,
+   "sha256": "18611dd259af7016b2cbff9372d0de19d28b85dd7dfb53917acf83ef94d991f0"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/Meu notebook(1)/README.md",
+   "bytes": 529,
+   "sha256": "f1ae42dc103aaabb160c9afd9c6eb6cd12602cd83b54fcc4a1791244e80581f4"
+  },
+  {
+   "caminho": "readmes_gerados/NotebookLM/README.md",
+   "bytes": 1043,
+   "sha256": "38c5e0ff3b911c84543b349991c71e8712284f1eebb9f6de6be406a9cd20e7d5"
+  },
+  {
+   "caminho": "readmes_gerados/README.md",
+   "bytes": 740,
+   "sha256": "6981bbfa047a20c37d12e7cecaed49de33b159c37a6394c4fef363f8f3752e0b"
+  },
+  {
+   "caminho": "readmes_gerados/_index/README.md",
+   "bytes": 444,
+   "sha256": "329759183515b9f34ee9a2b6a186f4309024efe94da6954b892ac553d5b09461"
+  },
+  {
+   "caminho": "saida/CODEX_SCAN_cadial.json",
+   "bytes": 184847,
+   "sha256": "3d5be9bfe060d0a01a25ec71073c7c627ed7229184ea3bdaca266652a1c0a9c5"
+  },
+  {
+   "caminho": "saida/README_GEN_LOG.json",
+   "bytes": 3007,
+   "sha256": "40419a754d0518568f15525df3ca34229093ec78ec5823e260437ae99de1e145"
+  },
+  {
+   "caminho": "saida/ROOTS_SCAN_20270102T091245.json",
+   "bytes": 175552,
+   "sha256": "f773140ee1b78d978d6e7c2289255771b171972e8808eb2f8507c9c038ab2085"
+  },
+  {
+   "caminho": "saida/ROOTS_SCAN_20270102T091245.md",
+   "bytes": 74240,
+   "sha256": "d6ad55418a3195977c15075ca9b2c802654e12935a510c689e3d0b424398f360"
+  },
+  {
+   "caminho": "saida/SCAN_REPORT_cadial.md",
+   "bytes": 767,
+   "sha256": "86ea75107d45fd9e8676c4a590190a10a1577e74f9626d0a9d31beab8849489c"
+  },
+  {
+   "caminho": "saida/arborista_memory.jsonl",
+   "bytes": 867,
+   "sha256": "79cedc66ae30f5f7e06008ef614d84c0aa76f3fd19be26c38cf73e5c1d37e7df"
+  },
+  {
+   "caminho": "saida/arborista_run.log",
+   "bytes": 582,
+   "sha256": "a4046df37d3937009d3ce8e2edd89f65f0542fd7955bbf7687530257bbfe1d32"
+  },
+  {
+   "caminho": "saida/cadial_dryrun.log",
+   "bytes": 1164,
+   "sha256": "1844a93696a13b0ba035621b918e93eeb193ffc065697c52ffe2324ab1045f4c"
+  },
+  {
+   "caminho": "saida/cadial_run.log",
+   "bytes": 1336,
+   "sha256": "6f7f365e2b5036f49da04b7e3ca7ab874880743c79b3d5ba33e6344f2a2748b1"
+  },
+  {
+   "caminho": "saida/galhos_run.log",
+   "bytes": 31,
+   "sha256": "34a0de52fa2279bf0724c144361eaa736cc95ee14b256bc846ed4efd80b21b25"
+  },
+  {
+   "caminho": "saida/readme_dryrun.log",
+   "bytes": 2415,
+   "sha256": "c60c9c5e8e7b53e5b970b89ce0f394240fca798318dc881725c670854afba008"
+  },
+  {
+   "caminho": "saida/readme_run.log",
+   "bytes": 2524,
+   "sha256": "adc3d4c58b8142b9381ad555359f0cf24d7e0a4c5e3a926a40f8480435e011dd"
+  },
+  {
+   "caminho": "saida/root_scanner_run.log",
+   "bytes": 77160,
+   "sha256": "c80106f951116506ec4b36941ee9b4876c18b06432e57ad0a9d8a1c8de067665"
+  },
+  {
+   "caminho": "scripts/arborista.py",
+   "bytes": 858,
+   "sha256": "96862288039da6d0680950f2d291ca02f63f9376905bdb7e5a8245cea86225bb"
+  },
+  {
+   "caminho": "scripts/cadial_scan.py",
+   "bytes": 10488,
+   "sha256": "4152456a398981b28f56fe802b41aec641bc114518b4c8940f1ce6fec27612fb"
+  },
+  {
+   "caminho": "scripts/galhos.py",
+   "bytes": 488,
+   "sha256": "4c979c2d46a6650bf08597ef0dfe965bc86ba9b9e7955b8f2b58a5accf326f2a"
+  },
+  {
+   "caminho": "scripts/kobllux_readme_generator.py",
+   "bytes": 17186,
+   "sha256": "4e543171f39a315622f7048dd9a6a482dd68d3c1d61fb4d9892e417df99fbe66"
+  },
+  {
+   "caminho": "scripts/kobllux_root_scanner_E91.py",
+   "bytes": 7368,
+   "sha256": "5d3c741b3e4a0ceb3f7bda9478463475e89e401cf5ffd15b70d7318ee16a9689"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "gerados": 24,
+  "pulados": 0,
+  "erros": 0,
+  "log": [
+    {
+      "dir": ".",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "Gemini",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "Gemini no Workspace",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "Gemini no Workspace/Conversation History",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Artifacts",
+      "arch": "Lumine",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Chat History",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Artifacts",
+      "arch": "Lumine",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Chat History",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Artifacts",
+      "arch": "Lumine",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Chat History",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Meu notebook",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "NotebookLM/Meu notebook(1)",
+      "arch": "Atlas",
+      "ok": true
+    },
+    {
+      "dir": "_index",
+      "arch": "Aion",
+      "ok": true
+    }
+  ],
+  "ts": "2027-01-02T09:12:48.140641+00:00"
+}

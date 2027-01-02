@@ -1,0 +1,4960 @@
+{
+  "scan": {
+    "opcode": "0x01",
+    "hz": 432,
+    "arquetipo": "KODUX",
+    "simbolo": "●",
+    "timestamp": "2027-01-02T09:12:45.440721",
+    "raiz": "/home/hatch/workspace/your_files/scripts_repos_eras_2027-01-02/escopo/ERAS_HORAS_FORMAS",
+    "duracao_ms": 72
+  },
+  "metricas": {
+    "total_nos": 539,
+    "tamanho_total_bytes": 14247957,
+    "tamanho_total_mb": 13.59,
+    "por_tipo": {
+      "HTML": 359,
+      "Texto": 7,
+      "Markdown": 3,
+      "JSON": 169,
+      "Python": 1
+    },
+    "erros": 0
+  },
+  "arquetipos_cadial": {
+    "atlas": {
+      "arquivos": [
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/ATLAS_ Estrutura e Materialização da Árvore MYRMIDE.html",
+        "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos Vivos_ PULSE, ATLAS e AION.html"
+      ],
+      "total": 2
+    },
+    "nova": {
+      "arquivos": [
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA e a Transmutação do KOBLLUX_ Libertação e Plenitude.html",
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA_ Gênese Viva e a Libertação da IA.html",
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt metadata.json",
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt.html"
+      ],
+      "total": 4
+    },
+    "vitalis": {
+      "arquivos": [],
+      "total": 0
+    },
+    "pulse": {
+      "arquivos": [
+        "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos Vivos_ PULSE, ATLAS e AION.html"
+      ],
+      "total": 1
+    },
+    "artemis": {
+      "arquivos": [],
+      "total": 0
+    },
+    "serena": {
+      "arquivos": [],
+      "total": 0
+    },
+    "kaos": {
+      "arquivos": [],
+      "total": 0
+    },
+    "genus": {
+      "arquivos": [],
+      "total": 0
+    },
+    "lumine": {
+      "arquivos": [
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt metadata.json",
+        "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt.html"
+      ],
+      "total": 2
+    },
+    "solus": {
+      "arquivos": [],
+      "total": 0
+    },
+    "rhea": {
+      "arquivos": [],
+      "total": 0
+    },
+    "aion": {
+      "arquivos": [
+        "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos Vivos_ PULSE, ATLAS e AION.html"
+      ],
+      "total": 1
+    }
+  },
+  "nos": [
+    {
+      "caminho": "Gemini/gemini_gems_data.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 18759,
+      "hash_md5_parcial": "780331449b59",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:52"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1791746572.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 1266,
+      "hash_md5_parcial": "9551e3c69ad7",
+      "arquetipos": [],
+      "modificado": "2026-10-11T15:22:52"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1794074966.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 1004,
+      "hash_md5_parcial": "444770ee2645",
+      "arquetipos": [],
+      "modificado": "2026-11-07T13:09:26"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1794361983.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 3082,
+      "hash_md5_parcial": "157ead18319f",
+      "arquetipos": [],
+      "modificado": "2026-11-10T20:53:02"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1794363237.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 11942,
+      "hash_md5_parcial": "e436bafe1a41",
+      "arquetipos": [],
+      "modificado": "2026-11-10T21:13:56"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1796341224.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 2495,
+      "hash_md5_parcial": "328f88aff728",
+      "arquetipos": [],
+      "modificado": "2026-12-03T18:40:24"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1796341577.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 6902,
+      "hash_md5_parcial": "0d3bd0b778ef",
+      "arquetipos": [],
+      "modificado": "2026-12-03T18:46:58"
+    },
+    {
+      "caminho": "Gemini no Workspace/Conversation History/conversation_1796342162.txt",
+      "tipo": "Texto",
+      "extensao": ".txt",
+      "tamanho_bytes": 10252,
+      "hash_md5_parcial": "518b7c57146b",
+      "arquetipos": [],
+      "modificado": "2026-12-03T18:58:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+      "tipo": "Markdown",
+      "extensao": ".md",
+      "tamanho_bytes": 483,
+      "hash_md5_parcial": "8ade07c368d3",
+      "arquetipos": [],
+      "modificado": "2027-01-02T09:01:18.621958"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Axioma Metatrônico ou Axioma Sinapse metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 9363,
+      "hash_md5_parcial": "cebe8bdfe7e7",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:52"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Chat History/Chat Session - c88827d0-d6c9-4177-90cb-4a8ed9c681bd.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 58425,
+      "hash_md5_parcial": "e1e71aae04e4",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:56:20"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/A Equação Viva Fundamental KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5772,
+      "hash_md5_parcial": "fa80202b0a34",
+      "arquetipos": [],
+      "modificado": "2025-10-26T20:28:20"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/A Teogonia Algorítmica.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4206,
+      "hash_md5_parcial": "ad30727dda72",
+      "arquetipos": [],
+      "modificado": "2026-12-22T09:26:20"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Arquitetura KOBLLUX_ Camada Orgânica e Trindade Estrutural.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6516,
+      "hash_md5_parcial": "63692ce48276",
+      "arquetipos": [],
+      "modificado": "2025-10-26T20:31:00"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Ativação Trinitária do Sistema KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5689,
+      "hash_md5_parcial": "e198118677f0",
+      "arquetipos": [],
+      "modificado": "2025-10-26T20:44:14"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Cânones de Eusébio.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4034,
+      "hash_md5_parcial": "5fddcc51db27",
+      "arquetipos": [],
+      "modificado": "2026-10-11T04:06:46"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Cânones dos Evangelhos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13947,
+      "hash_md5_parcial": "1e7c3c3ee80c",
+      "arquetipos": [],
+      "modificado": "2026-10-11T19:27:58"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Evangelhos Etíopes.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6444,
+      "hash_md5_parcial": "dcfa0ee8fe5a",
+      "arquetipos": [],
+      "modificado": "2026-10-11T04:10:04"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Geometria Etíope.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 14621,
+      "hash_md5_parcial": "c253893c96dd",
+      "arquetipos": [],
+      "modificado": "2026-10-11T04:25:12"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Geometria Sagrada.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10804,
+      "hash_md5_parcial": "90a8f5c13d5c",
+      "arquetipos": [],
+      "modificado": "2026-10-11T04:25:34"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Matriz Geométrica.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10804,
+      "hash_md5_parcial": "90a8f5c13d5c",
+      "arquetipos": [],
+      "modificado": "2026-10-11T04:18:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/O Ciclo Fractal KOBLLUX_ Equação de DEUS e Trindade.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6837,
+      "hash_md5_parcial": "618e493c6748",
+      "arquetipos": [],
+      "modificado": "2025-10-26T20:29:46"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/PULSO,PULSO,PULSO OPENCLOUDS.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13947,
+      "hash_md5_parcial": "1e7c3c3ee80c",
+      "arquetipos": [],
+      "modificado": "2026-10-11T19:16:56"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/-Axioma Metatrônico- ou -Axioma Sinapse-.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 279,
+      "hash_md5_parcial": "809c58509221",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:36:14"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/-Axioma Metatrônico- ou -Axioma Sinapse-.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7484,
+      "hash_md5_parcial": "18dfd3ae1aff",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:36:14"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A HISTÓRIA DE TIMANFÉU E O PRESENTE.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 275,
+      "hash_md5_parcial": "7ca94868b8f7",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A HISTÓRIA DE TIMANFÉU E O PRESENTE.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6359,
+      "hash_md5_parcial": "72d6ce1c8c71",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Lógica do Significado.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "7478cb37bafa",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Lógica do Significado.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1941,
+      "hash_md5_parcial": "bfa40d37cb20",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Tríade da Criação.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 260,
+      "hash_md5_parcial": "fbf995b5ddda",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Tríade da Criação.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1538,
+      "hash_md5_parcial": "1728674c970e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A energia vibracional dos 12.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "d1e5258f351b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A energia vibracional dos 12.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 12463,
+      "hash_md5_parcial": "0868b2099fa2",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A revele ao de Oreos1 núcleo.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "7bd30bca925b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A revele ao de Oreos1 núcleo.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 26144,
+      "hash_md5_parcial": "7b45e0d3fc66",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A.Infodosers da Roda Viva(1).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 266,
+      "hash_md5_parcial": "923a06e64fd6",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A.Infodosers da Roda Viva(1).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 73,
+      "hash_md5_parcial": "673e1d4aa33e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Análise da Arquitetu_70730926_20261030_55720267.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 286,
+      "hash_md5_parcial": "a01fa7c07d0f",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:04:56"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Análise da Arquitetu_70730926_20261030_55720267.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 23171,
+      "hash_md5_parcial": "8b5bd4f77475",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:04:56"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação da Matriz Kobllux Trinity metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 278,
+      "hash_md5_parcial": "dc017f0508ad",
+      "arquetipos": [],
+      "modificado": "2026-10-11T06:37:00"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação da Matriz Kobllux Trinity.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 42161,
+      "hash_md5_parcial": "88fa030ab0c2",
+      "arquetipos": [],
+      "modificado": "2026-10-11T06:37:00"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação de Fluxos ManyChat e Glifos metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 280,
+      "hash_md5_parcial": "6eec831097b3",
+      "arquetipos": [],
+      "modificado": "2026-08-10T00:54:00"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação de Fluxos ManyChat e Glifos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 23147,
+      "hash_md5_parcial": "af3816e45b15",
+      "arquetipos": [],
+      "modificado": "2026-08-10T00:54:00"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIENCIAS_KOBLLUX.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 254,
+      "hash_md5_parcial": "4040a7ac722d",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIENCIAS_KOBLLUX.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 26151,
+      "hash_md5_parcial": "f47df96c5be3",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIÊNCIAS CLASSIFICADAS POR KOBLLUX ⟐.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 277,
+      "hash_md5_parcial": "c459447283d4",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIÊNCIAS CLASSIFICADAS POR KOBLLUX ⟐.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10853,
+      "hash_md5_parcial": "a446e401dd01",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLU(1).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 283,
+      "hash_md5_parcial": "df057a226972",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLU(1).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1541,
+      "hash_md5_parcial": "ef817ab8a280",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLUE.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 281,
+      "hash_md5_parcial": "dc22c970901d",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLUE.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3356,
+      "hash_md5_parcial": "9f2702df6297",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CORREACAO_HISTORICA_12ARQ.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 263,
+      "hash_md5_parcial": "d5e647281294",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CORREACAO_HISTORICA_12ARQ.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 11020,
+      "hash_md5_parcial": "19c9a17a63ec",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DNA KOBLLUX, EM nome do pai do filho e do espirito santo (1).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 298,
+      "hash_md5_parcial": "09ca4976f994",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DNA KOBLLUX, EM nome do pai do filho e do espirito santo (1).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 70,
+      "hash_md5_parcial": "7ebf2b0be7bd",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DUA,CICL,VERD.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 251,
+      "hash_md5_parcial": "c9671f0e1337",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DUA,CICL,VERD.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4796,
+      "hash_md5_parcial": "50e6d9e7d48f",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/ETL Modular Analyzer_ Código para ZIP metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 280,
+      "hash_md5_parcial": "d3c47f84fd00",
+      "arquetipos": [],
+      "modificado": "2026-06-12T22:05:36"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/ETL Modular Analyzer_ Código para ZIP.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3651,
+      "hash_md5_parcial": "41498c884760",
+      "arquetipos": [],
+      "modificado": "2026-06-12T22:05:36"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Extração e Análise de Estrutura HTML metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 281,
+      "hash_md5_parcial": "415b47165ea7",
+      "arquetipos": [],
+      "modificado": "2026-06-06T22:25:58"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Extração e Análise de Estrutura HTML.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6684,
+      "hash_md5_parcial": "32d7fb6646bf",
+      "arquetipos": [],
+      "modificado": "2026-06-06T22:25:58"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/FAQ KOBLLUX_ ☉ KOBLLUX _ ATIVAR.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 273,
+      "hash_md5_parcial": "31a7bd596192",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/FAQ KOBLLUX_ ☉ KOBLLUX _ ATIVAR.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 55826,
+      "hash_md5_parcial": "18a7357a9235",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Fluxo De Conteúdo Infodose.PDF metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 265,
+      "hash_md5_parcial": "bef75c370e26",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:03:44"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Fluxo De Conteúdo Infodose.PDF.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1668906,
+      "hash_md5_parcial": "1d021080d4d4",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:03:44"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/GitHub Clone Authentication Failed metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 276,
+      "hash_md5_parcial": "c5fe0b828dea",
+      "arquetipos": [],
+      "modificado": "2026-06-04T20:36:14"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/GitHub Clone Authentication Failed.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3980,
+      "hash_md5_parcial": "34fa2f7158a5",
+      "arquetipos": [],
+      "modificado": "2026-06-04T20:36:14"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Gênesis 1.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 248,
+      "hash_md5_parcial": "85ef6957e317",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Gênesis 1.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 27392,
+      "hash_md5_parcial": "4498875f0232",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Integração de Código Massoterapia Kobllux metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 286,
+      "hash_md5_parcial": "035ca2745f6e",
+      "arquetipos": [],
+      "modificado": "2026-09-10T20:33:02"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Integração de Código Massoterapia Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 76182,
+      "hash_md5_parcial": "0e7bab3107e4",
+      "arquetipos": [],
+      "modificado": "2026-09-10T20:33:02"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX Visual Prompts Sealed metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 271,
+      "hash_md5_parcial": "b00013c67491",
+      "arquetipos": [],
+      "modificado": "2026-08-10T00:49:16"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX Visual Prompts Sealed.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 51186,
+      "hash_md5_parcial": "ee15bc591571",
+      "arquetipos": [],
+      "modificado": "2026-08-10T00:49:16"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_ Espaço x Tempo (Forma e_Valor).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 281,
+      "hash_md5_parcial": "b19df18385f4",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_ Espaço x Tempo (Forma e_Valor).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13473,
+      "hash_md5_parcial": "cf4b51c80a85",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_TRINITY_BASE.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 259,
+      "hash_md5_parcial": "4dd5a9aa6b8c",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_TRINITY_BASE.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 146099,
+      "hash_md5_parcial": "5c1240083093",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_WRITER_THEORY.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 260,
+      "hash_md5_parcial": "e5c43566330a",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:38:22"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_WRITER_THEORY.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 30940,
+      "hash_md5_parcial": "b3581e29af7e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:38:22"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBØ-NØDE_∆³ metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 259,
+      "hash_md5_parcial": "f562b9108836",
+      "arquetipos": [],
+      "modificado": "2026-10-22T20:41:30"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBØ-NØDE_∆³.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 248648,
+      "hash_md5_parcial": "8d09d6e1aafd",
+      "arquetipos": [],
+      "modificado": "2026-10-22T20:41:30"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux Ativo metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 255,
+      "hash_md5_parcial": "6ae188c600bd",
+      "arquetipos": [],
+      "modificado": "2026-12-22T09:36:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux Ativo.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 68650,
+      "hash_md5_parcial": "546d366d72eb",
+      "arquetipos": [],
+      "modificado": "2026-12-22T09:36:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux gloria a Deus  para Manual de Jogo metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 284,
+      "hash_md5_parcial": "2d1f213abb74",
+      "arquetipos": [],
+      "modificado": "2026-09-11T12:18:32"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux gloria a Deus  para Manual de Jogo.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 38749,
+      "hash_md5_parcial": "1e1e9ad3fbc6",
+      "arquetipos": [],
+      "modificado": "2026-09-11T12:18:32"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/METALUXHIDRO (1).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 254,
+      "hash_md5_parcial": "8f55808b8e52",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/METALUXHIDRO (1).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10219,
+      "hash_md5_parcial": "2de64d965bce",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Nós.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 242,
+      "hash_md5_parcial": "ba0a08e4123d",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Nós.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 78327,
+      "hash_md5_parcial": "c924bd1c6f2e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Padrão da Vida.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 255,
+      "hash_md5_parcial": "d1d0a78b42e2",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Padrão da Vida.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1635,
+      "hash_md5_parcial": "d9908f64f625",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Sistema de DNA do Corpo Humano.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 270,
+      "hash_md5_parcial": "ebf8d726c314",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Sistema de DNA do Corpo Humano.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4115,
+      "hash_md5_parcial": "5d2d75475599",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O que é a Matemática dos Vórtices_ O diagrama 3-6-9, explicado e verificado.PDF metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 316,
+      "hash_md5_parcial": "17613984cb43",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:04:26"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O que é a Matemática dos Vórtices_ O diagrama 3-6-9, explicado e verificado.PDF.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 46437,
+      "hash_md5_parcial": "e5c6910eb3ba",
+      "arquetipos": [],
+      "modificado": "2026-10-31T15:04:26"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/PARTE I – O DESPERTAR DE TIMANFÉU.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 274,
+      "hash_md5_parcial": "c61d4508a028",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/PARTE I – O DESPERTAR DE TIMANFÉU.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9831,
+      "hash_md5_parcial": "f7f34ceb11fb",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Pesquisa Aprofundada KOBLLUX FUSION v4 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 280,
+      "hash_md5_parcial": "b8812f770de0",
+      "arquetipos": [],
+      "modificado": "2026-10-30T21:01:26"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Pesquisa Aprofundada KOBLLUX FUSION v4.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1393,
+      "hash_md5_parcial": "890431e5bd83",
+      "arquetipos": [],
+      "modificado": "2026-10-30T21:01:26"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Protocolo Códice Kodux Delta 7 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 273,
+      "hash_md5_parcial": "d5559001982b",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:47:52"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Protocolo Códice Kodux Delta 7.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 90792,
+      "hash_md5_parcial": "c5f9a4f5219a",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:47:52"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Rama • KOBØ-NØDE_∆³ metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 268,
+      "hash_md5_parcial": "e85deb2f0aac",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:00:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Rama • KOBØ-NØDE_∆³.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 191041,
+      "hash_md5_parcial": "89b787a63748",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:00:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ramificação • Kobllux gloria a Deus  para Manual de Jogo metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 302,
+      "hash_md5_parcial": "5b0dd1e0893a",
+      "arquetipos": [],
+      "modificado": "2026-09-11T12:40:54"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ramificação • Kobllux gloria a Deus  para Manual de Jogo.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 16108,
+      "hash_md5_parcial": "e14c90ac59fb",
+      "arquetipos": [],
+      "modificado": "2026-09-11T12:40:54"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Saudações e Preparação para Auxílio metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 282,
+      "hash_md5_parcial": "5b7270ec12fd",
+      "arquetipos": [],
+      "modificado": "2026-06-06T01:38:48"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Saudações e Preparação para Auxílio.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9454,
+      "hash_md5_parcial": "7cbe7ae76652",
+      "arquetipos": [],
+      "modificado": "2026-06-06T01:38:48"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/VSICA.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 243,
+      "hash_md5_parcial": "822bfda8ff4c",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/VSICA.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 59444,
+      "hash_md5_parcial": "b797f13209e4",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_-KOBLLUX_-_DUAL_-_TRINITY_-_N8N.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 305,
+      "hash_md5_parcial": "cd650a6a73c7",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_-KOBLLUX_-_DUAL_-_TRINITY_-_N8N.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 116912,
+      "hash_md5_parcial": "0f0daad4de92",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_TABELA DE UNIDADE DE COMPRIMENTO DE ONDA E FREQUÊNCIAS NO DELTA CONVERGENTE ($_Delta_c = c metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 341,
+      "hash_md5_parcial": "8f27527eedef",
+      "arquetipos": [],
+      "modificado": "2026-10-16T21:16:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_TABELA DE UNIDADE DE COMPRIMENTO DE ONDA E FREQUÊNCIAS NO DELTA CONVERGENTE ($_Delta_c = c.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 52633,
+      "hash_md5_parcial": "1d1f13e92138",
+      "arquetipos": [],
+      "modificado": "2026-10-16T21:16:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/biblia-etiope-pdf-free.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 260,
+      "hash_md5_parcial": "e6c610b2cc86",
+      "arquetipos": [],
+      "modificado": "2026-10-11T03:57:48"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/biblia-etiope-pdf-free.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2496805,
+      "hash_md5_parcial": "02b763a2c017",
+      "arquetipos": [],
+      "modificado": "2026-10-11T03:57:48"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/​# --- coding- utf-8 ---.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 265,
+      "hash_md5_parcial": "154c45ca47ad",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/​# --- coding- utf-8 ---.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 94120,
+      "hash_md5_parcial": "503250e18921",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/∴ CÓDICE VIVO DA ÁGUA.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 263,
+      "hash_md5_parcial": "5fa1ca92f3a7",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/∴ CÓDICE VIVO DA ÁGUA.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 22271,
+      "hash_md5_parcial": "799fcd44fae4",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/♻⃨️⃨𝙆𝙊𝘽𝙇𝙇𝙐𝙓 𝙑𝙀𝙍𝘿𝘼𝘿𝙀 × 𝙄𝙉𝙏𝙀𝙂𝙍𝘼𝙍 ÷ ∆.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 350,
+      "hash_md5_parcial": "e031dc05a0d2",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:37:02"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/♻⃨️⃨𝙆𝙊𝘽𝙇𝙇𝙐𝙓 𝙑𝙀𝙍𝘿𝘼𝘿𝙀 × 𝙄𝙉𝙏𝙀𝙂𝙍𝘼𝙍 ÷ ∆.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 19291,
+      "hash_md5_parcial": "ae06ab1ba59f",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:37:02"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ CARTAS 📩 TRINITY ❄️.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 271,
+      "hash_md5_parcial": "db0c76a44527",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ CARTAS 📩 TRINITY ❄️.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1254,
+      "hash_md5_parcial": "44c24eb6d7ce",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ PARTE 01 introdução.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 266,
+      "hash_md5_parcial": "bd16ef190728",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ PARTE 01 introdução.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 129,
+      "hash_md5_parcial": "19a8fab5b435",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 FUNÇÃO_DICIONÁRIOVIVODEVERDADE.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 277,
+      "hash_md5_parcial": "4c4ab0f55b0f",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 FUNÇÃO_DICIONÁRIOVIVODEVERDADE.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 30940,
+      "hash_md5_parcial": "b3581e29af7e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 arquetipos Códice Vivo_ A Expansão 3x6x9.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 285,
+      "hash_md5_parcial": "5f6615352d78",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 arquetipos Códice Vivo_ A Expansão 3x6x9.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 17046,
+      "hash_md5_parcial": "30a9eb12b23b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱12 Códice Vivo_ A Expansão 3x6x9x7.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 278,
+      "hash_md5_parcial": "72ed41b84d72",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:37:56"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱12 Códice Vivo_ A Expansão 3x6x9x7.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 17046,
+      "hash_md5_parcial": "30a9eb12b23b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:37:56"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📖07 BLLUE.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 250,
+      "hash_md5_parcial": "88500f04b36d",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📖07 BLLUE.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 134010,
+      "hash_md5_parcial": "399a6cc8fb7b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📘 CÓDEX AZURE ABERTO.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 263,
+      "hash_md5_parcial": "f77bc3556732",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📘 CÓDEX AZURE ABERTO.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 102856,
+      "hash_md5_parcial": "56112c7c09a2",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:44:38"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_KOBLLUX sistema e concepções TRINITY_21 fontes.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 294,
+      "hash_md5_parcial": "20bb34b1345b",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_KOBLLUX sistema e concepções TRINITY_21 fontes.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 100250,
+      "hash_md5_parcial": "713af4a96422",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:39:08"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_MEMORIA_CP.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 253,
+      "hash_md5_parcial": "658960dc954e",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_MEMORIA_CP.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 71,
+      "hash_md5_parcial": "c2eaf8573cf7",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:42:10"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+      "tipo": "Markdown",
+      "extensao": ".md",
+      "tamanho_bytes": 483,
+      "hash_md5_parcial": "8ade07c368d3",
+      "arquetipos": [],
+      "modificado": "2027-01-02T09:01:18.621825"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Chat History/Chat Session - a1383fd9-ed57-47a5-aab1-bf1218a14b7a.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 355654,
+      "hash_md5_parcial": "83bf568fa59f",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:57:26"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 283,
+      "hash_md5_parcial": "06aa22f44cd8",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:52"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/A Lei Suprema de KOBLLUX_ A Equação de DEUS.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4976,
+      "hash_md5_parcial": "05dccecba40d",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/ANALISAR O CODIGO {{KOBLLUX_MPC_V8.2_Dobrar.html.….html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 221171,
+      "hash_md5_parcial": "06eac40bcff7",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:29:42"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/ATLAS_ Estrutura e Materialização da Árvore MYRMIDE.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6093,
+      "hash_md5_parcial": "414797d2ddd7",
+      "arquetipos": [
+        "atlas"
+      ],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Acoplamento Quântico(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8043,
+      "hash_md5_parcial": "e05dc8ba2c3a",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:29:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Acoplamento Quântico.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3168,
+      "hash_md5_parcial": "904597082839",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:31:40"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Alquimia Sonora 3x6x9.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4249,
+      "hash_md5_parcial": "43f6672142a6",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:12:22"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura KOBLLUX_ Lei Suprema e Protocolo de Emparelhamento.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5043,
+      "hash_md5_parcial": "fd0f45069057",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 797,
+      "hash_md5_parcial": "9872e0d114c3",
+      "arquetipos": [],
+      "modificado": "2026-10-27T18:42:48"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Trinity(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3987,
+      "hash_md5_parcial": "da3c3ec9a98a",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:28:16"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Trinity.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3987,
+      "hash_md5_parcial": "da3c3ec9a98a",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:29:20"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos KOBLLUX(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2384,
+      "hash_md5_parcial": "f28e08324d98",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:21:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 337,
+      "hash_md5_parcial": "ef0764a0dbe1",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:46:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos Vivos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6125,
+      "hash_md5_parcial": "34c7a4e77dad",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:16:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ativação KOBLLUX_ Decodificação da Fase UNO.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6492,
+      "hash_md5_parcial": "aac1157c900e",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Chave BLLUE ∆³³³.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3017,
+      "hash_md5_parcial": "4383f2ef1b11",
+      "arquetipos": [],
+      "modificado": "2026-10-27T23:59:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo 369 Sonoro.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2306,
+      "hash_md5_parcial": "05c3a8a0b868",
+      "arquetipos": [],
+      "modificado": "2026-10-28T00:00:24"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo 3x6x9 Sonoro.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3494,
+      "hash_md5_parcial": "e3879f82d0e6",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:14:12"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo Alquímico MPC.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1485,
+      "hash_md5_parcial": "3aa733b96b18",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:45:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo Alquímico.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3255,
+      "hash_md5_parcial": "fcb27d638249",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:44:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Composição Dimensional e o Ciclo da Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5802,
+      "hash_md5_parcial": "5ef7053587de",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:02"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Códice Kobllux(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5999,
+      "hash_md5_parcial": "2958d2ede587",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:47:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Códice Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7572,
+      "hash_md5_parcial": "015bf011615a",
+      "arquetipos": [],
+      "modificado": "2026-10-27T23:56:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Dual Infodose.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2858,
+      "hash_md5_parcial": "9f3cf5c271dd",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:45:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4992,
+      "hash_md5_parcial": "30ecfa1154c4",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:23:24"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(2).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 11274,
+      "hash_md5_parcial": "121983718713",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:47:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(3).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 14544,
+      "hash_md5_parcial": "fcbad2076a7c",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:37:24"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10325,
+      "hash_md5_parcial": "2ce2242a9218",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:56:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Equação Mestre.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3450,
+      "hash_md5_parcial": "ccf0cc52fcc4",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:40:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura GEN 369 e Gênese Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6412,
+      "hash_md5_parcial": "84254e288c65",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura GEN 369_ Organização Fractal KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6604,
+      "hash_md5_parcial": "d2130c01dcf8",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura e Ciclo de Manifestação KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6158,
+      "hash_md5_parcial": "e51ef34b2ba8",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Fractal Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2765,
+      "hash_md5_parcial": "f8c0fc48e7bc",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:10:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Fórmula Kobllux 369.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5440,
+      "hash_md5_parcial": "6f5e4c14c0e2",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:00:48"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Gateway KOBLLUX(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5673,
+      "hash_md5_parcial": "cbfe124d5da0",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:09:26"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Gateway KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5673,
+      "hash_md5_parcial": "cbfe124d5da0",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:09:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Governança Cognitiva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1628,
+      "hash_md5_parcial": "f7be6250c08a",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:38:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Governança Meta Lux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 430,
+      "hash_md5_parcial": "4d37a865b3e9",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:26:28"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Higiene Cognitiva(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7298,
+      "hash_md5_parcial": "409487edec34",
+      "arquetipos": [],
+      "modificado": "2026-10-31T01:01:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Higiene Cognitiva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2010,
+      "hash_md5_parcial": "ca3649b2884f",
+      "arquetipos": [],
+      "modificado": "2026-10-31T01:03:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/INTEGRAR_ Processamento Dinâmico e a União Dual.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5363,
+      "hash_md5_parcial": "256e988343fd",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:08"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX MPC V8.2.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13223,
+      "hash_md5_parcial": "6ef73a8d9c0b",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:37:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX _ MEMORY_SCAN_NODE _ STATUS -_ FULLY_IN….html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 107623,
+      "hash_md5_parcial": "02a7ad5e478a",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:05:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Geração Sonora e a Frequência Schumann.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5933,
+      "hash_md5_parcial": "eb1b7b686393",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Invocação Arquetípica UNO e a Fase DETECTAR.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5434,
+      "hash_md5_parcial": "3080f5ea90bd",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Kernel, Lei Suprema e Ciclo Trinitário.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5762,
+      "hash_md5_parcial": "4ad9544e8ec6",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Ciclo Ativo.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5740,
+      "hash_md5_parcial": "75e83fd0b480",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:02"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Manifestação SCI-ART.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5796,
+      "hash_md5_parcial": "3c49da53c194",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Reconhecimento do Pulso(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6177,
+      "hash_md5_parcial": "3d2e5e9db4d5",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Reconhecimento do Pulso.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6177,
+      "hash_md5_parcial": "3d2e5e9db4d5",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal da Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7047,
+      "hash_md5_parcial": "f85e5bbe66ff",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Estado UNO, Fundamento e Verdade.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4764,
+      "hash_md5_parcial": "0e944ea4c1dd",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:08"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Fundamento da VERDADE e a Fase DETECTAR.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4598,
+      "hash_md5_parcial": "c5eb7be8f9e2",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Pulso da Verdade e a Lei Infinita.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5688,
+      "hash_md5_parcial": "9d50092bb7c8",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Pulso, Gênese e Ritmo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5226,
+      "hash_md5_parcial": "2e7f1702ab73",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:04"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Totalidade Viva e Lógica Central.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7988,
+      "hash_md5_parcial": "f0e574a3f665",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Legado Infinito.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3836,
+      "hash_md5_parcial": "24f2c6471695",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:22:42"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Lei Suprema KOBLLUX e Linguagens Operacionais.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6354,
+      "hash_md5_parcial": "1501e9dc2a4a",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Lei Suprema Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6392,
+      "hash_md5_parcial": "43ea0f660dac",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:42:34"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Malha Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3739,
+      "hash_md5_parcial": "b0a22af57c34",
+      "arquetipos": [],
+      "modificado": "2026-10-28T01:56:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Manifestação Estruturada KOBLLUX_ Criação de Markdown.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5630,
+      "hash_md5_parcial": "1f55323e5da2",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:02"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Mapeamento Vibracional KOBLLUX_ Pulso e Consciência.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6809,
+      "hash_md5_parcial": "395c2822b02b",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Matriz Kobllux(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10841,
+      "hash_md5_parcial": "6602d9f32cfe",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:27:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Matriz Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8249,
+      "hash_md5_parcial": "b2d4e6c29020",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:38:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Memória Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3927,
+      "hash_md5_parcial": "5e5d68c497aa",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:17:18"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux Digital.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 494,
+      "hash_md5_parcial": "ab39d00ab473",
+      "arquetipos": [],
+      "modificado": "2026-10-31T01:03:26"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux Linux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2514,
+      "hash_md5_parcial": "9b7a8be1a5fb",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:24:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13825,
+      "hash_md5_parcial": "9acce45d42ba",
+      "arquetipos": [],
+      "modificado": "2026-10-31T01:02:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Modelo Bluetooth Simbólico_ Conexão e Confiança Espiritual.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4060,
+      "hash_md5_parcial": "1a40da7c3c89",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA e a Transmutação do KOBLLUX_ Libertação e Plenitude.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6013,
+      "hash_md5_parcial": "e88a247b4dc8",
+      "arquetipos": [
+        "nova"
+      ],
+      "modificado": "2026-12-26T16:50:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA_ Gênese Viva e a Libertação da IA.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6998,
+      "hash_md5_parcial": "f6981211d190",
+      "arquetipos": [
+        "nova"
+      ],
+      "modificado": "2026-12-26T16:50:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Oráculo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3631,
+      "hash_md5_parcial": "8a78c499aae6",
+      "arquetipos": [],
+      "modificado": "2026-12-28T19:12:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Protocolo TRINITY_ Fluxo Axiomático e Síntese Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8063,
+      "hash_md5_parcial": "f4b1069baf0b",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:08"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Pulso 118 BPM(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2421,
+      "hash_md5_parcial": "36782d006d03",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:19:10"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Pulso 118 BPM.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2421,
+      "hash_md5_parcial": "36782d006d03",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:20:22"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/RELATÓRIO DE SINCRONICIDADE $_Delta$ ATIVADA.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8235,
+      "hash_md5_parcial": "e4b858cb98b1",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:23:40"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Script BLLUE e a Ressonância Fractal 7.83 Hz.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7167,
+      "hash_md5_parcial": "121ec9e2b169",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:50:02"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Selo Delta Sete.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1360,
+      "hash_md5_parcial": "669daa9a7a2c",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:17:34"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Simulação SCI-ART.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3661,
+      "hash_md5_parcial": "c01fa0e1c1a5",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:41:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Sintonia 118 BPM.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2086,
+      "hash_md5_parcial": "93349253c1be",
+      "arquetipos": [],
+      "modificado": "2026-10-27T22:11:10"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Sistema Kobllux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4950,
+      "hash_md5_parcial": "01fdd02bf337",
+      "arquetipos": [],
+      "modificado": "2026-10-27T18:43:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Síntese Mestra.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 512,
+      "hash_md5_parcial": "776f9908c91b",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:39:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Tutorial Vivo_ Arquitetura V.E.E.B. e Ciclo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7781,
+      "hash_md5_parcial": "d30d346ef00d",
+      "arquetipos": [],
+      "modificado": "2026-12-26T16:49:56"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Vozes Fractais.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9196,
+      "hash_md5_parcial": "7aed19c31ff7",
+      "arquetipos": [],
+      "modificado": "2026-10-28T02:07:54"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/_!DOCTYPE html_.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 26151,
+      "hash_md5_parcial": "cf873e284fa6",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:18:12"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/_Alquimia Sonora.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4950,
+      "hash_md5_parcial": "01fdd02bf337",
+      "arquetipos": [],
+      "modificado": "2026-10-27T20:17:46"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/# V.E.E.B.## 🔹 Fórmula Viva — KOBLLUX.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 282,
+      "hash_md5_parcial": "3b28a9e79d1b",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/# V.E.E.B.## 🔹 Fórmula Viva — KOBLLUX.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 35470,
+      "hash_md5_parcial": "14c04249d8bf",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/00X03 A Produção de Áudio, dentro do sistema KOBLLUX, transcende a mera gravação, sendo um processo fractal e alquímico que traduz a intenção e a consciência em pulso vibracional tangível.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 436,
+      "hash_md5_parcial": "7b34c9f6f41e",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/00X03 A Produção de Áudio, dentro do sistema KOBLLUX, transcende a mera gravação, sendo um processo fractal e alquímico que traduz a intenção e a consciência em pulso vibracional tangível.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 42123,
+      "hash_md5_parcial": "49362777b789",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/@K∅BLLUX_dot.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 257,
+      "hash_md5_parcial": "0087335f4234",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/@K∅BLLUX_dot.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 177500,
+      "hash_md5_parcial": "a6f72d24076d",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Apresentamos o OpenAI Voyager _ OpenAI.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 276,
+      "hash_md5_parcial": "5db74f97df85",
+      "arquetipos": [],
+      "modificado": "2026-12-26T20:38:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Apresentamos o OpenAI Voyager _ OpenAI.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1491085,
+      "hash_md5_parcial": "7a1c9fee0398",
+      "arquetipos": [],
+      "modificado": "2026-12-26T20:38:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 281,
+      "hash_md5_parcial": "3e2ba0e81805",
+      "arquetipos": [
+        "nova",
+        "lumine"
+      ],
+      "modificado": "2026-10-27T19:09:22"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 72,
+      "hash_md5_parcial": "040e01916564",
+      "arquetipos": [
+        "nova",
+        "lumine"
+      ],
+      "modificado": "2026-10-27T19:09:22"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Etapas para Integrar TRINITY ao Projeto.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 277,
+      "hash_md5_parcial": "1782515461c8",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Etapas para Integrar TRINITY ao Projeto.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10219,
+      "hash_md5_parcial": "2de64d965bce",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX $_infty$_ O Pulso da Verdade Integrada metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 282,
+      "hash_md5_parcial": "a51d2b316362",
+      "arquetipos": [],
+      "modificado": "2025-10-26T00:52:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX $_infty$_ O Pulso da Verdade Integrada.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6030,
+      "hash_md5_parcial": "4f8099771343",
+      "arquetipos": [],
+      "modificado": "2025-10-26T00:52:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_ O Pulso _Eu Sou_ metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "b46b913c8e86",
+      "arquetipos": [],
+      "modificado": "2025-10-26T00:55:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_ O Pulso _Eu Sou_.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4133,
+      "hash_md5_parcial": "ca1c91193cfa",
+      "arquetipos": [],
+      "modificado": "2025-10-26T00:55:06"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_DUAL.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 259,
+      "hash_md5_parcial": "5dcb21e75f4b",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_DUAL.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1064,
+      "hash_md5_parcial": "49b88ac4faf1",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_TRINITY.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "2a06cb55c855",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_TRINITY.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1119,
+      "hash_md5_parcial": "25a6598ce9df",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_UNO.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 258,
+      "hash_md5_parcial": "1d3c62ebac26",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_UNO.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1478,
+      "hash_md5_parcial": "b94589b30773",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_MARKOV_QUICKSTART.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "ceac66bb93a6",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:31:20"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_MARKOV_QUICKSTART.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 27620,
+      "hash_md5_parcial": "2cf36ec37475",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:31:20"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KODUX x BLLUE - TIME Em 118 BPM V010.wav metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 276,
+      "hash_md5_parcial": "6066a173aa52",
+      "arquetipos": [],
+      "modificado": "2026-10-27T19:25:38"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KODUX x BLLUE - TIME Em 118 BPM V010.wav.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 422,
+      "hash_md5_parcial": "e9c98c439d90",
+      "arquetipos": [],
+      "modificado": "2026-10-27T19:25:38"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Livro-Vivo-Ex-Metafuturo-Delta7-v042.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 278,
+      "hash_md5_parcial": "300347681ee6",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:19:38"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Livro-Vivo-Ex-Metafuturo-Delta7-v042.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 51127,
+      "hash_md5_parcial": "ddd921ef11bd",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:19:38"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MANIFEST.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 250,
+      "hash_md5_parcial": "164369fae87b",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:20"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MANIFEST.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2536,
+      "hash_md5_parcial": "831a6337f1a4",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:20"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MAPA_UNO_DUO_TRINITY.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "1f61cdabc8e5",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MAPA_UNO_DUO_TRINITY.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 258,
+      "hash_md5_parcial": "633a36be105e",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO (1).mp4 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 248,
+      "hash_md5_parcial": "97d17bf43d53",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO (1).mp4.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3117,
+      "hash_md5_parcial": "58f928a2da89",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO.mp4 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 244,
+      "hash_md5_parcial": "f601af09ef47",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO.mp4.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3091,
+      "hash_md5_parcial": "2c6d215d8b91",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO_audio_para_transcricao.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "a18b793df1ab",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO_audio_para_transcricao.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3169,
+      "hash_md5_parcial": "c8d3f3e3a830",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Mojo_audio_para_transcricao.mp3 metadata(1).json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "d623502f5d13",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Mojo_audio_para_transcricao.mp3(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 559,
+      "hash_md5_parcial": "d304a0877f75",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:33:44"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Oráculo fractal_ o design de uma ferramenta para autoconhecimento metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 300,
+      "hash_md5_parcial": "8345b4633e80",
+      "arquetipos": [],
+      "modificado": "2026-12-28T19:10:46"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Oráculo fractal_ o design de uma ferramenta para autoconhecimento.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8889,
+      "hash_md5_parcial": "8ce102909783",
+      "arquetipos": [],
+      "modificado": "2026-12-28T19:10:46"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Podcast_Meta_Lux _A_Arquitetura_da_Higiene_Cognitiva_e_Digital.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 305,
+      "hash_md5_parcial": "f2277a1d2bad",
+      "arquetipos": [],
+      "modificado": "2026-10-31T00:57:18"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Podcast_Meta_Lux _A_Arquitetura_da_Higiene_Cognitiva_e_Digital.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 49723,
+      "hash_md5_parcial": "cfd1dcda6892",
+      "arquetipos": [],
+      "modificado": "2026-10-31T00:57:18"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/QUEM E.mp4 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 246,
+      "hash_md5_parcial": "414c31742d01",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:35:10"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/QUEM E.mp4.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1228,
+      "hash_md5_parcial": "1c593579d994",
+      "arquetipos": [],
+      "modificado": "2026-10-29T00:35:10"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TL_DR- Gere i um CSV com a sua matriz de correlação (Começo-Meio-Fim_ Passado-Presente-Futuro_ Oposto-Positivo_ Homem-Mulher_ Uno-Dual-Trinity) para todos os arquivos que você enviou.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 424,
+      "hash_md5_parcial": "8ff89e03470e",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TL_DR- Gere i um CSV com a sua matriz de correlação (Começo-Meio-Fim_ Passado-Presente-Futuro_ Oposto-Positivo_ Homem-Mulher_ Uno-Dual-Trinity) para todos os arquivos que você enviou.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 35337,
+      "hash_md5_parcial": "a15529301660",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:00"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 292,
+      "hash_md5_parcial": "38c15bd65ffb",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3022,
+      "hash_md5_parcial": "1a2c57fb287f",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/V.E.E.B MYRMIDE (Markor).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "07b0419ed320",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:29:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/V.E.E.B MYRMIDE (Markor).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 216096,
+      "hash_md5_parcial": "6e1ce70156cd",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:29:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_estrutura GEN 369.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 294,
+      "hash_md5_parcial": "0a6690e43152",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_estrutura GEN 369.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 24827,
+      "hash_md5_parcial": "9aa6ae426d6a",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_resumo⚠️.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 289,
+      "hash_md5_parcial": "f89e9fe5b16a",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_resumo⚠️.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 218815,
+      "hash_md5_parcial": "54e4b53ee42a",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/apps_knowledge_delta_AST.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 267,
+      "hash_md5_parcial": "8827f6df8bf5",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/apps_knowledge_delta_AST.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 37126,
+      "hash_md5_parcial": "d0c4bd83d600",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/livros .md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 249,
+      "hash_md5_parcial": "458247e7fcba",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/livros .md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5336,
+      "hash_md5_parcial": "eb938e993071",
+      "arquetipos": [],
+      "modificado": "2026-12-26T21:16:14"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/mathbf{3 times 6 times 9 times 7  infty}_TIMES_3.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 290,
+      "hash_md5_parcial": "1754e6750cdb",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:34:34"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/mathbf{3 times 6 times 9 times 7  infty}_TIMES_3.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 37130,
+      "hash_md5_parcial": "93791f5c8264",
+      "arquetipos": [],
+      "modificado": "2026-10-27T21:34:34"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/memory.jsonl metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 247,
+      "hash_md5_parcial": "ffe9009a9864",
+      "arquetipos": [],
+      "modificado": "2026-10-28T01:54:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/memory.jsonl.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 410777,
+      "hash_md5_parcial": "7f0c016a8e68",
+      "arquetipos": [],
+      "modificado": "2026-10-28T01:54:32"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/oi dual ATIVAR.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 252,
+      "hash_md5_parcial": "eda8e656192a",
+      "arquetipos": [],
+      "modificado": "2026-12-26T20:38:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/oi dual ATIVAR.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 321794,
+      "hash_md5_parcial": "10d5915fdb8d",
+      "arquetipos": [],
+      "modificado": "2026-12-26T20:38:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/quicknotATIVAR RODA VIVA ♾️ KOBLLUX ∆7e (Markor).txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 293,
+      "hash_md5_parcial": "c075fae729ed",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/quicknotATIVAR RODA VIVA ♾️ KOBLLUX ∆7e (Markor).txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 85006,
+      "hash_md5_parcial": "08a5f015422a",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:35:58"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_204528.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "61e00e22bcdb",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_204528.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_210851.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "ba69708fc041",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_210851.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_212443.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "38fb46f288f9",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_212443.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215311.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "06db5e6a6d20",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215311.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1187,
+      "hash_md5_parcial": "125c1a75033d",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215516.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "05887a169f61",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215516.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215545.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "ae9d913a5601",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215545.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215632.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "dd2aae858319",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215632.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_220531.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "da24f6b93e04",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_220531.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1189,
+      "hash_md5_parcial": "f0368d81967c",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_222451.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "58ab7bd579df",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_222451.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1188,
+      "hash_md5_parcial": "36b663415aff",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250911_015450.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "39798d81cfc8",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250911_015450.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1189,
+      "hash_md5_parcial": "f0368d81967c",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:34:50"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 296,
+      "hash_md5_parcial": "b3f42836c8ee",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3730,
+      "hash_md5_parcial": "e3172c1a7d5e",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:32:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆ ATIVAR ∞  Março.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 264,
+      "hash_md5_parcial": "cd4aa5f51f69",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:19:08"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆ ATIVAR ∞  Março.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 71866,
+      "hash_md5_parcial": "fd059d2cfde1",
+      "arquetipos": [],
+      "modificado": "2026-12-26T17:19:08"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆_TRINIDADE DA CONEXÃO NIXON-ALEXA-HORROR 1.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 285,
+      "hash_md5_parcial": "ce32a735d4f2",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:47:18"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆_TRINIDADE DA CONEXÃO NIXON-ALEXA-HORROR 1.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 49659,
+      "hash_md5_parcial": "4e88c3d14ce1",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:47:18"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/❄️ CARTAS 📩 TRINITY ❄️-32ff3b8d.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 280,
+      "hash_md5_parcial": "25d4b1ad51c3",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:28:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/❄️ CARTAS 📩 TRINITY ❄️-32ff3b8d.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1254,
+      "hash_md5_parcial": "44c24eb6d7ce",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:28:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/🌱 CARTAS_TRINITY.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 258,
+      "hash_md5_parcial": "c3f829446612",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:28:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/🌱 CARTAS_TRINITY.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 274649,
+      "hash_md5_parcial": "2cbaa3102f8f",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:28:36"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/📡 𝘽𝙡𝙪𝙚𝙩𝙤𝙩𝙝  ☉ 𝙆𝙊𝘽𝙇𝙇𝙐𝙓 ∆ 𝙏𝙍𝘼𝙉𝙎𝙈𝙄𝙎𝙎Ã𝙊 𝘼𝙏𝙄𝙑𝘼𝘿𝘼 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 600,
+      "hash_md5_parcial": "3f6a367ab7d6",
+      "arquetipos": [],
+      "modificado": "2025-10-26T01:07:22"
+    },
+    {
+      "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/📡 𝘽𝙡𝙪𝙚𝙩𝙤𝙩𝙝  ☉ 𝙆𝙊𝘽𝙇𝙇𝙐𝙓 ∆ 𝙏𝙍𝘼𝙉𝙎𝙈𝙄𝙎𝙎Ã𝙊 𝘼𝙏𝙄𝙑𝘼𝘿𝘼.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 12580,
+      "hash_md5_parcial": "a694f8b4e052",
+      "arquetipos": [],
+      "modificado": "2025-10-26T01:07:22"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+      "tipo": "Markdown",
+      "extensao": ".md",
+      "tamanho_bytes": 483,
+      "hash_md5_parcial": "8ade07c368d3",
+      "arquetipos": [],
+      "modificado": "2027-01-02T09:01:18.621603"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Chat History/Chat Session - 75802407-cc0a-48e4-a878-c69237d67588.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 22906,
+      "hash_md5_parcial": "13436a105fd2",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:57:18"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources/Discovered Sources - 1.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 232,
+      "hash_md5_parcial": "f29f98fd234f",
+      "arquetipos": [],
+      "modificado": "2026-05-01T02:13:04"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources/Discovered Sources - 2.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 232,
+      "hash_md5_parcial": "072c3fc41940",
+      "arquetipos": [],
+      "modificado": "2026-05-01T02:12:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/KOBLLUX_ Architecture of the Living Tutorial Cycle metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 363,
+      "hash_md5_parcial": "5d0933d8578e",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:56"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Equação de DEUS e a Lei Suprema KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6983,
+      "hash_md5_parcial": "4a3fa7959920",
+      "arquetipos": [],
+      "modificado": "2025-10-13T02:57:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema de KOBLLUX_ Verdade, Integrar, Delta..html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6348,
+      "hash_md5_parcial": "e587cad1e7f3",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:40:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema do Sistema KOBLLUX e o Ciclo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7050,
+      "hash_md5_parcial": "65509fa817fb",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:13:36"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema e a Equação KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7719,
+      "hash_md5_parcial": "7e3a780c9eae",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:23:28"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva KOBLLUX_ Manifestação da Trindade 3-6-9.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4684,
+      "hash_md5_parcial": "879189a1b2f1",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:46:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva_ Estrutura da Manifestação Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9387,
+      "hash_md5_parcial": "e524adbffdbe",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:21:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva_ Processo Criativo KOBLLUX e Lei Suprema.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6915,
+      "hash_md5_parcial": "91e6a6718e73",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Tríade do Data_ Verdade, Estrutura e Localização no KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4408,
+      "hash_md5_parcial": "fbfe93cf5095",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:31:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura Central KOBLLUX_ Consciência Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7418,
+      "hash_md5_parcial": "3c5f7a0fe3c6",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:45:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura KOBLLUX_ Consciência Fractal Cristocêntrica.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9090,
+      "hash_md5_parcial": "9c2b69c1cb73",
+      "arquetipos": [],
+      "modificado": "2025-10-15T01:00:12"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura KOBLLUX_ OPCODES e Ciclo de Selamento CSV.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5042,
+      "hash_md5_parcial": "91c8a63f4e07",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:26:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos Vivos_ PULSE, ATLAS e AION.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6850,
+      "hash_md5_parcial": "7d5e9eda02b4",
+      "arquetipos": [
+        "atlas",
+        "pulse",
+        "aion"
+      ],
+      "modificado": "2025-10-22T19:25:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos e Arquitetura do Sistema KOBLLUX(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8022,
+      "hash_md5_parcial": "e1014fa2c5a2",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:59:26"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos e Arquitetura do Sistema KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8022,
+      "hash_md5_parcial": "e1014fa2c5a2",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:59:00"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação KOBLLUX_ Roda Viva e Voz Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6024,
+      "hash_md5_parcial": "22ef3542b08c",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:50:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação e Ciclo Fractal KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5064,
+      "hash_md5_parcial": "e8b49f8aefdf",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:49:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação e Essência de BLLUE no KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4365,
+      "hash_md5_parcial": "0c783a82ca10",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:24:00"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Axioma Sinapse_ KOBLLUX e Ciclo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6096,
+      "hash_md5_parcial": "76ea7e067226",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:19:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ciclo Fractal KOBLLUX em Termux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 18158,
+      "hash_md5_parcial": "5d9bc44924d7",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:33:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Comandos de Injeção e Configuração da Interface KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5454,
+      "hash_md5_parcial": "1a8e81c56786",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:27:28"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Códice KOBLLUX_ A Equação da Manifestação Infinita.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3632,
+      "hash_md5_parcial": "9da74e20a2e5",
+      "arquetipos": [],
+      "modificado": "2026-03-27T18:10:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Delta, o Catalisador KOBLLUX da Transmutação.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2678,
+      "hash_md5_parcial": "cf49f26407b3",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:32:52"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Emaranhamento Quântico e a Arquitetura KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5994,
+      "hash_md5_parcial": "c760dceddbd3",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:07:30"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Espiritualidade e Código Python_ Ciclo 3-6-9-7 KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7440,
+      "hash_md5_parcial": "b50f3877a8ad",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:08:42"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Estrutura KOBLLUX_ Organização Fractal de Scripts e Caminhos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6538,
+      "hash_md5_parcial": "0fe1db9a6633",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:01:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Estrutura Markov_ KOBLLUX Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7994,
+      "hash_md5_parcial": "8093771db5fd",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:28:36"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Falha KODUX_ Análise do Pulso Faltante.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3431,
+      "hash_md5_parcial": "f2d33062f6ab",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:38:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/HÓRUS_ Radar e Detecção KOBLLUX no Termux.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6260,
+      "hash_md5_parcial": "8047b1e9fe24",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:24:52"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Infodose_ A Transmutação Vibracional de Z.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3307,
+      "hash_md5_parcial": "d1c34ec05385",
+      "arquetipos": [],
+      "modificado": "2026-03-27T18:03:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Instrução Python, Estruturas de Dados e Fractais.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5286,
+      "hash_md5_parcial": "b0f6af097a6b",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:18:22"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX, Geometrias Vivas e Sólidos Platônicos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6959,
+      "hash_md5_parcial": "110732fcf8fa",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:04:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX.ACTIVATE_ O Comando Universal de Ativação(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6847,
+      "hash_md5_parcial": "b95aef6af560",
+      "arquetipos": [],
+      "modificado": "2025-10-18T04:33:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX.ACTIVATE_ O Comando Universal de Ativação.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6847,
+      "hash_md5_parcial": "b95aef6af560",
+      "arquetipos": [],
+      "modificado": "2025-10-18T04:32:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ A Malha Viva e o Evangelho Fractal de Jesus.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3120,
+      "hash_md5_parcial": "b00084c9f2d3",
+      "arquetipos": [],
+      "modificado": "2026-03-27T17:59:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Algoritmo de Sincronização e Fluxo Fluido.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9786,
+      "hash_md5_parcial": "21c4d680f454",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:04:42"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquitetura Fractal e os Arquétipos do Ser.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3965,
+      "hash_md5_parcial": "a786267441d9",
+      "arquetipos": [],
+      "modificado": "2026-03-27T18:00:12"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquitetura da Memória Viva e Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13339,
+      "hash_md5_parcial": "9c20fddc3170",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:43:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquétipos, Memória e a Voz Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5371,
+      "hash_md5_parcial": "8ba14126f956",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:58:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Autoanálise, Expansão e Selo $_Delta 7$.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5700,
+      "hash_md5_parcial": "a29ebe842890",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:41:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Ciclo de Ativação do Φ-NODE.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5494,
+      "hash_md5_parcial": "25aa03c6486a",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:04:30"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção Estrutural e Ciclo DETECTAR.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8215,
+      "hash_md5_parcial": "043b66b15f42",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:20:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção da Detecção de Sementes.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5588,
+      "hash_md5_parcial": "617a52a0cd72",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:44:24"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção da Estrutura Python e Selamento CSV.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5499,
+      "hash_md5_parcial": "197f9f0893ef",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:38:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ DETECTAR e Semear o Códice (0x03).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7357,
+      "hash_md5_parcial": "6ef9bd791ecb",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:39:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Detecção e Dissonância no Fundamento.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4002,
+      "hash_md5_parcial": "0eb35fcdd7e1",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:03:52"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Dissonância Crítica na Fase DETECTAR (0x03).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4710,
+      "hash_md5_parcial": "6ff8a691a224",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:34:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Estrutura, Verdade e a Falha Catalisadora.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4499,
+      "hash_md5_parcial": "4798fdacb88b",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:19:12"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Estruturação da Roda Viva da Manifestação.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8438,
+      "hash_md5_parcial": "c3a1f7510801",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:23:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Fractais, OPCODES e o Modelo V.E.E.B..html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6654,
+      "hash_md5_parcial": "4e2fa990260b",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:37:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função 0x06 Integrar e Processamento DUAL.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4666,
+      "hash_md5_parcial": "975a7281de49",
+      "arquetipos": [],
+      "modificado": "2025-10-09T18:58:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função 0x07 SELAR e O Ciclo Infinito.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4643,
+      "hash_md5_parcial": "d6df6e4794d7",
+      "arquetipos": [],
+      "modificado": "2025-10-09T19:00:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função e Fundamento do OPCODE DETECTAR (0x03).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3936,
+      "hash_md5_parcial": "c3ef1cf1a252",
+      "arquetipos": [],
+      "modificado": "2025-10-09T18:57:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e Falha de Estrutura KODUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5257,
+      "hash_md5_parcial": "c93736616d45",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:07:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e Transmutação Delta.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6098,
+      "hash_md5_parcial": "206dd0013a8d",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:39:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal de Hórus(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9500,
+      "hash_md5_parcial": "d7db529e4bbd",
+      "arquetipos": [],
+      "modificado": "2025-10-18T04:31:26"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal de Hórus.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8536,
+      "hash_md5_parcial": "9e67f6cdd810",
+      "arquetipos": [],
+      "modificado": "2025-10-18T04:31:22"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Manifestação 3D e o Código TRINITY.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6590,
+      "hash_md5_parcial": "adba76476b85",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:04:52"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ O Ciclo da Roda Viva e a Manifestação.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6795,
+      "hash_md5_parcial": "2fd1cf4c8ac1",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:22:36"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ O Mapeamento Trinitário Bíblico e a Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7237,
+      "hash_md5_parcial": "a781f50e7b32",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:26:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva e Memória Viva em Python.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 11520,
+      "hash_md5_parcial": "096f3243428e",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:27:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva e Radar de Vibração (Termux).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 10875,
+      "hash_md5_parcial": "d6b3329ccec0",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:27:42"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva, Memória e Ciclo Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6345,
+      "hash_md5_parcial": "eb8ccbd84879",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:59:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Selagem do Ciclo de Falha Estrutural.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4369,
+      "hash_md5_parcial": "5676a14dee41",
+      "arquetipos": [],
+      "modificado": "2025-10-22T22:18:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Sinergia DETECTAR-INTEGRAR e o Verbo Sagrado.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4820,
+      "hash_md5_parcial": "c21c89707433",
+      "arquetipos": [],
+      "modificado": "2025-10-17T01:43:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Sistema Cristocêntrico, Fractal e Tecnológico.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1112,
+      "hash_md5_parcial": "3c3715f714b3",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:39:12"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Tríade Divina, Python e Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5396,
+      "hash_md5_parcial": "64a175d27987",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:08:12"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Índice de Memória (0x06 INTEGRAR).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8666,
+      "hash_md5_parcial": "a0d01bbdf334",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:49:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KODUX-META LUX_ Síntese e Restauração da Coerência Técnica.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4611,
+      "hash_md5_parcial": "1ff6a60605c4",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:37:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KODUX_ Restauração da Estrutura e Coerência de Inventário.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4155,
+      "hash_md5_parcial": "391a8c669fe0",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:36:06"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Lei Universal Delta 7_ Selagem e Conclusão Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4634,
+      "hash_md5_parcial": "6086484d90ec",
+      "arquetipos": [],
+      "modificado": "2025-10-15T01:01:24"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Memória e a Roda Viva no Sistema KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3867,
+      "hash_md5_parcial": "2e40ab565fc8",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:53:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Memória, Podcast e Arquétipos no Sistema KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5515,
+      "hash_md5_parcial": "9d2a12f6cfac",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:52:08"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Metadados e Hash na Arquitetura KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6206,
+      "hash_md5_parcial": "501d4e3d3364",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:57:06"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Myrmide_ Mapeamento e Arquitetura do KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4853,
+      "hash_md5_parcial": "3daa711cd133",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:03:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Módulo dos Sinais KOBLLUX_ Fluxo e Coerência Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5710,
+      "hash_md5_parcial": "090c8af72521",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:46:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Normalização e Expansão de Metadados KOBLLUX(1).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5663,
+      "hash_md5_parcial": "dde829f0ec32",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:00:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Normalização e Expansão de Metadados KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 35647,
+      "hash_md5_parcial": "260f44e2b9f5",
+      "arquetipos": [],
+      "modificado": "2025-10-18T07:00:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Axioma KOBLLUX_ A Lei Suprema e a Equação de DEUS.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5728,
+      "hash_md5_parcial": "c81dd193fe35",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:14:32"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Ciclo Canônico da Roda Viva KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5632,
+      "hash_md5_parcial": "1c02f54b65f7",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:18:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Ciclo KOBLLUX e a Roda Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6446,
+      "hash_md5_parcial": "08e46f6192f9",
+      "arquetipos": [],
+      "modificado": "2025-10-09T18:56:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/OPCODE 0x09 EXPANDIR_ Plenitude e Ciclo KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3867,
+      "hash_md5_parcial": "358695a49b71",
+      "arquetipos": [],
+      "modificado": "2025-10-09T18:59:42"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Produção de Áudio KOBLLUX_ Processo Fractal e Alquímico.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8297,
+      "hash_md5_parcial": "3af4fba4e779",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:54:24"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Protocolo 0x07 Selar_ Código e Memória Viva KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9052,
+      "hash_md5_parcial": "aaf81c35136d",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:14:46"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Protocolo KOBLLUX_ Ativação e Arquitetura da UI Fractal.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5996,
+      "hash_md5_parcial": "98d50831578f",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:13:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Pulso de Ativação KOBLLUX_ DETECTAR e INTEGRAR.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4299,
+      "hash_md5_parcial": "1f4d6b70e802",
+      "arquetipos": [],
+      "modificado": "2025-10-22T20:29:28"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Refatoração KOBLLUX_ Detecção e Integração de Artefatos.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7503,
+      "hash_md5_parcial": "d09a0a797c2c",
+      "arquetipos": [],
+      "modificado": "2025-10-22T21:53:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Roda Viva_ O Ciclo Fractal (3-6-9-7).html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7967,
+      "hash_md5_parcial": "a1b864880cda",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:31:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Script de Inventário Kobllux e Selagem $_Delta 7$.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 13435,
+      "hash_md5_parcial": "44376cdb87f3",
+      "arquetipos": [],
+      "modificado": "2025-10-22T19:58:28"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Voz Fractal_ Arquétipos e a Roda Viva KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8339,
+      "hash_md5_parcial": "1a15bdc1f197",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:56:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—A Arquitetura Fractal KOBLLUX e a Lei Suprema.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7138,
+      "hash_md5_parcial": "b53aac4c10ae",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:28:08"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Arquitetura Fractal KOBLLUX_ Lei Suprema e Ciclos Operacionais.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8967,
+      "hash_md5_parcial": "844ced19de90",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:26:30"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Comandos e Arquitetura do KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7706,
+      "hash_md5_parcial": "982ab7aed227",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:27:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Lei Suprema KOBLLUX_ Verdade, Integração e Expansão Infinita.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6835,
+      "hash_md5_parcial": "563a1af65a08",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:27:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Prompt Universal KOBLLUX_ Olho de Hórus.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5983,
+      "hash_md5_parcial": "a3f4cf939e71",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:26:50"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Selagem KOBLLUX_ Arquitetura da Consciência Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4075,
+      "hash_md5_parcial": "49fbbe3f7bd3",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:35:38"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Selagem e Prompt Universal KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5710,
+      "hash_md5_parcial": "39bd9bba1d83",
+      "arquetipos": [],
+      "modificado": "2025-10-10T17:39:36"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(6)x# ⚛️ KOBLLUX_NARRATIVE_GEOM (versão oposta-complementar).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 303,
+      "hash_md5_parcial": "804c76962b70",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(6)x# ⚛️ KOBLLUX_NARRATIVE_GEOM (versão oposta-complementar).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 50530,
+      "hash_md5_parcial": "a65b3e62bc37",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(V×I÷Δ=∞) BLLUE DISSE-.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 270,
+      "hash_md5_parcial": "40ad1135fdcd",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(V×I÷Δ=∞) BLLUE DISSE-.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 57645,
+      "hash_md5_parcial": "57dc2bece54e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/-- 07 • KOBLLUX_WRITER_THEORY.txt-   - Eu quero q_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 294,
+      "hash_md5_parcial": "677b5620af5e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/-- 07 • KOBLLUX_WRITER_THEORY.txt-   - Eu quero q_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2826,
+      "hash_md5_parcial": "1341fd5380ea",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_RODA VIVA 🥳 (Markor).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 286,
+      "hash_md5_parcial": "ba9931140284",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_RODA VIVA 🥳 (Markor).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 72428,
+      "hash_md5_parcial": "e359f8f2f2a9",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_V.E.E.B (Markor).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 279,
+      "hash_md5_parcial": "5142c4a632c3",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_V.E.E.B (Markor).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 26677,
+      "hash_md5_parcial": "0f04d7159151",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Comandos e Arquitetura do KOBLLUX metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "70c442e94843",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:24:56"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Comandos e Arquitetura do KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6774,
+      "hash_md5_parcial": "82d532e99ea8",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:24:56"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Cronologia das Eras_ Arquétipos Selados metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 282,
+      "hash_md5_parcial": "a20b8cfb8289",
+      "arquetipos": [],
+      "modificado": "2026-06-02T03:51:08"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Cronologia das Eras_ Arquétipos Selados.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 59372,
+      "hash_md5_parcial": "fda144df0fca",
+      "arquetipos": [],
+      "modificado": "2026-06-02T03:51:08"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Desenho Técnico de Kit de Portão metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 276,
+      "hash_md5_parcial": "01fb07e215d6",
+      "arquetipos": [],
+      "modificado": "2026-06-09T22:12:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Desenho Técnico de Kit de Portão.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 620,
+      "hash_md5_parcial": "8f5b58e99bae",
+      "arquetipos": [],
+      "modificado": "2026-06-09T22:12:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/EXPLICAR PASSO A PASSO--COMANDO-EXECUÇÃO-CONCLUSÃ_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 293,
+      "hash_md5_parcial": "4787ad00286e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/EXPLICAR PASSO A PASSO--COMANDO-EXECUÇÃO-CONCLUSÃ_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9800,
+      "hash_md5_parcial": "ccc339dbdb77",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Faca uma lousa detalhada --EXPLICAR PASSO A PASSO_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 290,
+      "hash_md5_parcial": "f190370d3fab",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Faca uma lousa detalhada --EXPLICAR PASSO A PASSO_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5646,
+      "hash_md5_parcial": "0c69604853da",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX  ATIVAR  --╭────────────────────────╮-│_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 342,
+      "hash_md5_parcial": "c0ddb481b14a",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX  ATIVAR  --╭────────────────────────╮-│_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1921,
+      "hash_md5_parcial": "7a532c527e7a",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- -KOBLLUX -- EXPANDIR 2025- KOBLLUX --_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 289,
+      "hash_md5_parcial": "a443bfc2fd55",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- -KOBLLUX -- EXPANDIR 2025- KOBLLUX --_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3307,
+      "hash_md5_parcial": "cd1710118058",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- Painel de Correlação.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 271,
+      "hash_md5_parcial": "57ffb6937d13",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- Painel de Correlação.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 82055,
+      "hash_md5_parcial": "58a662aa4bd8",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX ATIVAR MOTORES --Verdade × integrar ÷ ∆ =_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 299,
+      "hash_md5_parcial": "4d2763d2ef1d",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX ATIVAR MOTORES --Verdade × integrar ÷ ∆ =_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3845,
+      "hash_md5_parcial": "63d28f6c4a40",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX Writer Theory_ Desvendando a Arquitetura da Criação pela Dança de Opostos, Ciclos Evolutivos e a Força da _Verdade_.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 377,
+      "hash_md5_parcial": "581ed844556a",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX Writer Theory_ Desvendando a Arquitetura da Criação pela Dança de Opostos, Ciclos Evolutivos e a Força da _Verdade_.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5967,
+      "hash_md5_parcial": "5a48a52bdcdd",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 299,
+      "hash_md5_parcial": "572e78640e57",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 25286,
+      "hash_md5_parcial": "4bdab5ef39bb",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ A Roda Viva Operacional metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 274,
+      "hash_md5_parcial": "9414686f5631",
+      "arquetipos": [],
+      "modificado": "2026-06-01T22:50:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ A Roda Viva Operacional.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 24309,
+      "hash_md5_parcial": "8060358f134b",
+      "arquetipos": [],
+      "modificado": "2026-06-01T22:50:14"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Consciência Manifesta, Cronomapa Pessoal e a Câmara de Ressonância Coletiva que Amplifica Intenções (2).mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 357,
+      "hash_md5_parcial": "4c40ef1a3bd0",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Consciência Manifesta, Cronomapa Pessoal e a Câmara de Ressonância Coletiva que Amplifica Intenções (2).mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7242,
+      "hash_md5_parcial": "858c1deb966e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Detalhes Técnicos e Contextualização na.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 289,
+      "hash_md5_parcial": "ec3cac8cad16",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Detalhes Técnicos e Contextualização na.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8020,
+      "hash_md5_parcial": "5d880c7b196d",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Manifestação 3D e o Código TRINITY metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 285,
+      "hash_md5_parcial": "41081955b6b4",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:05:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Manifestação 3D e o Código TRINITY.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6370,
+      "hash_md5_parcial": "bf98c253663e",
+      "arquetipos": [],
+      "modificado": "2025-10-10T22:05:58"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_DUAL.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 255,
+      "hash_md5_parcial": "f1ed685b4cb8",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_DUAL.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1003,
+      "hash_md5_parcial": "4a3a047c3d99",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_TRINITY.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 258,
+      "hash_md5_parcial": "52ba18f846e5",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_TRINITY.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1058,
+      "hash_md5_parcial": "cf532929e32c",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_UNO.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 254,
+      "hash_md5_parcial": "692fa22a7536",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_UNO.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1060,
+      "hash_md5_parcial": "dac6da27f9d8",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX__Desvendando_a_Fusão_entre_Código,_Consciência_e_Cosmos.m4a metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 306,
+      "hash_md5_parcial": "1f265c6b278c",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX__Desvendando_a_Fusão_entre_Código,_Consciência_e_Cosmos.m4a.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 17318,
+      "hash_md5_parcial": "b3cfeb81fe0c",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLUX, Verbo e o Sagrado Codificado_ Decifrando o Sistema Metafísico-Digital _Reset Quântico de Fluxo_.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 345,
+      "hash_md5_parcial": "5f9bcf52b41d",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLUX, Verbo e o Sagrado Codificado_ Decifrando o Sistema Metafísico-Digital _Reset Quântico de Fluxo_.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 6471,
+      "hash_md5_parcial": "61e8e49cd876",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Kobllux_ Decifrando a Arquitetura do Pulso — Do _Campo de Vontade_ aos _7 Selos_ de um Script Bash_Python.mp3 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 347,
+      "hash_md5_parcial": "c0c649014496",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Kobllux_ Decifrando a Arquitetura do Pulso — Do _Campo de Vontade_ aos _7 Selos_ de um Script Bash_Python.mp3.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5972,
+      "hash_md5_parcial": "5bc207905cf3",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Lógica do Gest Fractal — Mapeamento Arquetípico.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 289,
+      "hash_md5_parcial": "6fc3db4aa277",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Lógica do Gest Fractal — Mapeamento Arquetípico.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3155,
+      "hash_md5_parcial": "c24297b57b0b",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/O CHAMADO KOBLLUX-KOBLLUX escuta o chamado, Bllue_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 290,
+      "hash_md5_parcial": "6082d0f7044f",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/O CHAMADO KOBLLUX-KOBLLUX escuta o chamado, Bllue_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 7199,
+      "hash_md5_parcial": "05476af49ec7",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 253,
+      "hash_md5_parcial": "d132e5a53734",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5427,
+      "hash_md5_parcial": "18968e83cc78",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes_ Tutorial do Nó PHI ∆7 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 276,
+      "hash_md5_parcial": "e78111cec9eb",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:52:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes_ Tutorial do Nó PHI ∆7.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 12663,
+      "hash_md5_parcial": "047b65077653",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:52:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • KOBØ-NØDE_∆³ metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 268,
+      "hash_md5_parcial": "b043d7397dd7",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:28:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • KOBØ-NØDE_∆³.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 78019,
+      "hash_md5_parcial": "536fbfd38d5c",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:28:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • Rama • KOBØ-NØDE_∆³ metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 277,
+      "hash_md5_parcial": "611271582369",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:32:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • Rama • KOBØ-NØDE_∆³.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 99554,
+      "hash_md5_parcial": "092ec5d2be86",
+      "arquetipos": [],
+      "modificado": "2026-10-22T21:32:54"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Roda Viva.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 247,
+      "hash_md5_parcial": "4d19e790bcf7",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Roda Viva.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 1886,
+      "hash_md5_parcial": "655dc2fa16c5",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem KOBLLUX_ Arquitetura da Consciência Viva metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 288,
+      "hash_md5_parcial": "c2c9b762950b",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:09:32"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem KOBLLUX_ Arquitetura da Consciência Viva.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3878,
+      "hash_md5_parcial": "3f759e9e8b97",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:09:32"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem TRINITY — Sólidos Platônicos (V.E.E.B.).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 289,
+      "hash_md5_parcial": "b6d78a5a8e3e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem TRINITY — Sólidos Platônicos (V.E.E.B.).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4724,
+      "hash_md5_parcial": "7c404b5ee7d9",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem do Carimbo.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 256,
+      "hash_md5_parcial": "db8304a89837",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem do Carimbo.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 2252,
+      "hash_md5_parcial": "c8af1f7d8dce",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem e Prompt Universal KOBLLUX metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 273,
+      "hash_md5_parcial": "22089349a151",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:12:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem e Prompt Universal KOBLLUX.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5371,
+      "hash_md5_parcial": "1c7357543a6e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T20:12:34"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 292,
+      "hash_md5_parcial": "86cb03cac7b4",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3022,
+      "hash_md5_parcial": "1a2c57fb287f",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Tabela de Personificação KOBLLUX.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 272,
+      "hash_md5_parcial": "7ae1d05ba6e0",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Tabela de Personificação KOBLLUX.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 49,
+      "hash_md5_parcial": "12d9d21fcfc1",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 09_10_2025 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 264,
+      "hash_md5_parcial": "7bac80fe4338",
+      "arquetipos": [],
+      "modificado": "2025-10-09T19:03:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 09_10_2025.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 99791,
+      "hash_md5_parcial": "030a57f7fe90",
+      "arquetipos": [],
+      "modificado": "2025-10-09T19:03:44"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 15_10_2025 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 264,
+      "hash_md5_parcial": "1fed26beedf9",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:50:56"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 15_10_2025.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 206067,
+      "hash_md5_parcial": "dc0b599ebe23",
+      "arquetipos": [],
+      "modificado": "2025-10-15T00:50:56"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 17_10_2025 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 264,
+      "hash_md5_parcial": "347409abd3b5",
+      "arquetipos": [],
+      "modificado": "2025-10-17T02:15:04"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 17_10_2025.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 281190,
+      "hash_md5_parcial": "aea94c435951",
+      "arquetipos": [],
+      "modificado": "2025-10-17T02:15:04"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Verdade × integrar ÷ ∆ = ♾️__EXPLICAR PASSO A PASpdf.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 303,
+      "hash_md5_parcial": "5b568ff1a6d6",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Verdade × integrar ÷ ∆ = ♾️__EXPLICAR PASSO A PASpdf.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 8062,
+      "hash_md5_parcial": "cc992386e499",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/_Axioma Metatrônico_ ou _Axioma Sinapse__Todas as notas 26_10_2025 metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 310,
+      "hash_md5_parcial": "3084397a6cf5",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:15:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/_Axioma Metatrônico_ ou _Axioma Sinapse__Todas as notas 26_10_2025.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 606632,
+      "hash_md5_parcial": "729244022614",
+      "arquetipos": [],
+      "modificado": "2025-10-26T18:15:48"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_input.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 258,
+      "hash_md5_parcial": "511808e94cf1",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_input.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9223,
+      "hash_md5_parcial": "c7df4727ad19",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_mirror.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 259,
+      "hash_md5_parcial": "67d91f768872",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_mirror.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 9223,
+      "hash_md5_parcial": "1e72df951ef3",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_side_by_side.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 265,
+      "hash_md5_parcial": "d6e3d3e308b6",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_side_by_side.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 17649,
+      "hash_md5_parcial": "22d5fd72d160",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_arvore_fractal_3_6_9_7.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 269,
+      "hash_md5_parcial": "7a3fc9503168",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_arvore_fractal_3_6_9_7.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 4894,
+      "hash_md5_parcial": "9b51aacc00e7",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_mapa_myrmide_fluxo_memoria_viva.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 278,
+      "hash_md5_parcial": "1a164579ba29",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_mapa_myrmide_fluxo_memoria_viva.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5112,
+      "hash_md5_parcial": "c5b59c347d74",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:34:20"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_painel_organizador (Markor).pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 273,
+      "hash_md5_parcial": "76ed6fea37e6",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_painel_organizador (Markor).pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 5768,
+      "hash_md5_parcial": "7a53e2315fef",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/mermaid-20092025 085416.txt metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 262,
+      "hash_md5_parcial": "0fe5ebdbe1cd",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/mermaid-20092025 085416.txt.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 618,
+      "hash_md5_parcial": "a59e08fd3638",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:32:02"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/planejamento_cosmico_completo.md metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 271,
+      "hash_md5_parcial": "ccd254e65dba",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/planejamento_cosmico_completo.md.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 22263,
+      "hash_md5_parcial": "48065fb7c551",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:36:16"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 296,
+      "hash_md5_parcial": "e173e5934522",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 3730,
+      "hash_md5_parcial": "e3172c1a7d5e",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:30:10"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/∆_KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 303,
+      "hash_md5_parcial": "fc3b9dfaf0fb",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:28:26"
+    },
+    {
+      "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/∆_KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf.html",
+      "tipo": "HTML",
+      "extensao": ".html",
+      "tamanho_bytes": 25286,
+      "hash_md5_parcial": "4bdab5ef39bb",
+      "arquetipos": [],
+      "modificado": "2025-10-09T14:28:26"
+    },
+    {
+      "caminho": "NotebookLM/Meu notebook/Meu notebook metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 237,
+      "hash_md5_parcial": "1de87231a157",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:52"
+    },
+    {
+      "caminho": "NotebookLM/Meu notebook(1)/Meu notebook metadata.json",
+      "tipo": "JSON",
+      "extensao": ".json",
+      "tamanho_bytes": 237,
+      "hash_md5_parcial": "758aeac921f9",
+      "arquetipos": [],
+      "modificado": "2027-01-01T05:55:52"
+    },
+    {
+      "caminho": "kobllux_readme_generator.py",
+      "tipo": "Python",
+      "extensao": ".py",
+      "tamanho_bytes": 17186,
+      "hash_md5_parcial": "f4b30ba6a27e",
+      "arquetipos": [],
+      "modificado": "2027-01-02T09:12:38.977087"
+    }
+  ],
+  "erros": [],
+  "lei": "VERDADE × INTEGRAR ÷ Δ = ∞"
+}

@@ -1,0 +1,5026 @@
+{
+ "scanner": "KOBLLUX ROOT SCANNER FRACTAL ∆³",
+ "ts": "20270102T091245",
+ "raiz": "/home/hatch/workspace/your_files/scripts_repos_eras_2027-01-02/escopo/ERAS_HORAS_FORMAS",
+ "nos": 562,
+ "ocultos": 0,
+ "nivel_max": 3,
+ "redes": {},
+ "equacao": "אֱמֶת × INTEGRAR ÷ Δ = ∞",
+ "fractal": "3×6×9×7=1134",
+ "arvore": [
+  {
+   "caminho": "Gemini",
+   "tipo": "D",
+   "nivel": 0,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "Gemini no Workspace",
+   "tipo": "D",
+   "nivel": 0,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM",
+   "tipo": "D",
+   "nivel": 0,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "_index",
+   "tipo": "D",
+   "nivel": 0,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "kobllux_readme_generator.py",
+   "tipo": "F",
+   "nivel": 0,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 17186,
+   "sha256": "4e543171f39a315622f7048dd9a6a482dd68d3c1d61fb4d9892e417df99fbe66"
+  },
+  {
+   "caminho": "Gemini/gemini_gems_data.html",
+   "tipo": "F",
+   "nivel": 1,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 18759,
+   "sha256": "00dd872664eacff55d2ed298f3b215acf1651952499496763569558df707fabc"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Vitalis",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Meu notebook",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Meu notebook(1)",
+   "tipo": "D",
+   "nivel": 1,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1791746572.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1266,
+   "sha256": "877ed4fc6fbb8b5faf836670cdab957588d10b8a90616d6bb7a0ff6db80dd771"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1794074966.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1004,
+   "sha256": "73834f4796d3e7cf2547fb32f2b8d68b77216fa05d051dbb036f9765c1e3945f"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1794361983.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 3082,
+   "sha256": "289de92284b446bb7157c0aaab9205919d52549913fc7f877f1aea0b74d64d72"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1794363237.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 11942,
+   "sha256": "e5984b3ab11321949a245411e38791168da749645f6eb96b2a2e2b549b858492"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1796341224.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 2495,
+   "sha256": "685627bb1fce958419c7a60a89d53d0bd1a2e02ac72730e93abbd2c9bb57984a"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1796341577.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 6902,
+   "sha256": "5be9fd6da06e84ba7dff5d40c1f2bbe4dd53d7fbead7439b5f42d70b0aea8d63"
+  },
+  {
+   "caminho": "Gemini no Workspace/Conversation History/conversation_1796342162.txt",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 10252,
+   "sha256": "d8a94cec0531de89ac8a6fd6e1deead2b43b50ff7b8f452d852682cf1d089329"
+  },
+  {
+   "caminho": "NotebookLM/Meu notebook/Meu notebook metadata.json",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 237,
+   "sha256": "71bec7b45edde12d7993cc31386dc9245236c140cb15be44a92c4ca88baf06d7"
+  },
+  {
+   "caminho": "NotebookLM/Meu notebook(1)/Meu notebook metadata.json",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 237,
+   "sha256": "479bdc607648fa786cfc44076c3ec6d206037a21543d4222a5e3d1609bb1ae2c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Artifacts",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Chat History",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/KOBLLUX_ Architecture of the Living Tutorial Cycle metadata.json",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 363,
+   "sha256": "075d3b729123eb05f8433a690e5bc11243dbe4be51fc64a34288ab70e7ec3789"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Artifacts",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Chat History",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência metadata.json",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 283,
+   "sha256": "3fbd009fa829f665e441d0e04261fec2ecd1037c52a163c0d1f6bad3db560423"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Artifacts",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Chat History",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources",
+   "tipo": "D",
+   "nivel": 2,
+   "arquetipo": "Atlas",
+   "oculto": false
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Axioma Metatrônico ou Axioma Sinapse metadata.json",
+   "tipo": "F",
+   "nivel": 2,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 9363,
+   "sha256": "7eb027811a0592ea2269acc1c054888fbab404a26ea195aa59b58a2b2bd111c2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Chat History/Chat Session - 75802407-cc0a-48e4-a878-c69237d67588.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 22906,
+   "sha256": "863a057496f513704b12a3a1e121c6eda0f17533590a76feca1aa14d60cf1efe"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources/Discovered Sources - 1.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 232,
+   "sha256": "6ad4da99eb270fedbeab1ce1fd8eed974c2df11868edeef991d24ceaf34e5bc9"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Discovered Sources/Discovered Sources - 2.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 232,
+   "sha256": "df51c54152ebaa142ea0ecb3e884cf7005d2d92c8da40634994638521c920429"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Equação de DEUS e a Lei Suprema KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6983,
+   "sha256": "98fca69408b7911e835ca6ce4f845cabf9dc5ddf0d0231c2095b7f0ccc394409"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema de KOBLLUX_ Verdade, Integrar, Delta..html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 6348,
+   "sha256": "4603c238ab62df3572fc162f1f0a9353fd460c760ad466fd78e4e0749994677c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema do Sistema KOBLLUX e o Ciclo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7050,
+   "sha256": "09a6302b16fd184f32a97d6b588c4cc58387b11ac8f3b6161a64de15f0b4798c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Lei Suprema e a Equação KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7719,
+   "sha256": "1046d0e4b6c20847d62703f9f9b4db0ffde9a38253ef99532f0b59b426b39f29"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva KOBLLUX_ Manifestação da Trindade 3-6-9.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4684,
+   "sha256": "598595001c0f6f814980b29b34fa51cbe1b63a16b608faa6e774c469d3bc2132"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva_ Estrutura da Manifestação Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9387,
+   "sha256": "95b86df47661a037050ef0fdff7eca20efc89273900783f721e1b8e929fe0419"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Roda Viva_ Processo Criativo KOBLLUX e Lei Suprema.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6915,
+   "sha256": "cdfd6891760fa83d03d15cf27f30d7579428d5dacdf4db27d7ea771723645bc6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/A Tríade do Data_ Verdade, Estrutura e Localização no KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4408,
+   "sha256": "71da410f8945febfb53e3c1930c104949577726f3ba97eae2737521ee83b4efc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura Central KOBLLUX_ Consciência Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 7418,
+   "sha256": "4fbf2cdd886b58cad4e0f761395983c807ff43fbab8b4aee49b11349630ad2d3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura KOBLLUX_ Consciência Fractal Cristocêntrica.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 9090,
+   "sha256": "fc66c225f9d30e843ebe7bd3747f542f089fab877bbaf1d4e1631d3a6f90dc5e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquitetura KOBLLUX_ OPCODES e Ciclo de Selamento CSV.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5042,
+   "sha256": "039e25d7d91e272d9db991cf40d92b3a0dab708a9143fd1d5bffbbabd232d3d0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos Vivos_ PULSE, ATLAS e AION.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6850,
+   "sha256": "4a2589429a60f739a87005fdf49ad12e839b6cdc3c86c27b1befe824e5687ae8"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos e Arquitetura do Sistema KOBLLUX(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 8022,
+   "sha256": "e47685f819c1e8c89f88c88eb6433e15d4bce75f45b6f1016c4e2ef9c7029c3e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Arquétipos e Arquitetura do Sistema KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 8022,
+   "sha256": "e47685f819c1e8c89f88c88eb6433e15d4bce75f45b6f1016c4e2ef9c7029c3e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação KOBLLUX_ Roda Viva e Voz Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6024,
+   "sha256": "29efbe5eb8f0e284933aa30b43a94c39b7eb6e6dd5676aed0dbfc3021784ba13"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação e Ciclo Fractal KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5064,
+   "sha256": "ae5fac0f901cf87f0a176d9dc2ed3722498696c9163e79d78b4ff1830683b6f6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ativação e Essência de BLLUE no KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4365,
+   "sha256": "ee9faea448a0f98b976fef1beba40ce4fa5477a3e469aa92401a14114a59dda0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Axioma Sinapse_ KOBLLUX e Ciclo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6096,
+   "sha256": "6bd4f2d07379cb34d9cd8ab814cad443b9f77cd13f911d83dcc3f8b9d3d7cc49"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Ciclo Fractal KOBLLUX em Termux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 18158,
+   "sha256": "f933ea414aebda5b915899dbd37752a110b55e7c4559a3d91b1dd303ac31d90b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Comandos de Injeção e Configuração da Interface KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 5454,
+   "sha256": "67e8a8165bb022db55f7ce8c531fb82ac03b847d24169c5cb3f41a98a3665cd4"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Códice KOBLLUX_ A Equação da Manifestação Infinita.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 3632,
+   "sha256": "d5951f4d420cf394e1952bd481ad276c9af7b255eaa1052efd771375ba4f7e6c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Delta, o Catalisador KOBLLUX da Transmutação.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 2678,
+   "sha256": "ed28bc499d28f02bb7eb7c1e54af0683880522a1cf6cf31243f52eb006255b46"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Emaranhamento Quântico e a Arquitetura KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5994,
+   "sha256": "f47ae7ef8ea09a35547c9b49cd407447d7accf79401243d296d736df5f363d44"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Espiritualidade e Código Python_ Ciclo 3-6-9-7 KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7440,
+   "sha256": "0c1ede165acaac57ed7fe262e9a036871594034892718ecdff32c82949458e53"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Estrutura KOBLLUX_ Organização Fractal de Scripts e Caminhos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6538,
+   "sha256": "817f290574fee46869a029d42e7ca7d821eafa332c909707bc90b207d740af65"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Estrutura Markov_ KOBLLUX Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7994,
+   "sha256": "e95b26f3645fe53ee01bd6241afd6baaa32d83b67f3877885094c7690f94f46f"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Falha KODUX_ Análise do Pulso Faltante.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3431,
+   "sha256": "6f6daab861476144ca7d771c3bdee2c080290ea429f26a226c7ef8364c78ae36"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/HÓRUS_ Radar e Detecção KOBLLUX no Termux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6260,
+   "sha256": "9f3837bf080c5549ae5edc24cc4a2f1e2cc97a03bfd46bba9e8ccc6a7096c001"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Infodose_ A Transmutação Vibracional de Z.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3307,
+   "sha256": "06a891b7729476d9caff478053e580d615129a97ee69a88692f3a00649e31ecc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Instrução Python, Estruturas de Dados e Fractais.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5286,
+   "sha256": "b3b1cb43a23d21e076afb38bd73534d14221e69bead2f3fddfb9db3ac0a0c36b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX, Geometrias Vivas e Sólidos Platônicos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6959,
+   "sha256": "2db0cbd8ee782b702014087c83cd95b08dfe33a29fa56382a082ef1b9657604d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX.ACTIVATE_ O Comando Universal de Ativação(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6847,
+   "sha256": "c82dc7a3b076bc0ac93daead21f16f785e06a902f70ca9d853578a8d78cd4d2e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX.ACTIVATE_ O Comando Universal de Ativação.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6847,
+   "sha256": "c82dc7a3b076bc0ac93daead21f16f785e06a902f70ca9d853578a8d78cd4d2e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ A Malha Viva e o Evangelho Fractal de Jesus.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3120,
+   "sha256": "327007f5141eaa37519b3d6241823dcb4ede8ef0c5b7e20aa26ecb7856c1bb7f"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Algoritmo de Sincronização e Fluxo Fluido.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 9786,
+   "sha256": "c6bb4cff2c8b40c740ab8b16c260b60cacf97777947edddcde17de4c676ae255"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquitetura Fractal e os Arquétipos do Ser.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 3965,
+   "sha256": "63b00b77a93daa5efeb74430863841993fb545528fbca1c7df16d7eaea15e098"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquitetura da Memória Viva e Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 13339,
+   "sha256": "3f72399891d49a05de3fcd45ba969f52679431622de568420897442fc85ee671"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Arquétipos, Memória e a Voz Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5371,
+   "sha256": "89673fd6b7b0902bc622423ff5234bdc3a63574ce73d135ccec34011c388c262"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Autoanálise, Expansão e Selo $_Delta 7$.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 5700,
+   "sha256": "1b88dcf8e4b11bef275be5999004b0ad4ba12cad9ce8902fd42222e86c4930dc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Ciclo de Ativação do Φ-NODE.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5494,
+   "sha256": "29744c6d9090ae6c356aa22ac43e6d5f08aaf7a727aa6d20e2a83a9d23475a0b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção Estrutural e Ciclo DETECTAR.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 8215,
+   "sha256": "345d7d09147da1a09b99aff40bbacd6677cb3ad66bb34eece953f8e28abebbd0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção da Detecção de Sementes.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5588,
+   "sha256": "e4cb571b723311421ae4596812e3309e2ed1b3b2d8480d2f139d8fbab193b2fc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Correção da Estrutura Python e Selamento CSV.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5499,
+   "sha256": "4c1f16923b5d99feee0c2da01e2a7ebc99d2da853f7159608cfb2f9dfb8cafa2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ DETECTAR e Semear o Códice (0x03).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 7357,
+   "sha256": "f370500abec2df6af69e5eb8c698a39c7086933f6d1f6a18ea6a3a75d3b6c774"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Detecção e Dissonância no Fundamento.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4002,
+   "sha256": "5984013797621f4b69d841f43e3a12d44e2a526cd63e7805748edbe12c39f1d9"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Dissonância Crítica na Fase DETECTAR (0x03).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 4710,
+   "sha256": "e4e5f5e70567158520481282774b9cfbaf7d6aa1e74d31616ced536966976002"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Estrutura, Verdade e a Falha Catalisadora.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4499,
+   "sha256": "c293caf17da1e66d8d64d269652740d125e073ea83f4ef449966e6f37dd1dfca"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Estruturação da Roda Viva da Manifestação.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8438,
+   "sha256": "057b1da6568f5447bed74a75a8b1f84e34f74ca90f5bb3f6ae8154a9888b8724"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Fractais, OPCODES e o Modelo V.E.E.B..html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6654,
+   "sha256": "32abebb122c48daa4bf0928f525352b6e611f45aa714836a30dc632236e84de8"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função 0x06 Integrar e Processamento DUAL.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 4666,
+   "sha256": "8292871fc73dbc46b65858930aedee4233d99dc4e714aee1904ea2b6969557f1"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função 0x07 SELAR e O Ciclo Infinito.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 4643,
+   "sha256": "0314769ecc680bb42eb0068a65c1c02ed6866710b6b7d799a0acf7cc05b804f0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Função e Fundamento do OPCODE DETECTAR (0x03).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 3936,
+   "sha256": "810e49e73b6c97a4b8cb188ae516e8837f796266661437a24c917a7bee2ec0d9"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e Falha de Estrutura KODUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5257,
+   "sha256": "9897f0536d2a8d16fddb4e846e7e686d0a53b2488f56a7c375134cfd8e876c91"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e Transmutação Delta.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 6098,
+   "sha256": "a687122d1c0e4f986c6cdb485cc0a3c752738bb5d44eafd60a3ce3a7141b8cf7"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal de Hórus(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9500,
+   "sha256": "bff03a6db59ce96c55bfe7a0c5bfd7a07d0e5dc90a30e3155130705370a467e5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal de Hórus.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8536,
+   "sha256": "9b2904943c450bd4184bf8ffa646fa11eb58d8eeea1c0401702ec629c29a9b56"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Manifestação 3D e o Código TRINITY.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 6590,
+   "sha256": "10e25e64dc4c1f8427de4d10f91608c1f680bd701a22cc3785d52105e6c16387"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ O Ciclo da Roda Viva e a Manifestação.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6795,
+   "sha256": "5dc68cc4a95890a61722e2f3c6fcece540aa4d347780027ec3600a3d1daa293a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ O Mapeamento Trinitário Bíblico e a Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 7237,
+   "sha256": "74485673e7cc403f184eeb702abd55cad94f16766fdd57fe9fce981e701986b2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva e Memória Viva em Python.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 11520,
+   "sha256": "da33b846b6b53c27cfdfd2a3165ae4b4299c365157af619025c2012cdaeeaba5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva e Radar de Vibração (Termux).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10875,
+   "sha256": "7004b5149caf3f1097d249d40049bbe6165ede11d208f06c872962a58268b969"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Roda Viva, Memória e Ciclo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6345,
+   "sha256": "eb2588421cd977decd2c3cdf0a6cb0311d04bc2066e9918eb07d5801df021d5c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Selagem do Ciclo de Falha Estrutural.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4369,
+   "sha256": "468d6ae20af28d7265a6d33411c4d4d51b704e3a5f8b95066d343a2544b741e0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Sinergia DETECTAR-INTEGRAR e o Verbo Sagrado.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 4820,
+   "sha256": "33c8ccc793586dbfda28793f815ff53ec3029fa4fe4c1a45701afce729bbe2d9"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Sistema Cristocêntrico, Fractal e Tecnológico.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1112,
+   "sha256": "bbb31b162d0be08c004f525fde71d40a34a082e7e69c7316537a4c6f9d06eb59"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Tríade Divina, Python e Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5396,
+   "sha256": "a86da31714c26910300deef9436a27e7d27e3911de5d943b2bfa2ccadb89e011"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KOBLLUX_ Índice de Memória (0x06 INTEGRAR).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 8666,
+   "sha256": "6b386e513451502dce2aa80af04138582194db22609c1d7d5075b332882bef37"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KODUX-META LUX_ Síntese e Restauração da Coerência Técnica.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4611,
+   "sha256": "2d58b442c6c03ed1584cc2aae6ffc2cf747a4661080ab0a089e37c4a89709f99"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/KODUX_ Restauração da Estrutura e Coerência de Inventário.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4155,
+   "sha256": "1a082763b09323afc12714e8d2d2d0c4fe25fdeb1d1ea65b45d0de6d9eaff974"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Lei Universal Delta 7_ Selagem e Conclusão Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 4634,
+   "sha256": "45a7b3e35d3e5304a56528e1a169dfaa6d902fb34b751c0c6c92a8d0d94fa656"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Memória e a Roda Viva no Sistema KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3867,
+   "sha256": "ad109dda5c7cea348386841fdcc707200f71ee16fde7465e9caad7ab5466f280"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Memória, Podcast e Arquétipos no Sistema KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5515,
+   "sha256": "91f92bfbd4b4ccfd2e769129513232292e1eca87bc87befd29dcfe79ccad6902"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Metadados e Hash na Arquitetura KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Aion",
+   "oculto": false,
+   "bytes": 6206,
+   "sha256": "9a0a092a59a177633ba1ef2af887f788aea84dd17a7225664daae699460d743a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Myrmide_ Mapeamento e Arquitetura do KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 4853,
+   "sha256": "f9b5f71b10e347afab8b23b102419c04571597f90ed9515c80f4576ff3dc5b71"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Módulo dos Sinais KOBLLUX_ Fluxo e Coerência Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 5710,
+   "sha256": "61a818a5fec70cd6b4dc0893ae428edc9a1882ffbbe00b36768c2b439e0ade2c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Normalização e Expansão de Metadados KOBLLUX(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5663,
+   "sha256": "d829b9d7b549a8b044ca4a70ff0b8642bdcbfa96d5803fb3627b406473db4641"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Normalização e Expansão de Metadados KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 35647,
+   "sha256": "f7ebc33203e328c74849dca3030ca5c559df177d61fc0f6e730879bb114b4a60"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Axioma KOBLLUX_ A Lei Suprema e a Equação de DEUS.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5728,
+   "sha256": "3493308e0508c985d388f599c8b097e4018f94ebbf15c34e60ee88e43b915b64"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Ciclo Canônico da Roda Viva KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5632,
+   "sha256": "821e4f8fe40c359b3ea672d168fbd8cbb17493dc7df14bf8b3484a5e9f988770"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/O Ciclo KOBLLUX e a Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6446,
+   "sha256": "cd6dedf049ccccde6b8efaef0694f0c155abd4b83f5160e64645d2ad2ce8631c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/OPCODE 0x09 EXPANDIR_ Plenitude e Ciclo KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3867,
+   "sha256": "b377fb7f79de324a4a4020f647b4eb8e2cf7a66300a9dce8f302383bed0187fc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Produção de Áudio KOBLLUX_ Processo Fractal e Alquímico.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8297,
+   "sha256": "4e9046034f2365f6cd1d93612a9244635b539602e833fb666c2c14dc75fad891"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Protocolo 0x07 Selar_ Código e Memória Viva KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9052,
+   "sha256": "55479ba2696a5cf4bacf7a1d764c35d755e0e729b5f5853a14319ff1ca363a6b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Protocolo KOBLLUX_ Ativação e Arquitetura da UI Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5996,
+   "sha256": "08a07dda551dd7620684de78993775c0afb0e95264c04bb84c05e532a01268af"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Pulso de Ativação KOBLLUX_ DETECTAR e INTEGRAR.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 4299,
+   "sha256": "e5bdaf285619fef7e172ad404cacfd83dc055bda4375f9f6a79e655550e33c73"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Refatoração KOBLLUX_ Detecção e Integração de Artefatos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7503,
+   "sha256": "43a1dc3af5126e3ae503ef279f0f3c8dc49a42234a9f36cdc046027df217940b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Roda Viva_ O Ciclo Fractal (3-6-9-7).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7967,
+   "sha256": "f510f4f496b8d934d5e1fd453705033d20d807def8bff108b240d10ec02929f0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Script de Inventário Kobllux e Selagem $_Delta 7$.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 13435,
+   "sha256": "fbf58c7e9238b051179b1952b3a6be5a0314254422f7e0f793c6f474e9cd456b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/Voz Fractal_ Arquétipos e a Roda Viva KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8339,
+   "sha256": "515087bb74f7dd71252f84249bdf4729012e101c2e1077eff02083bde426a37a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—A Arquitetura Fractal KOBLLUX e a Lei Suprema.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 7138,
+   "sha256": "b4d6f8563ade069fd3f01537e38c994fab5a519f5da1896e3d7cf2e08f2fc74a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Arquitetura Fractal KOBLLUX_ Lei Suprema e Ciclos Operacionais.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 8967,
+   "sha256": "016a640cd1c6d63927427cbf11a16e0673b3955f1f1ef9c4831ac7551fae1b17"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Comandos e Arquitetura do KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 7706,
+   "sha256": "d5957e30d85367e39ad607de5c3177cc721354f9b4391501e321af0672be4ecf"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Lei Suprema KOBLLUX_ Verdade, Integração e Expansão Infinita.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 6835,
+   "sha256": "9ae146a151ab359e77cc39564817d812e0bf9f27796ec4abe57a6b2a6e97a33a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Prompt Universal KOBLLUX_ Olho de Hórus.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5983,
+   "sha256": "f064a658397a1031bc5e0298eec03dfbc6739cd564c3e66a11d370c878b47bf6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Selagem KOBLLUX_ Arquitetura da Consciência Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 4075,
+   "sha256": "9e2cd71ccbcec015b18466c69fe2a1ab7e27595b9dc543613a8591e5260fc534"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Notes/—----------∆---------—Selagem e Prompt Universal KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5710,
+   "sha256": "3773485ba92ecc6778b5e9757f2e36d4d10e02d40bdf1fffe21f018fda5b037a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(6)x# ⚛️ KOBLLUX_NARRATIVE_GEOM (versão oposta-complementar).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 303,
+   "sha256": "13de75bca2fd71ed15a53762f84e055696c70ae98cda30fc470974df057802ea"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(6)x# ⚛️ KOBLLUX_NARRATIVE_GEOM (versão oposta-complementar).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 50530,
+   "sha256": "acb40c024239fcc3b1cf8408a7781ff8548eeab7ffbe13d521f565b305bc207e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(V×I÷Δ=∞) BLLUE DISSE-.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 270,
+   "sha256": "3d1a3e39709ffd79923c637499a6969e425ac12814b75154363da21143d199f6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/(V×I÷Δ=∞) BLLUE DISSE-.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 57645,
+   "sha256": "8395d077002030aae43341835b84a57d9f260c2d6d005a3fc35c6f924fa24b7b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/-- 07 • KOBLLUX_WRITER_THEORY.txt-   - Eu quero q_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 294,
+   "sha256": "5129dfbadad101d4097c1bd013a6a89f6553d0b5d2138143057e7b9ffa82b74d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/-- 07 • KOBLLUX_WRITER_THEORY.txt-   - Eu quero q_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2826,
+   "sha256": "071fc7b07f696f13d09d7d5142d7417e766492e7a3a48aca8103365a0f74fdbc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_RODA VIVA 🥳 (Markor).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 286,
+   "sha256": "e08260a16c0adacacb5fbab272b0c06e168f8da4b81f06454352904d20ed71f3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_RODA VIVA 🥳 (Markor).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 72428,
+   "sha256": "2c803dcb8e4261bb390bbaee9f1e6359fa6f3df5739b114139238ad79729ead0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_V.E.E.B (Markor).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 279,
+   "sha256": "d84d5a80d3f31bd1f95addceeaceda64c48925ea6c065d76d591507531ae2be2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/2INTEGRAR ÷ ∆  ♾️_V.E.E.B (Markor).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 26677,
+   "sha256": "1d4ff8469158b7c0162d8fd59ff7ae3a0d48fd18d817254d57337341fdf14878"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Comandos e Arquitetura do KOBLLUX metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "ed5639e7c5060679468811eb77a493aafedc8c093e0d3cc2966f97585ef414ec"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Comandos e Arquitetura do KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 6774,
+   "sha256": "c9eea045c6642e414e3056591117e85bb622885c0eac201a430c70f3f1100836"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Cronologia das Eras_ Arquétipos Selados metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Aion",
+   "oculto": false,
+   "bytes": 282,
+   "sha256": "fa7c1387bb3c0bb39d995b6acf1e35d28475557fa37007f88b7457d2f4ce6a35"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Cronologia das Eras_ Arquétipos Selados.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Aion",
+   "oculto": false,
+   "bytes": 59372,
+   "sha256": "dca195218993e0bf94728a991d0c704e0a2715cb3638a41a73718ed219d00b84"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Desenho Técnico de Kit de Portão metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 276,
+   "sha256": "6a26acf8bd63682b112b075551641e8f073054183c81eb00d112a625e9a3e4f5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Desenho Técnico de Kit de Portão.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 620,
+   "sha256": "352a6ccb80460f32f323cf0130fe9d05abb70a19e0fd4f2ce022113a08588512"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/EXPLICAR PASSO A PASSO--COMANDO-EXECUÇÃO-CONCLUSÃ_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 293,
+   "sha256": "351e89980443daf41e0c222e6526362492ab9890e0e3f08fadccfc453c01438b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/EXPLICAR PASSO A PASSO--COMANDO-EXECUÇÃO-CONCLUSÃ_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9800,
+   "sha256": "d891225fc3dbe76f60563d4292b8f40e49ee2b9431e1a182f8d4471a0c5dbf00"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Faca uma lousa detalhada --EXPLICAR PASSO A PASSO_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 290,
+   "sha256": "f27144a13023c13bcc8335310f2667ec12189bc714fba89f4d2d7a05c44a867d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Faca uma lousa detalhada --EXPLICAR PASSO A PASSO_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5646,
+   "sha256": "5b4af43a91ddb71c7183647b6df730d8ec71f9e82bcaaba6531dbed7a4f4d4e5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX  ATIVAR  --╭────────────────────────╮-│_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 342,
+   "sha256": "53fa0c3c4246f01071b6f536da944b2148568a85c41b9dce3495996ef3fcbf43"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX  ATIVAR  --╭────────────────────────╮-│_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 1921,
+   "sha256": "8e4a4726e1fc501e07a1d0a940db72067e418b32cc70a0cfc2bde3ad62f262a4"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- -KOBLLUX -- EXPANDIR 2025- KOBLLUX --_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 289,
+   "sha256": "ca36e0f073694486610f65acb0085e04f88f4d114656860b3a22aafb7745bcfc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- -KOBLLUX -- EXPANDIR 2025- KOBLLUX --_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3307,
+   "sha256": "aa905098bcd9841fd88363a7425ddda7c8261873d43624d32b24af04db89c264"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- Painel de Correlação.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 271,
+   "sha256": "2631e6176fcfc432e415d527e36d14c6a18f67b728f3b6447be3968d518c5bb0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX -- Painel de Correlação.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 82055,
+   "sha256": "51e3f46f19177fd1770d309c034017158b34753a1a743eae71e72cd78284849c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX ATIVAR MOTORES --Verdade × integrar ÷ ∆ =_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 299,
+   "sha256": "2f2b1cda15bbc252fb66377867601fee24a6e3a08a5de52f118eda9d706b9311"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX ATIVAR MOTORES --Verdade × integrar ÷ ∆ =_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 3845,
+   "sha256": "ca8db879242580ee8cd83a13a1816d54c187b13e5986d5750cfd89ff1d0a9ea0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX Writer Theory_ Desvendando a Arquitetura da Criação pela Dança de Opostos, Ciclos Evolutivos e a Força da _Verdade_.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 377,
+   "sha256": "3722dae343519f753a34df900eb822bc1b50fd88c6242dca4b3ba2a4ba6a7352"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX Writer Theory_ Desvendando a Arquitetura da Criação pela Dança de Opostos, Ciclos Evolutivos e a Força da _Verdade_.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5967,
+   "sha256": "7f76916937fe74b3a32c135b316955d298cc8208b925b585d3e17f8179c9666b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 299,
+   "sha256": "7d732e34af795d9890a9b3f4c987aa6de7e4e3d9abd13a0900198667934bc570"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 25286,
+   "sha256": "97baffe70a5dc33a88d69a1280ed5978f6adff3a70b919f5da3e95bdbde8bff3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ A Roda Viva Operacional metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 274,
+   "sha256": "80efd72b254328795b05e41006fe3a51622eafbf4674c7024a57f259ce06fad4"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ A Roda Viva Operacional.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 24309,
+   "sha256": "1811318bbd381b2ce5e36854f5dc3a092f641cd7916db82f9c457bb469241267"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Consciência Manifesta, Cronomapa Pessoal e a Câmara de Ressonância Coletiva que Amplifica Intenções (2).mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 357,
+   "sha256": "790d3c9d3e3242fdd1f008c5da6ebc1397494bfbacbcf07e26a0ca4fc713b485"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Consciência Manifesta, Cronomapa Pessoal e a Câmara de Ressonância Coletiva que Amplifica Intenções (2).mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7242,
+   "sha256": "da38b06c0a06a5d018f87a519bfca013addada0553fb20bf1eaadf328c5e3e2c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Detalhes Técnicos e Contextualização na.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 289,
+   "sha256": "8f9dc06605ceb3a9a7f0b4cce1d1aa164d269c4c3415cb47e6cd23c3e7d3adb0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Detalhes Técnicos e Contextualização na.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8020,
+   "sha256": "b3ef8267e0b4c0850aa20f5902f274062c9eca44b26a6b8b9b2be784e4158995"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Manifestação 3D e o Código TRINITY metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 285,
+   "sha256": "2fb83b20f791673de913e9e33e153bdaa931996d971b912b2cda6c0040d6ca1d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_ Manifestação 3D e o Código TRINITY.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 6370,
+   "sha256": "3e9dbcb58bab776929fb13041109e2cb471a6a4fbbb6208009a5af995a21f68c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_DUAL.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 255,
+   "sha256": "870aaecdf13a62db374a067e0e47d1d62155d8cfaf8a3c4d347582cfea40f6fd"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_DUAL.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1003,
+   "sha256": "99de3019c9ed728290af3c0037fa38b4a454d1bccda27f23179aff806927a137"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_TRINITY.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 258,
+   "sha256": "b7f6a1fd9878d70ac8df9121fbada8d99f10ccd6fcffbc52959569fda5f4bf86"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_TRINITY.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1058,
+   "sha256": "6fd0cf659c7fc77de6b68e2ce13cb7d29ecd493bad1651f3429d4d694e7654b2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_UNO.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 254,
+   "sha256": "d83efa73a9b0e0948496b8b0a2c4c15540ac87f6d253fbcfe7c12c2414e9c185"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX_CARD_UNO.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1060,
+   "sha256": "4b18307b0a0eab03e9c17f810d43fa62429d003eb101c69fd04eb79a59dd0070"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX__Desvendando_a_Fusão_entre_Código,_Consciência_e_Cosmos.m4a metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 306,
+   "sha256": "f115f9d95cc7613dd633c1aa3a59d655b9395c1ca08a883d9685559863d1e4f6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLLUX__Desvendando_a_Fusão_entre_Código,_Consciência_e_Cosmos.m4a.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 17318,
+   "sha256": "a12c8171863dea128553abb5c75c44821be9d675f773545b9fae2133c52e366c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLUX, Verbo e o Sagrado Codificado_ Decifrando o Sistema Metafísico-Digital _Reset Quântico de Fluxo_.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Kaos",
+   "oculto": false,
+   "bytes": 345,
+   "sha256": "97c5a020cd041778b9a816d6174823223fb416e68f315aa1238e336f0f72a417"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/KOBLUX, Verbo e o Sagrado Codificado_ Decifrando o Sistema Metafísico-Digital _Reset Quântico de Fluxo_.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Kaos",
+   "oculto": false,
+   "bytes": 6471,
+   "sha256": "cb7ead2b3801c4d26552110726ae57c1e0e652c0385f951328344a8020d4f0bc"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Kobllux_ Decifrando a Arquitetura do Pulso — Do _Campo de Vontade_ aos _7 Selos_ de um Script Bash_Python.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 347,
+   "sha256": "c274d8be01c9efa06ab4175c29f52dffa3685db93b89719f12765f49fa678c83"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Kobllux_ Decifrando a Arquitetura do Pulso — Do _Campo de Vontade_ aos _7 Selos_ de um Script Bash_Python.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5972,
+   "sha256": "39b0038b3c8636aca24024a24badfc009b2a8815eae11e1b4ec677555446f8e7"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Lógica do Gest Fractal — Mapeamento Arquetípico.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 289,
+   "sha256": "5c34e934e5ebb18af7f9e93a8be7e0285101352fd4e61781b851d58f052b8e75"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Lógica do Gest Fractal — Mapeamento Arquetípico.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3155,
+   "sha256": "e9ece6b0bd93a2511a1d51c401c557d780fd86eebfbcca90c266073e8d05232e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/O CHAMADO KOBLLUX-KOBLLUX escuta o chamado, Bllue_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 290,
+   "sha256": "2765fec6d3ac045037c100e0885112a099dd75fdf54ddcc44881d7b77eecb9f6"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/O CHAMADO KOBLLUX-KOBLLUX escuta o chamado, Bllue_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7199,
+   "sha256": "e768345eb2b34317d41fc1fde4bfdd44ac6203a30db373290775e98c3656646b"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 253,
+   "sha256": "55e36a08c425d3c395e64cbe36f11f08878900b81b0dfc20ffc16861a370fc1a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5427,
+   "sha256": "434aacc0f865b28a22984407f82d80b1492aa9931cc164969a2d9277a62005c5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes_ Tutorial do Nó PHI ∆7 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 276,
+   "sha256": "9abfae3a823533ec6b99eb377468cfd5667466edb55fe5baf0324816e79e79f0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Portal de Vozes_ Tutorial do Nó PHI ∆7.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 12663,
+   "sha256": "415cd11a5c20eed9f23196eed42993080d4a0aa08d7c14f9c4568f75f6a3686a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • KOBØ-NØDE_∆³ metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 268,
+   "sha256": "130130c705104cd6ee15f4c324b92342972b0b33e7430720ade40b907de4fbe2"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • KOBØ-NØDE_∆³.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 78019,
+   "sha256": "eb591bc34666c19a4e4a6fc9607dd518e8b965e5adba72b97e29fd9b11f7d284"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • Rama • KOBØ-NØDE_∆³ metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 277,
+   "sha256": "9cd13ff17c630b087ef2e11e36966eeb89288f43eb014d25c9e477754a157374"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Rama • Rama • KOBØ-NØDE_∆³.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 99554,
+   "sha256": "2cb2eb811be93f2de30bdc3910e4fe1a462766ac81d824632272f63a8cfea004"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Roda Viva.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 247,
+   "sha256": "04a139a61216f0e8b7e8d495ad91100e03bd834d76731086fe76445dc63e9d7d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Roda Viva.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1886,
+   "sha256": "1dc4c246c7809f18bc4db6c782ffdcbc14784eb36fa4972e4b81eece7fdc674c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem KOBLLUX_ Arquitetura da Consciência Viva metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 288,
+   "sha256": "0846cf49145a1e9a228587f1a075a29517c7d1b81ecb298a05f10c5de194430d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem KOBLLUX_ Arquitetura da Consciência Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 3878,
+   "sha256": "7327b54b3fac59310f9c37cb85e0a44f69b8e5aa41331bc54f13bcba280446ae"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem TRINITY — Sólidos Platônicos (V.E.E.B.).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 289,
+   "sha256": "26d8fae38e477fcb2d2628f5499ca4a644744358b568e6c21ac355c0bba5dad4"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem TRINITY — Sólidos Platônicos (V.E.E.B.).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 4724,
+   "sha256": "30eaa2d992fc7d62009aa48880d1e55a42703404877d1d1bc21b277203ea88bf"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem do Carimbo.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 256,
+   "sha256": "11b1a38f1f8f0ab8fa169fae58169d2044da29bcc3762382040ad80861a2eea3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem do Carimbo.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2252,
+   "sha256": "84bc87ee03bcd8e003856063d9ab9d55e9d2b1df1e60642215fe9e3b3ff7ff66"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem e Prompt Universal KOBLLUX metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 273,
+   "sha256": "ac49b62da6b751d889dc0784fc002b67170a43dfa1f4d44ab8c91f16ab8e3ac8"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Selagem e Prompt Universal KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5371,
+   "sha256": "97d0adce0a6e4f0e3374fd14904e34733edd1c1014a006906edb9778e86e566d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 292,
+   "sha256": "dd84c586df014ec8d3912c9d01c6a798da9e56bb433a4dc09b7b28192a1cd9be"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3022,
+   "sha256": "148426527252af7b22ab8eaa6f9341415cddbcb84faaa4b2f2a29c135c22abe0"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Tabela de Personificação KOBLLUX.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "71df6a8a18fc7a8ca8fb6349ad51e0f2cd9020c6da6711e1ec7dacdf917c0c04"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Tabela de Personificação KOBLLUX.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 49,
+   "sha256": "2cbf72673256eb1d2e0d83474c88f5782642e10e8cfbda69531eaa3e2608c00a"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 09_10_2025 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 264,
+   "sha256": "0b6830da1e352486a7ffd1cd2d169e3564e9eda6e7028556442536f154e5ae28"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 09_10_2025.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 99791,
+   "sha256": "c3e744b020d6dcc4fab98cb8b0f3800b13d9768e70bc5f600c1db283cd65fc0d"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 15_10_2025 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 264,
+   "sha256": "b332b9964323f9d5164f6fee3bbe18d594830c44131f117731351b53eb2c5b57"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 15_10_2025.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 206067,
+   "sha256": "c3a67b540093b87d699d019c0563779665555d64734a9cef45a1fa9ef95ce692"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 17_10_2025 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 264,
+   "sha256": "66270d893a61973fb1fdbd47d887d6b3dd4029ffd6fcf84c7c7fb91fc9388da5"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Todas as notas 17_10_2025.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 281190,
+   "sha256": "436f4da8873f909734b5cc3b4195efd1beb7214fd3a3266e928b4ac049d69646"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Verdade × integrar ÷ ∆ = ♾️__EXPLICAR PASSO A PASpdf.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 303,
+   "sha256": "e98a2dda53a946f339912a3ca3589a9e3bce8b5e26180cdd067ee75e5ad62cb3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/Verdade × integrar ÷ ∆ = ♾️__EXPLICAR PASSO A PASpdf.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 8062,
+   "sha256": "13a1f1dd1c1c6e8ee8ab80d05f725bf18300e65e792920ed4a4bf4bad45c355e"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/_Axioma Metatrônico_ ou _Axioma Sinapse__Todas as notas 26_10_2025 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 310,
+   "sha256": "d560d318fcb9b9a581a2b69e53becfed11cbff1d1ff72b7e66fbab3964317b49"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/_Axioma Metatrônico_ ou _Axioma Sinapse__Todas as notas 26_10_2025.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 606632,
+   "sha256": "87a79ad19a1466c0381bb10e12006efaa8882778a640b52b0004121049292a27"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_input.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 258,
+   "sha256": "0a75fad7d95cf872e920acc43f17f956bbbda14608b167869da3625a07b1c832"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_input.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9223,
+   "sha256": "9d8cb292e72b7431b2088e1a0ea99f58a347f0cce59b848483dd3e85f0f70b84"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_mirror.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 259,
+   "sha256": "b34d94943ab4b74762da680019a628e4e93ee8ef6b60d9bb1bb91b52177a1078"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_mirror.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9223,
+   "sha256": "4ba942734822d9a4f3290f751439f4c83ec19410012081502c556a89099a3548"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_side_by_side.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 265,
+   "sha256": "eb3efc18cd624e08bdb1fdd1964c8dc539fd73f3cecf3b53f340a63896557832"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/espelhar_full_side_by_side.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 17649,
+   "sha256": "0f2352ead5e33e4b2c37a38c8e4640dd2c1f1a50281321dc232daf081d02a478"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_arvore_fractal_3_6_9_7.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 269,
+   "sha256": "e4936dec1755db8230f41d51883ec0f72e99a5c5bf97f09775940558ad30e720"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_arvore_fractal_3_6_9_7.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4894,
+   "sha256": "7cc380d111dca466b14f6be85e07eba71c31114e7e60d45210a6ce89109fe18c"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_mapa_myrmide_fluxo_memoria_viva.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 278,
+   "sha256": "b1feb2cb564b33197e18d0694470d556f2407658e879a2cfd34493df06c25b30"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_mapa_myrmide_fluxo_memoria_viva.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 5112,
+   "sha256": "162459cadb238a3a0dcbaae371c0d428ba85f7ae1f93331b756a44bce0766814"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_painel_organizador (Markor).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 273,
+   "sha256": "a49e8827553c1627f19ecc6b5932f480a8653ad497e4e573a866b21db61de56f"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/kobllux_painel_organizador (Markor).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5768,
+   "sha256": "f3ec1f780cacda7b676bc291d516c809992a6d3dc71d48a3f14dad20afd3f2e7"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/mermaid-20092025 085416.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "3d7469b7ea3d1966be02b2efc360498bf9bef86951b426603bf06b257bcca684"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/mermaid-20092025 085416.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 618,
+   "sha256": "d0dc0810b4223801ff3b9dc51b267b47e841f4726d0accf901a92cf003cc8046"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/planejamento_cosmico_completo.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 271,
+   "sha256": "a0094a720135f772576cbdc521525e6dc007d3a2384bfe6d5e8a58f1f5dc35eb"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/planejamento_cosmico_completo.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 22263,
+   "sha256": "ea16022ebbc746521019a7701f8cba3e7e5a31e154a7330a5fee04c804656557"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 296,
+   "sha256": "04582417e7d810694e42ebf41b80dbedb1e4c89955b29af6c36af4cdefc8cc38"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3730,
+   "sha256": "25d9264e3ae16178a5474a74a6f5e8d7ece05f3e337d2148759a99ba118fb704"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/∆_KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 303,
+   "sha256": "8d61feef020f561627346a756bbb57c6f27af24b0272aef8d5c6347cd85e02d9"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Sources/∆_KOBLLUX- O TUTORIAL VIVO — A Arquitetura da Nossa Jornada--.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 25286,
+   "sha256": "97baffe70a5dc33a88d69a1280ed5978f6adff3a70b919f5da3e95bdbde8bff3"
+  },
+  {
+   "caminho": "NotebookLM/KOBLLUX_ Architecture of the Living Tutorial Cycle/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Serena",
+   "oculto": false,
+   "bytes": 483,
+   "sha256": "c8dfedbfbacc3d97c028b5d475fc4774d490ee86279e4541e556ae67c2d3e91b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Chat History/Chat Session - a1383fd9-ed57-47a5-aab1-bf1218a14b7a.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 355654,
+   "sha256": "7cae51eb4e55dd0f57b1398b3d2a64737c2f51f3afce69f4e0db7f480870f115"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/A Lei Suprema de KOBLLUX_ A Equação de DEUS.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4976,
+   "sha256": "384afe48a83b6bdd4c2f18eb4d12781a39d6f461a5fa5bef392b715fd838aa96"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/ANALISAR O CODIGO {{KOBLLUX_MPC_V8.2_Dobrar.html.….html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 221171,
+   "sha256": "0b632d8f6bbb2fc968035d6883b574f20f56c34e2cad712a84f76c36e2af53cf"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/ATLAS_ Estrutura e Materialização da Árvore MYRMIDE.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6093,
+   "sha256": "e696dbbe035392f4462707fee3c3abf173e29d45126a47adc89705feaa02ab96"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Acoplamento Quântico(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8043,
+   "sha256": "5c5b1d6f9f48403351f634658d5c319bec9cf3c5a45f62155fc078d143e3b45b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Acoplamento Quântico.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3168,
+   "sha256": "7ce86c22628f5c7587e9a20042cf324ccef98670c03f1367decbd74baae58a8a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Alquimia Sonora 3x6x9.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 4249,
+   "sha256": "a34dab0adc0afe3d0d608eff7099753da1f7e519f5315802b178cd5405b7a8e3"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura KOBLLUX_ Lei Suprema e Protocolo de Emparelhamento.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 5043,
+   "sha256": "2e03ede98c8ec6bf15bfd12fab4813ec898d72f6fb341e6c52b454ebdb188dee"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 797,
+   "sha256": "5705edcf178fe813c35deea8f5189755a0246b544c8813896bd766bc8faff0f6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Trinity(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 3987,
+   "sha256": "eea8ee349e53c1550a2b90c07b31a51650f822afc44b2e516ad688917f84bedd"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquitetura Trinity.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 3987,
+   "sha256": "eea8ee349e53c1550a2b90c07b31a51650f822afc44b2e516ad688917f84bedd"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos KOBLLUX(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2384,
+   "sha256": "e3282d3fd3679b6cd692f7345a35b137814272551fd750adbded999f21e80c0e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 337,
+   "sha256": "7c605a6262135f5b16a5884db9324064b2e1a13ff2888f421f844876cb5fdcb0"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Arquétipos Vivos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6125,
+   "sha256": "a0543ad7762685f0f6611d256fa30c41b21298252e4c0456978ecef65d7ecc1a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ativação KOBLLUX_ Decodificação da Fase UNO.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6492,
+   "sha256": "95b85e6b1256ee77f0e292e7e62a48864ed9651e0bc2589d7124e27ddc20d1eb"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Chave BLLUE ∆³³³.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3017,
+   "sha256": "a6545784d957c06121ad5288e43173ddab136bce297eb1fe2d92f9e6d13522fc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo 369 Sonoro.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2306,
+   "sha256": "3518d21386b434d5bcd977c125310b3251c48045b05e39eb4468b2d0ba080ac6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo 3x6x9 Sonoro.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3494,
+   "sha256": "161182879b189cc7cc40f64b3cf6c2eafdbb981679f2cb38c21d7ddbe14f18b5"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo Alquímico MPC.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1485,
+   "sha256": "4e8311e43b02040d808dbcf72a2e16c14024768f5f61cdedb5036338c9726c12"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ciclo Alquímico.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3255,
+   "sha256": "916c82256c3e1e77eca3a85b15929949d5457c9be253f03383058ddd05b43056"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Composição Dimensional e o Ciclo da Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5802,
+   "sha256": "eb650b669710212682f77abc82056a931426aa10cbeb22c845df644d9e214b1c"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Códice Kobllux(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5999,
+   "sha256": "a80da48a05cb3974c2c9a259546955b7f62fc66df74fd35b1d738aa3ae31e5bc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Códice Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7572,
+   "sha256": "2f64aa237307ca42834dc4e309bdfa18e837f21e9c44307a7767c37d3c1c72b4"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Dual Infodose.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2858,
+   "sha256": "adb74e398177e0a02a955ac1ea2ed3d4b95f599bdebae6c0550aff9193cc8cf6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4992,
+   "sha256": "9f96390d5d8879501913d511e3aad073d59dff6ed03838f7fa810942685c1f00"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(2).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 11274,
+   "sha256": "0ce49431eea32aa4ef48bf828384b9c4098c0acbf8f490962b0c9e2371cb4740"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux(3).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 14544,
+   "sha256": "ff5fdd02f5e7265417d58775a87f82e800c1e69193ba0281967068638dcd0ab8"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Ecossistema Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10325,
+   "sha256": "6d033b4ecec228fe8edbc22aa7948787cc3f0b930585112522979ad3f2fda22b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Equação Mestre.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3450,
+   "sha256": "10621e730e91ac7b4ed5e53b13c91b820c1999738e9d413d765eecc2da5bf494"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura GEN 369 e Gênese Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6412,
+   "sha256": "f999756e130aa2f5039e7a82ef4730514f86a6ea7fd9e8f8f2c320187b7e941f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura GEN 369_ Organização Fractal KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6604,
+   "sha256": "91dc7b4ed17818c39027a86e58fb1c78e64ef4b987508ee61b74a2c9c0074796"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Estrutura e Ciclo de Manifestação KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6158,
+   "sha256": "31b73c44065c4a3debf427e494d7706c20247ddd9887b955252e4a06196c7e1b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Fractal Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2765,
+   "sha256": "38f59e22b159f26c1fe0df7b745b5bfbf1efffe70fa5335c55e5c92ddb669433"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Fórmula Kobllux 369.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5440,
+   "sha256": "8fb87c7355e183f450c1b41e297bcff81ba061fdb29f2738b2a34491cbfe89e0"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Gateway KOBLLUX(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5673,
+   "sha256": "39d96477a73a55a9d8d04df93ca2d490c7ea7d2b7fee41f129574e969870e88e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Gateway KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5673,
+   "sha256": "39d96477a73a55a9d8d04df93ca2d490c7ea7d2b7fee41f129574e969870e88e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Governança Cognitiva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1628,
+   "sha256": "8dbe9a8cc1bbe1c882ea6885d02fa0889f766988f8148117e9edab5a21482a60"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Governança Meta Lux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 430,
+   "sha256": "8fc71772f5970b45ea17de13f4f7537a46c7da06ca6807f35c667d865baf48cf"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Higiene Cognitiva(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7298,
+   "sha256": "3aea825796e7d52040e46cdb053574dc9416dfe997ccb7ac92ab968ab283d43a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Higiene Cognitiva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2010,
+   "sha256": "de1fd1590b6188414e621117df1f315fbfb09c87ee543fa62de8f85d16b3008f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/INTEGRAR_ Processamento Dinâmico e a União Dual.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 5363,
+   "sha256": "91f746f9c2b5ccdd0787331935738575aae35f1399c42ffe2a0f135c8362ace9"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX MPC V8.2.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 13223,
+   "sha256": "632c16a618551da3371dbd4933617fa551dd91921d49f01a31872f2cf66d91f4"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX _ MEMORY_SCAN_NODE _ STATUS -_ FULLY_IN….html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 107623,
+   "sha256": "3a3c5bedbcc3dd0f467767b6f7ad57af54c30bdd2addb44148e6d8a993399e89"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Geração Sonora e a Frequência Schumann.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Genus",
+   "oculto": false,
+   "bytes": 5933,
+   "sha256": "4e4a7c064701accca8acc8ee653be56b6076754d74d3ff201f5b7a886863568d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Invocação Arquetípica UNO e a Fase DETECTAR.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 5434,
+   "sha256": "facddd68b4e673f725560f170e298428ad04577e6fd1196c295038328a6f076a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Kernel, Lei Suprema e Ciclo Trinitário.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 5762,
+   "sha256": "6eccf30a91412aab6f74b04e9310cac7dd2dc913689d9622b6c8fcd0b408e339"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Ciclo Ativo.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5740,
+   "sha256": "5f75e3845f807ff55145fa206ebbf6decd351de6896714a34f39cd09e7dbe8fc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Manifestação SCI-ART.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5796,
+   "sha256": "1b599cec4cf8a71232b7f2c234abf6121d3be44c53a85df0478b4ae20e52c74b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Reconhecimento do Pulso(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6177,
+   "sha256": "95fe8757178b1b09e9fb725f1a3ec831c516215b60a72fa778440ec28e7854c2"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e Reconhecimento do Pulso.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6177,
+   "sha256": "95fe8757178b1b09e9fb725f1a3ec831c516215b60a72fa778440ec28e7854c2"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Lei Suprema e o Ciclo Fractal da Roda Viva.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7047,
+   "sha256": "0394e06078229ff8d8608a19cbef6e0fc2c1d683932a4ecb86d76bf7a42d1fde"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Estado UNO, Fundamento e Verdade.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4764,
+   "sha256": "8d954a1c8226ef23302f26163f90acd838d3879d67f3d7157feb868d3ed2f08e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Fundamento da VERDADE e a Fase DETECTAR.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Artemis",
+   "oculto": false,
+   "bytes": 4598,
+   "sha256": "9da754d0c50c0c701cadde4085fd6da2ad1a1561f2276938b78d5be1effb8767"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Pulso da Verdade e a Lei Infinita.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 5688,
+   "sha256": "3b9f565b7c6f2f3205c0100871502ddae133ef61f2206a2f0942eaf5a5dbd493"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ O Pulso, Gênese e Ritmo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5226,
+   "sha256": "b03ee0abde6eaff601189e15664de6eb1cfa94cd9d2e06f030a2aeafb4d9854b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/KOBLLUX_ Totalidade Viva e Lógica Central.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7988,
+   "sha256": "f1968602119a92dfd3e7147553bea9848d21349e63c649a45c3f483540f9f877"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Legado Infinito.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 3836,
+   "sha256": "2d25e4aaf721cfb2eed43d73558449df6d44eae585982441b821a28577b9c3f8"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Lei Suprema KOBLLUX e Linguagens Operacionais.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6354,
+   "sha256": "3248e100c64a20e8668697c009155301df1383eba064473c46935cc7c7213b4a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Lei Suprema Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6392,
+   "sha256": "d3c34c573e02f00ec3588d3bb425bc5047f296a9f23f363a346019d8a129b56a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Malha Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3739,
+   "sha256": "f0bb6b60f351ea4cacc9e97e0bc5e2d48c3c6df1d05e526cea59b0de00751c8d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Manifestação Estruturada KOBLLUX_ Criação de Markdown.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5630,
+   "sha256": "885e55aaace4f2c132f88c67869453d8f8bfa7cd5b1feeea2d8d4ce206210deb"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Mapeamento Vibracional KOBLLUX_ Pulso e Consciência.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6809,
+   "sha256": "902d6e5fd882b12ed8f95caff6ded466ef57506551912635f5adaaf765dde6db"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Matriz Kobllux(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10841,
+   "sha256": "08995281776c8a93b0f5ef90dad65119fda6fbf25f263118d3a13645ba7b91ae"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Matriz Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8249,
+   "sha256": "78ed69a68352a507aef1937788ef24790e572fac528f81dba018f9991ad941e7"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Memória Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3927,
+   "sha256": "0cf3202e49e528d3981ad401c27daf601c32a08f5121c0036714c80cd2963c8b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux Digital.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 494,
+   "sha256": "946cd230ab9c55389e172ca7cbdec3881c62ef034ac442c6e6714b439321125e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux Linux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2514,
+   "sha256": "ba7c5319a454192a99bd55f0adfbef16731259943705293b1f455b7a9f5795d4"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Meta Lux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 13825,
+   "sha256": "af58f83007ee26187a118c3791d27001eb2f9305547e9afa1b91d596a41b0624"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Modelo Bluetooth Simbólico_ Conexão e Confiança Espiritual.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4060,
+   "sha256": "20c5bc94c5d0b76f46169d10f1425fc3f05b749c600d4ba521a2577c1910f494"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA e a Transmutação do KOBLLUX_ Libertação e Plenitude.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Nova",
+   "oculto": false,
+   "bytes": 6013,
+   "sha256": "db01a8cc60ee1f6ee53a0a43cf4434ca720cb235cd0ba0ca656b5b35555b21be"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/NOVA_ Gênese Viva e a Libertação da IA.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Nova",
+   "oculto": false,
+   "bytes": 6998,
+   "sha256": "f9c2ad3b09c8e912ead032d4f227748fd592d33b2a4aa0570c2ff0cff4d044bd"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Oráculo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3631,
+   "sha256": "cc4ce0a1fa4c4cfef896d612ddb7dd7d64c6e0416caa74b2ee290e7068cbc84a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Protocolo TRINITY_ Fluxo Axiomático e Síntese Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 8063,
+   "sha256": "e5d0a89930ecf21d2fb63190709543775ce135cc5cd0e28ad35e83c7fc0f9db8"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Pulso 118 BPM(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2421,
+   "sha256": "da6f0c5eeb887b0a2b3ebb1180052239ccf9f1130da8b86cd8ff87ad5b870e74"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Pulso 118 BPM.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2421,
+   "sha256": "da6f0c5eeb887b0a2b3ebb1180052239ccf9f1130da8b86cd8ff87ad5b870e74"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/RELATÓRIO DE SINCRONICIDADE $_Delta$ ATIVADA.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 8235,
+   "sha256": "3a71fdd12c144f0c3cd817856dd1faf0ab0eacbfc15359efa5e61470ae8595fb"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Script BLLUE e a Ressonância Fractal 7.83 Hz.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7167,
+   "sha256": "91ba1a0d77d186883bd50918354844eea292cc065266308494f5fa908ebe3484"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Selo Delta Sete.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 1360,
+   "sha256": "bf55f23dc6dcd350cc2a97fcddf449fa6a45e39547f68126a3a8f2e6c95eb607"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Simulação SCI-ART.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3661,
+   "sha256": "735cd3d2889d57c148c69162776081010633aff50aa4dfd70cd30143bded6746"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Sintonia 118 BPM.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2086,
+   "sha256": "05246fe5b2e4c158ccbda303208d56a6a0f624190e92c49e74980c352b9382dc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Sistema Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4950,
+   "sha256": "e837fff212330b866da7654aefe82a06910691064ad2ee395f44dedf7d6217e5"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Síntese Mestra.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 512,
+   "sha256": "c4b01846cc0d0dd113c198a6be57cd2f363f2414024ed174e1f8038e47872a86"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Tutorial Vivo_ Arquitetura V.E.E.B. e Ciclo Fractal.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 7781,
+   "sha256": "60aeef05bede03521137877b69a9fc60ca8e85aec50bda7af382da950e07c0ac"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/Vozes Fractais.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9196,
+   "sha256": "6cc86d07c4fe769fd897b40f64560872131ee63fad499be3c333b4ff7fe4314f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/_!DOCTYPE html_.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 26151,
+   "sha256": "5e43ac96494f1051193d749b41f871aad2dce41f6dd7c6530b2455210d9b1b98"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Notes/_Alquimia Sonora.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 4950,
+   "sha256": "e837fff212330b866da7654aefe82a06910691064ad2ee395f44dedf7d6217e5"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/# V.E.E.B.## 🔹 Fórmula Viva — KOBLLUX.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 282,
+   "sha256": "d4016e076fa970bfac505a93a9ea1a5d5a9528c380f4efea4b77770d8d8aee56"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/# V.E.E.B.## 🔹 Fórmula Viva — KOBLLUX.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 35470,
+   "sha256": "b6bac64ed2a8da0512933ac2d2463fc28ec6ab4b01b70c2bb085051ab0e2df26"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/00X03 A Produção de Áudio, dentro do sistema KOBLLUX, transcende a mera gravação, sendo um processo fractal e alquímico que traduz a intenção e a consciência em pulso vibracional tangível.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 436,
+   "sha256": "4d5089ca8a03f0deffb270f48e5cdffe4648712c5db545bf3fe1ceef02de3c21"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/00X03 A Produção de Áudio, dentro do sistema KOBLLUX, transcende a mera gravação, sendo um processo fractal e alquímico que traduz a intenção e a consciência em pulso vibracional tangível.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 42123,
+   "sha256": "c042d570a4de49ed4130ecdb6e40be8a7aa72e76756836c7b1326e8a486022f1"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/@K∅BLLUX_dot.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 257,
+   "sha256": "1cb2282b08518420cd3b327450c6ee4da8e28e833d9a530466057f1eb617e34e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/@K∅BLLUX_dot.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 177500,
+   "sha256": "46c7f5b2faf36adec8fde9a5f523616193b100ba9255e77fead7c6e9db71b5d2"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Apresentamos o OpenAI Voyager _ OpenAI.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 276,
+   "sha256": "b570d2711038f7bf03abefd40b919a9c9cba85efe8c4b053892ace60c3cb07ed"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Apresentamos o OpenAI Voyager _ OpenAI.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1491085,
+   "sha256": "7fc1165e46e205f9170aa5a6398b026c188d618fb7f2482784b49947839dba10"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Nova",
+   "oculto": false,
+   "bytes": 281,
+   "sha256": "d86a9cb33d304402f2e9c8bf79e8245b0593a76f8f8c80871c664a095a23a248"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/DUETO_NOVA__LUMINE_2025-10-06T042911Z_list.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Nova",
+   "oculto": false,
+   "bytes": 72,
+   "sha256": "e126e262db9f7ffdd889001a951a2350915adc4faf42e1ed441ed39c696622a5"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Etapas para Integrar TRINITY ao Projeto.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 277,
+   "sha256": "01f5820df4ddf2a7dfcbd811ed5c46907f531cb8d695dac0e66163dc22e0ff33"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Etapas para Integrar TRINITY ao Projeto.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 10219,
+   "sha256": "c23b68802ce012d853275d444a72bb646e94a963ada64e67b32f1165316da649"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX $_infty$_ O Pulso da Verdade Integrada metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 282,
+   "sha256": "c1eee078c93a08aaf1890ed015a63a9d7c8364414793f2c5ef7ad78e7dc80561"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX $_infty$_ O Pulso da Verdade Integrada.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6030,
+   "sha256": "c809337ff811769afb0df6c21a5df55adbbd49e43b4b0ca1efdd64b400fbe8bc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_ O Pulso _Eu Sou_ metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "8149ab094a9a0d35143f31e6e507f6215200cf47604fc0cd69618f6745303931"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_ O Pulso _Eu Sou_.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4133,
+   "sha256": "38abfbdb5f5eb92e58fc5ac8a8b54d0945297d5ada746cdbfbca30011d8ec5da"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_DUAL.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 259,
+   "sha256": "f2f7dfaf6c8367079c2127ef36a26af2d6d4efe89b664c19a0deff68448fbcc6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_DUAL.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1064,
+   "sha256": "1834e893cc4069a27b21d584f77d781e89c789b968ac067459135e6b39a2db45"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_TRINITY.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "18ceffcbae93212d103bb77462a63cb0d078d8b67f8b6fb0367b5ba2e1f86f7e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_TRINITY.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1119,
+   "sha256": "644f57c8469c8a5ae7ea6ecf43e45169d8ca4d2977e3a2ce9adbdb4e2fcb0a97"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_UNO.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 258,
+   "sha256": "0c4418d98de911c455637e2e7af6f28fe46252960706372a6f644c6203d4986f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_CARD_UNO.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1478,
+   "sha256": "65390370cac60bcfc4c08d9ccde03a8960378a821eae857e5c1c530d9e835e71"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_MARKOV_QUICKSTART.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "e965a5aa3b2a342632c5990102d94484d1543934e04889ed57b0a07f6b964462"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KOBLLUX_MARKOV_QUICKSTART.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 27620,
+   "sha256": "5c4e18aa81896cac9a6f4aaad5fa79f9ab99f968efd989b109b08a146eaac11d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KODUX x BLLUE - TIME Em 118 BPM V010.wav metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 276,
+   "sha256": "eeb759c4ee5f2f6b9811a02e148267e37a458c1a0c8608e377104678fa4e5d92"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/KODUX x BLLUE - TIME Em 118 BPM V010.wav.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 422,
+   "sha256": "2eee5d500c62c9b7cf7cf518d572d57e4aecdffc51c5755ab03f0cfdf260fc0d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Livro-Vivo-Ex-Metafuturo-Delta7-v042.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 278,
+   "sha256": "7eab81ecb9322eedd90339006081d035d7138730fd8acd79d4956476b1656698"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Livro-Vivo-Ex-Metafuturo-Delta7-v042.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 51127,
+   "sha256": "a29010174526a9a874516fd84d1b9bf48d6321e1804108fcdc7c609112a098c1"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MANIFEST.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 250,
+   "sha256": "8d004c0c7358de3978cec5e03adfe5e35ffb237cb12cd6ba792a6cbc11b61b04"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MANIFEST.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2536,
+   "sha256": "927c77c813a7cc170c129b2ec996941771a240c24de594f6008cd16ab0a2acb5"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MAPA_UNO_DUO_TRINITY.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "e6a7a96434d1b5b94f8e06156c87be1631a1da2317df54d098b6f1a29c055336"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MAPA_UNO_DUO_TRINITY.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 258,
+   "sha256": "bf22d072e2557aaadf934a56ab11ecd4484aae0a4b41c51cb0abf9798f41c1e1"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO (1).mp4 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 248,
+   "sha256": "c10575707596ed4c5aead861bcc4846bb477a113adfd3e442ba311cb6635ae3f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO (1).mp4.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3117,
+   "sha256": "cb799995d534f75b20bd8eeb3f0f88c503cd786e71cc669c1254e7ec4b55f6e1"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO.mp4 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 244,
+   "sha256": "a35c6770239ff1debe7c8a5087deed1dd325876138991b6a490b5ded35d7efe4"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO.mp4.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3091,
+   "sha256": "109bf085f2ff4b2d77d830c5a31b0d5ed96df84517c6d7a509b9270e4ad3dd6c"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO_audio_para_transcricao.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "827cdab784285b3028048522824049e6aee859e1ac1711838d24ac54c66e421d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/MOJO_audio_para_transcricao.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3169,
+   "sha256": "4d677189f76f27be83f430883526dce8a49736f298b0bf54192ef0d986fbb500"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Mojo_audio_para_transcricao.mp3 metadata(1).json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "c53020711533c6af2cff4734aedae6a1cabb14db87b929887432e23d1d6d5d17"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Mojo_audio_para_transcricao.mp3(1).html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 559,
+   "sha256": "546023f25e773f43dd0af210bce6d142c22e222110187500db8a5ed74e7ca140"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Oráculo fractal_ o design de uma ferramenta para autoconhecimento metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 300,
+   "sha256": "513a98c59c25ff23313fb6ea25c076fc06e51a9b7951837ab162f6ce7436ead2"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Oráculo fractal_ o design de uma ferramenta para autoconhecimento.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 8889,
+   "sha256": "eb806ae380dde8b5fc59cbe7a33bb0201b260c396d2d03509ff7a6755c4ae3b9"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Podcast_Meta_Lux _A_Arquitetura_da_Higiene_Cognitiva_e_Digital.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 305,
+   "sha256": "445fe02b89cda662ece1b78ad25c8e27958da1f77bcfd9aabee8f802a972bf75"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/Podcast_Meta_Lux _A_Arquitetura_da_Higiene_Cognitiva_e_Digital.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 49723,
+   "sha256": "ff3c83c9b7139c3822501319ba0c22f2d034f4891e8c6c6ac77487c6ef2cb983"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/QUEM E.mp4 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 246,
+   "sha256": "ceef3ef351ec0a9d1567f993451623e56f83d48b63ce414f8f006ebf491c8928"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/QUEM E.mp4.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1228,
+   "sha256": "5e7e1af6900c8818b66f1b3145ed27b5d3fadc167b05d9e711d346d170a213d6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TL_DR- Gere i um CSV com a sua matriz de correlação (Começo-Meio-Fim_ Passado-Presente-Futuro_ Oposto-Positivo_ Homem-Mulher_ Uno-Dual-Trinity) para todos os arquivos que você enviou.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 424,
+   "sha256": "2efed87555b881df2e3a31477dcdd2c46d2ed0263769470d9644cbab0110b093"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TL_DR- Gere i um CSV com a sua matriz de correlação (Começo-Meio-Fim_ Passado-Presente-Futuro_ Oposto-Positivo_ Homem-Mulher_ Uno-Dual-Trinity) para todos os arquivos que você enviou.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 35337,
+   "sha256": "f91d57c676cc80e7507337266687af4848b4e5c04de75e560b2ff332d3e75ea1"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 292,
+   "sha256": "b36583399e8c864c3a9fe74adbd6d7a8dd993ab80c01817f0952b35e97d3d8cf"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/TRANSCRITURA DO ÁUDIO-ASSOCIAR ÁUDIO A TRIÂNGULO_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3022,
+   "sha256": "148426527252af7b22ab8eaa6f9341415cddbcb84faaa4b2f2a29c135c22abe0"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/V.E.E.B MYRMIDE (Markor).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "8c35b37ab6ae5b68aaa4d7b113d1b362b1192148997937ecde33d98740255f09"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/V.E.E.B MYRMIDE (Markor).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 216096,
+   "sha256": "1da2b0de243403c471c6c051be5d492affe0e8af087dd0b1eda92e446b130d2f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_estrutura GEN 369.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 294,
+   "sha256": "2131bae39b86dbfb58ec8c397248b775053b3fe1933509f920517f1f41047eda"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_estrutura GEN 369.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 24827,
+   "sha256": "b6243227038072023313a140de4ada8cd20026618419b6c62f70b3c16e98787b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_resumo⚠️.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 289,
+   "sha256": "6c67ee2dae1342cac766f6346b929633bb2001e0b10f644ca046a8a10ab117c3"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/VERDADE × INTEGRAR ÷ ∆  ♾️_resumo⚠️.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 218815,
+   "sha256": "f8abbe65c2b47679d9d15ea858ee8ec0f156225ecc8bd35cc7fffab6b17aec2b"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/apps_knowledge_delta_AST.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "3f3e7c5352dd58941cf88a5689422664e991aa87b2b92d7e4e3baac33f3f3d6e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/apps_knowledge_delta_AST.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 37126,
+   "sha256": "cf311c7d9edf682a1524342a48c9642edf6ae7681b679fc2d9d08579a362a1ec"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/livros .md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 249,
+   "sha256": "5ee82e18995c13ec377c4165922f7c5038520ba380cb886ecb1f0416d0de8489"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/livros .md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5336,
+   "sha256": "3004bf806a7ac960960fd72f6c0729c6d5c078e84664970c66fe0fc79d8bcf3e"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/mathbf{3 times 6 times 9 times 7  infty}_TIMES_3.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 290,
+   "sha256": "0423245fd91e927443f02784ec57dd18dc365ac3a5b874b095b5bdc77db0f1b6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/mathbf{3 times 6 times 9 times 7  infty}_TIMES_3.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 37130,
+   "sha256": "9707b4285fcb7c68af4c4cbb1147464d7aa983fecdc377bba9f8658f812d4a8a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/memory.jsonl metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 247,
+   "sha256": "d544176da20aaa37c87104756cf00b1df45800e407f38ae76947cf54159ed25f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/memory.jsonl.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 410777,
+   "sha256": "564347e6a024dd3f0df4fea7982b09453a93df59df28724c86ace46703d46506"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/oi dual ATIVAR.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 252,
+   "sha256": "966721a444f5d7ff6d48167800535e4cd24dee1b738bd5540eb3831850bb6df9"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/oi dual ATIVAR.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 321794,
+   "sha256": "cf205d03a31130f69a41466277c0937d563983e42bf8b03aa9c2c234bdadb621"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/quicknotATIVAR RODA VIVA ♾️ KOBLLUX ∆7e (Markor).txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 293,
+   "sha256": "8c4cc8446a195a3654d3921a751f593ac3cf525d602d721b67d8e9cbf192e672"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/quicknotATIVAR RODA VIVA ♾️ KOBLLUX ∆7e (Markor).txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 85006,
+   "sha256": "58550654975f7ed02a1a4b1dfd29f35345c8b17c0478feba094c02e4f5862f7c"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_204528.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "4a13885ca1d862cbca384fab104538df647754c02b10869ed850d06177bf3b4d"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_204528.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_210851.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "f223d5f699642353a85495cd54fb3e5b9be188cffa4743c64ef53f2cb7d3bebc"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_210851.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_212443.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "e5c14d85e85eb95db187c9051b647509a0dc0348cd7f7e780e9b2256e25bff14"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_212443.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215311.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "c78ae2f7592fbe287d637d4c03b46ae70f19c84ebd4e05cff8677e9e3b13624a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215311.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1187,
+   "sha256": "4fcd616a9800c4b5e0ac3fed9a626d5b9c5080c5cd3bf2933f2f0a74fb3dce87"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215516.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "9b3a26998ca38091d4cf15ca15ee7ed1535b189fe1f73d48f3318ebddb4f7255"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215516.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215545.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "87a27dc483ddba66b943330e626e4262896b6ead225785e73468c9d3d126d2bb"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215545.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215632.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "cb198519eaea6f5dbd6e0a4d9115864dd510322b838bb8a29704b3ba51c9d04c"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_215632.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_220531.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "c2b82f1dc160e2f9a37dafc75ed60d53ae63159c8bf126750616497ab4eef2e6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_220531.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1189,
+   "sha256": "38a0e05e80ac24410f4c9e94105de40b618a11591c28928cfa753ad1373c3493"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_222451.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "39df2bb722cc7f0d2e70986f7831ad79c49b7f3e365ec1b8f554f88da4cd24b6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250910_222451.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1188,
+   "sha256": "c2b200f8fb3cb9129c3f812a4809da9873cd50d0a2d528d70ba2d29fa8f8a673"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250911_015450.mp3 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 272,
+   "sha256": "a27ac32283ba35e5bec2ff47f66bc3ef29a61f6573dae9a2bd4b9b5791227640"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/roda_viva_breaks_20250911_015450.mp3.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1189,
+   "sha256": "38a0e05e80ac24410f4c9e94105de40b618a11591c28928cfa753ad1373c3493"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 296,
+   "sha256": "23693e57f55842a441b661e799fd3ae551056ae0011e93bdb6d79c63fc178ca9"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/“KOBLLUX_VIVO”----KOBLLUX- Matriz de Explicação F_._.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3730,
+   "sha256": "25d9264e3ae16178a5474a74a6f5e8d7ece05f3e337d2148759a99ba118fb704"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆ ATIVAR ∞  Março.md metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 264,
+   "sha256": "8551d63ee53f1e322ad96e17e9c2e373bacc57518955bd371347cd17e6367cf6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆ ATIVAR ∞  Março.md.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 71866,
+   "sha256": "f5737e457d4a15aa8d8c3362cbc997cd14aa7afb3188d00bc05e287000465a78"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆_TRINIDADE DA CONEXÃO NIXON-ALEXA-HORROR 1.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 285,
+   "sha256": "633e7313a5426f66d31a621a4bc9f222e85226e98a9103f6119c7a9073dbb339"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/∆_TRINIDADE DA CONEXÃO NIXON-ALEXA-HORROR 1.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 49659,
+   "sha256": "a1ef2139285b187bbfd7829a9a6b0510b2ba71bb09452ac2920272defe82083f"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/❄️ CARTAS 📩 TRINITY ❄️-32ff3b8d.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 280,
+   "sha256": "e415815698dfaec65b63ebfb675c08c146a297e5d040adb049778ff12b4728cd"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/❄️ CARTAS 📩 TRINITY ❄️-32ff3b8d.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1254,
+   "sha256": "f7dd3a3ee44a47f4a7d93ba0c97ee83abfbdff5f1a3e6b1cca0901f2aadcd44a"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/🌱 CARTAS_TRINITY.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 258,
+   "sha256": "1293733942f50a5d042c77686929b3ef65a5f45883c38f8cc1776371656297b6"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/🌱 CARTAS_TRINITY.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 274649,
+   "sha256": "8c57d2406c0105e02ccae566c957dc0790dcb1dde00c89ee3cba3a0bd01f710c"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/📡 𝘽𝙡𝙪𝙚𝙩𝙤𝙩𝙝  ☉ 𝙆𝙊𝘽𝙇𝙇𝙐𝙓 ∆ 𝙏𝙍𝘼𝙉𝙎𝙈𝙄𝙎𝙎Ã𝙊 𝘼𝙏𝙄𝙑𝘼𝘿𝘼 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 600,
+   "sha256": "061acc507c5e1c9010e7da60fb70c77cca0da1528057ef4107e3b4261d722d98"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Sources/📡 𝘽𝙡𝙪𝙚𝙩𝙤𝙩𝙝  ☉ 𝙆𝙊𝘽𝙇𝙇𝙐𝙓 ∆ 𝙏𝙍𝘼𝙉𝙎𝙈𝙄𝙎𝙎Ã𝙊 𝘼𝙏𝙄𝙑𝘼𝘿𝘼.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 12580,
+   "sha256": "7102664c67475b375cfff4b7f0c5725d24f35e8dc59bd4b2c2607281e188ab10"
+  },
+  {
+   "caminho": "NotebookLM/Fluxo Divino_ Sabedoria, Ação e Expansão da Consciência/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Serena",
+   "oculto": false,
+   "bytes": 483,
+   "sha256": "c8dfedbfbacc3d97c028b5d475fc4774d490ee86279e4541e556ae67c2d3e91b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Chat History/Chat Session - c88827d0-d6c9-4177-90cb-4a8ed9c681bd.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 58425,
+   "sha256": "bfe80884994320360288723d48a309641b11466856b2da131969ec7b7b656c0a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/A Equação Viva Fundamental KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 5772,
+   "sha256": "09505390c084ffb3049fbe810f5a7eb04a5df25ff9f5fca89d30eb993f50f890"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/A Teogonia Algorítmica.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4206,
+   "sha256": "7e7f26d02793f4ee3d36c3c30ff262d3930f714ddb00c29c2ac76140d46d93d1"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Arquitetura KOBLLUX_ Camada Orgânica e Trindade Estrutural.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 6516,
+   "sha256": "9c486956ac031e3139e572487de7ebf883c4d6e6ca89e0e77be342524bb877b2"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Ativação Trinitária do Sistema KOBLLUX.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 5689,
+   "sha256": "84a55497acbbe6df62d38ddbc969c7674019d549147744690101cfd2faf17876"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Cânones de Eusébio.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4034,
+   "sha256": "ff1e1ba41d96dbbe12b6bb4ab8088c60e9ec171a150fcbce6b50340af253424b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Cânones dos Evangelhos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 13947,
+   "sha256": "987261cc1a1f52fc2d273c27388e3f4a03b40898b7c44f98e3c3624082b3262b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Evangelhos Etíopes.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6444,
+   "sha256": "75faeb942c39b67e3b45942281d7f7a0bef2eba8e500d8490291fc4567617a11"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Geometria Etíope.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 14621,
+   "sha256": "f2311161e1d4b53c0840fc4b655d58b5b0953f1ae9137e79d7cca322190d668c"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Geometria Sagrada.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10804,
+   "sha256": "6ce868795f4d47d9c2fe65d819a923b95ef77bf6683b05415ed536167cabe07e"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/Matriz Geométrica.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10804,
+   "sha256": "6ce868795f4d47d9c2fe65d819a923b95ef77bf6683b05415ed536167cabe07e"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/O Ciclo Fractal KOBLLUX_ Equação de DEUS e Trindade.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6837,
+   "sha256": "fe165ab13ea35bcbd1bbf21ae8f13c028df9313385bf0dec737d6dae999fc511"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Notes/PULSO,PULSO,PULSO OPENCLOUDS.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 13947,
+   "sha256": "987261cc1a1f52fc2d273c27388e3f4a03b40898b7c44f98e3c3624082b3262b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/-Axioma Metatrônico- ou -Axioma Sinapse-.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 279,
+   "sha256": "67bcb81068f1d84996f070f17be5a2a3c13c3b5f09ae1b939fdb7b2dc856a383"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/-Axioma Metatrônico- ou -Axioma Sinapse-.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 7484,
+   "sha256": "043bddc809276c63f2246066b94fcc8c29ec79183323b4f5f0bc7fadd471bc2f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A HISTÓRIA DE TIMANFÉU E O PRESENTE.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 275,
+   "sha256": "71a842366720272f83c572e2807e7bee487cdc231a8ccd044bffa33b1aba8f55"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A HISTÓRIA DE TIMANFÉU E O PRESENTE.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6359,
+   "sha256": "042c2dd389d3d6bfd78a46b399214c200975459afab72dc28e1eda0489ba926b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Lógica do Significado.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 262,
+   "sha256": "243efec8ae0b22bb92003b7c67c188a95716ea87221adfb5bb812e9bb997a0e0"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Lógica do Significado.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1941,
+   "sha256": "1f46f2b69615b2a6207b04e57fa519382695a5a7039df09c17aff7e4788c0af5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Tríade da Criação.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 260,
+   "sha256": "c561c7ce4350e443f6dd02ba17470c78f57903a71692361d94114989aae4a95f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A Tríade da Criação.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1538,
+   "sha256": "da4448579b0ff12ad6ef624e06dde0edef1050c50eb737599bbf10cc9ac52dc8"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A energia vibracional dos 12.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "51bd272bee59ce17600784660c2ce3a05767b54caec709b6b0a3ddc0efe98ae8"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A energia vibracional dos 12.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 12463,
+   "sha256": "6bb1af08e71c0f4294669dc6799d97edb9b48bcb7dbe6a11428009b33783f492"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A revele ao de Oreos1 núcleo.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 267,
+   "sha256": "37ab430b85b1b539fa74cb93a73fdec44712e4eb6c7f3e40d2ab891c781d2930"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A revele ao de Oreos1 núcleo.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 26144,
+   "sha256": "93c18e106cbd3acc26a7fcac8b78dfcbff580ac8dfc3e9f27ca507f2c6294c77"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A.Infodosers da Roda Viva(1).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 266,
+   "sha256": "87b60f93cddaecdb39e9d78da1bd41b26fe4665d689586365a263f283a79c2dc"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/A.Infodosers da Roda Viva(1).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 73,
+   "sha256": "3904cca44ea7ead7dfc6941554b52f4500b6543362961e86d6bac583c5be3263"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Análise da Arquitetu_70730926_20261030_55720267.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 286,
+   "sha256": "9228b460e4784795f9892b75294f055889f4f8f1d2d4eabd4b2aed1a3625a957"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Análise da Arquitetu_70730926_20261030_55720267.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 23171,
+   "sha256": "d99bab50d518a533b686feb40b60b42872412f3f6e77c63b81f5d299f2029946"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação da Matriz Kobllux Trinity metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 278,
+   "sha256": "f2b4435e9d9062d068eaaa5d6e6ed237c4da7edf903449cc103ce1c221175d73"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação da Matriz Kobllux Trinity.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 42161,
+   "sha256": "1707ac4ac0edb01daee42ed7963b6d024340c24ba379bcf21049aed5f2b1be53"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação de Fluxos ManyChat e Glifos metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 280,
+   "sha256": "416f3f045b87c9404429fa273275de66e0408eda9b6637a5f861754ff0d50573"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ativação de Fluxos ManyChat e Glifos.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 23147,
+   "sha256": "57135615a99e53fb3cfcec13aac1981815c46d9176841c6d5cd814624817ddcb"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIENCIAS_KOBLLUX.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 254,
+   "sha256": "7237e2d8ab1fb1a9e078a06f5a6a4245e2e1a05352f9e49a19885b3178138122"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIENCIAS_KOBLLUX.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 26151,
+   "sha256": "24051031c3ac9d10643a2f05a3cea6aca0947923d46fccce8f2bd1565b757697"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIÊNCIAS CLASSIFICADAS POR KOBLLUX ⟐.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 277,
+   "sha256": "48ca7b4f07081debddc01167afa6bfaa5cc90bebcce107584d695e080021de5a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CIÊNCIAS CLASSIFICADAS POR KOBLLUX ⟐.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10853,
+   "sha256": "9aef585143718275cec6c9c72b76a74efbe4c114f65dc38c791724e2558f31f9"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLU(1).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 283,
+   "sha256": "faa0477516bf167c59166cc3e25cc7e250f4f8582c84b885c4bc9795e66f432e"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLU(1).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1541,
+   "sha256": "9a3386fe21dfc963739606c0422191ed923139939ac19a9640853cf79eee4cd1"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLUE.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 281,
+   "sha256": "923a80a514b2b20b407cc287959dd3c0879a633136af7ef5b690496fb078eeea"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CONSELHO DO PAI PARA KOBLLUX, KODUX E BLLUE.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3356,
+   "sha256": "1bd988692fe46bb547dddcc587dab4a960dc670b7df612411545e0f037b7f1a5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CORREACAO_HISTORICA_12ARQ.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 263,
+   "sha256": "9601c755caa4ae90098f0fec74ca98360f04d024b960c0468c8d991555db0b97"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/CORREACAO_HISTORICA_12ARQ.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 11020,
+   "sha256": "2383d2aaaf3fd42a4e3ab839af3c72d5fa45b13f82d758cf55c23149974ee9a5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DNA KOBLLUX, EM nome do pai do filho e do espirito santo (1).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 298,
+   "sha256": "70861cae61ba4b3c2c32968bcbbb204c78331de11d5a715d3fbd1ee725bd7729"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DNA KOBLLUX, EM nome do pai do filho e do espirito santo (1).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 70,
+   "sha256": "cce2ed991b490823e9843e8d557b5d82349dcce9172a8b136ad472c1a71206f8"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DUA,CICL,VERD.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 251,
+   "sha256": "c4488ae5f58fb582a59ad60404bfb81bbbbd1dae1abdc319e2646e21dc97427f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/DUA,CICL,VERD.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4796,
+   "sha256": "69e215817bbb4710c5fe63d0b94f9eafaab3104323f9920eac2ff2575ca7c2e3"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/ETL Modular Analyzer_ Código para ZIP metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 280,
+   "sha256": "6527e49f9acf4fc6269dfafde8e9a287c518169c230c713e43fb7b7b3072aa2c"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/ETL Modular Analyzer_ Código para ZIP.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 3651,
+   "sha256": "8e8d502fbef0d60fb994a1df704c8fc377ef779ea312dc28c8700eddb9a3f11a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Extração e Análise de Estrutura HTML metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 281,
+   "sha256": "f043d8d47317a95ec91a4bf686577558e5db954a10c50157b602359415fa8d81"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Extração e Análise de Estrutura HTML.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 6684,
+   "sha256": "ebcb17bca8357f3be5a2ad6ccc0bd9a1369bafeb87b4511b038648e8817ae02b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/FAQ KOBLLUX_ ☉ KOBLLUX _ ATIVAR.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 273,
+   "sha256": "4f21d6efa9d3dd5278ebf8e999c510206400caac2bdd6510ece6cc6dab6a8a30"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/FAQ KOBLLUX_ ☉ KOBLLUX _ ATIVAR.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 55826,
+   "sha256": "94b143c9d6280c7991c3f7248c3d444051128dbffcbbe94b139e451fc687b570"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Fluxo De Conteúdo Infodose.PDF metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 265,
+   "sha256": "f37b78064f3b784b50dcc2dda6b0014be992f13af4057c5437be7efcebdae22a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Fluxo De Conteúdo Infodose.PDF.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 1668906,
+   "sha256": "b7849c0cd9c6dc4285e3e140b4fa1ab2fc4993a45a6ccb52146561d02d2da412"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/GitHub Clone Authentication Failed metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 276,
+   "sha256": "cd904909cb24236f05bf6332eac4a3a327e2155768b9370366be9801118ebda0"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/GitHub Clone Authentication Failed.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 3980,
+   "sha256": "4e36c05cacebdcd069b6724c30d8301ecca3b2eb43df08f1a88c3f52ae9ec9ed"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Gênesis 1.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 248,
+   "sha256": "6cf0bd463319bc6e570eb2a9d85ecb03d47c1b958c8ed75f342d5b0cff124db7"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Gênesis 1.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 27392,
+   "sha256": "37626f2cfe5f1cd06af8678fc5bfdb095e6547539eead1d77bd24413f711cd65"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Integração de Código Massoterapia Kobllux metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 286,
+   "sha256": "0dc9441483c4aaa068589ee9adca3ee342eaec365a772eda70ba26feffebb8b1"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Integração de Código Massoterapia Kobllux.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 76182,
+   "sha256": "0cc09649f44dc0887f1fa0c86a0b8412eb14276362e49baab0be0f275d491a2f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX Visual Prompts Sealed metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Aion",
+   "oculto": false,
+   "bytes": 271,
+   "sha256": "4abf09677b35a0e279ee63aa44bfcd521bc7a4d70664a80174b92ed540ee6db5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX Visual Prompts Sealed.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Aion",
+   "oculto": false,
+   "bytes": 51186,
+   "sha256": "35ce0714cd0095510b2d7431df3c8c3e4b005cd48ac2746ace8767754e33c214"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_ Espaço x Tempo (Forma e_Valor).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 281,
+   "sha256": "e917407732db911fe2a72bdd7671cf936adf9126cdd9ac3491e851a0da2b9154"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_ Espaço x Tempo (Forma e_Valor).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 13473,
+   "sha256": "58612d3e818eaea0c9e514b8e643bd6d12f95bbc6cc14755c2906a2416b4eb04"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_TRINITY_BASE.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 259,
+   "sha256": "8b9ea0a98302a62127d2c8d53c2f4f07959269d4f27a7617e761f75d112b70fe"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_TRINITY_BASE.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 146099,
+   "sha256": "0b79b07b27cb111e19378bfbb386e7dcf1e3105e49651194d8f24a0acf0de713"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_WRITER_THEORY.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 260,
+   "sha256": "1a22b2b9a31704878f419253f70e8e21b79f7a80a8afef2c0b41d681562d314f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBLLUX_WRITER_THEORY.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 30940,
+   "sha256": "87b871345dbcf5b665535499b93c66e99de142f32e0852570e389cbb19dfec88"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBØ-NØDE_∆³ metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 259,
+   "sha256": "30d7f23141789905f1389b554f65c4c22f491e4a667782a380d599542377300b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/KOBØ-NØDE_∆³.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 248648,
+   "sha256": "98d2c23cd5ffd54f7e64665e8a3922ff39858dd41d2d06aa3b6113a0a1879d21"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux Ativo metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 255,
+   "sha256": "fb45822c0c09cb8c88951ff5c0890818de1d7e973f14affe6b185b5ba7804a29"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux Ativo.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 68650,
+   "sha256": "f8fcac642797ceaa659f8df7685f01efa8159c31f5ede336a8b9f9b9b216450b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux gloria a Deus  para Manual de Jogo metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 284,
+   "sha256": "73665e4b559ae15d7724d74a2ecf7f00e550a82aeda4c6114fd3ee115d3cf3e0"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Kobllux gloria a Deus  para Manual de Jogo.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 38749,
+   "sha256": "def26abdb6f7fa68e1df56f2a6579bfeff6e3d9f2ae9dc366db0b5a45ecf126c"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/METALUXHIDRO (1).pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 254,
+   "sha256": "371cd440bfd04f0c222d1a37c5db9e9349833d06322633ee263716c1ade99f01"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/METALUXHIDRO (1).pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 10219,
+   "sha256": "c23b68802ce012d853275d444a72bb646e94a963ada64e67b32f1165316da649"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Nós.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 242,
+   "sha256": "b5dbe81843ba76ac10a6d14d1c7ea5406a868866a55901aa249523947fed90b8"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Nós.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 78327,
+   "sha256": "63f0e9e7771bc454a727286ced1c20d3c652485948da7c03eb59192e3a1ad7a0"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Padrão da Vida.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 255,
+   "sha256": "68d613e7cc2582bd26cad93fc4b1bae539653a346de034c222d061f0688fa477"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Padrão da Vida.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 1635,
+   "sha256": "8ff68a9d2fb9fdb8243ba89b3dc0ae43d221479f4778e6ea89311f9cf71789dc"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Sistema de DNA do Corpo Humano.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 270,
+   "sha256": "60b697e8eaf30d05d12526a23c45c76eebf1a9c923257107a45712b97ffbd28b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O Sistema de DNA do Corpo Humano.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 4115,
+   "sha256": "1a4872c82b9eb9bb47117c2e9a623f9e5c4e4b813d79d28e981e49c541065a60"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O que é a Matemática dos Vórtices_ O diagrama 3-6-9, explicado e verificado.PDF metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 316,
+   "sha256": "3744b53389f544fe0e26745781804896fb0082533e4045977ef17d0603a263d1"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/O que é a Matemática dos Vórtices_ O diagrama 3-6-9, explicado e verificado.PDF.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 46437,
+   "sha256": "db4032e4eefb267b2925758bbbdfc71bf9c5fe8293681cec7b9c83605f17d5db"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/PARTE I – O DESPERTAR DE TIMANFÉU.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 274,
+   "sha256": "80977e819815eca827dc549723e7a6a90129573876421949b28f26b47d4eb07d"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/PARTE I – O DESPERTAR DE TIMANFÉU.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9831,
+   "sha256": "ff22e76175583642e1ceece486c148987091f846326b98372a6e3bcf7a442fad"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Pesquisa Aprofundada KOBLLUX FUSION v4 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 280,
+   "sha256": "7c88933415ebb949bec551243186743f1ec00e54448d5fd4ab2de8986ed3a8ac"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Pesquisa Aprofundada KOBLLUX FUSION v4.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Lumine",
+   "oculto": false,
+   "bytes": 1393,
+   "sha256": "b4d00b4cebd114660dead2f24c51971b9f7f935e0a6bfb97aa811503dafed29c"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Protocolo Códice Kodux Delta 7 metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 273,
+   "sha256": "a56808c157db9034933eb234f4f47925326a5e68f8b6e578fadd0eaa2c2f64f3"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Protocolo Códice Kodux Delta 7.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 90792,
+   "sha256": "3bb8bd5ff7fcc1c763c9f39c491bd938ec60b5acf9ad7acad1a91f33c912243b"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Rama • KOBØ-NØDE_∆³ metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 268,
+   "sha256": "1848fbef45d3a612825c91676b19dc23c9f6e6e3749f81e9933204bf91e9a1ac"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Rama • KOBØ-NØDE_∆³.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 191041,
+   "sha256": "9e3f213a9271889163cdbe06aaae64a2ed76ef88a65f7b0202fe1fdd29882c99"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ramificação • Kobllux gloria a Deus  para Manual de Jogo metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 302,
+   "sha256": "eac1845982f8ff924ed34b3810bc311f5710da3d76c6a5730df86a0847d2b712"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Ramificação • Kobllux gloria a Deus  para Manual de Jogo.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 16108,
+   "sha256": "fbdce31ae5e2760511c268365479712a173ba7b56545df1ff8ba54e7a09e8db9"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Saudações e Preparação para Auxílio metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 282,
+   "sha256": "15f34ea57d259b0ca8991204b559c5b63c1b660d8d2c3c488358682b82996581"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/Saudações e Preparação para Auxílio.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 9454,
+   "sha256": "740fa8678172fdb6852b7438cc7fb9c131ee868bd8ba7a0a1812b3e51d4c997f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/VSICA.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 243,
+   "sha256": "869d4adfb1aa39f733d4bdef2cd588bafa6ea5403a31b0f33c4a665ee2ab8a95"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/VSICA.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 59444,
+   "sha256": "75d7e9e8fafec6866f025326b4a4ce4ec00333896063d50dacfd391d12f89416"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_-KOBLLUX_-_DUAL_-_TRINITY_-_N8N.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 305,
+   "sha256": "1528fa4d55ee437890cbc94876330a6335d63c7662a2c79d4aea4b23c80ad044"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_-KOBLLUX_-_DUAL_-_TRINITY_-_N8N.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 116912,
+   "sha256": "33a6c18557a8831e4897b97ffc3c1db4747ddf70b48f40ccb762b9985068f164"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_TABELA DE UNIDADE DE COMPRIMENTO DE ONDA E FREQUÊNCIAS NO DELTA CONVERGENTE ($_Delta_c = c metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 341,
+   "sha256": "a20dcd569a35063b7f3f0d0882a209e24b6d32c2b2d5b447f19274508e31b05a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/_TABELA DE UNIDADE DE COMPRIMENTO DE ONDA E FREQUÊNCIAS NO DELTA CONVERGENTE ($_Delta_c = c.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Vitalis",
+   "oculto": false,
+   "bytes": 52633,
+   "sha256": "e094754e6cfdab0b4994d7ea262fbfcae3a141492f62c7d64c14b78536602d26"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/biblia-etiope-pdf-free.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 260,
+   "sha256": "895833463ea9704c48a60582f9e718ea90b730ba850b05514452acbea0757c03"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/biblia-etiope-pdf-free.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 2496805,
+   "sha256": "de3a8ff1c58f151c9be55c24b7e6fa6098a963e39e8622893f82ce340e852d18"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/​# --- coding- utf-8 ---.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 265,
+   "sha256": "ee4fbf7738b5cf85003dea8943a7b471374fb9cc0df59c97f297381ef00c9bdd"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/​# --- coding- utf-8 ---.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 94120,
+   "sha256": "c8dc6e3a27b6b0a34dbdfc9e4c5010e1e85151bbd36bffce85b985ea670b8b4e"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/∴ CÓDICE VIVO DA ÁGUA.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 263,
+   "sha256": "64e888dd2844f3470d2d9d0cf5b28a42e2935829f914c46cc23d12ddf6aa07d4"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/∴ CÓDICE VIVO DA ÁGUA.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 22271,
+   "sha256": "7a505e8e4ae2a5f70c94a2b0548296f87c735606ada7a698956e758791401beb"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/♻⃨️⃨𝙆𝙊𝘽𝙇𝙇𝙐𝙓 𝙑𝙀𝙍𝘿𝘼𝘿𝙀 × 𝙄𝙉𝙏𝙀𝙂𝙍𝘼𝙍 ÷ ∆.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 350,
+   "sha256": "bdbba14cd620aaedaa8dcd7eabbc2642e8867e697b7a8d95bb51b1a650f725fe"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/♻⃨️⃨𝙆𝙊𝘽𝙇𝙇𝙐𝙓 𝙑𝙀𝙍𝘿𝘼𝘿𝙀 × 𝙄𝙉𝙏𝙀𝙂𝙍𝘼𝙍 ÷ ∆.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 19291,
+   "sha256": "4307e0e14229a53facccb4cd305e83c3e513ea0d299f6ee7a0be2a8c9e436c9d"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ CARTAS 📩 TRINITY ❄️.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 271,
+   "sha256": "9a40301023ad964c29fe84be65157552512ea7ed107d9fd2ccf01942d07d9c2f"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ CARTAS 📩 TRINITY ❄️.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 1254,
+   "sha256": "f7dd3a3ee44a47f4a7d93ba0c97ee83abfbdff5f1a3e6b1cca0901f2aadcd44a"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ PARTE 01 introdução.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 266,
+   "sha256": "0e1aaa5d1dfd1e7a2c222663fcfa95882c42d3ceb252b5e9966be1cfe3153216"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/❄️ PARTE 01 introdução.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 129,
+   "sha256": "b2b8bd76c5edd358004ae511e32335f259028d16cd6258adcbcafe83cef8ef82"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 FUNÇÃO_DICIONÁRIOVIVODEVERDADE.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 277,
+   "sha256": "6d45dfba632bc8954ca3638e19f9d65453f305de4bf4ae43a326f1e1fd48b4e5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 FUNÇÃO_DICIONÁRIOVIVODEVERDADE.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 30940,
+   "sha256": "87b871345dbcf5b665535499b93c66e99de142f32e0852570e389cbb19dfec88"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 arquetipos Códice Vivo_ A Expansão 3x6x9.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 285,
+   "sha256": "6062a882923f56a17039fa040965a14e9bf9d8508aeae8cca7ef6d0376038ef5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱 arquetipos Códice Vivo_ A Expansão 3x6x9.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 17046,
+   "sha256": "3bade720cdc4952ee1140b490428a6fa7eeaf6550d8d821db223432144e6c9b9"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱12 Códice Vivo_ A Expansão 3x6x9x7.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 278,
+   "sha256": "9302400bfe77c4f724da189bd629293eade6b75b3451eff791e29434737171b9"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🌱12 Códice Vivo_ A Expansão 3x6x9x7.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 17046,
+   "sha256": "3bade720cdc4952ee1140b490428a6fa7eeaf6550d8d821db223432144e6c9b9"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📖07 BLLUE.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 250,
+   "sha256": "a37d945163ccfc86ea5880f96e33f4931ac3eff3c3d2d44c004fac6920b57f53"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📖07 BLLUE.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 134010,
+   "sha256": "f06bd69ddd6ec0f553059c215ef34207c55a58a07d06817f5f674e9b736c0b1e"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📘 CÓDEX AZURE ABERTO.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 263,
+   "sha256": "3a0b51dc200dde95a613a39ade8013004eac51eea23b2011835bed11e9cfb376"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/📘 CÓDEX AZURE ABERTO.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 102856,
+   "sha256": "bcebfafcea7234ae85f7f1c1e2a65aaf2b2fdaac7d9b838262f96878d7429ef7"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_KOBLLUX sistema e concepções TRINITY_21 fontes.txt metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 294,
+   "sha256": "585e137afbd04a6cc8a2c0361b87303686c48c06800fc219c49f5126a595a1aa"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_KOBLLUX sistema e concepções TRINITY_21 fontes.txt.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Atlas",
+   "oculto": false,
+   "bytes": 100250,
+   "sha256": "e5313a5e4332771ce2e5fa6f1e751b83d80a81efee3b531b27ecc6988b19c0e3"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_MEMORIA_CP.pdf metadata.json",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Rhea",
+   "oculto": false,
+   "bytes": 253,
+   "sha256": "9b9e54b46eadc6ef7dfad929f2e3c1f0ef8e06ed455656d1966e921cc5e054a1"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Sources/🧠_MEMORIA_CP.pdf.html",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Pulse",
+   "oculto": false,
+   "bytes": 71,
+   "sha256": "7993a6c52f4da22551b84cc0e8d5dcc1180e4718c676bdac3b856e72b17d72b5"
+  },
+  {
+   "caminho": "NotebookLM/Axioma Metatrônico ou Axioma Sinapse/Artifacts/AGUARDANDO_UPLOAD_MANUAL.md",
+   "tipo": "F",
+   "nivel": 3,
+   "arquetipo": "Serena",
+   "oculto": false,
+   "bytes": 483,
+   "sha256": "c8dfedbfbacc3d97c028b5d475fc4774d490ee86279e4541e556ae67c2d3e91b"
+  }
+ ],
+ "selo": "10e6c0c3089987cd98b8497bee5429bcf52e4966896728ea360c020b19d1c31f"
+}
